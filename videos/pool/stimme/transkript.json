@@ -1,0 +1,2690 @@
+{
+ "language_code": "deu",
+ "language_probability": 1,
+ "text": "Du schaust über die Hecke in den Pool deines Nachbarn, grün wie Erbsensuppe. Auf der Luftmatratze sitzt ein Frosch. „20 Euro, wenn du das weg machst“, sagt er. Am Samstag fischst du Laub raus, eine Badeente und einen Flipflop. Den Frosch setzt du über die Hecke. Drei Tage Chlor, dann ist das Wasser blau. Dein Nachbar postet ein Foto in die WhatsApp-Gruppe der Straße. Am nächsten Morgen neun Nachrichten. Eine Woche später schaust du noch mal rüber. Der Rand ist schon wieder grün. Da verstehst du's. Ein Pool wird nie fertig. Sonne, Laub und Algen arbeiten jede Woche für dich. Also verkaufst du ein Abo, 35 Euro pro Woche. Dann stirbt bei einer Kundin die Pumpe. Die Poolfirma will 1.200 Euro. Du baust eine neue für 400 ein. Sie zahlt dir 800. Jetzt fährst du feste Touren. 20 Pools am Tag, fünf Tage die Woche, vier Wochen je 35 Euro. Minus Chlor und Sprit. Glückwunsch. 12.000 Euro im Monat. Moment, Deutschland-Check. Pool-Saison ist nur von Mai bis September. Dann kommen Steuern, Krankenkasse und Versicherung. Übers Jahr bleiben grob 3.000 Euro im Monat. Mein Urteil: Geht so. Fünf Monate Goldgrube, sieben Monate Frosch.",
+ "words": [
+  {
+   "text": "Du",
+   "start": 0.08,
+   "end": 0.16,
+   "type": "word",
+   "logprob": -0.00007509902934543788
+  },
+  {
+   "text": " ",
+   "start": 0.16,
+   "end": 0.22,
+   "type": "spacing",
+   "logprob": -0.00014959646796341985
+  },
+  {
+   "text": "schaust",
+   "start": 0.22,
+   "end": 0.48,
+   "type": "word",
+   "logprob": -0.0002923359466616863
+  },
+  {
+   "text": " ",
+   "start": 0.48,
+   "end": 0.52,
+   "type": "spacing",
+   "logprob": -0.00002288792165927589
+  },
+  {
+   "text": "über",
+   "start": 0.52,
+   "end": 0.66,
+   "type": "word",
+   "logprob": -0.00002288792165927589
+  },
+  {
+   "text": " ",
+   "start": 0.66,
+   "end": 0.68,
+   "type": "spacing",
+   "logprob": -2.3841855067985307e-7
+  },
+  {
+   "text": "die",
+   "start": 0.68,
+   "end": 0.78,
+   "type": "word",
+   "logprob": -2.3841855067985307e-7
+  },
+  {
+   "text": " ",
+   "start": 0.78,
+   "end": 0.82,
+   "type": "spacing",
+   "logprob": -0.00013004888023715466
+  },
+  {
+   "text": "Hecke",
+   "start": 0.82,
+   "end": 1.06,
+   "type": "word",
+   "logprob": -0.00010466006497154013
+  },
+  {
+   "text": " ",
+   "start": 1.06,
+   "end": 1.1,
+   "type": "spacing",
+   "logprob": -0.000002622600959512056
+  },
+  {
+   "text": "in",
+   "start": 1.12,
+   "end": 1.18,
+   "type": "word",
+   "logprob": -0.000002622600959512056
+  },
+  {
+   "text": " ",
+   "start": 1.18,
+   "end": 1.2,
+   "type": "spacing",
+   "logprob": -0.00000250339189733495
+  },
+  {
+   "text": "den",
+   "start": 1.2,
+   "end": 1.34,
+   "type": "word",
+   "logprob": -0.00000250339189733495
+  },
+  {
+   "text": " ",
+   "start": 1.34,
+   "end": 1.42,
+   "type": "spacing",
+   "logprob": -0.00010096516780322418
+  },
+  {
+   "text": "Pool",
+   "start": 1.42,
+   "end": 1.6,
+   "type": "word",
+   "logprob": -0.00010096516780322418
+  },
+  {
+   "text": " ",
+   "start": 1.6,
+   "end": 1.64,
+   "type": "spacing",
+   "logprob": -0.000026702524337451905
+  },
+  {
+   "text": "deines",
+   "start": 1.64,
+   "end": 1.92,
+   "type": "word",
+   "logprob": -0.000056582849841409676
+  },
+  {
+   "text": " ",
+   "start": 1.92,
+   "end": 1.98,
+   "type": "spacing",
+   "logprob": -0.00016759421851020306
+  },
+  {
+   "text": "Nachbarn,",
+   "start": 1.98,
+   "end": 2.4,
+   "type": "word",
+   "logprob": -0.02284787141899061
+  },
+  {
+   "text": " ",
+   "start": 2.4,
+   "end": 2.72,
+   "type": "spacing",
+   "logprob": -0.0013093716697767377
+  },
+  {
+   "text": "grün",
+   "start": 2.72,
+   "end": 2.96,
+   "type": "word",
+   "logprob": -0.0013093716697767377
+  },
+  {
+   "text": " ",
+   "start": 2.96,
+   "end": 3,
+   "type": "spacing",
+   "logprob": -0.000003814689989667386
+  },
+  {
+   "text": "wie",
+   "start": 3,
+   "end": 3.12,
+   "type": "word",
+   "logprob": -0.000003814689989667386
+  },
+  {
+   "text": " ",
+   "start": 3.12,
+   "end": 3.18,
+   "type": "spacing",
+   "logprob": -0.00501991854980588
+  },
+  {
+   "text": "Erbsensuppe.",
+   "start": 3.18,
+   "end": 3.74,
+   "type": "word",
+   "logprob": -0.002361893425842254
+  },
+  {
+   "text": " ",
+   "start": 3.74,
+   "end": 4.2,
+   "type": "spacing",
+   "logprob": -0.00003111314072157256
+  },
+  {
+   "text": "Auf",
+   "start": 4.2,
+   "end": 4.3,
+   "type": "word",
+   "logprob": -0.00003111314072157256
+  },
+  {
+   "text": " ",
+   "start": 4.3,
+   "end": 4.34,
+   "type": "spacing",
+   "logprob": -8.344646857949556e-7
+  },
+  {
+   "text": "der",
+   "start": 4.34,
+   "end": 4.44,
+   "type": "word",
+   "logprob": -8.344646857949556e-7
+  },
+  {
+   "text": " ",
+   "start": 4.44,
+   "end": 4.48,
+   "type": "spacing",
+   "logprob": -0.00010144196130568162
+  },
+  {
+   "text": "Luftmatratze",
+   "start": 4.48,
+   "end": 5.06,
+   "type": "word",
+   "logprob": -0.00027090800964894396
+  },
+  {
+   "text": " ",
+   "start": 5.06,
+   "end": 5.12,
+   "type": "spacing",
+   "logprob": -0.00008141662692651153
+  },
+  {
+   "text": "sitzt",
+   "start": 5.12,
+   "end": 5.34,
+   "type": "word",
+   "logprob": -0.00008141662692651153
+  },
+  {
+   "text": " ",
+   "start": 5.34,
+   "end": 5.38,
+   "type": "spacing",
+   "logprob": -0.000024914430468925275
+  },
+  {
+   "text": "ein",
+   "start": 5.38,
+   "end": 5.5,
+   "type": "word",
+   "logprob": -0.000024914430468925275
+  },
+  {
+   "text": " ",
+   "start": 5.5,
+   "end": 5.56,
+   "type": "spacing",
+   "logprob": -0.000034450891689630225
+  },
+  {
+   "text": "Frosch.",
+   "start": 5.56,
+   "end": 5.84,
+   "type": "word",
+   "logprob": -0.0001706290062689472
+  },
+  {
+   "text": " ",
+   "start": 5.84,
+   "end": 6.46,
+   "type": "spacing",
+   "logprob": -0.0047279708087444305
+  },
+  {
+   "text": "„20",
+   "start": 6.46,
+   "end": 6.86,
+   "type": "word",
+   "logprob": -0.0016204524574732204
+  },
+  {
+   "text": " ",
+   "start": 6.86,
+   "end": 6.92,
+   "type": "spacing",
+   "logprob": -0.00010942813969450071
+  },
+  {
+   "text": "Euro,",
+   "start": 6.92,
+   "end": 7.1,
+   "type": "word",
+   "logprob": -0.00009142869675997645
+  },
+  {
+   "text": " ",
+   "start": 7.1,
+   "end": 7.18,
+   "type": "spacing",
+   "logprob": -0.000003099436753473128
+  },
+  {
+   "text": "wenn",
+   "start": 7.18,
+   "end": 7.28,
+   "type": "word",
+   "logprob": -0.000003099436753473128
+  },
+  {
+   "text": " ",
+   "start": 7.28,
+   "end": 7.32,
+   "type": "spacing",
+   "logprob": -0.00006854299135738984
+  },
+  {
+   "text": "du",
+   "start": 7.32,
+   "end": 7.38,
+   "type": "word",
+   "logprob": -0.00006854299135738984
+  },
+  {
+   "text": " ",
+   "start": 7.38,
+   "end": 7.44,
+   "type": "spacing",
+   "logprob": -9.536738616588991e-7
+  },
+  {
+   "text": "das",
+   "start": 7.44,
+   "end": 7.56,
+   "type": "word",
+   "logprob": -9.536738616588991e-7
+  },
+  {
+   "text": " ",
+   "start": 7.56,
+   "end": 7.6,
+   "type": "spacing",
+   "logprob": -0.04069491848349571
+  },
+  {
+   "text": "weg",
+   "start": 7.6,
+   "end": 7.74,
+   "type": "word",
+   "logprob": -0.04069491848349571
+  },
+  {
+   "text": " ",
+   "start": 7.74,
+   "end": 7.8,
+   "type": "spacing",
+   "logprob": -0.5288134813308716
+  },
+  {
+   "text": "machst“,",
+   "start": 7.8,
+   "end": 8.08,
+   "type": "word",
+   "logprob": -0.26943559292385544
+  },
+  {
+   "text": " ",
+   "start": 8.08,
+   "end": 8.22,
+   "type": "spacing",
+   "logprob": -0.000013351351299206726
+  },
+  {
+   "text": "sagt",
+   "start": 8.22,
+   "end": 8.46,
+   "type": "word",
+   "logprob": -0.000013351351299206726
+  },
+  {
+   "text": " ",
+   "start": 8.46,
+   "end": 8.52,
+   "type": "spacing",
+   "logprob": -1.1920928244535389e-7
+  },
+  {
+   "text": "er.",
+   "start": 8.52,
+   "end": 8.64,
+   "type": "word",
+   "logprob": -2.3841853646899835e-7
+  },
+  {
+   "text": " ",
+   "start": 8.64,
+   "end": 9.16,
+   "type": "spacing",
+   "logprob": -0.00009500529267825186
+  },
+  {
+   "text": "Am",
+   "start": 9.16,
+   "end": 9.26,
+   "type": "word",
+   "logprob": -0.00009500529267825186
+  },
+  {
+   "text": " ",
+   "start": 9.26,
+   "end": 9.3,
+   "type": "spacing",
+   "logprob": -0.00017188502533826977
+  },
+  {
+   "text": "Samstag",
+   "start": 9.32,
+   "end": 9.7,
+   "type": "word",
+   "logprob": -0.00017188502533826977
+  },
+  {
+   "text": " ",
+   "start": 9.7,
+   "end": 9.76,
+   "type": "spacing",
+   "logprob": -0.0340486578643322
+  },
+  {
+   "text": "fischst",
+   "start": 9.76,
+   "end": 9.96,
+   "type": "word",
+   "logprob": -0.005825308670474831
+  },
+  {
+   "text": " ",
+   "start": 9.96,
+   "end": 10,
+   "type": "spacing",
+   "logprob": -0.000016093124941107817
+  },
+  {
+   "text": "du",
+   "start": 10,
+   "end": 10.1,
+   "type": "word",
+   "logprob": -0.000016093124941107817
+  },
+  {
+   "text": " ",
+   "start": 10.1,
+   "end": 10.14,
+   "type": "spacing",
+   "logprob": -0.00016211149340961128
+  },
+  {
+   "text": "Laub",
+   "start": 10.14,
+   "end": 10.34,
+   "type": "word",
+   "logprob": -0.00016211149340961128
+  },
+  {
+   "text": " ",
+   "start": 10.34,
+   "end": 10.38,
+   "type": "spacing",
+   "logprob": -0.00018809456378221512
+  },
+  {
+   "text": "raus,",
+   "start": 10.38,
+   "end": 10.62,
+   "type": "word",
+   "logprob": -0.0001521684158433345
+  },
+  {
+   "text": " ",
+   "start": 10.62,
+   "end": 10.88,
+   "type": "spacing",
+   "logprob": -0.000011086402082582936
+  },
+  {
+   "text": "eine",
+   "start": 10.88,
+   "end": 11.04,
+   "type": "word",
+   "logprob": -0.000011086402082582936
+  },
+  {
+   "text": " ",
+   "start": 11.04,
+   "end": 11.1,
+   "type": "spacing",
+   "logprob": -0.002476603025570512
+  },
+  {
+   "text": "Badeente",
+   "start": 11.1,
+   "end": 11.64,
+   "type": "word",
+   "logprob": -0.0016595288761891425
+  },
+  {
+   "text": " ",
+   "start": 11.64,
+   "end": 11.86,
+   "type": "spacing",
+   "logprob": -0.0000023841830625315197
+  },
+  {
+   "text": "und",
+   "start": 11.86,
+   "end": 12,
+   "type": "word",
+   "logprob": -0.0000023841830625315197
+  },
+  {
+   "text": " ",
+   "start": 12,
+   "end": 12.08,
+   "type": "spacing",
+   "logprob": -0.000010251946150674485
+  },
+  {
+   "text": "einen",
+   "start": 12.08,
+   "end": 12.3,
+   "type": "word",
+   "logprob": -0.000010251946150674485
+  },
+  {
+   "text": " ",
+   "start": 12.3,
+   "end": 12.34,
+   "type": "spacing",
+   "logprob": -0.0006526962388306856
+  },
+  {
+   "text": "Flipflop.",
+   "start": 12.34,
+   "end": 12.82,
+   "type": "word",
+   "logprob": -0.2601273305093059
+  },
+  {
+   "text": " ",
+   "start": 12.82,
+   "end": 13.4,
+   "type": "spacing",
+   "logprob": -0.000013589766240329482
+  },
+  {
+   "text": "Den",
+   "start": 13.4,
+   "end": 13.52,
+   "type": "word",
+   "logprob": -0.000013589766240329482
+  },
+  {
+   "text": " ",
+   "start": 13.52,
+   "end": 13.6,
+   "type": "spacing",
+   "logprob": -0.000018358061424805783
+  },
+  {
+   "text": "Frosch",
+   "start": 13.6,
+   "end": 13.88,
+   "type": "word",
+   "logprob": -0.000040311285829375265
+  },
+  {
+   "text": " ",
+   "start": 13.88,
+   "end": 13.94,
+   "type": "spacing",
+   "logprob": -0.00044252615771256387
+  },
+  {
+   "text": "setzt",
+   "start": 13.94,
+   "end": 14.14,
+   "type": "word",
+   "logprob": -0.00044252615771256387
+  },
+  {
+   "text": " ",
+   "start": 14.14,
+   "end": 14.18,
+   "type": "spacing",
+   "logprob": -0.0000371926071238704
+  },
+  {
+   "text": "du",
+   "start": 14.18,
+   "end": 14.26,
+   "type": "word",
+   "logprob": -0.0000371926071238704
+  },
+  {
+   "text": " ",
+   "start": 14.26,
+   "end": 14.3,
+   "type": "spacing",
+   "logprob": -0.000015258672647178173
+  },
+  {
+   "text": "über",
+   "start": 14.3,
+   "end": 14.46,
+   "type": "word",
+   "logprob": -0.000015258672647178173
+  },
+  {
+   "text": " ",
+   "start": 14.46,
+   "end": 14.5,
+   "type": "spacing",
+   "logprob": -3.576278118089249e-7
+  },
+  {
+   "text": "die",
+   "start": 14.5,
+   "end": 14.58,
+   "type": "word",
+   "logprob": -3.576278118089249e-7
+  },
+  {
+   "text": " ",
+   "start": 14.58,
+   "end": 14.62,
+   "type": "spacing",
+   "logprob": -0.000276765669696033
+  },
+  {
+   "text": "Hecke.",
+   "start": 14.62,
+   "end": 14.88,
+   "type": "word",
+   "logprob": -0.0001324870954704238
+  },
+  {
+   "text": " ",
+   "start": 14.88,
+   "end": 15.14,
+   "type": "spacing",
+   "logprob": -0.00033504117163829505
+  },
+  {
+   "text": "Drei",
+   "start": 15.14,
+   "end": 15.34,
+   "type": "word",
+   "logprob": -0.00033504117163829505
+  },
+  {
+   "text": " ",
+   "start": 15.34,
+   "end": 15.4,
+   "type": "spacing",
+   "logprob": -0.000025987286790041253
+  },
+  {
+   "text": "Tage",
+   "start": 15.4,
+   "end": 15.62,
+   "type": "word",
+   "logprob": -0.000025987286790041253
+  },
+  {
+   "text": " ",
+   "start": 15.62,
+   "end": 15.72,
+   "type": "spacing",
+   "logprob": -0.0018919678404927254
+  },
+  {
+   "text": "Chlor,",
+   "start": 15.72,
+   "end": 15.98,
+   "type": "word",
+   "logprob": -0.001576798812720881
+  },
+  {
+   "text": " ",
+   "start": 15.98,
+   "end": 16.28,
+   "type": "spacing",
+   "logprob": -0.0000015497195136049413
+  },
+  {
+   "text": "dann",
+   "start": 16.28,
+   "end": 16.42,
+   "type": "word",
+   "logprob": -0.0000015497195136049413
+  },
+  {
+   "text": " ",
+   "start": 16.42,
+   "end": 16.46,
+   "type": "spacing",
+   "logprob": -0.0021865288726985455
+  },
+  {
+   "text": "ist",
+   "start": 16.46,
+   "end": 16.54,
+   "type": "word",
+   "logprob": -0.0021865288726985455
+  },
+  {
+   "text": " ",
+   "start": 16.54,
+   "end": 16.58,
+   "type": "spacing",
+   "logprob": -0.000007152531907195225
+  },
+  {
+   "text": "das",
+   "start": 16.58,
+   "end": 16.72,
+   "type": "word",
+   "logprob": -0.000007152531907195225
+  },
+  {
+   "text": " ",
+   "start": 16.72,
+   "end": 16.76,
+   "type": "spacing",
+   "logprob": -0.000017046782886609435
+  },
+  {
+   "text": "Wasser",
+   "start": 16.76,
+   "end": 17,
+   "type": "word",
+   "logprob": -0.000017046782886609435
+  },
+  {
+   "text": " ",
+   "start": 17,
+   "end": 17.04,
+   "type": "spacing",
+   "logprob": -0.00038580605178140104
+  },
+  {
+   "text": "blau.",
+   "start": 17.04,
+   "end": 17.26,
+   "type": "word",
+   "logprob": -0.00030876405068056554
+  },
+  {
+   "text": " ",
+   "start": 17.26,
+   "end": 17.68,
+   "type": "spacing",
+   "logprob": -0.00014935807848814875
+  },
+  {
+   "text": "Dein",
+   "start": 17.68,
+   "end": 17.82,
+   "type": "word",
+   "logprob": -0.00014935807848814875
+  },
+  {
+   "text": " ",
+   "start": 17.82,
+   "end": 17.88,
+   "type": "spacing",
+   "logprob": -0.000038980677345534787
+  },
+  {
+   "text": "Nachbar",
+   "start": 17.88,
+   "end": 18.16,
+   "type": "word",
+   "logprob": -0.00006912136346467637
+  },
+  {
+   "text": " ",
+   "start": 18.16,
+   "end": 18.24,
+   "type": "spacing",
+   "logprob": -0.00028427375946193933
+  },
+  {
+   "text": "postet",
+   "start": 18.24,
+   "end": 18.56,
+   "type": "word",
+   "logprob": -0.0001906681941363786
+  },
+  {
+   "text": " ",
+   "start": 18.56,
+   "end": 18.6,
+   "type": "spacing",
+   "logprob": -0.000005006777428206988
+  },
+  {
+   "text": "ein",
+   "start": 18.6,
+   "end": 18.72,
+   "type": "word",
+   "logprob": -0.000005006777428206988
+  },
+  {
+   "text": " ",
+   "start": 18.72,
+   "end": 18.76,
+   "type": "spacing",
+   "logprob": -0.00016234986833296716
+  },
+  {
+   "text": "Foto",
+   "start": 18.76,
+   "end": 19,
+   "type": "word",
+   "logprob": -0.00016234986833296716
+  },
+  {
+   "text": " ",
+   "start": 19,
+   "end": 19.02,
+   "type": "spacing",
+   "logprob": -7.152555099310121e-7
+  },
+  {
+   "text": "in",
+   "start": 19.02,
+   "end": 19.08,
+   "type": "word",
+   "logprob": -7.152555099310121e-7
+  },
+  {
+   "text": " ",
+   "start": 19.08,
+   "end": 19.12,
+   "type": "spacing",
+   "logprob": -9.536738616588991e-7
+  },
+  {
+   "text": "die",
+   "start": 19.12,
+   "end": 19.22,
+   "type": "word",
+   "logprob": -9.536738616588991e-7
+  },
+  {
+   "text": " ",
+   "start": 19.22,
+   "end": 19.26,
+   "type": "spacing",
+   "logprob": -0.00007617183291586116
+  },
+  {
+   "text": "WhatsApp-Gruppe",
+   "start": 19.26,
+   "end": 19.86,
+   "type": "word",
+   "logprob": -0.0003937592031434178
+  },
+  {
+   "text": " ",
+   "start": 19.86,
+   "end": 19.9,
+   "type": "spacing",
+   "logprob": -0.0000014305104514278355
+  },
+  {
+   "text": "der",
+   "start": 19.9,
+   "end": 20,
+   "type": "word",
+   "logprob": -0.0000014305104514278355
+  },
+  {
+   "text": " ",
+   "start": 20,
+   "end": 20.04,
+   "type": "spacing",
+   "logprob": -0.00011431517486926168
+  },
+  {
+   "text": "Straße.",
+   "start": 20.04,
+   "end": 20.46,
+   "type": "word",
+   "logprob": -0.00009825691371848475
+  },
+  {
+   "text": " ",
+   "start": 20.46,
+   "end": 20.86,
+   "type": "spacing",
+   "logprob": -0.00012492353562265635
+  },
+  {
+   "text": "Am",
+   "start": 20.86,
+   "end": 20.94,
+   "type": "word",
+   "logprob": -0.00012492353562265635
+  },
+  {
+   "text": " ",
+   "start": 20.94,
+   "end": 20.98,
+   "type": "spacing",
+   "logprob": -0.00002729855441430118
+  },
+  {
+   "text": "nächsten",
+   "start": 20.98,
+   "end": 21.24,
+   "type": "word",
+   "logprob": -0.00002729855441430118
+  },
+  {
+   "text": " ",
+   "start": 21.24,
+   "end": 21.3,
+   "type": "spacing",
+   "logprob": -0.00011157367407577112
+  },
+  {
+   "text": "Morgen",
+   "start": 21.3,
+   "end": 21.56,
+   "type": "word",
+   "logprob": -0.00011157367407577112
+  },
+  {
+   "text": " ",
+   "start": 21.56,
+   "end": 21.82,
+   "type": "spacing",
+   "logprob": -0.4607081413269043
+  },
+  {
+   "text": "neun",
+   "start": 21.82,
+   "end": 22,
+   "type": "word",
+   "logprob": -0.4607081413269043
+  },
+  {
+   "text": " ",
+   "start": 22,
+   "end": 22.04,
+   "type": "spacing",
+   "logprob": -0.00006472854875028133
+  },
+  {
+   "text": "Nachrichten.",
+   "start": 22.04,
+   "end": 22.54,
+   "type": "word",
+   "logprob": -0.00005952325085445409
+  },
+  {
+   "text": " ",
+   "start": 22.54,
+   "end": 22.94,
+   "type": "spacing",
+   "logprob": -0.00005364274329622276
+  },
+  {
+   "text": "Eine",
+   "start": 22.94,
+   "end": 23.1,
+   "type": "word",
+   "logprob": -0.00005364274329622276
+  },
+  {
+   "text": " ",
+   "start": 23.1,
+   "end": 23.14,
+   "type": "spacing",
+   "logprob": -0.000034689302992774174
+  },
+  {
+   "text": "Woche",
+   "start": 23.14,
+   "end": 23.3,
+   "type": "word",
+   "logprob": -0.000034689302992774174
+  },
+  {
+   "text": " ",
+   "start": 23.3,
+   "end": 23.34,
+   "type": "spacing",
+   "logprob": -0.000023007127310847864
+  },
+  {
+   "text": "später",
+   "start": 23.34,
+   "end": 23.66,
+   "type": "word",
+   "logprob": -0.000023007127310847864
+  },
+  {
+   "text": " ",
+   "start": 23.66,
+   "end": 23.7,
+   "type": "spacing",
+   "logprob": -0.00012396997772157192
+  },
+  {
+   "text": "schaust",
+   "start": 23.7,
+   "end": 23.92,
+   "type": "word",
+   "logprob": -0.00033548404462635517
+  },
+  {
+   "text": " ",
+   "start": 23.92,
+   "end": 23.94,
+   "type": "spacing",
+   "logprob": -0.000021934269170742482
+  },
+  {
+   "text": "du",
+   "start": 23.94,
+   "end": 24.02,
+   "type": "word",
+   "logprob": -0.000021934269170742482
+  },
+  {
+   "text": " ",
+   "start": 24.02,
+   "end": 24.04,
+   "type": "spacing",
+   "logprob": -0.0013953244779258966
+  },
+  {
+   "text": "noch",
+   "start": 24.04,
+   "end": 24.16,
+   "type": "word",
+   "logprob": -0.0013953244779258966
+  },
+  {
+   "text": " ",
+   "start": 24.16,
+   "end": 24.2,
+   "type": "spacing",
+   "logprob": -0.0024260631762444973
+  },
+  {
+   "text": "mal",
+   "start": 24.2,
+   "end": 24.3,
+   "type": "word",
+   "logprob": -0.0024260631762444973
+  },
+  {
+   "text": " ",
+   "start": 24.3,
+   "end": 24.34,
+   "type": "spacing",
+   "logprob": -0.00031990656862035394
+  },
+  {
+   "text": "rüber.",
+   "start": 24.34,
+   "end": 24.58,
+   "type": "word",
+   "logprob": -0.00013953961509590349
+  },
+  {
+   "text": " ",
+   "start": 24.58,
+   "end": 24.86,
+   "type": "spacing",
+   "logprob": -0.000004529942543740617
+  },
+  {
+   "text": "Der",
+   "start": 24.86,
+   "end": 24.98,
+   "type": "word",
+   "logprob": -0.000004529942543740617
+  },
+  {
+   "text": " ",
+   "start": 24.98,
+   "end": 25.02,
+   "type": "spacing",
+   "logprob": -0.00013040646445006132
+  },
+  {
+   "text": "Rand",
+   "start": 25.02,
+   "end": 25.2,
+   "type": "word",
+   "logprob": -0.00013040646445006132
+  },
+  {
+   "text": " ",
+   "start": 25.2,
+   "end": 25.26,
+   "type": "spacing",
+   "logprob": -0.000007271740287251305
+  },
+  {
+   "text": "ist",
+   "start": 25.26,
+   "end": 25.36,
+   "type": "word",
+   "logprob": -0.000007271740287251305
+  },
+  {
+   "text": " ",
+   "start": 25.36,
+   "end": 25.38,
+   "type": "spacing",
+   "logprob": -0.000005364403477869928
+  },
+  {
+   "text": "schon",
+   "start": 25.38,
+   "end": 25.52,
+   "type": "word",
+   "logprob": -0.000005364403477869928
+  },
+  {
+   "text": " ",
+   "start": 25.52,
+   "end": 25.56,
+   "type": "spacing",
+   "logprob": -0.0000027418097943154862
+  },
+  {
+   "text": "wieder",
+   "start": 25.56,
+   "end": 25.76,
+   "type": "word",
+   "logprob": -0.0000027418097943154862
+  },
+  {
+   "text": " ",
+   "start": 25.76,
+   "end": 25.82,
+   "type": "spacing",
+   "logprob": -0.00016783259343355894
+  },
+  {
+   "text": "grün.",
+   "start": 25.82,
+   "end": 26.08,
+   "type": "word",
+   "logprob": -0.00013941584984422661
+  },
+  {
+   "text": " ",
+   "start": 26.08,
+   "end": 26.4,
+   "type": "spacing",
+   "logprob": -0.000018715683836489916
+  },
+  {
+   "text": "Da",
+   "start": 26.4,
+   "end": 26.48,
+   "type": "word",
+   "logprob": -0.000018715683836489916
+  },
+  {
+   "text": " ",
+   "start": 26.48,
+   "end": 26.52,
+   "type": "spacing",
+   "logprob": -0.00005054346183896996
+  },
+  {
+   "text": "verstehst",
+   "start": 26.52,
+   "end": 26.94,
+   "type": "word",
+   "logprob": -0.000077522042071602
+  },
+  {
+   "text": " ",
+   "start": 26.94,
+   "end": 26.98,
+   "type": "spacing",
+   "logprob": -0.0033059250563383102
+  },
+  {
+   "text": "du's.",
+   "start": 26.98,
+   "end": 27.22,
+   "type": "word",
+   "logprob": -0.002338225229686941
+  },
+  {
+   "text": " ",
+   "start": 27.22,
+   "end": 27.58,
+   "type": "spacing",
+   "logprob": -0.000039457496313843876
+  },
+  {
+   "text": "Ein",
+   "start": 27.58,
+   "end": 27.72,
+   "type": "word",
+   "logprob": -0.000039457496313843876
+  },
+  {
+   "text": " ",
+   "start": 27.72,
+   "end": 27.78,
+   "type": "spacing",
+   "logprob": -0.00004577531944960356
+  },
+  {
+   "text": "Pool",
+   "start": 27.78,
+   "end": 27.96,
+   "type": "word",
+   "logprob": -0.00004577531944960356
+  },
+  {
+   "text": " ",
+   "start": 27.96,
+   "end": 28,
+   "type": "spacing",
+   "logprob": -0.0000046491513785440475
+  },
+  {
+   "text": "wird",
+   "start": 28,
+   "end": 28.16,
+   "type": "word",
+   "logprob": -0.0000046491513785440475
+  },
+  {
+   "text": " ",
+   "start": 28.16,
+   "end": 28.2,
+   "type": "spacing",
+   "logprob": -0.00004792098479811102
+  },
+  {
+   "text": "nie",
+   "start": 28.2,
+   "end": 28.32,
+   "type": "word",
+   "logprob": -0.00004792098479811102
+  },
+  {
+   "text": " ",
+   "start": 28.32,
+   "end": 28.36,
+   "type": "spacing",
+   "logprob": -0.00003194758028257638
+  },
+  {
+   "text": "fertig.",
+   "start": 28.36,
+   "end": 28.74,
+   "type": "word",
+   "logprob": -0.000028081864391944172
+  },
+  {
+   "text": " ",
+   "start": 28.74,
+   "end": 29.1,
+   "type": "spacing",
+   "logprob": -0.00004470248313737102
+  },
+  {
+   "text": "Sonne,",
+   "start": 29.1,
+   "end": 29.38,
+   "type": "word",
+   "logprob": -0.00003733154212189523
+  },
+  {
+   "text": " ",
+   "start": 29.38,
+   "end": 29.56,
+   "type": "spacing",
+   "logprob": -0.00038723601028323174
+  },
+  {
+   "text": "Laub",
+   "start": 29.56,
+   "end": 29.82,
+   "type": "word",
+   "logprob": -0.00038723601028323174
+  },
+  {
+   "text": " ",
+   "start": 29.82,
+   "end": 29.86,
+   "type": "spacing",
+   "logprob": -0.0000011920922133867862
+  },
+  {
+   "text": "und",
+   "start": 29.86,
+   "end": 29.98,
+   "type": "word",
+   "logprob": -0.0000011920922133867862
+  },
+  {
+   "text": " ",
+   "start": 29.98,
+   "end": 30.1,
+   "type": "spacing",
+   "logprob": -0.0001554368354845792
+  },
+  {
+   "text": "Algen",
+   "start": 30.1,
+   "end": 30.36,
+   "type": "word",
+   "logprob": -0.00010873607534449548
+  },
+  {
+   "text": " ",
+   "start": 30.36,
+   "end": 30.52,
+   "type": "spacing",
+   "logprob": -0.000188332938705571
+  },
+  {
+   "text": "arbeiten",
+   "start": 30.52,
+   "end": 30.86,
+   "type": "word",
+   "logprob": -0.000188332938705571
+  },
+  {
+   "text": " ",
+   "start": 30.86,
+   "end": 30.92,
+   "type": "spacing",
+   "logprob": -0.000024437606043647975
+  },
+  {
+   "text": "jede",
+   "start": 30.92,
+   "end": 31.1,
+   "type": "word",
+   "logprob": -0.000024437606043647975
+  },
+  {
+   "text": " ",
+   "start": 31.1,
+   "end": 31.12,
+   "type": "spacing",
+   "logprob": -0.000024914430468925275
+  },
+  {
+   "text": "Woche",
+   "start": 31.12,
+   "end": 31.3,
+   "type": "word",
+   "logprob": -0.000024914430468925275
+  },
+  {
+   "text": " ",
+   "start": 31.3,
+   "end": 31.36,
+   "type": "spacing",
+   "logprob": -0.000002145764938177308
+  },
+  {
+   "text": "für",
+   "start": 31.36,
+   "end": 31.46,
+   "type": "word",
+   "logprob": -0.000002145764938177308
+  },
+  {
+   "text": " ",
+   "start": 31.46,
+   "end": 31.5,
+   "type": "spacing",
+   "logprob": -0.000016212332411669195
+  },
+  {
+   "text": "dich.",
+   "start": 31.5,
+   "end": 31.68,
+   "type": "word",
+   "logprob": -0.0005083856056444346
+  },
+  {
+   "text": " ",
+   "start": 31.68,
+   "end": 31.94,
+   "type": "spacing",
+   "logprob": -0.000005483612312673358
+  },
+  {
+   "text": "Also",
+   "start": 31.94,
+   "end": 32.1,
+   "type": "word",
+   "logprob": -0.000005483612312673358
+  },
+  {
+   "text": " ",
+   "start": 32.1,
+   "end": 32.14,
+   "type": "spacing",
+   "logprob": -0.0003723404952324927
+  },
+  {
+   "text": "verkaufst",
+   "start": 32.14,
+   "end": 32.52,
+   "type": "word",
+   "logprob": -0.00043185134018131066
+  },
+  {
+   "text": " ",
+   "start": 32.52,
+   "end": 32.56,
+   "type": "spacing",
+   "logprob": -0.000005364403477869928
+  },
+  {
+   "text": "du",
+   "start": 32.56,
+   "end": 32.659,
+   "type": "word",
+   "logprob": -0.000005364403477869928
+  },
+  {
+   "text": " ",
+   "start": 32.659,
+   "end": 32.7,
+   "type": "spacing",
+   "logprob": -0.00002729855441430118
+  },
+  {
+   "text": "ein",
+   "start": 32.7,
+   "end": 32.86,
+   "type": "word",
+   "logprob": -0.00002729855441430118
+  },
+  {
+   "text": " ",
+   "start": 32.86,
+   "end": 32.94,
+   "type": "spacing",
+   "logprob": -0.00009846202738117427
+  },
+  {
+   "text": "Abo,",
+   "start": 32.94,
+   "end": 33.16,
+   "type": "word",
+   "logprob": -0.09306259834920638
+  },
+  {
+   "text": " ",
+   "start": 33.16,
+   "end": 33.48,
+   "type": "spacing",
+   "logprob": -0.0000014305104514278355
+  },
+  {
+   "text": "35",
+   "start": 33.48,
+   "end": 34.14,
+   "type": "word",
+   "logprob": -0.00005024446591050946
+  },
+  {
+   "text": " ",
+   "start": 34.14,
+   "end": 34.22,
+   "type": "spacing",
+   "logprob": -0.0000756950321374461
+  },
+  {
+   "text": "Euro",
+   "start": 34.22,
+   "end": 34.4,
+   "type": "word",
+   "logprob": -0.0000756950321374461
+  },
+  {
+   "text": " ",
+   "start": 34.4,
+   "end": 34.46,
+   "type": "spacing",
+   "logprob": -0.00006329813186312094
+  },
+  {
+   "text": "pro",
+   "start": 34.46,
+   "end": 34.58,
+   "type": "word",
+   "logprob": -0.00006329813186312094
+  },
+  {
+   "text": " ",
+   "start": 34.58,
+   "end": 34.64,
+   "type": "spacing",
+   "logprob": -0.000025510462364763953
+  },
+  {
+   "text": "Woche.",
+   "start": 34.64,
+   "end": 34.9,
+   "type": "word",
+   "logprob": -0.000022053445339527873
+  },
+  {
+   "text": " ",
+   "start": 34.9,
+   "end": 35.32,
+   "type": "spacing",
+   "logprob": -0.0000036954811548639555
+  },
+  {
+   "text": "Dann",
+   "start": 35.32,
+   "end": 35.52,
+   "type": "word",
+   "logprob": -0.0000036954811548639555
+  },
+  {
+   "text": " ",
+   "start": 35.52,
+   "end": 35.58,
+   "type": "spacing",
+   "logprob": -0.00008082063141046092
+  },
+  {
+   "text": "stirbt",
+   "start": 35.58,
+   "end": 35.86,
+   "type": "word",
+   "logprob": -0.00009719031610681365
+  },
+  {
+   "text": " ",
+   "start": 35.86,
+   "end": 35.9,
+   "type": "spacing",
+   "logprob": -0.0000058412379075889476
+  },
+  {
+   "text": "bei",
+   "start": 35.9,
+   "end": 36,
+   "type": "word",
+   "logprob": -0.0000058412379075889476
+  },
+  {
+   "text": " ",
+   "start": 36,
+   "end": 36.06,
+   "type": "spacing",
+   "logprob": -0.000006556489552167477
+  },
+  {
+   "text": "einer",
+   "start": 36.06,
+   "end": 36.28,
+   "type": "word",
+   "logprob": -0.000006556489552167477
+  },
+  {
+   "text": " ",
+   "start": 36.28,
+   "end": 36.32,
+   "type": "spacing",
+   "logprob": -0.0001618731184862554
+  },
+  {
+   "text": "Kundin",
+   "start": 36.32,
+   "end": 36.6,
+   "type": "word",
+   "logprob": -0.0001080743580056757
+  },
+  {
+   "text": " ",
+   "start": 36.6,
+   "end": 36.64,
+   "type": "spacing",
+   "logprob": -5.960462772236497e-7
+  },
+  {
+   "text": "die",
+   "start": 36.64,
+   "end": 36.74,
+   "type": "word",
+   "logprob": -5.960462772236497e-7
+  },
+  {
+   "text": " ",
+   "start": 36.74,
+   "end": 36.78,
+   "type": "spacing",
+   "logprob": -0.0001656871900195256
+  },
+  {
+   "text": "Pumpe.",
+   "start": 36.78,
+   "end": 37.08,
+   "type": "word",
+   "logprob": -0.0000896781952898588
+  },
+  {
+   "text": " ",
+   "start": 37.08,
+   "end": 37.64,
+   "type": "spacing",
+   "logprob": -0.0000015497195136049413
+  },
+  {
+   "text": "Die",
+   "start": 37.64,
+   "end": 37.7,
+   "type": "word",
+   "logprob": -0.0000015497195136049413
+  },
+  {
+   "text": " ",
+   "start": 37.7,
+   "end": 37.8,
+   "type": "spacing",
+   "logprob": -0.012001213617622852
+  },
+  {
+   "text": "Poolfirma",
+   "start": 37.8,
+   "end": 38.32,
+   "type": "word",
+   "logprob": -0.005916235903795395
+  },
+  {
+   "text": " ",
+   "start": 38.32,
+   "end": 38.4,
+   "type": "spacing",
+   "logprob": -0.000021576648578047752
+  },
+  {
+   "text": "will",
+   "start": 38.4,
+   "end": 38.56,
+   "type": "word",
+   "logprob": -0.000021576648578047752
+  },
+  {
+   "text": " ",
+   "start": 38.56,
+   "end": 38.64,
+   "type": "spacing",
+   "logprob": -0.0000040531076592742465
+  },
+  {
+   "text": "1.200",
+   "start": 38.74,
+   "end": 39.62,
+   "type": "word",
+   "logprob": -0.00284670006332135
+  },
+  {
+   "text": " ",
+   "start": 39.62,
+   "end": 39.7,
+   "type": "spacing",
+   "logprob": -0.00007414542778860778
+  },
+  {
+   "text": "Euro.",
+   "start": 39.7,
+   "end": 39.96,
+   "type": "word",
+   "logprob": -0.000059793178843392524
+  },
+  {
+   "text": " ",
+   "start": 39.96,
+   "end": 40.42,
+   "type": "spacing",
+   "logprob": -0.00004494089080253616
+  },
+  {
+   "text": "Du",
+   "start": 40.42,
+   "end": 40.48,
+   "type": "word",
+   "logprob": -0.00004494089080253616
+  },
+  {
+   "text": " ",
+   "start": 40.48,
+   "end": 40.56,
+   "type": "spacing",
+   "logprob": -0.0006138585740700364
+  },
+  {
+   "text": "baust",
+   "start": 40.56,
+   "end": 40.8,
+   "type": "word",
+   "logprob": -0.0003059079754166305
+  },
+  {
+   "text": " ",
+   "start": 40.8,
+   "end": 40.84,
+   "type": "spacing",
+   "logprob": -0.00001168244216387393
+  },
+  {
+   "text": "eine",
+   "start": 40.84,
+   "end": 41,
+   "type": "word",
+   "logprob": -0.00001168244216387393
+  },
+  {
+   "text": " ",
+   "start": 41,
+   "end": 41.04,
+   "type": "spacing",
+   "logprob": -0.0012386515736579895
+  },
+  {
+   "text": "neue",
+   "start": 41.04,
+   "end": 41.24,
+   "type": "word",
+   "logprob": -0.0012386515736579895
+  },
+  {
+   "text": " ",
+   "start": 41.24,
+   "end": 41.28,
+   "type": "spacing",
+   "logprob": -0.000002622600959512056
+  },
+  {
+   "text": "für",
+   "start": 41.3,
+   "end": 41.42,
+   "type": "word",
+   "logprob": -0.000002622600959512056
+  },
+  {
+   "text": " ",
+   "start": 41.42,
+   "end": 41.46,
+   "type": "spacing",
+   "logprob": -5.960462772236497e-7
+  },
+  {
+   "text": "400",
+   "start": 41.46,
+   "end": 41.88,
+   "type": "word",
+   "logprob": -0.000028291537091718055
+  },
+  {
+   "text": " ",
+   "start": 41.88,
+   "end": 41.96,
+   "type": "spacing",
+   "logprob": -0.00012313561455812305
+  },
+  {
+   "text": "ein.",
+   "start": 41.96,
+   "end": 42.14,
+   "type": "word",
+   "logprob": -0.00009801408805287792
+  },
+  {
+   "text": " ",
+   "start": 42.14,
+   "end": 42.54,
+   "type": "spacing",
+   "logprob": -0.0000036954811548639555
+  },
+  {
+   "text": "Sie",
+   "start": 42.54,
+   "end": 42.64,
+   "type": "word",
+   "logprob": -0.0000036954811548639555
+  },
+  {
+   "text": " ",
+   "start": 42.64,
+   "end": 42.7,
+   "type": "spacing",
+   "logprob": -0.00017569905321579427
+  },
+  {
+   "text": "zahlt",
+   "start": 42.7,
+   "end": 42.92,
+   "type": "word",
+   "logprob": -0.00012601826747413725
+  },
+  {
+   "text": " ",
+   "start": 42.92,
+   "end": 42.94,
+   "type": "spacing",
+   "logprob": -0.00002455681169521995
+  },
+  {
+   "text": "dir",
+   "start": 42.94,
+   "end": 43.1,
+   "type": "word",
+   "logprob": -0.00002455681169521995
+  },
+  {
+   "text": " ",
+   "start": 43.1,
+   "end": 43.12,
+   "type": "spacing",
+   "logprob": -4.768370445162873e-7
+  },
+  {
+   "text": "800.",
+   "start": 43.32,
+   "end": 43.7,
+   "type": "word",
+   "logprob": -0.000004172306120153735
+  },
+  {
+   "text": " ",
+   "start": 43.7,
+   "end": 44.06,
+   "type": "spacing",
+   "logprob": -0.00003111314072157256
+  },
+  {
+   "text": "Jetzt",
+   "start": 44.06,
+   "end": 44.26,
+   "type": "word",
+   "logprob": -0.00003111314072157256
+  },
+  {
+   "text": " ",
+   "start": 44.26,
+   "end": 44.32,
+   "type": "spacing",
+   "logprob": -0.00014959646796341985
+  },
+  {
+   "text": "fährst",
+   "start": 44.32,
+   "end": 44.52,
+   "type": "word",
+   "logprob": -0.00012662821306245556
+  },
+  {
+   "text": " ",
+   "start": 44.52,
+   "end": 44.56,
+   "type": "spacing",
+   "logprob": -0.00001490105023549404
+  },
+  {
+   "text": "du",
+   "start": 44.56,
+   "end": 44.64,
+   "type": "word",
+   "logprob": -0.00001490105023549404
+  },
+  {
+   "text": " ",
+   "start": 44.64,
+   "end": 44.7,
+   "type": "spacing",
+   "logprob": -0.00014733182615600526
+  },
+  {
+   "text": "feste",
+   "start": 44.7,
+   "end": 44.98,
+   "type": "word",
+   "logprob": -0.00014733182615600526
+  },
+  {
+   "text": " ",
+   "start": 44.98,
+   "end": 45.06,
+   "type": "spacing",
+   "logprob": -0.00026043839170597494
+  },
+  {
+   "text": "Touren.",
+   "start": 45.06,
+   "end": 45.36,
+   "type": "word",
+   "logprob": -0.01295071751519572
+  },
+  {
+   "text": " ",
+   "start": 45.36,
+   "end": 45.72,
+   "type": "spacing",
+   "logprob": -0.00002932505594799295
+  },
+  {
+   "text": "20",
+   "start": 45.72,
+   "end": 46.08,
+   "type": "word",
+   "logprob": -0.000003635875600593863
+  },
+  {
+   "text": " ",
+   "start": 46.08,
+   "end": 46.16,
+   "type": "spacing",
+   "logprob": -0.0004930472350679338
+  },
+  {
+   "text": "Pools",
+   "start": 46.16,
+   "end": 46.38,
+   "type": "word",
+   "logprob": -0.0004930472350679338
+  },
+  {
+   "text": " ",
+   "start": 46.38,
+   "end": 46.44,
+   "type": "spacing",
+   "logprob": -0.000021219027985353023
+  },
+  {
+   "text": "am",
+   "start": 46.44,
+   "end": 46.54,
+   "type": "word",
+   "logprob": -0.000021219027985353023
+  },
+  {
+   "text": " ",
+   "start": 46.54,
+   "end": 46.58,
+   "type": "spacing",
+   "logprob": -0.00002098061486321967
+  },
+  {
+   "text": "Tag,",
+   "start": 46.58,
+   "end": 46.82,
+   "type": "word",
+   "logprob": -0.0000468173516310344
+  },
+  {
+   "text": " ",
+   "start": 46.82,
+   "end": 47.1,
+   "type": "spacing",
+   "logprob": -0.0006432848167605698
+  },
+  {
+   "text": "fünf",
+   "start": 47.1,
+   "end": 47.26,
+   "type": "word",
+   "logprob": -0.0006432848167605698
+  },
+  {
+   "text": " ",
+   "start": 47.26,
+   "end": 47.32,
+   "type": "spacing",
+   "logprob": -0.00003528532761265524
+  },
+  {
+   "text": "Tage",
+   "start": 47.32,
+   "end": 47.54,
+   "type": "word",
+   "logprob": -0.00003528532761265524
+  },
+  {
+   "text": " ",
+   "start": 47.54,
+   "end": 47.6,
+   "type": "spacing",
+   "logprob": -0.000001311301275563892
+  },
+  {
+   "text": "die",
+   "start": 47.6,
+   "end": 47.68,
+   "type": "word",
+   "logprob": -0.000001311301275563892
+  },
+  {
+   "text": " ",
+   "start": 47.68,
+   "end": 47.72,
+   "type": "spacing",
+   "logprob": -0.000024437606043647975
+  },
+  {
+   "text": "Woche,",
+   "start": 47.72,
+   "end": 47.92,
+   "type": "word",
+   "logprob": -0.0000208812444952855
+  },
+  {
+   "text": " ",
+   "start": 47.92,
+   "end": 48.14,
+   "type": "spacing",
+   "logprob": -0.000046967357775429264
+  },
+  {
+   "text": "vier",
+   "start": 48.14,
+   "end": 48.3,
+   "type": "word",
+   "logprob": -0.000046967357775429264
+  },
+  {
+   "text": " ",
+   "start": 48.3,
+   "end": 48.34,
+   "type": "spacing",
+   "logprob": -0.00003480850500636734
+  },
+  {
+   "text": "Wochen",
+   "start": 48.34,
+   "end": 48.62,
+   "type": "word",
+   "logprob": -0.00003480850500636734
+  },
+  {
+   "text": " ",
+   "start": 48.62,
+   "end": 48.98,
+   "type": "spacing",
+   "logprob": -0.4743557274341583
+  },
+  {
+   "text": "je",
+   "start": 48.98,
+   "end": 49.1,
+   "type": "word",
+   "logprob": -0.4743557274341583
+  },
+  {
+   "text": " ",
+   "start": 49.1,
+   "end": 49.18,
+   "type": "spacing",
+   "logprob": -0.000002622600959512056
+  },
+  {
+   "text": "35",
+   "start": 49.18,
+   "end": 49.94,
+   "type": "word",
+   "logprob": -0.00010054379663415602
+  },
+  {
+   "text": " ",
+   "start": 49.94,
+   "end": 50.02,
+   "type": "spacing",
+   "logprob": -0.0000783174327807501
+  },
+  {
+   "text": "Euro.",
+   "start": 50.02,
+   "end": 50.26,
+   "type": "word",
+   "logprob": -0.02136285953456536
+  },
+  {
+   "text": " ",
+   "start": 50.26,
+   "end": 50.66,
+   "type": "spacing",
+   "logprob": -0.0005141366855241358
+  },
+  {
+   "text": "Minus",
+   "start": 50.66,
+   "end": 50.94,
+   "type": "word",
+   "logprob": -0.0005141366855241358
+  },
+  {
+   "text": " ",
+   "start": 50.94,
+   "end": 51,
+   "type": "spacing",
+   "logprob": -0.0005115154199302197
+  },
+  {
+   "text": "Chlor",
+   "start": 51,
+   "end": 51.18,
+   "type": "word",
+   "logprob": -0.0005115154199302197
+  },
+  {
+   "text": " ",
+   "start": 51.18,
+   "end": 51.22,
+   "type": "spacing",
+   "logprob": -0.0000014305104514278355
+  },
+  {
+   "text": "und",
+   "start": 51.22,
+   "end": 51.3,
+   "type": "word",
+   "logprob": -0.0000014305104514278355
+  },
+  {
+   "text": " ",
+   "start": 51.3,
+   "end": 51.36,
+   "type": "spacing",
+   "logprob": -0.0004986473359167576
+  },
+  {
+   "text": "Sprit.",
+   "start": 51.36,
+   "end": 51.68,
+   "type": "word",
+   "logprob": -0.0003971828136855038
+  },
+  {
+   "text": " ",
+   "start": 51.68,
+   "end": 51.94,
+   "type": "spacing",
+   "logprob": -0.00025876989820972085
+  },
+  {
+   "text": "Glückwunsch.",
+   "start": 51.94,
+   "end": 52.46,
+   "type": "word",
+   "logprob": -0.06235314321141535
+  },
+  {
+   "text": " ",
+   "start": 52.46,
+   "end": 52.68,
+   "type": "spacing",
+   "logprob": -0.0000046491513785440475
+  },
+  {
+   "text": "12.000",
+   "start": 52.68,
+   "end": 53.3,
+   "type": "word",
+   "logprob": -0.000016390633083081713
+  },
+  {
+   "text": " ",
+   "start": 53.3,
+   "end": 53.4,
+   "type": "spacing",
+   "logprob": -0.0001161031104857102
+  },
+  {
+   "text": "Euro",
+   "start": 53.4,
+   "end": 53.6,
+   "type": "word",
+   "logprob": -0.0001161031104857102
+  },
+  {
+   "text": " ",
+   "start": 53.6,
+   "end": 53.64,
+   "type": "spacing",
+   "logprob": -0.00003564294092939235
+  },
+  {
+   "text": "im",
+   "start": 53.64,
+   "end": 53.72,
+   "type": "word",
+   "logprob": -0.00003564294092939235
+  },
+  {
+   "text": " ",
+   "start": 53.72,
+   "end": 53.76,
+   "type": "spacing",
+   "logprob": -0.00008666139910928905
+  },
+  {
+   "text": "Monat.",
+   "start": 53.76,
+   "end": 54.12,
+   "type": "word",
+   "logprob": -0.00007277414169948315
+  },
+  {
+   "text": " ",
+   "start": 54.12,
+   "end": 54.68,
+   "type": "spacing",
+   "logprob": -0.00008391981828026474
+  },
+  {
+   "text": "Moment,",
+   "start": 54.68,
+   "end": 54.98,
+   "type": "word",
+   "logprob": -0.008938388807499515
+  },
+  {
+   "text": " ",
+   "start": 54.98,
+   "end": 55.36,
+   "type": "spacing",
+   "logprob": -0.00009989239333663136
+  },
+  {
+   "text": "Deutschland-Check.",
+   "start": 55.36,
+   "end": 56.14,
+   "type": "word",
+   "logprob": -0.010911955578194465
+  },
+  {
+   "text": " ",
+   "start": 56.14,
+   "end": 56.58,
+   "type": "spacing",
+   "logprob": -0.3037128746509552
+  },
+  {
+   "text": "Pool-Saison",
+   "start": 56.58,
+   "end": 57.02,
+   "type": "word",
+   "logprob": -0.11418216513861394
+  },
+  {
+   "text": " ",
+   "start": 57.02,
+   "end": 57.08,
+   "type": "spacing",
+   "logprob": -0.000027179348762729205
+  },
+  {
+   "text": "ist",
+   "start": 57.08,
+   "end": 57.18,
+   "type": "word",
+   "logprob": -0.000027179348762729205
+  },
+  {
+   "text": " ",
+   "start": 57.18,
+   "end": 57.22,
+   "type": "spacing",
+   "logprob": -0.000006318072337307967
+  },
+  {
+   "text": "nur",
+   "start": 57.22,
+   "end": 57.34,
+   "type": "word",
+   "logprob": -0.000006318072337307967
+  },
+  {
+   "text": " ",
+   "start": 57.34,
+   "end": 57.38,
+   "type": "spacing",
+   "logprob": -0.000007033323527139146
+  },
+  {
+   "text": "von",
+   "start": 57.38,
+   "end": 57.52,
+   "type": "word",
+   "logprob": -0.000007033323527139146
+  },
+  {
+   "text": " ",
+   "start": 57.52,
+   "end": 57.56,
+   "type": "spacing",
+   "logprob": -0.00020203932945150882
+  },
+  {
+   "text": "Mai",
+   "start": 57.56,
+   "end": 57.72,
+   "type": "word",
+   "logprob": -0.00020203932945150882
+  },
+  {
+   "text": " ",
+   "start": 57.72,
+   "end": 57.76,
+   "type": "spacing",
+   "logprob": -0.0000290866428258596
+  },
+  {
+   "text": "bis",
+   "start": 57.76,
+   "end": 57.86,
+   "type": "word",
+   "logprob": -0.0000290866428258596
+  },
+  {
+   "text": " ",
+   "start": 57.86,
+   "end": 57.9,
+   "type": "spacing",
+   "logprob": -0.00020895205670967698
+  },
+  {
+   "text": "September.",
+   "start": 57.92,
+   "end": 58.36,
+   "type": "word",
+   "logprob": -0.0001901906745843007
+  },
+  {
+   "text": " ",
+   "start": 58.36,
+   "end": 58.74,
+   "type": "spacing",
+   "logprob": -0.000002622600959512056
+  },
+  {
+   "text": "Dann",
+   "start": 58.74,
+   "end": 58.88,
+   "type": "word",
+   "logprob": -0.000002622600959512056
+  },
+  {
+   "text": " ",
+   "start": 58.88,
+   "end": 58.94,
+   "type": "spacing",
+   "logprob": -0.0014191328082233667
+  },
+  {
+   "text": "kommen",
+   "start": 58.94,
+   "end": 59.12,
+   "type": "word",
+   "logprob": -0.0014191328082233667
+  },
+  {
+   "text": " ",
+   "start": 59.12,
+   "end": 59.18,
+   "type": "spacing",
+   "logprob": -0.00006961580220377073
+  },
+  {
+   "text": "Steuern,",
+   "start": 59.18,
+   "end": 59.58,
+   "type": "word",
+   "logprob": -0.00007582863415933616
+  },
+  {
+   "text": " ",
+   "start": 59.58,
+   "end": 59.76,
+   "type": "spacing",
+   "logprob": -0.00029905137489549816
+  },
+  {
+   "text": "Krankenkasse",
+   "start": 59.76,
+   "end": 60.38,
+   "type": "word",
+   "logprob": -0.00020442971193309253
+  },
+  {
+   "text": " ",
+   "start": 60.38,
+   "end": 60.48,
+   "type": "spacing",
+   "logprob": -0.000001311301275563892
+  },
+  {
+   "text": "und",
+   "start": 60.48,
+   "end": 60.58,
+   "type": "word",
+   "logprob": -0.000001311301275563892
+  },
+  {
+   "text": " ",
+   "start": 60.58,
+   "end": 60.62,
+   "type": "spacing",
+   "logprob": -0.00018439977429807186
+  },
+  {
+   "text": "Versicherung.",
+   "start": 60.62,
+   "end": 61.16,
+   "type": "word",
+   "logprob": -0.00023324189421076042
+  },
+  {
+   "text": " ",
+   "start": 61.16,
+   "end": 61.46,
+   "type": "spacing",
+   "logprob": -0.0022521864157170057
+  },
+  {
+   "text": "Übers",
+   "start": 61.46,
+   "end": 61.7,
+   "type": "word",
+   "logprob": -0.0022521864157170057
+  },
+  {
+   "text": " ",
+   "start": 61.7,
+   "end": 61.76,
+   "type": "spacing",
+   "logprob": -0.00013433984713628888
+  },
+  {
+   "text": "Jahr",
+   "start": 61.76,
+   "end": 61.94,
+   "type": "word",
+   "logprob": -0.00013433984713628888
+  },
+  {
+   "text": " ",
+   "start": 61.94,
+   "end": 62,
+   "type": "spacing",
+   "logprob": -0.00005054346183896996
+  },
+  {
+   "text": "bleiben",
+   "start": 62,
+   "end": 62.28,
+   "type": "word",
+   "logprob": -0.00005054346183896996
+  },
+  {
+   "text": " ",
+   "start": 62.28,
+   "end": 62.32,
+   "type": "spacing",
+   "logprob": -0.0005554801900871098
+  },
+  {
+   "text": "grob",
+   "start": 62.32,
+   "end": 62.56,
+   "type": "word",
+   "logprob": -0.00041854728601720126
+  },
+  {
+   "text": " ",
+   "start": 62.56,
+   "end": 62.6,
+   "type": "spacing",
+   "logprob": -7.152555099310121e-7
+  },
+  {
+   "text": "3.000",
+   "start": 62.6,
+   "end": 63.18,
+   "type": "word",
+   "logprob": -0.0006380686956561022
+  },
+  {
+   "text": " ",
+   "start": 63.18,
+   "end": 63.26,
+   "type": "spacing",
+   "logprob": -0.00008105902816168964
+  },
+  {
+   "text": "Euro",
+   "start": 63.26,
+   "end": 63.46,
+   "type": "word",
+   "logprob": -0.00008105902816168964
+  },
+  {
+   "text": " ",
+   "start": 63.46,
+   "end": 63.5,
+   "type": "spacing",
+   "logprob": -0.000043748852476710454
+  },
+  {
+   "text": "im",
+   "start": 63.5,
+   "end": 63.58,
+   "type": "word",
+   "logprob": -0.000043748852476710454
+  },
+  {
+   "text": " ",
+   "start": 63.58,
+   "end": 63.62,
+   "type": "spacing",
+   "logprob": -0.00004994744449504651
+  },
+  {
+   "text": "Monat.",
+   "start": 63.62,
+   "end": 63.96,
+   "type": "word",
+   "logprob": -0.00004178181605614858
+  },
+  {
+   "text": " ",
+   "start": 63.96,
+   "end": 64.379,
+   "type": "spacing",
+   "logprob": -0.00004708655978902243
+  },
+  {
+   "text": "Mein",
+   "start": 64.379,
+   "end": 64.56,
+   "type": "word",
+   "logprob": -0.00004708655978902243
+  },
+  {
+   "text": " ",
+   "start": 64.56,
+   "end": 64.599,
+   "type": "spacing",
+   "logprob": -0.00032264748006127775
+  },
+  {
+   "text": "Urteil:",
+   "start": 64.599,
+   "end": 64.94,
+   "type": "word",
+   "logprob": -0.0015088398940861225
+  },
+  {
+   "text": " ",
+   "start": 64.94,
+   "end": 65.18,
+   "type": "spacing",
+   "logprob": -0.10047895461320877
+  },
+  {
+   "text": "Geht",
+   "start": 65.18,
+   "end": 65.379,
+   "type": "word",
+   "logprob": -0.05026725229981821
+  },
+  {
+   "text": " ",
+   "start": 65.379,
+   "end": 65.44,
+   "type": "spacing",
+   "logprob": -0.000025033637939486653
+  },
+  {
+   "text": "so.",
+   "start": 65.44,
+   "end": 65.64,
+   "type": "word",
+   "logprob": -0.00005924409197177738
+  },
+  {
+   "text": " ",
+   "start": 65.64,
+   "end": 66,
+   "type": "spacing",
+   "logprob": -0.0009115354623645544
+  },
+  {
+   "text": "Fünf",
+   "start": 66,
+   "end": 66.22,
+   "type": "word",
+   "logprob": -0.00032589461534371367
+  },
+  {
+   "text": " ",
+   "start": 66.22,
+   "end": 66.3,
+   "type": "spacing",
+   "logprob": -0.00005638440416078083
+  },
+  {
+   "text": "Monate",
+   "start": 66.3,
+   "end": 66.62,
+   "type": "word",
+   "logprob": -0.00005638440416078083
+  },
+  {
+   "text": " ",
+   "start": 66.62,
+   "end": 66.68,
+   "type": "spacing",
+   "logprob": -0.0004993622424080968
+  },
+  {
+   "text": "Goldgrube,",
+   "start": 66.68,
+   "end": 67.2,
+   "type": "word",
+   "logprob": -0.0002564852802606765
+  },
+  {
+   "text": " ",
+   "start": 67.2,
+   "end": 67.52,
+   "type": "spacing",
+   "logprob": -0.00009214453893946484
+  },
+  {
+   "text": "sieben",
+   "start": 67.52,
+   "end": 67.74,
+   "type": "word",
+   "logprob": -0.00009214453893946484
+  },
+  {
+   "text": " ",
+   "start": 67.74,
+   "end": 67.78,
+   "type": "spacing",
+   "logprob": -0.00006735097849741578
+  },
+  {
+   "text": "Monate",
+   "start": 67.78,
+   "end": 68.08,
+   "type": "word",
+   "logprob": -0.00006735097849741578
+  },
+  {
+   "text": " ",
+   "start": 68.08,
+   "end": 68.14,
+   "type": "spacing",
+   "logprob": -0.00006496695277746767
+  },
+  {
+   "text": "Frosch.",
+   "start": 68.14,
+   "end": 68.46,
+   "type": "word",
+   "logprob": -0.00004929953872436142
+  }
+ ],
+ "transcription_id": "pjXgmVNAY0eDxopYQo4s",
+ "audio_duration_secs": 68.7775
+}

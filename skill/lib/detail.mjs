@@ -1,0 +1,620 @@
+// Detailreiche Bausteine (Stil-Stufe 2, nach dem Rasenmäher-Referenzvideo):
+// dunkelblaue gleichmäßige Kontur, Cel-Shading, Gesichter mit Augenweiß, Hände mit Fingern, viel Kleinkram.
+export const K = '#2d2a3e'; // Konturfarbe
+export const KW = 5; // Konturbreite
+
+// Deterministischer Zufall, damit jedes Rendern gleich aussieht
+export function zufall(seed = 1) {
+  let s = seed >>> 0;
+  return () => ((s = (s * 1664525 + 1013904223) >>> 0) / 4294967296);
+}
+const f = (n) => +n.toFixed(1);
+
+// ---------- Figur ----------
+export const FIGUREN2 = {
+  macherin: {
+    haut: '#b97a52', hautS: '#9c6240', haar: '#1e1410', haarL: '#3a2a22', zopf: true,
+    shirt: '#7b4fd6', shirtS: '#6440b5', shirtL: '#9670e6',
+    hose: '#4a67b0', hoseS: '#3b5494', hoseL: '#6a86cc',
+    schuh: '#ffffff', schuhAkzent: '#7b4fd6', ohrring: '#ffc83d', tasche: true,
+  },
+  nachbar: {
+    haut: '#f1c4a3', hautS: '#d9a684', haar: '#c9c3bb', haarL: '#e6e1da', frisur: 'glatze', bart: '#d8d2ca', brille: true,
+    shirt: '#9fd3f0', shirtS: '#7fb8da', shirtL: '#c4e6f8', mantel: true,
+    hose: '#f1c4a3', hoseS: '#d9a684', hoseL: '#f1c4a3', schuh: '#7a4e36', schuhAkzent: '#5a3624',
+  },
+  beamter: {
+    haut: '#e8b48f', hautS: '#cf9672', haar: '#5a3a26', haarL: '#7a5038', frisur: 'kurz', bart: '#5a3a26', brille: true,
+    shirt: '#34508a', shirtS: '#283f6e', shirtL: '#4f6db0',
+    hose: '#2d2f3e', hoseS: '#22232f', hoseL: '#3e4152', schuh: '#2d2a3e', schuhAkzent: '#55586a', tasche: true,
+  },
+  kundin: {
+    haut: '#f3cfb3', hautS: '#dcb092', haar: '#e2b04a', haarL: '#f2cd78', frisur: 'bob', ohrring: '#ffffff',
+    shirt: '#2bb3a3', shirtS: '#1f9486', shirtL: '#6fd6c9',
+    hose: '#efe8dc', hoseS: '#d8cfbf', hoseL: '#f7f2ea', schuh: '#c0504d', schuhAkzent: '#ffffff',
+  },
+};
+
+function hand(skin, skinS, { spiegel = false } = {}) {
+  // Hand zeigt entlang +y (vom Handgelenk weg). Daumen nach außen.
+  const sx = spiegel ? -1 : 1;
+  return `<g transform="scale(${sx} 1)"><path d="M-13 0 C-17 10 -18 22 -15 34 C-13 42 -6 46 2 46 C10 46 16 40 16 30 L16 6 C16 0 12 -2 8 -2 Z" fill="${skin}" stroke="${K}" stroke-width="${KW - 1}" stroke-linejoin="round"/>
+<path d="M16 12 C24 12 28 18 24 26 C22 30 18 30 16 28" fill="${skin}" stroke="${K}" stroke-width="${KW - 1}" stroke-linejoin="round"/>
+<path d="M-8 34 V43 M0 35 V46 M8 34 V44" stroke="${K}" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M-13 12 C-10 20 -10 28 -12 34" fill="none" stroke="${skinS}" stroke-width="4" stroke-linecap="round"/></g>`;
+}
+export function handProp(x, y, o = FIGUREN2.macherin, { rot = 180, s = 1, spiegel = false } = {}) {
+  return `<g transform="translate(${x} ${y}) rotate(${rot}) scale(${s})">${hand(o.haut, o.hautS, { spiegel })}</g>`;
+}
+
+function arm(o, seite, schulter, ellbogen, extra = '', lang = 1) {
+  // seite: -1 links (Bildsicht), 1 rechts. Winkel in Grad, 0 = hängt nach unten.
+  const a1 = schulter * (seite < 0 ? 1 : -1);
+  const a2 = ellbogen * (seite < 0 ? 1 : -1);
+  return `<g transform="translate(${seite * 96} -530) rotate(${a1})">
+<path d="M-20 -6 C-24 30 -20 70 -16 112 L16 112 C20 70 22 30 18 -6 Z" fill="${o.haut}" stroke="${K}" stroke-width="${KW}" stroke-linejoin="round"/>
+<path d="M-26 -14 C-30 20 -28 46 -24 62 L24 62 C28 40 28 10 22 -14 C10 -22 -14 -22 -26 -14 Z" fill="${o.shirt}" stroke="${K}" stroke-width="${KW}" stroke-linejoin="round"/>
+<path d="M${seite * 10} -12 C${seite * 18} 20 ${seite * 18} 44 ${seite * 16} 60" stroke="${o.shirtS}" stroke-width="12" fill="none" stroke-linecap="round" opacity=".9"/>
+<path d="M-24 56 L24 56" stroke="${K}" stroke-width="3"/>
+<g transform="translate(0 108) rotate(${a2})">
+<path transform="scale(1 ${lang})" d="M-15 -6 C-16 30 -14 66 -12 100 L12 100 C14 66 16 30 15 -6 Z" fill="${o.haut}" stroke="${K}" stroke-width="${KW}" stroke-linejoin="round"/>
+<circle cx="0" cy="0" r="15" fill="${o.haut}"/>
+<path d="M${seite * 6} 6 C${seite * 9} 40 ${seite * 8} 70 ${seite * 6} 96" stroke="${o.hautS}" stroke-width="6" fill="none" stroke-linecap="round"/>
+${seite > 0 ? `<g transform="translate(0 ${74 * lang - 74})"><rect x="-14" y="74" width="28" height="12" rx="4" fill="${K}"/><rect x="-8" y="72" width="16" height="16" rx="4" fill="#d9d4e8" stroke="${K}" stroke-width="2.5"/></g>` : ''}
+<g transform="translate(0 ${98 * lang}) scale(1.25)">${hand(o.haut, o.hautS, { spiegel: seite < 0 })}${extra}</g>
+</g></g>`;
+}
+
+const POSEN = {
+  unten: [[10, 8], [10, 8]],
+  hoch: [[160, -20], [160, -20]],
+  zeigt: [[10, 8], [95, 0]],
+  hueften: [[25, -95], [25, -95]],
+  halten: [[10, 8], [35, -40]],
+  winken: [[10, 8], [150, -40]],
+  ratlos: [[40, -120], [40, -120]],
+  nase: [[10, 8], [80, -200, 1.75]], // rechte Hand hält die Nase zu
+};
+
+const MUENDER = {
+  laecheln: `<path d="M-20 -604 Q0 -588 20 -604" fill="none" stroke="${K}" stroke-width="4.5" stroke-linecap="round"/>`,
+  lachen: `<path d="M-24 -608 Q0 -572 24 -608 Z" fill="#7a2630" stroke="${K}" stroke-width="4.5" stroke-linejoin="round"/><path d="M-14 -594 Q0 -584 14 -594" fill="#ff8f8f" opacity=".9"/><path d="M-22 -607 H22" stroke="#fff" stroke-width="5"/>`,
+  oh: `<ellipse cx="0" cy="-598" rx="10" ry="13" fill="#7a2630" stroke="${K}" stroke-width="4.5"/>`,
+  flach: `<path d="M-16 -600 Q0 -604 16 -600" fill="none" stroke="${K}" stroke-width="4.5" stroke-linecap="round"/>`,
+  skeptisch: `<path d="M-18 -598 Q2 -606 18 -602" fill="none" stroke="${K}" stroke-width="4.5" stroke-linecap="round"/>`,
+  eklig: `<path d="M-22 -598 q6 -8 11 0 q6 8 11 0 q6 -8 11 0 q6 8 11 0" fill="none" stroke="${K}" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M-4 -594 q4 14 10 10" fill="#ff8f8f" stroke="${K}" stroke-width="3"/>`,
+};
+
+function kopf(o, { blick = 0, mund = 'laecheln', brauen = 'normal', schweiss = false } = {}) {
+  const bx = blick * 6;
+  const brauenD = {
+    normal: `M-40 -686 Q-26 -694 -12 -688 M12 -688 Q26 -694 40 -686`,
+    hoch: `M-40 -694 Q-26 -704 -12 -696 M12 -696 Q26 -704 40 -694`,
+    besorgt: `M-40 -684 Q-26 -690 -12 -696 M12 -696 Q26 -690 40 -684`,
+    boese: `M-40 -696 Q-26 -690 -12 -684 M12 -684 Q26 -690 40 -696`,
+  }[brauen];
+  const auge = (x) => `<ellipse cx="${x}" cy="-660" rx="13" ry="15" fill="#fff" stroke="${K}" stroke-width="3.5"/><circle cx="${x + bx}" cy="-658" r="7.5" fill="${K}"/><circle cx="${x + bx + 2.5}" cy="-661" r="2.5" fill="#fff"/>`;
+  const zopf = o.zopf ? `<path d="M40 -716 C96 -712 118 -660 110 -600 C104 -560 112 -530 126 -510 C96 -514 80 -548 82 -590 C84 -636 70 -680 34 -692 Z" fill="${o.haar}" stroke="${K}" stroke-width="${KW}" stroke-linejoin="round"/>
+<path d="M92 -640 C98 -610 94 -580 100 -550" stroke="${o.haarL}" stroke-width="4" fill="none" stroke-linecap="round"/>
+<ellipse cx="62" cy="-700" rx="14" ry="10" transform="rotate(30 62 -700)" fill="${o.shirtL}" stroke="${K}" stroke-width="3.5"/>` : '';
+  const frisur = o.frisur || 'zopf';
+  const hinterHaar = (frisur === 'glatze' || frisur === 'kurz') ? ''
+    : frisur === 'bob' ? `<path d="M-70 -730 C-96 -690 -92 -620 -80 -584 Q-60 -574 -44 -586 L44 -586 Q60 -574 80 -584 C92 -620 96 -690 70 -730 C40 -770 -40 -770 -70 -730 Z" fill="${o.haar}" stroke="${K}" stroke-width="${KW}" stroke-linejoin="round"/><path d="M-78 -680 C-80 -640 -76 -612 -70 -596 M78 -680 C80 -640 76 -612 70 -596" stroke="${o.haarL}" stroke-width="4" fill="none" stroke-linecap="round"/>`
+    : `<path d="M-56 -740 C-80 -716 -78 -672 -66 -640 L66 -640 C78 -672 80 -716 56 -740 C30 -764 -30 -764 -56 -740 Z" fill="${o.haar}" stroke="${K}" stroke-width="${KW}"/>`;
+  const vorderHaar = frisur === 'glatze'
+    ? `<path d="M-62 -690 C-72 -676 -70 -650 -60 -640 C-56 -660 -54 -676 -50 -690 Z M62 -690 C72 -676 70 -650 60 -640 C56 -660 54 -676 50 -690 Z" fill="${o.haar}" stroke="${K}" stroke-width="4" stroke-linejoin="round"/><path d="M-26 -736 q14 -8 30 -4" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round" opacity=".6"/>`
+    : frisur === 'kurz'
+      ? `<path d="M-62 -684 C-68 -740 -28 -768 4 -766 C40 -764 68 -740 62 -684 C58 -700 52 -712 44 -716 C30 -706 10 -712 -4 -722 C-20 -708 -44 -704 -62 -684 Z" fill="${o.haar}" stroke="${K}" stroke-width="${KW}" stroke-linejoin="round"/><path d="M-30 -748 C-10 -756 14 -754 32 -744" stroke="${o.haarL}" stroke-width="4" fill="none" stroke-linecap="round"/>`
+    : frisur === 'bob'
+      ? `<path d="M-64 -680 C-70 -742 -26 -766 6 -762 C46 -758 70 -730 64 -680 C50 -700 30 -712 10 -712 C-6 -700 -30 -692 -64 -680 Z" fill="${o.haar}" stroke="${K}" stroke-width="${KW}" stroke-linejoin="round"/><path d="M-30 -742 C-10 -750 14 -748 32 -738" stroke="${o.haarL}" stroke-width="4" fill="none" stroke-linecap="round"/>`
+      : `<path d="M-62 -684 C-66 -742 -24 -764 8 -760 C44 -756 66 -730 62 -684 C54 -712 34 -728 14 -726 C2 -704 -26 -690 -62 -684 Z" fill="${o.haar}" stroke="${K}" stroke-width="${KW}" stroke-linejoin="round"/>
+<path d="M-30 -740 C-10 -748 14 -746 30 -736 M-44 -722 C-30 -730 -14 -730 -4 -726" stroke="${o.haarL}" stroke-width="4" fill="none" stroke-linecap="round"/>`;
+  const bart = o.bart ? `<path d="M-30 -616 C-20 -630 -6 -626 0 -620 C6 -626 20 -630 30 -616 C20 -608 8 -610 0 -614 C-8 -610 -20 -608 -30 -616 Z" fill="${o.bart}" stroke="${K}" stroke-width="3.5" stroke-linejoin="round"/>` : '';
+  const brille = o.brille ? `<circle cx="-24" cy="-660" r="22" fill="#dff3ff" fill-opacity=".25" stroke="${K}" stroke-width="4.5"/><circle cx="24" cy="-660" r="22" fill="#dff3ff" fill-opacity=".25" stroke="${K}" stroke-width="4.5"/><path d="M-2 -662 Q0 -668 2 -662 M-46 -664 L-60 -670 M46 -664 L60 -670" stroke="${K}" stroke-width="4" fill="none"/><path d="M-34 -672 l8 -4 M14 -672 l8 -4" stroke="#fff" stroke-width="3" stroke-linecap="round"/>` : '';
+  return `${zopf}
+${hinterHaar}
+<path d="M-16 -588 L-16 -548 Q0 -540 16 -548 L16 -588 Z" fill="${o.hautS}" stroke="${K}" stroke-width="${KW}"/>
+<ellipse cx="-62" cy="-648" rx="13" ry="18" fill="${o.haut}" stroke="${K}" stroke-width="${KW}"/><ellipse cx="62" cy="-648" rx="13" ry="18" fill="${o.haut}" stroke="${K}" stroke-width="${KW}"/>
+<path d="M-64 -654 q4 6 0 12 M64 -654 q-4 6 0 12" stroke="${o.hautS}" stroke-width="3" fill="none"/>
+${o.ohrring ? `<circle cx="-62" cy="-626" r="5" fill="${o.ohrring}" stroke="${K}" stroke-width="2.5"/><circle cx="62" cy="-626" r="5" fill="${o.ohrring}" stroke="${K}" stroke-width="2.5"/>` : ''}
+<path d="M-60 -676 C-62 -730 -30 -748 0 -748 C30 -748 62 -730 60 -676 C58 -620 32 -582 0 -580 C-32 -582 -58 -620 -60 -676 Z" fill="${o.haut}" stroke="${K}" stroke-width="${KW}"/>
+<path d="M38 -640 C34 -612 22 -594 4 -586 C30 -590 50 -612 54 -650 Z" fill="${o.hautS}" opacity=".55"/>
+${vorderHaar}
+<path d="${brauenD}" stroke="${o.haar}" stroke-width="6.5" fill="none" stroke-linecap="round"/>
+${auge(-24)}${auge(24)}
+<path d="M-38 -668 l-6 -5 M38 -668 l6 -5" stroke="${K}" stroke-width="3" stroke-linecap="round"/>
+<path d="M2 -644 Q8 -630 0 -624" fill="none" stroke="${K}" stroke-width="3.5" stroke-linecap="round"/>
+<ellipse cx="-38" cy="-620" rx="11" ry="7" fill="#e86f6f" opacity=".35"/><ellipse cx="38" cy="-620" rx="11" ry="7" fill="#e86f6f" opacity=".35"/>
+${o.zopf ? [[-44, -630], [-36, -634], [-40, -622], [40, -630], [34, -624], [44, -624]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="2" fill="#8a4a2c"/>`).join('') : ''}
+${brille}
+${MUENDER[mund] || MUENDER.laecheln}${bart}
+${schweiss ? `<path d="M66 -720 C60 -706 62 -698 70 -698 C78 -698 78 -706 66 -720 Z" fill="#8fd3ff" stroke="${K}" stroke-width="3"/>` : ''}`;
+}
+
+export function figurD(o = FIGUREN2.macherin, { x = 540, y = 1300, s = 1, pose = 'unten', blick = 0, mund = 'laecheln', brauen = 'normal', spiegel = false, id, extraL = '', extraR = '', schweiss = false, nurOben = false } = {}) {
+  if (typeof o === 'string') o = FIGUREN2[o];
+  const [l, r] = POSEN[pose] || pose;
+  const armL = arm(o, -1, l[0], l[1], extraL, l[2] ?? 1);
+  const armR = arm(o, 1, r[0], r[1], extraR, r[2] ?? 1);
+  const beine = nurOben ? '' : o.mantel ? `
+<path d="M-44 -240 L-46 -60 L-14 -60 L-12 -240 Z M12 -240 L14 -60 L46 -60 L44 -240 Z" fill="${o.haut}" stroke="${K}" stroke-width="${KW}" stroke-linejoin="round"/>
+<path d="M34 -230 L36 -66 M-22 -230 L-22 -66" stroke="${o.hautS}" stroke-width="6"/>
+<path d="M-80 -20 C-82 -52 -62 -64 -36 -64 L-10 -64 L-8 -20 Z" fill="${o.schuh}" stroke="${K}" stroke-width="${KW}" stroke-linejoin="round"/><path d="M80 -20 C82 -52 62 -64 36 -64 L10 -64 L8 -20 Z" fill="${o.schuh}" stroke="${K}" stroke-width="${KW}" stroke-linejoin="round"/>
+<rect x="-84" y="-22" width="80" height="14" rx="6" fill="${o.schuhAkzent}" stroke="${K}" stroke-width="4"/><rect x="4" y="-22" width="80" height="14" rx="6" fill="${o.schuhAkzent}" stroke="${K}" stroke-width="4"/>` : `
+<path d="M-58 -360 L-62 -60 L-8 -60 L-2 -300 L2 -300 L8 -60 L62 -60 L58 -360 Z" fill="${o.hose}" stroke="${K}" stroke-width="${KW}" stroke-linejoin="round"/>
+<path d="M40 -356 L46 -64 L60 -64 L56 -356 Z" fill="${o.hoseS}"/><path d="M-40 -330 L-44 -70" stroke="${o.hoseS}" stroke-width="5"/>
+<path d="M-62 -60 L-8 -60 M8 -60 L62 -60" stroke="${K}" stroke-width="${KW}"/>
+<rect x="-64" y="-80" width="58" height="22" rx="6" fill="${o.hoseL}" stroke="${K}" stroke-width="4"/><rect x="6" y="-80" width="58" height="22" rx="6" fill="${o.hoseL}" stroke="${K}" stroke-width="4"/>
+<path d="M-2 -300 L0 -360" stroke="${K}" stroke-width="3"/><path d="M-50 -340 Q-34 -326 -18 -342 M50 -340 Q34 -326 18 -342" stroke="${o.hoseS}" stroke-width="4" fill="none"/>
+<path d="M-74 -14 C-76 -46 -58 -58 -36 -58 L-8 -58 L-6 -14 Z" fill="${o.schuh}" stroke="${K}" stroke-width="${KW}" stroke-linejoin="round"/><path d="M74 -14 C76 -46 58 -58 36 -58 L8 -58 L6 -14 Z" fill="${o.schuh}" stroke="${K}" stroke-width="${KW}" stroke-linejoin="round"/>
+<rect x="-78" y="-18" width="74" height="14" rx="6" fill="#e9e4f2" stroke="${K}" stroke-width="4"/><rect x="4" y="-18" width="74" height="14" rx="6" fill="#e9e4f2" stroke="${K}" stroke-width="4"/>
+<path d="M-40 -50 l10 8 M-34 -54 l10 8 M40 -50 l-10 8 M34 -54 l-10 8" stroke="${o.schuhAkzent}" stroke-width="4" stroke-linecap="round"/>`;
+  const rumpf = o.mantel ? `
+<path d="M-86 -548 C-104 -536 -108 -490 -102 -460 L-112 -230 Q0 -214 112 -230 L102 -460 C108 -490 104 -536 86 -548 Q50 -566 24 -564 L0 -470 L-24 -564 Q-50 -566 -86 -548 Z" fill="${o.shirt}" stroke="${K}" stroke-width="${KW}" stroke-linejoin="round"/>
+<path d="M60 -556 C86 -540 100 -500 98 -460 L108 -232 Q86 -226 66 -226 C74 -330 76 -470 60 -556 Z" fill="${o.shirtS}"/>
+<path d="M-24 -564 L0 -470 L24 -564 Q0 -556 -24 -564 Z" fill="${o.haut}" stroke="${K}" stroke-width="4"/>
+<path d="M-24 -564 L4 -460 L10 -226 M24 -564 L0 -470" fill="none" stroke="${K}" stroke-width="${KW}" stroke-linejoin="round"/>
+<path d="M-30 -560 L-2 -458 M30 -560 L6 -462" stroke="${o.shirtL}" stroke-width="12" fill="none" stroke-linecap="round"/>
+<rect x="-104" y="-404" width="208" height="26" rx="8" fill="${o.shirtS}" stroke="${K}" stroke-width="4"/>
+<path d="M-6 -380 L-28 -300 M6 -380 L24 -306" stroke="${o.shirtS}" stroke-width="16" stroke-linecap="round"/><path d="M-6 -380 L-28 -300 M6 -380 L24 -306" stroke="${K}" stroke-width="2.5"/>
+<rect x="-84" y="-350" width="50" height="48" rx="8" fill="${o.shirt}" stroke="${K}" stroke-width="3.5"/>
+<path d="M-60 -300 L-64 -236 M70 -320 L74 -240" stroke="${o.shirtS}" stroke-width="5" stroke-linecap="round"/>` : `
+<path d="M-86 -548 C-100 -540 -104 -500 -98 -470 L-94 -356 Q0 -344 94 -356 L98 -470 C104 -500 100 -540 86 -548 Q50 -566 24 -564 Q0 -540 -24 -564 Q-50 -566 -86 -548 Z" fill="${o.shirt}"/>
+<path d="M58 -556 C82 -548 96 -520 96 -470 L92 -356 Q72 -350 56 -350 C66 -420 70 -500 58 -556 Z" fill="${o.shirtS}"/>
+<path d="M-40 -470 Q-20 -440 -36 -400 M20 -420 Q34 -400 28 -372" stroke="${o.shirtS}" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M-86 -548 C-100 -540 -104 -500 -98 -470 L-94 -356 Q0 -344 94 -356 L98 -470 C104 -500 100 -540 86 -548 Q50 -566 24 -564 Q0 -540 -24 -564 Q-50 -566 -86 -548 Z" fill="none" stroke="${K}" stroke-width="${KW}" stroke-linejoin="round"/>
+<path d="M-24 -564 Q0 -536 24 -564" fill="none" stroke="${o.shirtL}" stroke-width="6"/>
+${o.tasche ? `<rect x="-70" y="-500" width="46" height="40" rx="6" fill="${o.shirt}" stroke="${K}" stroke-width="3.5"/><path d="M-70 -488 H-24" stroke="${K}" stroke-width="3"/>
+<path d="M-62 -510 L-60 -478" stroke="#ffc83d" stroke-width="7" stroke-linecap="round"/><path d="M-62 -510 L-60 -478" stroke="${K}" stroke-width="1.5"/>` : ''}`;
+  const armeHinten = Math.abs(l[0]) < 60 && Math.abs(r[0]) < 60;
+  const inner = false ? `${beine}${armL}${armR}${rumpf}${kopf(o, { blick, mund, brauen, schweiss })}` : `${beine}${rumpf}${kopf(o, { blick, mund, brauen, schweiss })}${armL}${armR}`;
+  return `<g transform="translate(${x} ${y}) scale(${spiegel ? -s : s} ${s})"><g${id ? ` id="${id}"` : ''} class="leben">${inner}</g></g>`;
+}
+
+// ---------- Etikett im Referenz-Stil: Pille mit Linie und Punkt ----------
+export function zeiger(x, y, text, zx, zy, { farbe = '#2d2a3e', gross = 36, id, versteckt } = {}) {
+  const w = text.length * gross * 0.64 + 48;
+  return `<g${id ? ` id="${id}"` : ''}${versteckt ? ' style="visibility:hidden"' : ''}><line x1="${x}" y1="${y}" x2="${zx}" y2="${zy}" stroke="#fff" stroke-width="9" stroke-linecap="round"/><line x1="${x}" y1="${y}" x2="${zx}" y2="${zy}" stroke="${K}" stroke-width="3.5"/><circle cx="${zx}" cy="${zy}" r="10" fill="#fff" stroke="${K}" stroke-width="4"/>
+<rect x="${x - w / 2}" y="${y - gross * 0.9}" width="${w}" height="${gross * 1.8}" rx="${gross * 0.9}" fill="${farbe}" stroke="#fff" stroke-width="5"/><rect x="${x - w / 2}" y="${y - gross * 0.9}" width="${w}" height="${gross * 1.8}" rx="${gross * 0.9}" fill="none" stroke="${K}" stroke-width="2"/>
+<text x="${x}" y="${y + gross * 0.36}" text-anchor="middle" font-family="Inter" font-weight="900" font-size="${gross}" letter-spacing="1" fill="#fff">${text}</text></g>`;
+}
+
+// ---------- Natur ----------
+export function grasBueschel(x, y, s = 1, farbe = '#5f9e44') {
+  return `<path transform="translate(${x} ${y}) scale(${s})" d="M-14 0 L-10 -22 L-4 0 M-2 0 L2 -30 L6 0 M8 0 L14 -20 L16 0" fill="none" stroke="${farbe}" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>`;
+}
+export function loewenzahn(x, y, s = 1) {
+  let b = '';
+  for (let i = 0; i < 10; i++) { const a = (i / 10) * Math.PI * 2; b += `<ellipse cx="${f(Math.cos(a) * 11)}" cy="${f(Math.sin(a) * 11)}" rx="7" ry="4" transform="rotate(${f((a * 180) / Math.PI)} ${f(Math.cos(a) * 11)} ${f(Math.sin(a) * 11)})" fill="#ffcf33" stroke="${K}" stroke-width="2"/>`; }
+  return `<g transform="translate(${x} ${y}) scale(${s})"><path d="M0 0 V40" stroke="#4f8a36" stroke-width="4"/><path d="M0 34 q-16 -6 -20 -18 q12 2 20 12 M0 30 q14 -8 18 -20 q-12 4 -18 14" fill="#5f9e44" stroke="${K}" stroke-width="2"/>${b}<circle r="8" fill="#f5a623" stroke="${K}" stroke-width="2.5"/></g>`;
+}
+export function rasen(y0, y1, { r = zufall(7), dicht = 40, hell = '#9bd57a', dunkel = '#8ccb6a', streifen = 140 } = {}) {
+  let s = `<rect x="0" y="${y0}" width="1080" height="${y1 - y0}" fill="${hell}"/>`;
+  for (let x = -40; x < 1120; x += streifen * 2) s += `<path d="M${x} ${y0} L${x + streifen} ${y0} L${x + streifen + 60} ${y1} L${x + 60} ${y1} Z" fill="${dunkel}"/>`;
+  for (let i = 0; i < dicht; i++) s += grasBueschel(f(r() * 1080), f(y0 + 20 + r() * (y1 - y0 - 20)), 0.8 + r() * 0.5);
+  return s;
+}
+export function hecke2(y, { r = zufall(3), farbe = '#4e9a3c', dunkel = '#3f8530', hell = '#66b24f' } = {}) {
+  let s = '';
+  for (let x = -60; x < 1140; x += 96) s += `<circle cx="${x}" cy="${y + 10}" r="74" fill="${farbe}" stroke="${K}" stroke-width="${KW}"/>`;
+  s += `<rect x="-20" y="${y + 10}" width="1120" height="${1450 - y}" fill="${farbe}"/>`;
+  for (let i = 0; i < 170; i++) {
+    const x = r() * 1080, yy = y - 50 + r() * (1450 - y + 50);
+    const c = r() < 0.5 ? dunkel : hell;
+    if (yy < y - 40 && Math.abs(((x + 60) % 96) - 48) > 30) continue;
+    s += `<ellipse cx="${f(x)}" cy="${f(yy)}" rx="${f(10 + r() * 6)}" ry="${f(6 + r() * 3)}" transform="rotate(${f(r() * 180)} ${f(x)} ${f(yy)})" fill="${c}"/>`;
+  }
+  for (let i = 0; i < 26; i++) { const x = r() * 1080, yy = y + 40 + r() * 340; s += `<path d="M${f(x)} ${f(yy)} q8 -6 16 0" stroke="${K}" stroke-width="2.5" fill="none" opacity=".5"/>`; }
+  s += `<rect x="0" y="${y + 300}" width="1080" height="${1450 - y - 300}" fill="${dunkel}" opacity=".5"/>`;
+  return s;
+}
+
+// ---------- Pool im Detail ----------
+export function poolD(x, y, w, h, { wasser = 'gruen', r = zufall(11), id, laub = 6, randAlgen = false } = {}) {
+  const gid = `pw${x}${y}${wasser}`;
+  const [oben, unten, rand] = wasser === 'gruen' ? ['#94b84e', '#6c9233', '#55761f'] : ['#7fd6f2', '#3fb2e0', '#2b8fbd'];
+  let s = `<defs><linearGradient id="${gid}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${oben}"/><stop offset="1" stop-color="${unten}"/></linearGradient></defs>`;
+  // Steinplatten-Rand
+  const b = 46;
+  s += `<rect x="${-b}" y="${-b}" width="${w + 2 * b}" height="${h + 2 * b}" rx="20" fill="#e8dfd0" stroke="${K}" stroke-width="${KW}"/>`;
+  for (let xx = -b + 96; xx < w + b; xx += 96) s += `<line x1="${xx}" y1="${-b}" x2="${xx}" y2="0" stroke="#c9bca8" stroke-width="3"/><line x1="${xx - 48}" y1="${h}" x2="${xx - 48}" y2="${h + b}" stroke="#c9bca8" stroke-width="3"/>`;
+  for (let yy = 80; yy < h; yy += 96) s += `<line x1="${-b}" y1="${yy}" x2="0" y2="${yy}" stroke="#c9bca8" stroke-width="3"/><line x1="${w}" y1="${yy - 40}" x2="${w + b}" y2="${yy - 40}" stroke="#c9bca8" stroke-width="3"/>`;
+  for (let i = 0; i < 18; i++) s += `<circle cx="${f(-b + r() * (w + 2 * b))}" cy="${f(r() < 0.5 ? -b / 2 + r() * 10 : h + b / 2 + r() * 10)}" r="2.5" fill="#bfb19c"/>`;
+  // Wasser
+  s += `<rect x="0" y="0" width="${w}" height="${h}" rx="10" fill="url(#${gid})" stroke="${K}" stroke-width="${KW}"/>`;
+  s += `<rect x="6" y="6" width="${w - 12}" height="30" fill="${rand}" opacity=".45"/>`;
+  s += `<rect x="6" y="6" width="${w - 12}" height="${h - 12}" rx="8" fill="none" stroke="${rand}" stroke-width="${randAlgen ? 34 : 14}" opacity="${randAlgen ? 0.95 : 0.5}"/>`;
+  if (randAlgen) for (let i = 0; i < 40; i++) { const t = r(); const seite = Math.floor(r() * 4); const px = seite < 2 ? t * w : (seite === 2 ? 22 : w - 22); const py = seite < 2 ? (seite === 0 ? 22 : h - 22) : t * h; s += `<ellipse cx="${f(px)}" cy="${f(py)}" rx="${f(18 + r() * 20)}" ry="${f(8 + r() * 6)}" fill="#4f7a1e" opacity=".9"/>`; }
+  if (wasser === 'gruen') {
+    for (let i = 0; i < 12; i++) {
+      const cx = 40 + r() * (w - 80), cy = 50 + r() * (h - 100), rx = 40 + r() * 70, ry = 16 + r() * 18;
+      s += `<path d="M${f(cx - rx)} ${f(cy)} C${f(cx - rx * 0.6)} ${f(cy - ry * 1.4)} ${f(cx + rx * 0.4)} ${f(cy - ry)} ${f(cx + rx)} ${f(cy - ry * 0.2)} C${f(cx + rx * 0.8)} ${f(cy + ry)} ${f(cx - rx * 0.2)} ${f(cy + ry * 1.2)} ${f(cx - rx)} ${f(cy)} Z" fill="#587f22" stroke="#476b16" stroke-width="3"/>`;
+      s += `<path d="M${f(cx - rx * 0.5)} ${f(cy - ry * 0.4)} q${f(rx * 0.3)} ${f(-ry * 0.5)} ${f(rx * 0.6)} 0" stroke="#86a943" stroke-width="4" fill="none" stroke-linecap="round"/>`;
+    }
+    for (let i = 0; i < 22; i++) s += `<circle cx="${f(30 + r() * (w - 60))}" cy="${f(30 + r() * (h - 60))}" r="${f(3 + r() * 5)}" fill="none" stroke="#c4dc8a" stroke-width="2.5"/>`;
+  } else {
+    for (let i = 0; i < 10; i++) { const cx = 60 + r() * (w - 160), cy = 60 + r() * (h - 120); s += `<path d="M${f(cx)} ${f(cy)} q22 -14 44 0 q22 14 44 0" fill="none" stroke="#e8fbff" stroke-width="6" stroke-linecap="round" opacity=".9"/>`; }
+    s += `<path d="M30 ${h - 40} L${w * 0.35} 40" stroke="#ffffff" stroke-width="40" opacity=".12"/>`;
+  }
+  for (let i = 0; i < laub; i++) s += blattD(f(40 + r() * (w - 80)), f(40 + r() * (h - 80)), f(r() * 360), r() < 0.5 ? '#d9892b' : '#b9712a');
+  // Leiter
+  s += `<g transform="translate(${w - 140} 0)"><path d="M0 ${-b - 10} q0 -30 24 -30 q22 0 22 30 V90 M70 ${-b - 10} q0 -30 24 -30 q22 0 22 30 V90" fill="none" stroke="#c6ced6" stroke-width="12" stroke-linecap="round"/><path d="M0 ${-b - 10} q0 -30 24 -30 q22 0 22 30 V90 M70 ${-b - 10} q0 -30 24 -30 q22 0 22 30 V90" fill="none" stroke="${K}" stroke-width="2.5"/><path d="M46 40 H116 M46 80 H116" stroke="#c6ced6" stroke-width="9" opacity=".8"/></g>`;
+  // Skimmer
+  s += `<rect x="60" y="${-b + 8}" width="70" height="30" rx="6" fill="#f4f1ea" stroke="${K}" stroke-width="3.5"/><circle cx="95" cy="${-b + 23}" r="8" fill="none" stroke="${K}" stroke-width="2.5"/>`;
+  return `<g transform="translate(${x} ${y})"${id ? ` id="${id}"` : ''}>${s}</g>`;
+}
+export function blattD(x, y, rot = 0, farbe = '#d9892b') {
+  return `<g transform="translate(${x} ${y}) rotate(${rot})"><path d="M-26 0 C-14 -18 14 -18 26 0 C14 18 -14 18 -26 0 Z" fill="${farbe}" stroke="${K}" stroke-width="3"/><path d="M-26 0 H30 M-8 0 l-8 -8 M-8 0 l-8 8 M8 0 l-8 -9 M8 0 l-8 9" stroke="${K}" stroke-width="2" fill="none"/></g>`;
+}
+export function froschD(x, y, s = 1, { id, blick = 0, mund = 'grins' } = {}) {
+  const bx = blick * 5;
+  return `<g transform="translate(${x} ${y}) scale(${s})"><g${id ? ` id="${id}"` : ''}>
+<path d="M-70 30 C-110 34 -118 60 -92 62 L-50 52 Z" fill="#4fae3a" stroke="${K}" stroke-width="${KW}" stroke-linejoin="round"/><path d="M70 30 C110 34 118 60 92 62 L50 52 Z" fill="#4fae3a" stroke="${K}" stroke-width="${KW}" stroke-linejoin="round"/>
+<path d="M-74 10 C-80 -40 -40 -58 0 -58 C40 -58 80 -40 74 10 C70 46 36 58 0 58 C-36 58 -70 46 -74 10 Z" fill="#5cbf45" stroke="${K}" stroke-width="${KW}"/>
+<path d="M-44 20 C-40 50 40 50 44 20 C30 34 -30 34 -44 20 Z" fill="#c9eba0"/>
+<path d="M40 -40 C66 -30 74 -6 70 16 C60 0 50 -20 40 -40 Z" fill="#46a133" opacity=".8"/>
+${[[-40, -20, 7], [30, -30, 5], [52, 0, 6], [-56, 6, 5]].map(([a, b, c]) => `<circle cx="${a}" cy="${b}" r="${c}" fill="#3f9a2f"/>`).join('')}
+<circle cx="-32" cy="-58" r="26" fill="#5cbf45" stroke="${K}" stroke-width="${KW}"/><circle cx="32" cy="-58" r="26" fill="#5cbf45" stroke="${K}" stroke-width="${KW}"/>
+<circle cx="-32" cy="-60" r="16" fill="#fff" stroke="${K}" stroke-width="3"/><circle cx="32" cy="-60" r="16" fill="#fff" stroke="${K}" stroke-width="3"/>
+<circle cx="${-30 + bx}" cy="-58" r="8" fill="${K}"/><circle cx="${34 + bx}" cy="-58" r="8" fill="${K}"/><circle cx="${-27 + bx}" cy="-61" r="2.5" fill="#fff"/><circle cx="${37 + bx}" cy="-61" r="2.5" fill="#fff"/>
+<path d="M-48 -74 Q-32 -84 -16 -76 M16 -76 Q32 -84 48 -74" stroke="#3d8c2c" stroke-width="5" fill="none" stroke-linecap="round"/>
+${mund === 'grins' ? `<path d="M-34 -10 Q0 18 34 -10" fill="none" stroke="${K}" stroke-width="4.5" stroke-linecap="round"/><path d="M-36 -14 l6 6 M36 -14 l-6 6" stroke="${K}" stroke-width="3.5" stroke-linecap="round"/>` : `<path d="M-30 -4 Q0 -14 30 -4" fill="none" stroke="${K}" stroke-width="4.5" stroke-linecap="round"/>`}
+<circle cx="-10" cy="-22" r="2.5" fill="${K}"/><circle cx="10" cy="-22" r="2.5" fill="${K}"/>
+<path d="M-40 40 c-6 10 -18 14 -26 12 M-40 40 c-2 12 -8 20 -16 22 M40 40 c6 10 18 14 26 12 M40 40 c2 12 8 20 16 22" stroke="#4fae3a" stroke-width="10" stroke-linecap="round" fill="none"/>
+<path d="M-40 40 c-6 10 -18 14 -26 12 M-40 40 c-2 12 -8 20 -16 22 M40 40 c6 10 18 14 26 12 M40 40 c2 12 8 20 16 22" stroke="${K}" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+</g></g>`;
+}
+export function matratzeD(x, y, s = 1) {
+  let rippen = '';
+  for (let i = 0; i < 5; i++) rippen += `<path d="M${-92 + i * 46} -46 Q${-98 + i * 46} 0 ${-92 + i * 46} 46" fill="none" stroke="#e0587f" stroke-width="5"/>`;
+  return `<g transform="translate(${x} ${y}) scale(${s})"><ellipse cx="10" cy="64" rx="190" ry="22" fill="#000" opacity=".18"/>
+<rect x="-180" y="-58" width="360" height="116" rx="54" fill="#ff8fb1" stroke="${K}" stroke-width="${KW}"/>
+<rect x="-170" y="-48" width="84" height="96" rx="40" fill="#ffb3c9" stroke="${K}" stroke-width="4"/>${rippen}
+<path d="M-60 -40 Q40 -52 150 -38" stroke="#ffd3e0" stroke-width="8" fill="none" stroke-linecap="round"/><path d="M-150 -20 q10 -14 30 -14" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round" opacity=".8"/>
+<circle cx="166" cy="0" r="7" fill="#e0587f" stroke="${K}" stroke-width="3"/></g>`;
+}
+export function fliegeD(x, y, s = 1, schleife = true) {
+  return `<g transform="translate(${x} ${y}) scale(${s})">${schleife ? `<path d="M-60 20 C-90 -10 -60 -40 -30 -20 C-10 -6 -20 14 -6 10" fill="none" stroke="${K}" stroke-width="2.5" stroke-dasharray="6 7" opacity=".7"/>` : ''}
+<ellipse cx="-8" cy="-12" rx="12" ry="7" transform="rotate(-30 -8 -12)" fill="#e9f6ff" stroke="${K}" stroke-width="2.5" opacity=".95"/><ellipse cx="8" cy="-12" rx="12" ry="7" transform="rotate(30 8 -12)" fill="#e9f6ff" stroke="${K}" stroke-width="2.5" opacity=".95"/>
+<ellipse cx="0" cy="0" rx="9" ry="11" fill="#3a3a48" stroke="${K}" stroke-width="2.5"/><circle cx="-4" cy="-8" r="3" fill="#c0392b"/><circle cx="4" cy="-8" r="3" fill="#c0392b"/></g>`;
+}
+export function zwergD(x, y, s = 1) {
+  return `<g transform="translate(${x} ${y}) scale(${s})"><ellipse cx="0" cy="4" rx="56" ry="12" fill="#000" opacity=".15"/>
+<path d="M-44 0 L-38 -96 C-30 -110 30 -110 38 -96 L44 0 Z" fill="#2f6fd6" stroke="${K}" stroke-width="${KW}" stroke-linejoin="round"/><path d="M14 -100 L22 0 L44 0 L38 -96 Z" fill="#245ab3"/><rect x="-44" y="-40" width="88" height="14" fill="#6b3f22" stroke="${K}" stroke-width="3.5"/><rect x="-8" y="-42" width="16" height="18" fill="#ffc83d" stroke="${K}" stroke-width="3"/>
+<circle cx="0" cy="-138" r="38" fill="#f3c9a6" stroke="${K}" stroke-width="${KW}"/>
+<path d="M-36 -130 C-40 -80 -10 -60 0 -56 C10 -60 40 -80 36 -130 C24 -112 -24 -112 -36 -130 Z" fill="#f4f4f4" stroke="${K}" stroke-width="4"/><path d="M-20 -122 q-6 18 2 34 M0 -116 v40 M20 -122 q6 18 -2 34" stroke="#d8d8d8" stroke-width="3" fill="none"/>
+<path d="M-42 -152 C-30 -230 10 -268 22 -268 C18 -232 34 -190 42 -152 Z" fill="#e23d4d" stroke="${K}" stroke-width="${KW}" stroke-linejoin="round"/><path d="M18 -250 C22 -210 32 -180 40 -156 L28 -156 C22 -190 16 -220 18 -250 Z" fill="#c22d3c"/>
+<circle cx="-13" cy="-146" r="5" fill="${K}"/><circle cx="13" cy="-146" r="5" fill="${K}"/><circle cx="-11" cy="-148" r="1.8" fill="#fff"/><circle cx="15" cy="-148" r="1.8" fill="#fff"/><circle cx="0" cy="-132" r="9" fill="#ef9c86" stroke="${K}" stroke-width="3"/>
+<ellipse cx="-24" cy="-128" rx="7" ry="4" fill="#e86f6f" opacity=".4"/><ellipse cx="24" cy="-128" rx="7" ry="4" fill="#e86f6f" opacity=".4"/></g>`;
+}
+export function terrasse(y0, y1, { r = zufall(5) } = {}) {
+  // Hauswand mit Holzverkleidung, Fenster mit Blumenkasten, Fallrohr, Terrassenplatten
+  let s = `<rect x="0" y="${y0}" width="1080" height="${y1 - y0}" fill="#cfe6e2"/>`;
+  for (let yy = y0 + 18; yy < y1 - 70; yy += 22) s += `<line x1="0" y1="${yy}" x2="1080" y2="${yy}" stroke="#a9cbc6" stroke-width="3"/>`;
+  s += `<rect x="150" y="${y0 + 10}" width="170" height="${y1 - y0 - 90}" fill="#fff" stroke="${K}" stroke-width="${KW}"/><rect x="164" y="${y0 + 24}" width="142" height="${y1 - y0 - 118}" fill="#bfe4f5" stroke="${K}" stroke-width="3.5"/><line x1="235" y1="${y0 + 24}" x2="235" y2="${y1 - 94}" stroke="${K}" stroke-width="3.5"/>`;
+  s += `<rect x="140" y="${y1 - 92}" width="190" height="30" rx="4" fill="#a0603a" stroke="${K}" stroke-width="4"/>`;
+  for (let i = 0; i < 5; i++) s += `<circle cx="${160 + i * 38}" cy="${y1 - 96}" r="12" fill="${['#ff6f91', '#ffc83d', '#ff6f91', '#b388ff', '#ffc83d'][i]}" stroke="${K}" stroke-width="3"/><circle cx="${160 + i * 38}" cy="${y1 - 96}" r="4" fill="#fff3b0"/>`;
+  s += `<rect x="800" y="${y0}" width="22" height="${y1 - y0 - 60}" fill="#c6ced6" stroke="${K}" stroke-width="3.5"/>`;
+  s += `<rect x="0" y="${y1 - 62}" width="1080" height="62" fill="#d8cdbd" stroke="${K}" stroke-width="${KW}"/>`;
+  for (let xx = 60; xx < 1080; xx += 120) s += `<line x1="${xx}" y1="${y1 - 62}" x2="${xx - 20}" y2="${y1}" stroke="#b8aa96" stroke-width="3"/>`;
+  return s;
+}
+
+// ---------- Himmel, Wetter, Häuser ----------
+export function himmelD(y1, { nacht = false } = {}) {
+  const gid = nacht ? 'hN' : 'hT';
+  const [a, b] = nacht ? ['#1d2453', '#3c3f7a'] : ['#7cc8f0', '#c9ecfa'];
+  let s = `<defs><linearGradient id="${gid}${y1}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient></defs><rect width="1080" height="${y1}" fill="url(#${gid}${y1})"/>`;
+  if (nacht) { const r = zufall(9); for (let i = 0; i < 40; i++) { const x = f(r() * 1080), y = f(r() * y1 * 0.8), g = f(2 + r() * 3); s += r() < 0.25 ? `<path d="M${x} ${y - g * 3} L${x + g} ${y - g} L${x + g * 3} ${y} L${x + g} ${y + g} L${x} ${y + g * 3} L${x - g} ${y + g} L${x - g * 3} ${y} L${x - g} ${y - g} Z" fill="#fff6c8"/>` : `<circle cx="${x}" cy="${y}" r="${g * 0.7}" fill="#fff" opacity=".85"/>`; } }
+  return s;
+}
+export function sonneD(x, y, r = 70) {
+  let s = '';
+  for (let i = 0; i < 12; i++) { const a = (i / 12) * Math.PI * 2; s += `<path d="M${f(Math.cos(a - 0.12) * (r + 14))} ${f(Math.sin(a - 0.12) * (r + 14))} L${f(Math.cos(a) * (r + 44))} ${f(Math.sin(a) * (r + 44))} L${f(Math.cos(a + 0.12) * (r + 14))} ${f(Math.sin(a + 0.12) * (r + 14))} Z" fill="#ffd23f" stroke="${K}" stroke-width="3.5" stroke-linejoin="round"/>`; }
+  return `<g transform="translate(${x} ${y})">${s}<circle r="${r}" fill="#ffd23f" stroke="${K}" stroke-width="${KW}"/><path d="M${f(r * 0.2)} ${f(-r * 0.9)} A${r * 0.92} ${r * 0.92} 0 0 1 ${f(r * 0.6)} ${f(r * 0.7)}" fill="none" stroke="#f5b324" stroke-width="${f(r * 0.22)}" stroke-linecap="round"/><path d="M${f(-r * 0.55)} ${f(-r * 0.3)} q${f(r * 0.15)} ${f(-r * 0.3)} ${f(r * 0.45)} ${f(-r * 0.35)}" stroke="#fff6c8" stroke-width="7" fill="none" stroke-linecap="round"/></g>`;
+}
+export function mondD(x, y, r = 60) {
+  return `<g transform="translate(${x} ${y})"><circle r="${r * 1.7}" fill="#fff6c8" opacity=".12"/><path d="M${f(r * 0.3)} ${-r} A${r} ${r} 0 1 0 ${f(r * 0.3)} ${r} A${f(r * 0.78)} ${f(r * 0.78)} 0 1 1 ${f(r * 0.3)} ${-r} Z" fill="#fff1a8" stroke="${K}" stroke-width="${KW}"/><circle cx="${f(-r * 0.4)}" cy="${f(-r * 0.2)}" r="${f(r * 0.12)}" fill="#e8d67a"/><circle cx="${f(-r * 0.2)}" cy="${f(r * 0.4)}" r="${f(r * 0.08)}" fill="#e8d67a"/></g>`;
+}
+export function wolkeD(x, y, s = 1) {
+  return `<g transform="translate(${x} ${y}) scale(${s})"><path d="M-110 30 C-140 30 -140 -10 -110 -12 C-112 -50 -60 -60 -44 -34 C-30 -76 40 -76 50 -30 C80 -50 124 -30 112 6 C140 10 136 30 110 30 Z" fill="#fff" stroke="${K}" stroke-width="${KW}" stroke-linejoin="round"/><path d="M-100 22 H100" stroke="#d7e9f5" stroke-width="10" stroke-linecap="round"/></g>`;
+}
+export function hausD(x, y, { breite = 460, hoehe = 300, farbe = '#f4d6a8', schatten = '#e2bd88', dach = '#c8553d', dachS = '#a8432f', nacht = false, garage = true } = {}) {
+  // x = Mitte, y = Boden
+  const w = breite, h = hoehe, l = -w / 2;
+  let s = `<rect x="${l + 120}" y="${-h - 170}" width="44" height="90" fill="#b35a46" stroke="${K}" stroke-width="${KW}"/><rect x="${l + 112}" y="${-h - 182}" width="60" height="18" fill="#8f4636" stroke="${K}" stroke-width="4"/>`;
+  s += `<rect x="${l}" y="${-h}" width="${w}" height="${h}" fill="${farbe}" stroke="${K}" stroke-width="${KW}"/>`;
+  for (let yy = -h + 20; yy < 0; yy += 22) s += `<line x1="${l + 3}" y1="${yy}" x2="${-l - 3}" y2="${yy}" stroke="${schatten}" stroke-width="3"/>`;
+  s += `<rect x="${-l - 70}" y="${-h + 4}" width="66" height="${h - 8}" fill="${schatten}" opacity=".6"/>`;
+  s += `<path d="M${l - 34} ${-h + 6} L0 ${-h - 150} L${-l + 34} ${-h + 6} Z" fill="${dach}" stroke="${K}" stroke-width="${KW}" stroke-linejoin="round"/>`;
+  for (let i = 1; i < 5; i++) { const t = i / 5; s += `<line x1="${f((l - 34) * (1 - t))}" y1="${f(-h + 6 - 156 * (1 - t))}" x2="${f((-l + 34) * (1 - t))}" y2="${f(-h + 6 - 156 * (1 - t))}" stroke="${dachS}" stroke-width="4"/>`; }
+  s += `<circle cx="0" cy="${-h - 60}" r="28" fill="${nacht ? '#ffe28a' : '#bfe4f5'}" stroke="${K}" stroke-width="${KW}"/><path d="M-28 ${-h - 60} H28 M0 ${-h - 88} V${-h - 32}" stroke="${K}" stroke-width="3.5"/>`;
+  const fenster = (fx) => `<rect x="${fx}" y="${-h + 50}" width="90" height="90" fill="${nacht ? '#ffe28a' : '#bfe4f5'}" stroke="${K}" stroke-width="${KW}"/><path d="M${fx + 45} ${-h + 50} V${-h + 140} M${fx} ${-h + 95} H${fx + 90}" stroke="${K}" stroke-width="3.5"/>${nacht ? '' : `<path d="M${fx + 10} ${-h + 80} l20 -20 M${fx + 10} ${-h + 100} l34 -34" stroke="#fff" stroke-width="5" stroke-linecap="round"/>`}<rect x="${fx - 8}" y="${-h + 140}" width="106" height="20" rx="4" fill="#a0603a" stroke="${K}" stroke-width="3.5"/>${[0, 1, 2, 3].map((i) => `<circle cx="${fx + 8 + i * 25}" cy="${-h + 138}" r="9" fill="${['#ff6f91', '#ffc83d', '#b388ff', '#ff6f91'][i]}" stroke="${K}" stroke-width="2.5"/>`).join('')}`;
+  s += fenster(l + 40);
+  if (garage) { s += `<rect x="${-l - 210}" y="-150" width="170" height="150" fill="#ece7df" stroke="${K}" stroke-width="${KW}"/>`; for (let yy = -126; yy < 0; yy += 26) s += `<line x1="${-l - 206}" y1="${yy}" x2="${-l - 44}" y2="${yy}" stroke="#c9c2b6" stroke-width="4"/>`; }
+  else s += fenster(-l - 130);
+  s += `<rect x="${l + 170}" y="-170" width="80" height="170" fill="#7b4fd6" stroke="${K}" stroke-width="${KW}"/><circle cx="${l + 234}" cy="-84" r="6" fill="#ffc83d" stroke="${K}" stroke-width="2.5"/><rect x="${l + 184}" y="-156" width="52" height="40" fill="${nacht ? '#ffe28a' : '#bfe4f5'}" stroke="${K}" stroke-width="3"/>`;
+  return `<g transform="translate(${x} ${y})">${s}</g>`;
+}
+export function laterne(x, y, s = 1) {
+  return `<g transform="translate(${x} ${y}) scale(${s})"><ellipse cx="0" cy="-330" rx="150" ry="120" fill="#ffe9a0" opacity=".18"/><rect x="-10" y="-300" width="20" height="300" fill="#3a3f5c" stroke="${K}" stroke-width="4"/><path d="M-30 -300 L30 -300 L22 -360 L-22 -360 Z" fill="#ffe28a" stroke="${K}" stroke-width="${KW}" stroke-linejoin="round"/><path d="M-36 -360 H36 L0 -388 Z" fill="#3a3f5c" stroke="${K}" stroke-width="4" stroke-linejoin="round"/><rect x="-22" y="-10" width="44" height="12" fill="#3a3f5c" stroke="${K}" stroke-width="4"/></g>`;
+}
+export function zaunD(y, { farbe = '#fff', schatten = '#d9d2c6' } = {}) {
+  let s = `<rect x="0" y="${y - 70}" width="1080" height="16" fill="${farbe}" stroke="${K}" stroke-width="4"/><rect x="0" y="${y - 30}" width="1080" height="16" fill="${farbe}" stroke="${K}" stroke-width="4"/>`;
+  for (let x = 10; x < 1080; x += 54) s += `<path d="M${x} ${y} V${y - 100} L${x + 18} ${y - 118} L${x + 36} ${y - 100} V${y} Z" fill="${farbe}" stroke="${K}" stroke-width="4" stroke-linejoin="round"/><rect x="${x + 26}" y="${y - 98}" width="8" height="96" fill="${schatten}"/>`;
+  return s;
+}
+
+// ---------- Requisiten ----------
+export function geldscheinD(x, y, wert = '20 €', { rot = 0, s = 1, id, versteckt } = {}) {
+  return `<g${id ? ` id="${id}"` : ''}${versteckt ? ' style="visibility:hidden"' : ''}><g transform="translate(${x} ${y}) rotate(${rot}) scale(${s})">
+<rect x="-150" y="-76" width="300" height="152" rx="12" fill="#8fd1a8" stroke="${K}" stroke-width="${KW}"/>
+<rect x="-134" y="-60" width="268" height="120" rx="8" fill="none" stroke="#5aa878" stroke-width="4" stroke-dasharray="10 6"/>
+<ellipse cx="-70" cy="0" rx="40" ry="46" fill="#bfe6cb" stroke="#5aa878" stroke-width="4"/><path d="M-90 10 Q-70 -30 -50 10" fill="none" stroke="#5aa878" stroke-width="5"/>
+<path d="M-140 66 L140 66" stroke="#6dbb8a" stroke-width="10" opacity=".7"/>
+<text x="60" y="22" text-anchor="middle" font-family="Inter" font-weight="900" font-size="60" fill="#1f6b3f" stroke="#fff" stroke-width="8" paint-order="stroke">${wert}</text>
+<path d="M-120 -54 l20 0 M100 -54 l20 0" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".8"/></g></g>`;
+}
+export function eimerD(x, y, text = 'CHLOR', s = 1) {
+  return `<g transform="translate(${x} ${y}) scale(${s})"><ellipse cx="0" cy="8" rx="110" ry="18" fill="#000" opacity=".15"/>
+<path d="M-90 -150 Q0 -260 90 -150" fill="none" stroke="#9aa5b4" stroke-width="10"/><path d="M-90 -150 Q0 -260 90 -150" fill="none" stroke="${K}" stroke-width="2.5"/>
+<path d="M-96 -150 L-80 0 L80 0 L96 -150 Z" fill="#ffffff" stroke="${K}" stroke-width="${KW}" stroke-linejoin="round"/>
+<path d="M56 -148 L44 -2 L80 -2 L94 -148 Z" fill="#dfe6ee"/>
+<rect x="-104" y="-170" width="208" height="30" rx="10" fill="#2f8fd6" stroke="${K}" stroke-width="${KW}"/>
+<rect x="-80" y="-112" width="150" height="74" rx="8" fill="#2f8fd6" stroke="${K}" stroke-width="4"/>
+<text x="-5" y="-62" text-anchor="middle" font-family="Inter" font-weight="900" font-size="34" fill="#fff">${text}</text>
+<path d="M-60 -24 H40" stroke="#2f8fd6" stroke-width="6" stroke-linecap="round"/>
+<path d="M-70 -140 L-60 -20" stroke="#fff" stroke-width="8" opacity=".8" stroke-linecap="round"/></g>`;
+}
+export function kescherD(x, y, s = 1, rot = 0) {
+  let netz = '';
+  for (let i = -3; i <= 3; i++) netz += `<path d="M${i * 22} -76 L${i * 16} 76" stroke="#fff" stroke-width="2.5" opacity=".9"/>`;
+  for (let j = -2; j <= 2; j++) netz += `<path d="M-92 ${j * 28} L92 ${j * 28}" stroke="#fff" stroke-width="2.5" opacity=".9"/>`;
+  return `<g transform="translate(${x} ${y}) rotate(${rot}) scale(${s})"><rect x="-10" y="80" width="20" height="520" rx="8" fill="#c6ced6" stroke="${K}" stroke-width="4"/><path d="M-4 90 V590" stroke="#fff" stroke-width="4" opacity=".7"/><rect x="-14" y="560" width="28" height="60" rx="8" fill="#2f8fd6" stroke="${K}" stroke-width="4"/>
+<clipPath id="kn${x}${y}"><ellipse cx="0" cy="0" rx="96" ry="80"/></clipPath><ellipse cx="0" cy="0" rx="96" ry="80" fill="#2f8fd6" fill-opacity=".35"/><g clip-path="url(#kn${x}${y})">${netz}</g><ellipse cx="0" cy="0" rx="96" ry="80" fill="none" stroke="#2f8fd6" stroke-width="12"/><ellipse cx="0" cy="0" rx="96" ry="80" fill="none" stroke="${K}" stroke-width="3.5"/></g>`;
+}
+export function enteD(x, y, s = 1) {
+  return `<g transform="translate(${x} ${y}) scale(${s})"><path d="M-70 10 C-80 -30 -40 -40 0 -30 C40 -20 70 -30 80 -50 C90 -10 80 50 20 56 C-30 60 -66 46 -70 10 Z" fill="#ffd23f" stroke="${K}" stroke-width="${KW}" stroke-linejoin="round"/>
+<path d="M-40 10 C-20 30 20 30 40 10 C20 40 -20 40 -40 10 Z" fill="#f5b324"/>
+<circle cx="-34" cy="-62" r="40" fill="#ffd23f" stroke="${K}" stroke-width="${KW}"/>
+<path d="M-78 -58 C-104 -58 -110 -40 -96 -36 C-86 -34 -78 -44 -70 -46 Z" fill="#f2792b" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="-44" cy="-72" r="8" fill="${K}"/><circle cx="-41" cy="-75" r="2.5" fill="#fff"/><ellipse cx="-20" cy="-50" rx="9" ry="5" fill="#ff9e7a" opacity=".6"/>
+<path d="M-10 -90 q10 -6 18 2" stroke="#fff6c8" stroke-width="6" fill="none" stroke-linecap="round"/></g>`;
+}
+export function flipflopD(x, y, s = 1, rot = 0) {
+  return `<g transform="translate(${x} ${y}) rotate(${rot}) scale(${s})"><path d="M-40 -100 C-46 -60 -50 40 -36 84 C-26 110 26 110 36 84 C50 40 46 -60 40 -100 C30 -124 -30 -124 -40 -100 Z" fill="#ff6f91" stroke="${K}" stroke-width="${KW}"/>
+<path d="M-30 -96 C-36 -60 -38 40 -28 78 C-18 96 18 96 28 78 C38 40 36 -60 30 -96 C22 -112 -22 -112 -30 -96 Z" fill="#ffb3c9"/>
+<path d="M0 -80 C-30 -50 -38 -10 -36 10 M0 -80 C30 -50 38 -10 36 10" stroke="#2f8fd6" stroke-width="12" fill="none" stroke-linecap="round"/><path d="M0 -80 C-30 -50 -38 -10 -36 10 M0 -80 C30 -50 38 -10 36 10" stroke="${K}" stroke-width="2.5" fill="none"/><circle cx="0" cy="-80" r="8" fill="#2f8fd6" stroke="${K}" stroke-width="3"/></g>`;
+}
+export function kalenderD(x, y, { titel = 'TAG 1', stempel = '', s = 1, rot = 0, id, versteckt } = {}) {
+  return `<g${id ? ` id="${id}"` : ''}${versteckt ? ' style="visibility:hidden"' : ''}><g transform="translate(${x} ${y}) rotate(${rot}) scale(${s})">
+<rect x="-128" y="-118" width="256" height="256" rx="18" fill="#000" opacity=".12" transform="translate(8 10)"/>
+<rect x="-128" y="-118" width="256" height="256" rx="18" fill="#fffdf7" stroke="${K}" stroke-width="${KW}"/>
+<path d="M-128 -40 V-100 Q-128 -118 -110 -118 H110 Q128 -118 128 -100 V-40 Z" fill="#e23d4d" stroke="${K}" stroke-width="${KW}"/>
+<text x="0" y="-62" text-anchor="middle" font-family="Inter" font-weight="900" font-size="40" fill="#fff">${titel}</text>
+${[-70, -24, 24, 70].map((cx) => `<rect x="${cx - 8}" y="-138" width="16" height="40" rx="8" fill="#c6ced6" stroke="${K}" stroke-width="3.5"/>`).join('')}
+${[0, 1, 2].map((r) => [0, 1, 2, 3, 4].map((c) => `<rect x="${-104 + c * 44}" y="${-20 + r * 46}" width="32" height="30" rx="4" fill="#efe8dc"/>`).join('')).join('')}
+${stempel ? `<g transform="rotate(-12)"><rect x="-96" y="-6" width="192" height="92" rx="12" fill="#fff" fill-opacity=".85" stroke="#1f9d55" stroke-width="7"/><text x="0" y="66" text-anchor="middle" font-family="Inter" font-weight="900" font-size="64" fill="#1f9d55">${stempel}</text></g>` : `<path d="M-60 20 L-10 80 L80 -20" fill="none" stroke="#1f9d55" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>`}
+</g></g>`;
+}
+export function pumpeD(x, y, s = 1, { kaputt = false, id } = {}) {
+  // Pumpe mit Gesicht, wie der Rasenmäher im Referenzvideo
+  const augen = kaputt
+    ? `<path d="M-52 -116 l24 24 M-28 -116 l-24 24 M28 -116 l24 24 M52 -116 l-24 24" stroke="${K}" stroke-width="7" stroke-linecap="round"/>`
+    : `<ellipse cx="-40" cy="-104" rx="20" ry="23" fill="#fff" stroke="${K}" stroke-width="4"/><ellipse cx="40" cy="-104" rx="20" ry="23" fill="#fff" stroke="${K}" stroke-width="4"/><circle cx="-36" cy="-100" r="10" fill="${K}"/><circle cx="44" cy="-100" r="10" fill="${K}"/><circle cx="-32" cy="-104" r="3.5" fill="#fff"/><circle cx="48" cy="-104" r="3.5" fill="#fff"/>`;
+  const mund = kaputt
+    ? `<path d="M-30 -40 Q0 -62 30 -40" fill="none" stroke="${K}" stroke-width="6" stroke-linecap="round"/><path d="M40 -60 C36 -48 38 -42 44 -42 C50 -42 50 -48 40 -60 Z" fill="#8fd3ff" stroke="${K}" stroke-width="2.5"/>`
+    : `<path d="M-34 -54 Q0 -20 34 -54 Z" fill="#7a2630" stroke="${K}" stroke-width="4.5" stroke-linejoin="round"/><path d="M-30 -53 H30" stroke="#fff" stroke-width="5"/>`;
+  const rauch = kaputt ? `<g opacity=".85"><circle cx="70" cy="-230" r="26" fill="#9a9aa6" stroke="${K}" stroke-width="3.5"/><circle cx="100" cy="-268" r="34" fill="#b2b2bd" stroke="${K}" stroke-width="3.5"/><circle cx="76" cy="-316" r="24" fill="#c9c9d2" stroke="${K}" stroke-width="3.5"/></g><path d="M-120 -190 l-26 -20 M-130 -150 l-34 -4 M120 -180 l30 -22" stroke="#e23d4d" stroke-width="7" stroke-linecap="round"/>` : `<path d="M-130 -200 l-20 -18 M130 -200 l20 -18 M0 -230 v-26" stroke="#ffd23f" stroke-width="7" stroke-linecap="round"/>`;
+  const farbe = kaputt ? '#8a96a8' : '#2f8fd6', fs = kaputt ? '#6f7a8c' : '#2373b0';
+  return `<g transform="translate(${x} ${y}) scale(${s})"><g${id ? ` id="${id}"` : ''}><ellipse cx="0" cy="6" rx="150" ry="20" fill="#000" opacity=".15"/>${rauch}
+<rect x="-140" y="-24" width="280" height="30" rx="8" fill="#5b6478" stroke="${K}" stroke-width="4"/>
+<path d="M-110 -24 L-110 -170 Q-110 -200 -80 -200 L80 -200 Q110 -200 110 -170 L110 -24 Z" fill="${farbe}" stroke="${K}" stroke-width="${KW}"/>
+<path d="M70 -196 Q106 -196 106 -166 L106 -28 L74 -28 Z" fill="${fs}"/>
+${[-150, -136, -122].map((yy) => `<path d="M-96 ${yy} h20" stroke="${fs}" stroke-width="5" stroke-linecap="round"/>`).join('')}
+<rect x="110" y="-130" width="70" height="40" rx="6" fill="#c6ced6" stroke="${K}" stroke-width="4"/><rect x="-180" y="-110" width="70" height="40" rx="6" fill="#c6ced6" stroke="${K}" stroke-width="4"/>
+<rect x="-30" y="-232" width="60" height="34" rx="8" fill="#c6ced6" stroke="${K}" stroke-width="4"/>
+${augen}${mund}
+<path d="M-90 -184 q20 -8 50 -6" stroke="#fff" stroke-width="7" fill="none" stroke-linecap="round" opacity=".6"/></g></g>`;
+}
+export function schluessel(s = 1, rot = 0) {
+  return `<g transform="rotate(${rot}) scale(${s})"><path d="M-10 0 L-10 140 Q0 150 10 140 L10 0 Z" fill="#c6ced6" stroke="${K}" stroke-width="4"/><path d="M-30 130 C-50 160 -40 200 -14 206 L-14 176 L14 176 L14 206 C40 200 50 160 30 130 Z" fill="#c6ced6" stroke="${K}" stroke-width="4" stroke-linejoin="round"/><path d="M-4 10 V130" stroke="#fff" stroke-width="4" opacity=".7"/></g>`;
+}
+export function blockD(x, y, w, h, { zeilen = 12, abstand = 84, oben = 110 } = {}) {
+  let s = `<rect x="${x + 10}" y="${y + 14}" width="${w}" height="${h}" rx="18" fill="#000" opacity=".12"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="18" fill="#fffdf7" stroke="${K}" stroke-width="${KW}"/>`;
+  for (let i = 0; i < zeilen; i++) s += `<line x1="${x}" y1="${y + oben + i * abstand}" x2="${x + w}" y2="${y + oben + i * abstand}" stroke="#bcd6ee" stroke-width="3"/>`;
+  s += `<line x1="${x + 110}" y1="${y}" x2="${x + 110}" y2="${y + h}" stroke="#f2a7a7" stroke-width="4"/>`;
+  for (let xx = x + 60; xx < x + w - 30; xx += 70) s += `<circle cx="${xx}" cy="${y + 4}" r="11" fill="#f3ede4" stroke="${K}" stroke-width="3"/><path d="M${xx} ${y - 22} C${xx - 14} ${y - 22} ${xx - 14} ${y + 6} ${xx} ${y + 6}" fill="none" stroke="#9aa5b4" stroke-width="7"/><path d="M${xx} ${y - 22} C${xx - 14} ${y - 22} ${xx - 14} ${y + 6} ${xx} ${y + 6}" fill="none" stroke="${K}" stroke-width="2"/>`;
+  return s;
+}
+export function handyD(x, y, inhalt, { s = 1, rot = 0, id, versteckt } = {}) {
+  return `<g${id ? ` id="${id}"` : ''}${versteckt ? ' style="visibility:hidden"' : ''}><g transform="translate(${x} ${y}) rotate(${rot}) scale(${s})">
+<rect x="-206" y="-400" width="420" height="820" rx="56" fill="#000" opacity=".14" transform="translate(12 16)"/>
+<rect x="-210" y="-404" width="420" height="820" rx="56" fill="#3a3f5c" stroke="${K}" stroke-width="${KW}"/><rect x="-200" y="-394" width="400" height="800" rx="48" fill="#4a5070"/>
+<clipPath id="hc${x}${y}"><rect x="-186" y="-374" width="372" height="760" rx="34"/></clipPath><g clip-path="url(#hc${x}${y})"><rect x="-186" y="-374" width="372" height="760" fill="#fff"/>${inhalt}</g>
+<rect x="-50" y="-370" width="100" height="22" rx="11" fill="#2d2a3e"/><path d="M-170 -300 L-150 -360" stroke="#fff" stroke-width="10" opacity=".25" stroke-linecap="round"/>
+<rect x="210" y="-250" width="10" height="70" rx="4" fill="#3a3f5c" stroke="${K}" stroke-width="3"/></g></g>`;
+}
+export function algenMann(x, y, s = 1, { id, versteckt } = {}) {
+  // Algen-Klecks mit fiesem Grinsen
+  return `<g${id ? ` id="${id}"` : ''}${versteckt ? ' style="visibility:hidden"' : ''}><g transform="translate(${x} ${y}) scale(${s})"><path d="M-80 30 C-100 -10 -70 -60 -40 -50 C-30 -90 30 -96 40 -56 C80 -70 106 -20 84 20 C110 40 80 70 50 60 C20 80 -30 80 -50 60 C-90 70 -110 50 -80 30 Z" fill="#5f9e2a" stroke="${K}" stroke-width="${KW}" stroke-linejoin="round"/>
+<path d="M20 -50 C60 -60 90 -20 74 16 C60 0 40 -30 20 -50 Z" fill="#4c8420"/>
+<circle cx="-50" cy="30" r="6" fill="#86bf4a"/><circle cx="50" cy="40" r="5" fill="#86bf4a"/>
+<path d="M-40 -30 L-12 -18 M40 -30 L12 -18" stroke="${K}" stroke-width="6" stroke-linecap="round"/>
+<ellipse cx="-24" cy="-6" rx="11" ry="12" fill="#fff" stroke="${K}" stroke-width="3.5"/><ellipse cx="24" cy="-6" rx="11" ry="12" fill="#fff" stroke="${K}" stroke-width="3.5"/><circle cx="-22" cy="-4" r="5.5" fill="${K}"/><circle cx="22" cy="-4" r="5.5" fill="${K}"/>
+<path d="M-30 22 Q0 46 30 22 Z" fill="#7a2630" stroke="${K}" stroke-width="4" stroke-linejoin="round"/><path d="M-20 24 l6 8 l6 -8 M4 26 l6 8 l6 -8" fill="#fff"/></g></g>`;
+}
+export function baumD(x, y, s = 1, { herbst = false } = {}) {
+  const [a, b, c] = herbst ? ['#e8963a', '#d47a26', '#f5b85c'] : ['#5aaa44', '#4a9236', '#7cc45e'];
+  return `<g transform="translate(${x} ${y}) scale(${s})"><ellipse cx="0" cy="6" rx="120" ry="20" fill="#000" opacity=".15"/>
+<path d="M-26 0 L-18 -200 L-50 -250 M-18 -200 L18 -200 L50 -260 M18 -200 L26 0 Z" fill="#8a5a3a" stroke="${K}" stroke-width="${KW}" stroke-linejoin="round"/><path d="M8 -190 L14 -4 L24 -4 L18 -196 Z" fill="#6f4529"/>
+<path d="M-150 -260 C-180 -320 -130 -380 -80 -370 C-70 -440 40 -450 70 -390 C130 -400 170 -330 140 -270 C170 -220 120 -170 70 -190 C30 -160 -40 -160 -70 -190 C-130 -170 -170 -220 -150 -260 Z" fill="${a}" stroke="${K}" stroke-width="${KW}" stroke-linejoin="round"/>
+<path d="M40 -380 C100 -380 140 -320 120 -270 C110 -230 80 -210 60 -210 C90 -260 90 -330 40 -380 Z" fill="${b}"/>
+<path d="M-100 -320 q20 -30 60 -30 M-40 -400 q30 -16 60 -6" stroke="${c}" stroke-width="10" fill="none" stroke-linecap="round"/>
+${[[-90, -250], [-20, -300], [60, -260], [10, -220], [-60, -330]].map(([a1, b1]) => `<path d="M${a1} ${b1} q10 -8 20 0" stroke="${K}" stroke-width="2.5" fill="none" opacity=".5"/>`).join('')}</g>`;
+}
+export function schneeD(n = 30, { r = zufall(31), y1 = 1450 } = {}) {
+  let s = '';
+  for (let i = 0; i < n; i++) { const x = f(r() * 1080), y = f(r() * y1), g = f(5 + r() * 7); s += `<g transform="translate(${x} ${y})"><path d="M${-g} 0 H${g} M0 ${-g} V${g} M${-g * 0.7} ${-g * 0.7} L${g * 0.7} ${g * 0.7} M${g * 0.7} ${-g * 0.7} L${-g * 0.7} ${g * 0.7}" stroke="#fff" stroke-width="3" stroke-linecap="round"/></g>`; }
+  return s;
+}
+export function poolWinterD(x, y, w, h) {
+  // abgedeckter Pool mit Plane, Pfütze und Schnee
+  let s = `<rect x="-46" y="-46" width="${w + 92}" height="${h + 92}" rx="20" fill="#e8dfd0" stroke="${K}" stroke-width="${KW}"/>`;
+  s += `<rect x="0" y="0" width="${w}" height="${h}" rx="10" fill="#2f6f9a" stroke="${K}" stroke-width="${KW}"/>`;
+  for (let xx = 60; xx < w; xx += 90) s += `<path d="M${xx} 0 Q${xx + 10} ${h / 2} ${xx} ${h}" stroke="#25587b" stroke-width="5" fill="none"/>`;
+  s += `<ellipse cx="${w * 0.4}" cy="${h * 0.55}" rx="${w * 0.22}" ry="${h * 0.18}" fill="#5c7f3a" stroke="#476b16" stroke-width="4"/>`;
+  for (let i = 0; i < 6; i++) s += blattD(f(w * 0.25 + i * 50), f(h * 0.5 + (i % 2) * 30), i * 50, '#8a6a3a');
+  s += `<path d="M-46 -46 Q${w * 0.25} -76 ${w * 0.5} -50 Q${w * 0.75} -80 ${w + 46} -46 L${w + 46} -20 L-46 -20 Z" fill="#fff" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>`;
+  s += `<path d="M-46 ${h + 30} Q${w * 0.3} ${h + 10} ${w * 0.6} ${h + 26} Q${w * 0.8} ${h + 8} ${w + 46} ${h + 26} L${w + 46} ${h + 46} L-46 ${h + 46} Z" fill="#fff" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>`;
+  return `<g transform="translate(${x} ${y})">${s}</g>`;
+}
+export function schalD(x, y, s = 1) {
+  return `<g transform="translate(${x} ${y}) scale(${s})"><path d="M-62 -40 Q0 -10 62 -40 L66 -18 Q0 14 -66 -18 Z" fill="#e23d4d" stroke="${K}" stroke-width="4" stroke-linejoin="round"/><path d="M30 -24 L44 50 L72 46 L56 -30 Z" fill="#e23d4d" stroke="${K}" stroke-width="4" stroke-linejoin="round"/><path d="M-40 -26 v18 M-10 -18 v20 M20 -20 v18 M44 20 h20" stroke="#fff" stroke-width="5"/><path d="M46 50 l-2 10 M56 48 l0 12 M66 46 l2 10" stroke="#e23d4d" stroke-width="4" stroke-linecap="round"/><path d="M-14 -92 C-22 -140 22 -140 14 -92 Z" fill="#e23d4d" stroke="${K}" stroke-width="4"/><path d="M-30 -92 H30" stroke="#fff" stroke-width="10" stroke-linecap="round"/><path d="M-30 -92 H30" stroke="${K}" stroke-width="2"/><circle cx="0" cy="-140" r="12" fill="#fff" stroke="${K}" stroke-width="3"/></g>`;
+}
+export function pickupD(x, y, s = 1, { text = 'POOL-PROFI' } = {}) {
+  return `<g transform="translate(${x} ${y}) scale(${s})"><ellipse cx="0" cy="10" rx="300" ry="24" fill="#000" opacity=".15"/>
+<path d="M-290 -40 L-290 -140 L-60 -140 L-20 -230 L140 -230 L210 -140 L290 -130 L296 -40 Z" fill="#7b4fd6" stroke="${K}" stroke-width="${KW}" stroke-linejoin="round"/>
+<path d="M-10 -214 L130 -214 L184 -144 L-36 -144 Z" fill="#bfe4f5" stroke="${K}" stroke-width="4" stroke-linejoin="round"/><path d="M60 -214 V-144" stroke="${K}" stroke-width="4"/>
+<path d="M-290 -70 H296" stroke="#6440b5" stroke-width="30"/>
+<text x="-170" y="-82" text-anchor="middle" font-family="Inter" font-weight="900" font-size="34" fill="#fff">${text}</text>
+<rect x="260" y="-120" width="30" height="20" rx="4" fill="#ffd23f" stroke="${K}" stroke-width="3"/>
+${[-190, 180].map((cx) => `<circle cx="${cx}" cy="-30" r="56" fill="#2d2a3e" stroke="${K}" stroke-width="4"/><circle cx="${cx}" cy="-30" r="26" fill="#c6ced6" stroke="${K}" stroke-width="4"/>`).join('')}
+<path d="M-270 -160 L-110 -160" stroke="#2f8fd6" stroke-width="20"/><rect x="-250" y="-200" width="70" height="44" rx="6" fill="#fff" stroke="${K}" stroke-width="3.5"/></g>`;
+}
+
+// ---------- Mülltonnen-Folge ----------
+const TONNE = {
+  bio: ['#7a5236', '#5e3e28', '#9a6c4a'], rest: ['#4a4d5c', '#383a46', '#62667a'],
+  gelb: ['#f2c230', '#d4a514', '#f8d968'], blau: ['#2f6fd6', '#2356ad', '#5a8fe6'],
+};
+export function stinkD(x, y, s = 1, { id, versteckt, farbe = '#8fbf3a' } = {}) {
+  const w = (dx) => `<path d="M${dx} 0 q-16 -20 0 -40 q16 -20 0 -40 q-16 -20 0 -40" fill="none" stroke="${farbe}" stroke-width="9" stroke-linecap="round" opacity=".85"/><path d="M${dx} 0 q-16 -20 0 -40 q16 -20 0 -40 q-16 -20 0 -40" fill="none" stroke="${K}" stroke-width="2" opacity=".5"/>`;
+  return `<g${id ? ` id="${id}"` : ''}${versteckt ? ' style="visibility:hidden"' : ''}><g transform="translate(${x} ${y}) scale(${s})">${w(-50)}<g transform="translate(0 -20)">${w(0)}</g>${w(50)}</g></g>`;
+}
+export function glanzD(x, y, s = 1) {
+  const stern = (dx, dy, g) => `<path d="M${dx} ${dy - g} Q${dx + g * 0.2} ${dy - g * 0.2} ${dx + g} ${dy} Q${dx + g * 0.2} ${dy + g * 0.2} ${dx} ${dy + g} Q${dx - g * 0.2} ${dy + g * 0.2} ${dx - g} ${dy} Q${dx - g * 0.2} ${dy - g * 0.2} ${dx} ${dy - g} Z" fill="#fff6c8" stroke="${K}" stroke-width="3" stroke-linejoin="round"/>`;
+  return `<g transform="translate(${x} ${y}) scale(${s})">${stern(0, 0, 26)}${stern(46, -40, 16)}${stern(-40, 36, 12)}</g>`;
+}
+export function tonneD(x, y, s = 1, { art = 'bio', id, offen = false, dreckig = false, gesicht = '', etikett = '', zettel = '', zid, r = zufall(55) } = {}) {
+  const [c, cs, cl] = TONNE[art];
+  let g = `<ellipse cx="0" cy="4" rx="130" ry="16" fill="#000" opacity=".15"/>`;
+  g += `<rect x="-104" y="-372" width="208" height="18" rx="9" fill="${cs}" stroke="${K}" stroke-width="4"/>`;
+  if (offen) g += `<path d="M-128 -312 L128 -312 L116 -480 Q0 -494 -116 -480 Z" fill="${cs}" stroke="${K}" stroke-width="${KW}" stroke-linejoin="round"/><path d="M-100 -330 L-92 -462 M100 -330 L92 -462" stroke="${c}" stroke-width="6" opacity=".7"/>`;
+  g += `<path d="M-115 -300 L115 -300 L100 -14 Q98 0 84 0 L-84 0 Q-98 0 -100 -14 Z" fill="${c}" stroke="${K}" stroke-width="${KW}" stroke-linejoin="round"/>`;
+  g += `<path d="M70 -298 L112 -298 L98 -14 Q96 -2 84 -2 L62 -2 Z" fill="${cs}"/>`;
+  g += `<path d="M-62 -280 L-56 -24 M-4 -280 L-2 -24 M54 -280 L50 -24" stroke="${cl}" stroke-width="6" stroke-linecap="round" opacity=".7"/>`;
+  g += `<path d="M-90 -286 L-80 -40" stroke="#fff" stroke-width="8" stroke-linecap="round" opacity=".25"/>`;
+  g += `<circle cx="96" cy="-14" r="28" fill="#2d2f3e" stroke="${K}" stroke-width="4"/><circle cx="96" cy="-14" r="11" fill="#9aa5b4" stroke="${K}" stroke-width="3"/>`;
+  g += `<rect x="-124" y="-316" width="248" height="26" rx="8" fill="${c}" stroke="${K}" stroke-width="${KW}"/><rect x="-30" y="-302" width="60" height="12" rx="5" fill="${cs}" stroke="${K}" stroke-width="3"/>`;
+  if (!offen) g += `<path d="M-130 -312 L130 -312 L124 -340 Q0 -356 -124 -340 Z" fill="${c}" stroke="${K}" stroke-width="${KW}" stroke-linejoin="round"/><path d="M-100 -336 Q0 -350 100 -336" stroke="${cl}" stroke-width="5" fill="none" opacity=".8"/>`;
+  if (etikett) g += `<rect x="-58" y="-250" width="116" height="62" rx="10" fill="#fff" stroke="${K}" stroke-width="4"/><text x="0" y="-207" text-anchor="middle" font-family="Inter" font-weight="900" font-size="34" fill="${c}">${etikett}</text>`;
+  if (dreckig) {
+    for (let i = 0; i < 6; i++) { const px = f(-80 + r() * 150), py = f(-280 + r() * 240); g += `<path d="M${px} ${py} q14 -12 30 -2 q10 14 -6 22 q-20 6 -24 -20 Z" fill="#5a4a1e" opacity=".75"/>`; }
+    g += `<path d="M-60 -300 q4 30 -2 44 q-6 -10 -4 -44 M30 -300 q6 24 0 36 q-6 -8 -4 -36" fill="#6b5a22" stroke="${K}" stroke-width="2.5"/>`;
+  }
+  if (gesicht === 'eklig') g += `<path d="M-56 -166 l26 10 M56 -166 l-26 10" stroke="${K}" stroke-width="6" stroke-linecap="round"/><path d="M-50 -140 q10 -14 20 0 M30 -140 q10 -14 20 0" stroke="${K}" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M-34 -96 q8 -12 17 0 q8 12 17 0 q8 -12 17 0 q8 12 17 0" stroke="${K}" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M-6 -92 q6 26 18 14" fill="#ff8f8f" stroke="${K}" stroke-width="3.5"/>`;
+  if (gesicht === 'froh') g += `<ellipse cx="-36" cy="-150" rx="17" ry="20" fill="#fff" stroke="${K}" stroke-width="4"/><ellipse cx="36" cy="-150" rx="17" ry="20" fill="#fff" stroke="${K}" stroke-width="4"/><circle cx="-33" cy="-146" r="9" fill="${K}"/><circle cx="39" cy="-146" r="9" fill="${K}"/><circle cx="-30" cy="-150" r="3" fill="#fff"/><circle cx="42" cy="-150" r="3" fill="#fff"/><path d="M-36 -108 Q0 -70 36 -108 Z" fill="#7a2630" stroke="${K}" stroke-width="4.5" stroke-linejoin="round"/><path d="M-32 -106 H32" stroke="#fff" stroke-width="5"/>`;
+  if (zettel) g += `<g${zid ? ` id="${zid}"` : ''}${zid ? ' style="visibility:hidden"' : ''}><g transform="rotate(-4)">${zettelInnen(0, -180, zettel, 0.8)}</g></g>`;
+  return `<g transform="translate(${x} ${y}) scale(${s})"><g${id ? ` id="${id}"` : ''}>${g}</g></g>`;
+}
+function zettelInnen(x, y, text, s = 1) {
+  const [z1, z2] = text.split('|');
+  let tabs = '';
+  for (let i = 0; i < 6; i++) tabs += `<rect x="${-84 + i * 28}" y="44" width="24" height="46" fill="#fff" stroke="${K}" stroke-width="2.5"/><path d="M${-72 + i * 28} 50 v34" stroke="#7b4fd6" stroke-width="3"/>`;
+  return `<g transform="translate(${x} ${y}) scale(${s})"><rect x="-96" y="-90" width="192" height="134" rx="4" fill="#fff" stroke="${K}" stroke-width="4"/>${tabs}<rect x="-30" y="-104" width="60" height="24" fill="#f6e6a6" opacity=".9" stroke="${K}" stroke-width="2"/>
+<text x="0" y="-44" text-anchor="middle" font-family="Inter" font-weight="900" font-size="24" fill="${K}">${z1 || ''}</text><text x="0" y="0" text-anchor="middle" font-family="Inter" font-weight="900" font-size="34" fill="#e0531a">${z2 || ''}</text></g>`;
+}
+export function zettelD(x, y, text, { s = 1, rot = 0, id, versteckt } = {}) {
+  return `<g${id ? ` id="${id}"` : ''}${versteckt ? ' style="visibility:hidden"' : ''}><g transform="translate(${x} ${y}) rotate(${rot})">${zettelInnen(0, 0, text, s)}</g></g>`;
+}
+export function madeD(x, y, rot = 0, s = 1) {
+  return `<g transform="translate(${x} ${y}) rotate(${rot}) scale(${s})"><ellipse cx="0" cy="0" rx="18" ry="8" fill="#f4ead2" stroke="${K}" stroke-width="2.5"/><path d="M-8 -7 v14 M0 -8 v16 M8 -7 v14" stroke="#cbbf9e" stroke-width="2"/><circle cx="15" cy="0" r="2.5" fill="${K}"/></g>`;
+}
+export function fischD(x, y, s = 1, rot = 0) {
+  let rippen = '';
+  for (let i = 0; i < 6; i++) rippen += `<path d="M${-60 + i * 20} 0 q6 -22 -4 -34 M${-60 + i * 20} 0 q6 22 -4 34" fill="none" stroke="#efe9dc" stroke-width="7" stroke-linecap="round"/><path d="M${-60 + i * 20} 0 q6 -22 -4 -34 M${-60 + i * 20} 0 q6 22 -4 34" fill="none" stroke="${K}" stroke-width="2"/>`;
+  return `<g transform="translate(${x} ${y}) rotate(${rot}) scale(${s})"><path d="M-110 0 L-140 -30 L-134 0 L-140 30 Z" fill="#efe9dc" stroke="${K}" stroke-width="3.5" stroke-linejoin="round"/><path d="M-112 0 H60" stroke="#efe9dc" stroke-width="10" stroke-linecap="round"/><path d="M-112 0 H60" stroke="${K}" stroke-width="2.5"/>${rippen}
+<path d="M50 -34 C90 -40 120 -10 124 0 C120 10 90 40 50 34 Q60 0 50 -34 Z" fill="#c9d3c0" stroke="${K}" stroke-width="4" stroke-linejoin="round"/><path d="M78 -12 l12 12 M90 -12 l-12 12" stroke="${K}" stroke-width="4" stroke-linecap="round"/><path d="M104 8 q8 4 14 0" stroke="${K}" stroke-width="3" fill="none"/></g>`;
+}
+export function bananeD(x, y, s = 1, rot = 0) {
+  return `<g transform="translate(${x} ${y}) rotate(${rot}) scale(${s})"><path d="M-10 -10 C-60 -20 -90 10 -100 40 C-70 20 -40 10 -10 10 Z M10 -10 C60 -20 90 10 100 40 C70 20 40 10 10 10 Z M-12 -6 C-20 40 -10 80 10 100 C10 70 6 30 12 -6 Z" fill="#d8b23a" stroke="${K}" stroke-width="3.5" stroke-linejoin="round"/><path d="M-60 0 l6 4 M60 2 l-6 4 M0 50 l4 6" stroke="#6b4a18" stroke-width="5" stroke-linecap="round"/><rect x="-14" y="-24" width="28" height="22" rx="5" fill="#6b4a18" stroke="${K}" stroke-width="3"/></g>`;
+}
+export function eischaleD(x, y, s = 1, rot = 0) {
+  return `<g transform="translate(${x} ${y}) rotate(${rot}) scale(${s})"><path d="M-34 0 C-34 -40 34 -40 34 0 L24 -8 L14 2 L4 -8 L-6 2 L-16 -8 L-26 2 Z" fill="#fbf5ea" stroke="${K}" stroke-width="3.5" stroke-linejoin="round"/><path d="M-20 -22 q8 -8 18 -8" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"/></g>`;
+}
+export function tonneInnenD(x, y, w, h, { r = zufall(77), madenId } = {}) {
+  const gid = `ti${x}${y}`;
+  let s = `<defs><radialGradient id="${gid}" cx=".5" cy=".55" r=".65"><stop offset="0" stop-color="#5b4426"/><stop offset=".7" stop-color="#3a2a1a"/><stop offset="1" stop-color="#221810"/></radialGradient></defs>`;
+  s += `<rect x="-40" y="-40" width="${w + 80}" height="${h + 80}" rx="50" fill="#7a5236" stroke="${K}" stroke-width="${KW}"/><rect x="-40" y="-40" width="${w + 80}" height="${h + 80}" rx="50" fill="none" stroke="#9a6c4a" stroke-width="10" opacity=".6"/>`;
+  s += `<rect x="0" y="0" width="${w}" height="${h}" rx="30" fill="url(#${gid})" stroke="${K}" stroke-width="${KW}"/>`;
+  for (let i = 0; i < 9; i++) { const cx = 60 + r() * (w - 120), cy = 60 + r() * (h - 120), rx = 50 + r() * 80, ry = 24 + r() * 26; s += `<ellipse cx="${f(cx)}" cy="${f(cy)}" rx="${f(rx)}" ry="${f(ry)}" fill="${r() < 0.5 ? '#6b5a22' : '#4f6b22'}" opacity=".85"/>`; }
+  s += bananeD(f(w * 0.25), f(h * 0.3), 1.1, 20) + eischaleD(f(w * 0.75), f(h * 0.25), 1.1, -20) + eischaleD(f(w * 0.82), f(h * 0.7), 0.9, 160) + `<path d="M${f(w * 0.1)} ${f(h * 0.72)} l90 -20 l20 60 l-80 24 Z" fill="#e9dcc0" stroke="${K}" stroke-width="3.5"/>` + fischD(f(w * 0.55), f(h * 0.62), 1.15, -12);
+  let m = '';
+  for (let i = 0; i < 46; i++) { const a = r() * Math.PI * 2, d = Math.sqrt(r()); const cx = w * 0.45 + Math.cos(a) * d * w * 0.38, cy = h * 0.5 + Math.sin(a) * d * h * 0.36; m += madeD(f(cx), f(cy), f(r() * 360), f(0.9 + r() * 0.5)); }
+  s += `<g${madenId ? ` id="${madenId}"` : ''}>${m}</g>`;
+  s += `<rect x="12" y="12" width="${w - 24}" height="${h - 24}" rx="24" fill="none" stroke="#000" stroke-width="30" opacity=".25"/>`;
+  return `<g transform="translate(${x} ${y})">${s}</g>`;
+}
+export function hochdruckD(x, y, s = 1, rot = 0, { spritz = true, id } = {}) {
+  let tropfen = '';
+  for (let i = 0; i < 10; i++) tropfen += `<circle cx="${-20 + (i % 5) * 10}" cy="${-560 - i * 14}" r="${4 + (i % 3) * 2}" fill="#bfe8ff" stroke="${K}" stroke-width="2"/>`;
+  const strahl = spritz ? `<g${id ? ` id="${id}"` : ''}><path d="M0 -440 L-70 -640 Q0 -660 70 -640 Z" fill="#bfe8ff" opacity=".75" stroke="${K}" stroke-width="3" stroke-linejoin="round"/><path d="M0 -440 L-30 -630 M0 -440 L30 -630" stroke="#fff" stroke-width="6" opacity=".9"/>${tropfen}</g>` : '';
+  return `<g transform="translate(${x} ${y}) rotate(${rot}) scale(${s})">${strahl}<rect x="-8" y="-440" width="16" height="300" rx="6" fill="#c6ced6" stroke="${K}" stroke-width="4"/><rect x="-12" y="-450" width="24" height="24" rx="4" fill="#2d2f3e" stroke="${K}" stroke-width="3"/>
+<path d="M-30 -140 L30 -140 L34 -40 Q0 -28 -34 -40 Z" fill="#ffd23f" stroke="${K}" stroke-width="${KW}" stroke-linejoin="round"/><path d="M14 -136 L18 -42 L32 -44 L30 -136 Z" fill="#e5b40f"/><path d="M-30 -60 L-60 -10 L-36 0 L-12 -44 Z" fill="#2d2f3e" stroke="${K}" stroke-width="4" stroke-linejoin="round"/><path d="M-6 -40 q-10 30 -40 60" fill="none" stroke="#2d2f3e" stroke-width="10"/></g>`;
+}
+export function buersteD(x, y, s = 1, rot = 0) {
+  let b = '';
+  for (let i = 0; i < 9; i++) b += `<path d="M${-48 + i * 12} 30 V60" stroke="#e0531a" stroke-width="6" stroke-linecap="round"/>`;
+  return `<g transform="translate(${x} ${y}) rotate(${rot}) scale(${s})"><rect x="-12" y="-170" width="24" height="170" rx="10" fill="#c88b55" stroke="${K}" stroke-width="4"/><path d="M-4 -160 V-10" stroke="#e0b07c" stroke-width="5"/><rect x="-60" y="0" width="120" height="34" rx="10" fill="#c88b55" stroke="${K}" stroke-width="4"/>${b}</g>`;
+}
+export function sprayD(x, y, s = 1) {
+  return `<g transform="translate(${x} ${y}) scale(${s})"><ellipse cx="0" cy="4" rx="56" ry="10" fill="#000" opacity=".15"/><path d="M-46 0 L-50 -170 Q-48 -196 -20 -200 L20 -200 Q48 -196 50 -170 L46 0 Z" fill="#fff8d6" stroke="${K}" stroke-width="${KW}" stroke-linejoin="round"/><path d="M26 -196 Q46 -190 46 -170 L42 -4 L28 -4 Z" fill="#ece2b4"/>
+<rect x="-24" y="-250" width="48" height="52" rx="6" fill="#2bb3a3" stroke="${K}" stroke-width="4"/><path d="M-24 -246 L-64 -262 L-64 -236 L-24 -228" fill="#2bb3a3" stroke="${K}" stroke-width="4" stroke-linejoin="round"/><path d="M10 -198 q20 30 12 60" stroke="#2bb3a3" stroke-width="8" fill="none"/>
+<ellipse cx="0" cy="-100" rx="30" ry="22" fill="#ffd23f" stroke="${K}" stroke-width="4"/><path d="M-30 -100 q-10 -4 -12 -12 M30 -100 q10 4 12 12" stroke="${K}" stroke-width="3" fill="#ffd23f"/><path d="M0 -122 q8 -12 20 -10" stroke="#4fae3a" stroke-width="6" fill="none" stroke-linecap="round"/><text x="0" y="-46" text-anchor="middle" font-family="Inter" font-weight="900" font-size="22" fill="${K}">ZITRONE</text></g>`;
+}
+export function muellwagenD(x, y, s = 1, { id } = {}) {
+  return `<g transform="translate(${x} ${y}) scale(${s})"><g${id ? ` id="${id}"` : ''}><ellipse cx="0" cy="10" rx="380" ry="26" fill="#000" opacity=".15"/>
+<path d="M-380 -40 L-380 -300 Q-380 -330 -350 -330 L130 -330 L130 -40 Z" fill="#f2792b" stroke="${K}" stroke-width="${KW}" stroke-linejoin="round"/>
+<path d="M90 -326 L126 -326 L126 -44 L90 -44 Z" fill="#d4611c"/>
+${[-300, -200, -100, 0].map((xx) => `<path d="M${xx} -320 V-60" stroke="#d4611c" stroke-width="10"/>`).join('')}
+<path d="M-380 -120 H130" stroke="#fff" stroke-width="22"/><path d="M-380 -120 H130" stroke="#7b4fd6" stroke-width="8"/>
+<path d="M130 -40 L130 -260 L250 -260 Q300 -260 320 -200 L340 -130 L340 -40 Z" fill="#f2792b" stroke="${K}" stroke-width="${KW}" stroke-linejoin="round"/>
+<path d="M150 -240 L245 -240 Q280 -238 296 -196 L308 -160 L150 -160 Z" fill="#bfe4f5" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>
+<ellipse cx="200" cy="-200" rx="17" ry="20" fill="#fff" stroke="${K}" stroke-width="4"/><ellipse cx="256" cy="-200" rx="17" ry="20" fill="#fff" stroke="${K}" stroke-width="4"/><circle cx="206" cy="-196" r="9" fill="${K}"/><circle cx="262" cy="-196" r="9" fill="${K}"/><circle cx="209" cy="-200" r="3" fill="#fff"/><circle cx="265" cy="-200" r="3" fill="#fff"/>
+<path d="M240 -120 Q290 -84 330 -120" fill="#7a2630" stroke="${K}" stroke-width="4.5"/><path d="M244 -118 H326" stroke="#fff" stroke-width="5"/>
+<rect x="320" y="-150" width="26" height="20" rx="4" fill="#ffd23f" stroke="${K}" stroke-width="3"/><rect x="150" y="-300" width="80" height="40" rx="6" fill="#ffd23f" stroke="${K}" stroke-width="3.5"/>
+<rect x="-410" y="-200" width="40" height="160" rx="6" fill="#9aa5b4" stroke="${K}" stroke-width="4"/>
+${[-280, -120, 240].map((cx) => `<circle cx="${cx}" cy="-30" r="56" fill="#2d2a3e" stroke="${K}" stroke-width="4"/><circle cx="${cx}" cy="-30" r="24" fill="#c6ced6" stroke="${K}" stroke-width="4"/>`).join('')}</g></g>`;
+}
+export function gullyD(x, y, s = 1) {
+  let st = '';
+  for (let i = 0; i < 7; i++) st += `<rect x="${-80 + i * 24}" y="-40" width="12" height="80" rx="4" fill="#2d2f3e"/>`;
+  return `<g transform="translate(${x} ${y}) scale(${s})"><rect x="-100" y="-56" width="200" height="112" rx="10" fill="#6b6f7e" stroke="${K}" stroke-width="${KW}"/><rect x="-86" y="-44" width="172" height="88" rx="6" fill="#4a4d5c"/>${st}</g>`;
+}
+export function anhaengerD(x, y, s = 1, { text = 'TONNE BLITZBLANK' } = {}) {
+  let gitter = '';
+  for (let i = 0; i < 6; i++) gitter += `<path d="M${-170 + i * 68} -330 V-110" stroke="#9aa5b4" stroke-width="7"/>`;
+  for (let j = 0; j < 4; j++) gitter += `<path d="M-180 ${-310 + j * 60} H180" stroke="#9aa5b4" stroke-width="7"/>`;
+  return `<g transform="translate(${x} ${y}) scale(${s})"><ellipse cx="0" cy="10" rx="300" ry="22" fill="#000" opacity=".15"/>
+<path d="M200 -70 L330 -50" stroke="#2d2f3e" stroke-width="16" stroke-linecap="round"/><circle cx="336" cy="-50" r="14" fill="#2d2f3e"/>
+<rect x="-220" y="-110" width="440" height="70" rx="10" fill="#7b4fd6" stroke="${K}" stroke-width="${KW}"/><text x="0" y="-62" text-anchor="middle" font-family="Inter" font-weight="900" font-size="32" fill="#fff">${text}</text>
+<rect x="-180" y="-340" width="360" height="232" rx="14" fill="#eaf5fb" stroke="${K}" stroke-width="${KW}"/><rect x="-180" y="-240" width="360" height="130" fill="#7a6a3a" opacity=".55"/><path d="M-180 -240 q90 -14 180 0 t180 0" fill="none" stroke="#5a4a1e" stroke-width="4"/>${gitter}
+<rect x="-180" y="-340" width="360" height="232" rx="14" fill="none" stroke="${K}" stroke-width="${KW}"/><rect x="-40" y="-366" width="80" height="30" rx="8" fill="#2d2f3e" stroke="${K}" stroke-width="3.5"/>
+<rect x="110" y="-300" width="60" height="40" rx="6" fill="#fff" stroke="${K}" stroke-width="3"/><text x="140" y="-272" text-anchor="middle" font-family="Inter" font-weight="900" font-size="18" fill="${K}">1000 L</text>
+${[-110, 110].map((cx) => `<circle cx="${cx}" cy="-30" r="44" fill="#2d2a3e" stroke="${K}" stroke-width="4"/><circle cx="${cx}" cy="-30" r="18" fill="#c6ced6" stroke="${K}" stroke-width="4"/>`).join('')}</g>`;
+}
+export function klemmbrettD(s = 1, rot = 0) {
+  return `<g transform="rotate(${rot}) scale(${s})"><rect x="-60" y="-10" width="120" height="160" rx="8" fill="#b37645" stroke="${K}" stroke-width="4"/><rect x="-48" y="6" width="96" height="132" fill="#fff" stroke="${K}" stroke-width="2.5"/><rect x="-24" y="-20" width="48" height="22" rx="5" fill="#c6ced6" stroke="${K}" stroke-width="3"/>${[30, 52, 74, 96].map((yy) => `<path d="M-36 ${yy} H36" stroke="#9aa5b4" stroke-width="5"/>`).join('')}<path d="M-30 116 l10 10 l22 -22" stroke="#e23d4d" stroke-width="6" fill="none"/></g>`;
+}
+export function strasseD(y0, { r = zufall(66) } = {}) {
+  // Gehweg (Platten), Bordstein, Fahrbahn mit Mittelstreifen bis 1450
+  let s = `<rect x="0" y="${y0}" width="1080" height="160" fill="#d9d4cc"/>`;
+  for (let xx = 0; xx < 1080; xx += 90) s += `<line x1="${xx}" y1="${y0}" x2="${xx}" y2="${y0 + 160}" stroke="#bfb8ad" stroke-width="3"/>`;
+  s += `<line x1="0" y1="${y0 + 80}" x2="1080" y2="${y0 + 80}" stroke="#bfb8ad" stroke-width="3"/>`;
+  s += `<rect x="0" y="${y0 + 160}" width="1080" height="26" fill="#a9a39a" stroke="${K}" stroke-width="4"/>`;
+  s += `<rect x="0" y="${y0 + 186}" width="1080" height="${1450 - y0 - 186}" fill="#6b6f7e"/>`;
+  for (let xx = 20; xx < 1080; xx += 180) s += `<rect x="${xx}" y="${y0 + 186 + (1450 - y0 - 186) / 2 - 8}" width="100" height="16" rx="4" fill="#f4f1ea"/>`;
+  for (let i = 0; i < 30; i++) s += `<circle cx="${f(r() * 1080)}" cy="${f(y0 + 200 + r() * (1450 - y0 - 210))}" r="${f(2 + r() * 3)}" fill="#5b5f6c"/>`;
+  return s;
+}

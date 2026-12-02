@@ -1,0 +1,65 @@
+# Feedback-Log
+
+Hier steht jede Regel, die aus dem Feedback des Nutzers entstanden ist, neueste oben. Diese Regeln haben Vorrang vor allen anderen Regeln im Skill.
+
+Format je Eintrag:
+
+```
+## JJJJ-MM-TT: Kurztitel
+- Feedback (sinngemäß): …
+- Regel: Immer / Nie / Statt X lieber Y …
+- Geändert in SKILL.md: Abschnitt N (oder „nein“)
+```
+
+---
+
+## 2026-12-02: TikTok-Titel und Beschreibung immer mitliefern
+- Feedback (sinngemäß): In den Skill aufnehmen, dass immer ein TikTok-Titel bzw. eine Beschreibung dazugeschrieben wird; gleich für die Pool-Folge machen.
+- Regel: Immer zu jedem Video Titel, Beschreibung und Hashtags schreiben, in der Antwort und als `tiktok.md` im Videoordner. Ohne diesen Text ist ein Video nicht fertig.
+- Geändert in SKILL.md: Abschnitt 7 und 9
+
+## 2026-12-02: Soundeffekte gehörten ins Pool-Video
+- Feedback (sinngemäß): Die Mülltonnen-Folge passt eigentlich. Gemeint waren aber Soundeffekte für das bestehende Pool-Video, nicht eine neue Folge. Mülltonnen-Video nicht mehr anfassen.
+- Regel: Beibehalten: Mülltonnen-Folge (Stil, Sounds) ist gut. Bei Feedback zu einem bestehenden Video immer zuerst dieses Video verbessern; eine neue Folge nur bauen, wenn ausdrücklich ein neues Thema gewünscht ist. Ist unklar, welches Video gemeint ist, kurz nachfragen.
+- Geändert in SKILL.md: nein
+
+## 2026-12-02: Stimme gut, Soundeffekte fehlen
+- Feedback (sinngemäß): Die Stimme (Barney) ist sehr gut. Es fehlen aber deutlich Soundeffekte; die sollen sich an den Referenzvideos orientieren.
+- Regel: Beibehalten: Kanal-Stimme Barney. Jedes Video bekommt Soundeffekte, die auf ihr Wort bzw. ihre Animation fallen (Typen und Dichte nach `references/analyse.md`, Abschnitt Soundeffekte).
+- Geändert in SKILL.md: Abschnitt 10 (Soundeffekte)
+
+## 2026-12-02: Fassung mit Ton – feste Regeln
+- Feedback (sinngemäß): Regeln für die vertonte Fassung: 1. Stimme mit ElevenLabs, eine deutsche Stimme, nur eine Generation. 2. Aufnahme transkribieren lassen und die Zeit jedes einzelnen Wortes holen. 3. Mit HyperFrames ein Hochformat-Video (1080×1920) bauen, in dem jede Animation genau auf ihr Wort startet. 4. Untertitel Wort für Wort oben, das gesprochene Wort ist farbig. 5. Am Ende Standbilder an 5 Stellen prüfen (passt das Bild zum gesprochenen Wort?) und Fehler vor dem Rendern korrigieren.
+- Regel: Immer genau diese 5 Schritte. Stimme nur einmal erzeugen (Skript `stimme.mjs` verweigert eine zweite Generation), Wortzeiten nur aus der Transkription (`transkript.mjs`, ElevenLabs Scribe), nie aus der Schätzung. Kanal-Stimme: „Barney – Dynamic & Expressive“ (deutsch). Vor dem Rendern 5 Standbilder genau auf Animationswörter legen und prüfen.
+- Geändert in SKILL.md: Abschnitt 10 (Fassung mit Ton)
+
+## 2026-12-02: Bildqualität zu einfach
+- Feedback (sinngemäß): Mit den Bildern in Fassung 2 noch ziemlich unzufrieden. Die Referenzvideos sind viel detailreicher und schöner gebaut. Verbesserungen erst als Vorschlag schreiben, dann umsetzen.
+- Regel: Bildqualität muss mindestens auf dem Niveau der Referenzen liegen (Detaildichte, Licht und Schatten, Texturen, Tiefe). Einfache Grundformen-Grafik reicht nicht. Größere Änderungen am Bildstil immer erst als Vorschlag.
+- Geändert in SKILL.md: Abschnitt 6 (Stil-Stufe 2) und 10 (Bausteine aus `lib/detail.mjs`). Pool-Video als Fassung 3 komplett im Detailstil neu gebaut (Freigabe „Ja, alle nachbauen“).
+- Entscheidung: Weg 2 (Code-Zeichnungen stark ausbauen). Stil-Vorbild ist das Rasenmäher-Video (Referenz 5): Cel-Shading mit einer dunkleren Schattenseite auf Kleidung, Augen mit Weiß und Pupille, Nase, Brauen, Sommersprossen, Hände mit Fingern, Kleidungsdetails (Taschen, Knöpfe, Bündchen, Stift, Uhr), Häuser mit Holzverkleidung, Schornstein, Rundfenster, Garagentor, Blumenkasten, Rasen mit zwei Mähstreifen-Tönen und kleinen Gras-Strichen, Löwenzahn, Gegenstände mit Gesicht (Rasenmäher mit Augen), dunkelblaue gleichmäßige Kontur. Erst eine Probeszene (Hook) bauen und zeigen.
+
+## 2026-12-02: Twist freigegeben
+- Feedback (sinngemäß): Kombination aus Twist 1 (Deutschland-Check) und Twist 3 (Urteil-Stempel) freigegeben.
+- Regel: Jedes Video spielt in Deutschland mit Euro, hat nach der Erfolgsrechnung den „Deutschland-Check“ mit ehrlicher Zahl und endet mit einem Urteil-Stempel.
+- Geändert in SKILL.md: Abschnitt „Eigenständigkeit“, 3 und 5
+
+## 2026-12-02: Eigener Twist statt Nachmache
+- Feedback (sinngemäß): Das Pool-Video wirkt immer noch wie eine Kopie des Vorbild-Accounts. Es braucht einen eigenen Twist, und der soll erst als Vorschlag kommen, bevor er umgesetzt wird.
+- Regel: Nie das Vorbild-Format 1:1 übernehmen. Jedes Video braucht das eigene Kanal-Merkmal (Twist), das es beim Vorbild nicht gibt. Änderungen am Konzept oder Format immer erst schriftlich vorschlagen und Freigabe abwarten, dann umsetzen.
+- Geändert in SKILL.md: Abschnitt „Eigenständigkeit“ neu
+
+## 2026-12-02: Anfangsbilder klarer und größer
+- Feedback (sinngemäß): Die Grafiken, vor allem am Anfang, besser gestalten. Der Pool soll besser sichtbar sein, man soll wirklich verstehen, was passiert.
+- Regel: Im Hook (erste 3 Kapitel) füllt das Hauptobjekt mindestens die halbe Bildfläche, nah und frontal statt klein im Hintergrund. Kein Zaun oder keine Figur davor. Die Handlung muss ohne Ton und ohne Untertitel erkennbar sein (Detail groß zeigen, z. B. Algen, Frosch, Dreck). Lieber zwei Einstellungen (Totale, dann Nahaufnahme) als eine überladene.
+- Geändert in SKILL.md: Abschnitt 6
+
+## 2026-12-02: Hauptfigur C gewählt
+- Feedback (sinngemäß): Von drei Vorschlägen wurde Variante C „Die Macherin“ gewählt.
+- Regel: Hauptfigur ist immer die Macherin: dunkler Pferdeschwanz, lila Shirt, Jeans, weiße Sneaker, mittelbraune Haut. In `lib/zeichnung.mjs` als `held` hinterlegt. Name noch offen.
+- Geändert in SKILL.md: Abschnitt 6 und 10
+
+## 2026-12-02: Bildhafter Szenen-Hook gewählt
+- Feedback (sinngemäß): Beim Pool-Video Hook A gewählt („Du schaust über den Zaun in den Pool deines Nachbarn. Grün wie Erbsensuppe. Auf der Luftmatratze sitzt ein Frosch.“) statt Rücksprung-Hook oder 20-Dollar-Hook.
+- Regel: Beibehalten: Hook A-Typ zuerst vorschlagen, also ein ruhiges, sofort sichtbares Bild mit absurdem Detail (Tier, Ekel, Verschwendung) in 2–3 kurzen Sätzen.
+- Geändert in SKILL.md: nein
