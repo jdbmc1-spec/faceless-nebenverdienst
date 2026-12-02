@@ -27,6 +27,21 @@ ${Z.handProp(140, 1012, undefined, { rot: 0, s: 1.1 })}${Z.handProp(310, 1012, u
   const z = (id, inhalt) => `<g id="${id}" style="visibility:hidden">${inhalt}</g>`;
 
   return {
+    // Vorschaubild: node <skill>/scripts/titelbild.mjs <dieser Ordner>
+    titelbild: {
+      zeile1: 'Grüne Pools putzen',
+      zeile2: '12.000 € im Monat?',
+      strich: '12.000 €',
+      gross1: 98, gross2: 100,
+      bild: () => `${Z.terrasse(0, 150)}${Z.rasen(150, 1320, { dicht: 30 })}
+${Z.zwergD(985, 190, 0.5)}
+${Z.poolD(80, 220, 920, 540, { wasser: 'gruen', laub: 6, randAlgen: true, r: Z.zufall(23) })}
+${Z.matratzeD(770, 560, 1.15)}${Z.froschD(770, 474, 1.15)}
+${Z.fliegeD(600, 330, 1.3)}${Z.fliegeD(920, 300, 1.1, false)}${Z.fliegeD(560, 440, 1, false)}
+${Z.figurD('macherin', { x: 280, y: 1600, s: 1.45, pose: [[10, 8], [128, 0]], blick: 0, mund: 'lachen', brauen: 'hoch', nurOben: true })}
+<g transform="translate(0 -130)">${Z.hecke2(1090)}</g>
+${Z.deutschlandband(590, 1010, 'DEUTSCHLAND-CHECK', { w: 860 })}`,
+    },
     szenen: [
       {
         kapitel: 'DER FROSCH', preis: '–',

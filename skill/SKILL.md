@@ -91,8 +91,13 @@ Das Vorbild liefert nur Tempo und Dramaturgie. Jedes Video braucht das eigene Ka
 
 ## 7. TikTok-Text
 
-**Pflicht bei jedem Video:** Titel, Beschreibung und Hashtags mitliefern, in der Antwort an den Nutzer und als `tiktok.md` im Videoordner (neben `video.mjs`). Ein Video gilt erst mit diesem Text als fertig.
+**Pflicht bei jedem Video:** Vorschaubild, Titel, Beschreibung und Hashtags mitliefern, in der Antwort an den Nutzer und als `tiktok.md` im Videoordner (neben `video.mjs`). Ein Video gilt erst mit diesem Text als fertig.
 
+- **Vorschaubild (Pflicht):** `titelbild.png` 1080×1920, gebaut mit `node <skill>/scripts/titelbild.mjs <videoordner>` aus dem Feld `titelbild` in `video.mjs` (Vorlage: Pool-Video). Aufbau nach den Referenz-Titelbildern:
+  - oben heller Papier-Streifen mit zwei fetten, zentrierten Zeilen: Zeile 1 schwarz = Job/Objekt (2–3 Wörter), Zeile 2 in Akzent-Orange = Geldbetrag „… € im Monat?“, Betrag mit handgezogenem Unterstrich;
+  - darunter das Hook-Bild groß und nah: Macherin als Brustbild vorne, lacht in die Kamera und zeigt auf bzw. hält das Schlüsselobjekt (Frosch, Tonne …), Schauplatz dahinter;
+  - eigenes Kanal-Merkmal: Band „DEUTSCHLAND-CHECK“ mit Flaggenstreifen im Bild;
+  - alles Wichtige im sicheren Bereich y 240–1680 (das Profilraster zeigt nur die 3:4-Mitte). Nach dem Bauen das Bild und den 3:4-Ausschnitt ansehen.
 - **Titel:** höchstens 6 Wörter, nennt Job und Geld-Spannung, neugierig statt verraten (z. B. „Grüne Pools = 12.000 €?“). Für das Titelfeld beim Posten und als Text aufs Titelbild.
 - **Beschreibung:** ein Satz, der Hook oder Konflikt anteasert, plus ein passendes Emoji. Beispiele: „Warum Ben sich freut, wenn dein Golfball im Wasser landet ⛳.“ / „Hundehaufen sammeln und damit 10.000 $ Umsatz im Monat? 🐶“
 - **Hashtags (Vorlage):** #Nebenverdienst #GeldVerdienen #TikTokDeutschland #FürDich, plus ein thematischer Hashtag. Die Vorlage nutzt #Rechtstipps; nur verwenden, wenn das Video wirklich einen Rechtsaspekt hat.
@@ -113,7 +118,7 @@ Rein abstrakte Finanz-Themen (Investieren, Aktien, Immobilien allgemein) nur mit
 2. Skript schreiben (180–220 Wörter), danach Wörter zählen und Länge schätzen (Wörter ÷ 3 = Sekunden).
 3. Szenenliste: pro Kapitel Nummer, Kapitelname (1–3 Wörter, Versalien), Zeitfenster, Sprechtext, Bildbeschreibung, Schlüsselwörter in Blau, Stand des Preis-Zählers.
 4. Rechnungen gegenprüfen.
-5. Titel, Beschreibung und Hashtags nach Abschnitt 7, als `tiktok.md` im Videoordner.
+5. Vorschaubild (`titelbild.png`), Titel, Beschreibung und Hashtags nach Abschnitt 7, Text als `tiktok.md` im Videoordner.
 6. Check gegen `references/feedback-log.md`.
 
 ## 10. Video rendern (HyperFrames, stumm)

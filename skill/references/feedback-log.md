@@ -13,6 +13,11 @@ Format je Eintrag:
 
 ---
 
+## 2026-12-02: Vorschaubild fürs Hochladen
+- Feedback (sinngemäß): Es fehlt noch ein Vorschaubild fürs Hochladen; dabei an den Referenzvideos orientieren.
+- Regel: Immer zu jedem Video ein Vorschaubild `titelbild.png` (1080×1920) bauen, mit `scripts/titelbild.mjs`. Aufbau wie die Referenz-Titelbilder (heller Streifen oben, Zeile 1 Job schwarz, Zeile 2 Geldbetrag farbig mit Unterstrich, darunter Hauptfigur groß mit dem Schlüsselobjekt), aber mit eigener Figur, eigener Akzentfarbe (Orange statt Blau) und dem Band „DEUTSCHLAND-CHECK“. Wichtiges nur im 3:4-Bereich y 240–1680.
+- Geändert in SKILL.md: Abschnitt 7 und 9
+
 ## 2026-12-02: TikTok-Titel und Beschreibung immer mitliefern
 - Feedback (sinngemäß): In den Skill aufnehmen, dass immer ein TikTok-Titel bzw. eine Beschreibung dazugeschrieben wird; gleich für die Pool-Folge machen.
 - Regel: Immer zu jedem Video Titel, Beschreibung und Hashtags schreiben, in der Antwort und als `tiktok.md` im Videoordner. Ohne diesen Text ist ein Video nicht fertig.
