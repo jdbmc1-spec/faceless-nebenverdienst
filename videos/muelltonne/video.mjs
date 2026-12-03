@@ -21,6 +21,20 @@ ${Z.hausD(200, 640, { breite: 330, hoehe: 200, garage: false, dach: '#c8553d' })
 ${Z.zaunD(y - 10)}${Z.strasseD(y)}`;
 
   return {
+    // Vorschaubild: node <skill>/scripts/titelbild.mjs <dieser Ordner>
+    titelbild: {
+      zeile1: 'Maden-Tonnen putzen',
+      zeile2: '6.000 € im Monat?',
+      strich: '6.000 €',
+      gross1: 88, gross2: 108,
+      bild: () => `${garten({ horizont: 300, seed: 9 })}
+${Z.tonneD(790, 960, 1.15, { art: 'bio', offen: true, dreckig: true, gesicht: 'eklig', etikett: 'BIO' })}
+${[[690, 590, 20], [760, 578, -30], [850, 590, 60], [910, 600, 10], [700, 680, 80], [880, 730, -60], [720, 800, 100]].map(([x, y, w]) => Z.madeD(x, y, w, 1.6)).join('')}
+${Z.stinkD(790, 330, 1.2)}${Z.fliegeD(600, 330, 1.3)}${Z.fliegeD(960, 300, 1.1, false)}${Z.fliegeD(560, 480, 1, false)}
+${Z.figurD('macherin', { x: 280, y: 1600, s: 1.45, pose: [[10, 8], [128, 0]], blick: 0, mund: 'lachen', brauen: 'hoch', nurOben: true })}
+<g transform="translate(0 -130)">${Z.hecke2(1090)}</g>
+${Z.deutschlandband(590, 1010, 'DEUTSCHLAND-CHECK', { w: 860 })}`,
+    },
     tempo: 1.08,
     szenen: [
       {

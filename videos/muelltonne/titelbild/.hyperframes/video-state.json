@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "historyId": "154f13a7-582b-4e0f-8b6e-d46fb6813c65",
+  "currentRevision": "b5e1ded5-7c41-4444-a552-8beea253ac59",
+  "pendingChanges": false,
+  "files": {
+    "hyperframes.json": {
+      "hash": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+      "content": "/root/.cache/hyperframes/history/154f13a7-582b-4e0f-8b6e-d46fb6813c65/blobs/ca/ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    },
+    "index.html": {
+      "hash": "f6f523b000f8a37bbb8c689da5ae4522e14d18d5a18cc1339e21f818dee86054",
+      "content": "/root/.cache/hyperframes/history/154f13a7-582b-4e0f-8b6e-d46fb6813c65/blobs/f6/f6f523b000f8a37bbb8c689da5ae4522e14d18d5a18cc1339e21f818dee86054"
+    }
+  },
+  "revisions": {
+    "b5e1ded5-7c41-4444-a552-8beea253ac59": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796303839081,
+      "endedAt": 1796303839082,
+      "files": {
+        "index.html": {
+          "before": "/root/.cache/hyperframes/history/154f13a7-582b-4e0f-8b6e-d46fb6813c65/blobs/31/31ac24dcb697ada0f21529e36cad7877ea40ba8d4a468d0e299ba7466e604d5d",
+          "after": "/root/.cache/hyperframes/history/154f13a7-582b-4e0f-8b6e-d46fb6813c65/blobs/f6/f6f523b000f8a37bbb8c689da5ae4522e14d18d5a18cc1339e21f818dee86054"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": {
+      "revision": null,
+      "id": "49094238-1d8d-4257-b7db-0039c756722c-1"
+    },
+    "revisions": {},
+    "unversioned": [
+      {
+        "scope": "full",
+        "id": "49094238-1d8d-4257-b7db-0039c756722c-0",
+        "image": "/home/user/faceless-nebenverdienst/videos/muelltonne/titelbild/snap/frame-00-at-0.5s.png",
+        "time": 0.5,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1796303841441,
+        "contentHash": "73b591174208f89381f8d35e39583a864fd1564b5651e06c4e15aaa1f9da1ef6",
+        "revision": null,
+        "inputFingerprint": "57b9fcc703feeaf784082ad77990d6f1cbd3eff01da72f0e7302a20322f4a754",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "49094238-1d8d-4257-b7db-0039c756722c-1",
+        "image": "/home/user/faceless-nebenverdienst/videos/muelltonne/titelbild/snap/frame-01-at-0.95s.png",
+        "time": 0.95,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1796303841441,
+        "contentHash": "73b591174208f89381f8d35e39583a864fd1564b5651e06c4e15aaa1f9da1ef6",
+        "revision": null,
+        "inputFingerprint": "57b9fcc703feeaf784082ad77990d6f1cbd3eff01da72f0e7302a20322f4a754",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      }
+    ]
+  }
+}
