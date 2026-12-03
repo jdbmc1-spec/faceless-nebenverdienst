@@ -1,6 +1,6 @@
 # TikTok-Text: Winterdienst-Folge
 
-**Vorschaubild:** `titelbild.png` (wird mit dem Video gebaut)
+**Vorschaubild:** `titelbild.png` (beim Hochladen unter „Titelbild bearbeiten“ → „Hochladen“ auswählen)
 
 **Titel:** Schnee schippen = 3.000 € im Monat?
 

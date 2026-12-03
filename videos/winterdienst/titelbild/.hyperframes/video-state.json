@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "historyId": "2ee5607f-3c86-4159-9739-3b23e586e475",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "gsap.min.js": {
+      "hash": "92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb",
+      "content": "/root/.cache/hyperframes/history/2ee5607f-3c86-4159-9739-3b23e586e475/blobs/92/92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb"
+    },
+    "hyperframes.json": {
+      "hash": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+      "content": "/root/.cache/hyperframes/history/2ee5607f-3c86-4159-9739-3b23e586e475/blobs/ca/ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    },
+    "index.html": {
+      "hash": "0ad2cd80f674d2cbc7afa16ee11347392e729811fdee457ee0f4fcc2c9725ff0",
+      "content": "/root/.cache/hyperframes/history/2ee5607f-3c86-4159-9739-3b23e586e475/blobs/0a/0ad2cd80f674d2cbc7afa16ee11347392e729811fdee457ee0f4fcc2c9725ff0"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": {
+      "revision": null,
+      "id": "a22674ef-eb67-44a5-8af1-6752a7979751-1"
+    },
+    "revisions": {},
+    "unversioned": [
+      {
+        "scope": "full",
+        "id": "a22674ef-eb67-44a5-8af1-6752a7979751-0",
+        "image": "/home/user/faceless-nebenverdienst/videos/winterdienst/titelbild/snap/frame-00-at-0.5s.png",
+        "time": 0.5,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1796321022198,
+        "contentHash": "514d40f0195f77453ab82bf37fe4b3c509a2171286dd47b0445f536a46b7e834",
+        "revision": null,
+        "inputFingerprint": "c81d1e5755a6487c5e91de424608e7cb2c19dfe30e4e46363443a394a0403c4e",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "a22674ef-eb67-44a5-8af1-6752a7979751-1",
+        "image": "/home/user/faceless-nebenverdienst/videos/winterdienst/titelbild/snap/frame-01-at-0.95s.png",
+        "time": 0.95,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1796321022198,
+        "contentHash": "514d40f0195f77453ab82bf37fe4b3c509a2171286dd47b0445f536a46b7e834",
+        "revision": null,
+        "inputFingerprint": "c81d1e5755a6487c5e91de424608e7cb2c19dfe30e4e46363443a394a0403c4e",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      }
+    ]
+  }
+}

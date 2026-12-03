@@ -28,7 +28,7 @@ const projekt = path.join(ordner, 'titelbild');
 fs.mkdirSync(projekt, { recursive: true });
 const html = `<!doctype html>
 <html lang="de"><head><meta charset="UTF-8"><meta name="viewport" content="width=1080, height=1920">
-<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<script src="gsap.min.js"></script>
 <style>@import url('https://fonts.googleapis.com/css2?family=Inter:wght@800;900&display=swap');
 * { box-sizing: border-box; margin: 0; padding: 0; }
 html, body, #root { width: 1080px; height: 1920px; overflow: hidden; background: #fbf4ea; }
@@ -51,6 +51,7 @@ window.__timelines = window.__timelines || {};
 window.__timelines["main"] = tl;
 </script></body></html>`;
 fs.writeFileSync(path.join(projekt, 'index.html'), html);
+fs.copyFileSync(path.join(hier, '../lib/gsap.min.js'), path.join(projekt, 'gsap.min.js')); // lokal, CDN ist im Render-Browser evtl. gesperrt
 if (!fs.existsSync(path.join(projekt, 'hyperframes.json'))) fs.writeFileSync(path.join(projekt, 'hyperframes.json'), '{}\n');
 
 const aus = path.join(projekt, 'snap');

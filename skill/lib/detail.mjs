@@ -28,6 +28,11 @@ export const FIGUREN2 = {
     shirt: '#34508a', shirtS: '#283f6e', shirtL: '#4f6db0',
     hose: '#2d2f3e', hoseS: '#22232f', hoseL: '#3e4152', schuh: '#2d2a3e', schuhAkzent: '#55586a', tasche: true,
   },
+  becker: {
+    haut: '#f0c8a8', hautS: '#d6a888', haar: '#d9d4cc', haarL: '#f1eee9', frisur: 'kurz', brille: true,
+    shirt: '#5f8a52', shirtS: '#4b7140', shirtL: '#86ad78',
+    hose: '#6f6a64', hoseS: '#59554f', hoseL: '#8a857e', schuh: '#5a3a26', schuhAkzent: '#3e2818', tasche: true,
+  },
   kundin: {
     haut: '#f3cfb3', hautS: '#dcb092', haar: '#e2b04a', haarL: '#f2cd78', frisur: 'bob', ohrring: '#ffffff',
     shirt: '#2bb3a3', shirtS: '#1f9486', shirtL: '#6fd6c9',
@@ -617,4 +622,70 @@ export function strasseD(y0, { r = zufall(66) } = {}) {
   for (let xx = 20; xx < 1080; xx += 180) s += `<rect x="${xx}" y="${y0 + 186 + (1450 - y0 - 186) / 2 - 8}" width="100" height="16" rx="4" fill="#f4f1ea"/>`;
   for (let i = 0; i < 30; i++) s += `<circle cx="${f(r() * 1080)}" cy="${f(y0 + 200 + r() * (1450 - y0 - 210))}" r="${f(2 + r() * 3)}" fill="#5b5f6c"/>`;
   return s;
+}
+
+// ---------- Winter (Folge 3) ----------
+export function schneeDecke(y0, { y1 = 1450, r = zufall(41) } = {}) {
+  // Schneebedeckter Boden mit welliger Kante, blauen Schatten und Glitzer
+  let d = `M0 ${y0 + 10}`;
+  for (let x = 0; x <= 1080; x += 90) d += ` Q${x + 45} ${f(y0 - 14 + r() * 12)} ${x + 90} ${f(y0 + 6 + r() * 10)}`;
+  let s = `<path d="${d} L1080 ${y1} L0 ${y1} Z" fill="#f6f9fc" stroke="${K}" stroke-width="4"/>`;
+  for (let i = 0; i < 14; i++) { const x = f(r() * 1000), y = f(y0 + 40 + r() * (y1 - y0 - 60)); s += `<path d="M${x} ${y} q60 -14 120 0" stroke="#d3e2ef" stroke-width="8" fill="none" stroke-linecap="round"/>`; }
+  for (let i = 0; i < 18; i++) s += `<circle cx="${f(r() * 1080)}" cy="${f(y0 + 20 + r() * (y1 - y0 - 30))}" r="3" fill="#bcd7ee"/>`;
+  return s;
+}
+export function schneeHaufen(x, y, w = 300, h = 120) {
+  return `<g transform="translate(${x} ${y})"><path d="M${-w / 2} 0 C${-w / 2 + 10} ${-h * 0.7} ${-w / 4} ${-h} 0 ${-h * 0.9} C${w / 5} ${-h * 1.05} ${w / 2 - 10} ${-h * 0.6} ${w / 2} 0 Z" fill="#fff" stroke="${K}" stroke-width="${KW}" stroke-linejoin="round"/><path d="M${w / 8} ${-h * 0.8} C${w / 3} ${-h * 0.7} ${w / 2 - 20} ${-h * 0.4} ${w / 2 - 10} -6 L${w / 6} -6 Z" fill="#dbe8f3"/></g>`;
+}
+export function schneeschieberD(x, y, s = 1, rot = 0, { id, versteckt, schnee = false, spinnen = false } = {}) {
+  // Ursprung = Unterkante Schaufelblatt
+  return `<g${id ? ` id="${id}"` : ''}${versteckt ? ' style="visibility:hidden"' : ''}><g transform="translate(${x} ${y}) rotate(${rot}) scale(${s})">
+<rect x="-9" y="-470" width="18" height="400" rx="6" fill="#c08a55" stroke="${K}" stroke-width="4"/><path d="M3 -460 V-80" stroke="#9c6b3c" stroke-width="5"/>
+<rect x="-46" y="-500" width="92" height="30" rx="14" fill="#2d2a3e" stroke="${K}" stroke-width="4"/>
+<path d="M-110 0 L110 0 L96 -92 Q0 -104 -96 -92 Z" fill="#f08a24" stroke="${K}" stroke-width="${KW}" stroke-linejoin="round"/><path d="M40 -96 L100 -94 L110 0 L60 0 Z" fill="#cf6e12"/>
+<path d="M-24 -92 L-10 -70 H10 L24 -92" fill="#2d2a3e" stroke="${K}" stroke-width="3.5"/><path d="M-104 -8 H104" stroke="#9aa5b4" stroke-width="8"/>
+${schnee ? `<path d="M-96 -92 C-60 -140 40 -150 96 -92 Z" fill="#fff" stroke="${K}" stroke-width="4"/>` : ''}
+${spinnen ? `<path d="M-40 -300 L40 -230 M-40 -230 L40 -300 M0 -310 V-220 M-46 -265 H46" stroke="#9aa5b4" stroke-width="2"/><circle cx="20" cy="-200" r="7" fill="${K}"/><path d="M20 -207 V-240" stroke="${K}" stroke-width="1.5"/>` : ''}
+</g></g>`;
+}
+export function schneefraeseD(x, y, s = 1, { id, versteckt, wurf = true } = {}) {
+  // Ursprung = Boden-Mitte, Auswurf nach rechts oben
+  let w = '';
+  if (wurf) for (let i = 0; i < 22; i++) { const t = i / 21; w += `<circle cx="${f(60 + t * 420)}" cy="${f(-330 - Math.sin(t * Math.PI) * 220 + t * 260)}" r="${f(10 + (i % 3) * 6)}" fill="#fff" stroke="#bcd7ee" stroke-width="3"/>`; }
+  return `<g${id ? ` id="${id}"` : ''}${versteckt ? ' style="visibility:hidden"' : ''}><g transform="translate(${x} ${y}) scale(${s})">
+<ellipse cx="0" cy="6" rx="230" ry="20" fill="#000" opacity=".15"/>
+<path d="M-120 -170 L-300 -420" stroke="#2d2a3e" stroke-width="16" stroke-linecap="round"/><path d="M-60 -170 L-240 -420" stroke="#2d2a3e" stroke-width="16" stroke-linecap="round"/><rect x="-330" y="-440" width="120" height="24" rx="10" fill="#2d2a3e"/>
+<rect x="-150" y="-230" width="240" height="160" rx="22" fill="#e23d4d" stroke="${K}" stroke-width="${KW}"/><rect x="40" y="-226" width="46" height="152" rx="16" fill="#c22c3b"/>
+<rect x="-120" y="-210" width="110" height="50" rx="8" fill="#2d2a3e"/><text x="-65" y="-176" text-anchor="middle" font-family="Inter" font-weight="900" font-size="26" fill="#fff">KIM</text>
+<path d="M60 -230 L80 -330 L150 -340 L140 -300 L110 -300 L100 -220 Z" fill="#c22c3b" stroke="${K}" stroke-width="${KW}" stroke-linejoin="round"/>
+<path d="M80 -90 H220 V-10 Q220 10 200 10 H80 Z" fill="#9aa5b4" stroke="${K}" stroke-width="${KW}"/><path d="M100 -70 L200 -20 M100 -20 L200 -70" stroke="${K}" stroke-width="5"/>
+${[-110, 10].map((cx) => `<circle cx="${cx}" cy="-30" r="38" fill="#2d2a3e" stroke="${K}" stroke-width="4"/><circle cx="${cx}" cy="-30" r="14" fill="#c6ced6"/>`).join('')}
+${w}</g></g>`;
+}
+export function weckerD(x, y, s = 1, { text = '5:00', id, versteckt } = {}) {
+  return `<g${id ? ` id="${id}"` : ''}${versteckt ? ' style="visibility:hidden"' : ''}><g transform="translate(${x} ${y}) scale(${s})">
+<path d="M-90 120 L-120 170 M90 120 L120 170" stroke="${K}" stroke-width="14" stroke-linecap="round"/>
+<circle cx="-110" cy="-130" r="56" fill="#ffc83d" stroke="${K}" stroke-width="${KW}"/><circle cx="110" cy="-130" r="56" fill="#ffc83d" stroke="${K}" stroke-width="${KW}"/><path d="M-60 -190 L60 -190" stroke="${K}" stroke-width="10" stroke-linecap="round"/><rect x="-10" y="-210" width="20" height="30" fill="${K}"/>
+<circle cx="0" cy="0" r="150" fill="#e23d4d" stroke="${K}" stroke-width="${KW}"/><circle cx="0" cy="0" r="118" fill="#fffdf7" stroke="${K}" stroke-width="4"/>
+${[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11].map((i) => { const a = i * Math.PI / 6; return `<line x1="${f(Math.sin(a) * 100)}" y1="${f(-Math.cos(a) * 100)}" x2="${f(Math.sin(a) * 110)}" y2="${f(-Math.cos(a) * 110)}" stroke="${K}" stroke-width="5"/>`; }).join('')}
+<line x1="0" y1="0" x2="0" y2="-84" stroke="${K}" stroke-width="7" stroke-linecap="round"/><line x1="0" y1="0" x2="-58" y2="34" stroke="${K}" stroke-width="10" stroke-linecap="round"/><circle cx="0" cy="0" r="9" fill="${K}"/>
+<rect x="-70" y="30" width="140" height="54" rx="10" fill="${K}"/><text x="0" y="72" text-anchor="middle" font-family="Inter" font-weight="900" font-size="40" fill="#ffc83d">${text}</text>
+<path d="M-196 -170 l-40 -20 M-200 -120 l-46 0 M196 -170 l40 -20 M200 -120 l46 0" stroke="${K}" stroke-width="8" stroke-linecap="round"/></g></g>`;
+}
+export function sackD(x, y, s = 1, text = 'SALZ', { farbe = '#ffffff', schrift = '#2f6fb3', rot = 0, id, versteckt } = {}) {
+  return `<g${id ? ` id="${id}"` : ''}${versteckt ? ' style="visibility:hidden"' : ''}><g transform="translate(${x} ${y}) rotate(${rot}) scale(${s})">
+<path d="M-90 -170 Q-100 -200 -70 -210 L70 -210 Q100 -200 90 -170 L104 -10 Q100 10 80 10 L-80 10 Q-100 10 -104 -10 Z" fill="${farbe}" stroke="${K}" stroke-width="${KW}" stroke-linejoin="round"/>
+<path d="M50 -200 L84 -170 L96 -10 L60 6 Z" fill="#000" opacity=".08"/><path d="M-70 -210 L-60 -186 L-40 -210 L-20 -186 L0 -210 L20 -186 L40 -210 L60 -186 L70 -210" fill="none" stroke="${K}" stroke-width="3.5"/>
+<rect x="-76" y="-130" width="152" height="70" rx="10" fill="${schrift}" stroke="${K}" stroke-width="4"/><text x="0" y="-82" text-anchor="middle" font-family="Inter" font-weight="900" font-size="${text.length > 5 ? 32 : 38}" fill="#fff">${text}</text></g></g>`;
+}
+export function vertragD(x, y, s = 1, { titel = 'VERTRAG', zeilen = [], id, versteckt, rot = 0 } = {}) {
+  return `<g${id ? ` id="${id}"` : ''}${versteckt ? ' style="visibility:hidden"' : ''}><g transform="translate(${x} ${y}) rotate(${rot}) scale(${s})">
+<rect x="-250" y="-320" width="500" height="640" rx="14" fill="#000" opacity=".12" transform="translate(10 14)"/><rect x="-250" y="-320" width="500" height="640" rx="14" fill="#fffdf7" stroke="${K}" stroke-width="${KW}"/>
+<text x="0" y="-240" text-anchor="middle" font-family="Inter" font-weight="900" font-size="40" fill="${K}">${titel}</text><path d="M-200 -214 H200" stroke="#e0531a" stroke-width="6"/>
+${zeilen.map((z, i) => `<text x="0" y="${-140 + i * 80}" text-anchor="middle" font-family="Inter" font-weight="900" font-size="${i === 0 ? 54 : 34}" fill="${i === 0 ? '#1f9d55' : '#5b544c'}">${z}</text>`).join('')}
+${[0, 1, 2].map((i) => `<path d="M-190 ${80 + i * 40} H190" stroke="#d6cfc3" stroke-width="6"/>`).join('')}
+<path d="M-190 260 H40" stroke="${K}" stroke-width="3"/><path d="M-170 250 c20 -50 30 10 50 -20 s20 -30 40 0 s30 10 60 -20" fill="none" stroke="#2f6fb3" stroke-width="6" stroke-linecap="round"/></g></g>`;
+}
+export function eisD(x, y, s = 1, { id, versteckt } = {}) {
+  return `<g${id ? ` id="${id}"` : ''}${versteckt ? ' style="visibility:hidden"' : ''}><g transform="translate(${x} ${y}) scale(${s})"><ellipse cx="0" cy="0" rx="170" ry="34" fill="#bfe6fb" stroke="${K}" stroke-width="4"/><path d="M-110 -8 q40 -12 80 -4 M30 6 q40 -10 70 0" stroke="#fff" stroke-width="8" stroke-linecap="round"/></g></g>`;
 }

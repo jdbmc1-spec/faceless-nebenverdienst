@@ -73,17 +73,20 @@ const pop = (sel, t, von = 0.4) => {
 function untertitel(s) {
   const gruppen = [];
   let z = [];
+  // Hook (Feedback 2026-12-03): erster Satz von Szene 1 als eine Gruppe, ab Frame 0 komplett sichtbar
+  let imHook = !!s.hook;
   for (const w of s.woerter) {
     const laenge = z.reduce((n, x) => n + x.text.length + 1, 0) + w.text.length;
-    if (z.length && (z.length >= 4 || laenge > 26)) { gruppen.push(z); z = []; }
+    if (!imHook && z.length && (z.length >= 4 || laenge > 26)) { gruppen.push(z); z = []; }
     z.push(w);
-    if (/[.!?:]["“”]?$/.test(w.text)) { gruppen.push(z); z = []; }
+    if (/[.!?:]["“”]?$/.test(w.text) && !(imHook && /:$/.test(w.text))) { gruppen.push(z); z = []; imHook = false; }
   }
   if (z.length) gruppen.push(z);
   return gruppen.map((gr, gi) => {
     const id = `ut${s.nr}_${gi}`;
     const ende = gruppen[gi + 1] ? gruppen[gi + 1][0].t0 : s.ende;
-    tl.push(`tl.set('#${id}',{visibility:'visible'},${fmt(gr[0].t0)});tl.set('#${id}',{visibility:'hidden'},${fmt(ende)});`);
+    const istHook = s.hook && gi === 0;
+    tl.push(`tl.set('#${id}',{visibility:'visible'},${fmt(istHook && s.nr === 1 ? 0 : gr[0].t0)});tl.set('#${id}',{visibility:'hidden'},${fmt(ende)});`);
     const spans = gr.map((w, wi) => {
       const sid = `${id}_${wi}`;
       // gesprochenes Wort farbig, danach schwarz bzw. Akzent
@@ -91,7 +94,7 @@ function untertitel(s) {
       tl.push(`tl.set('#${sid}',{attr:{class:'an jetzt'}},${fmt(w.t0)});tl.set('#${sid}',{attr:{class:'${w.wichtig ? 'an wichtig' : 'an'}'}},${fmt(Math.max(w.t0 + 0.05, naechstes))});`);
       return `<span id="${sid}">${esc(w.text)}</span>`;
     }).join(' ');
-    return `<div class="ut" id="${id}">${spans}</div>`;
+    return `<div class="ut${istHook ? ' hook' : ''}" id="${id}"${istHook && s.nr === 1 ? ' style="visibility:visible"' : ''}>${spans}</div>`;
   }).join('');
 }
 
@@ -183,7 +186,7 @@ if (video.sounds !== false && fs.existsSync(path.join(tonOrdner, 'katalog.json')
 }
 const html = `<!doctype html>
 <html lang="de"><head><meta charset="UTF-8"><meta name="viewport" content="width=1080, height=1920">
-<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<script src="gsap.min.js"></script>
 <style>${stil}</style></head>
 <body><div id="root" data-composition-id="main" data-start="0" data-duration="${gesamt}" data-width="1080" data-height="1920" data-fps="30">
 ${szenenHtml}
@@ -199,6 +202,7 @@ window.__timelines["main"] = tl;
 tl.seek(0);
 </script></body></html>`;
 fs.writeFileSync(path.join(projekt, 'index.html'), html);
+fs.copyFileSync(path.join(hier, '../lib/gsap.min.js'), path.join(projekt, 'gsap.min.js')); // lokal, CDN ist im Render-Browser evtl. gesperrt
 if (!fs.existsSync(path.join(projekt, 'hyperframes.json'))) fs.writeFileSync(path.join(projekt, 'hyperframes.json'), '{}\n');
 const anzahl = szenen.reduce((n, s) => n + s.woerter.length, 0);
 console.log(`Gebaut: ${projekt}`);
