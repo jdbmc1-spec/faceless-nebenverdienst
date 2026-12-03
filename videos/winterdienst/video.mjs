@@ -36,7 +36,6 @@ ${Z.figurD('macherin', { x: 790, y: 1150, s: 0.86, pose: 'halten', blick: -1, mu
 
   return {
     tempo: 1.08,
-    sounds: false, // stumme Fassung; für die Tonfassung entfernen
     titelbild: {
       zeile1: 'Schnee schippen',
       zeile2: '3.000 € im Monat?',
@@ -58,7 +57,8 @@ ${Z.deutschlandband(590, 1010, 'DEUTSCHLAND-CHECK', { w: 860 })}`,
         zoomPunkt: [540, 800], zoom: 1.06,
         bild: () => `${scheinSzene()}
 ${Z.zeiger(540, 900, 'KEIN SCHNEE', 470, 1080, { id: 'z1', versteckt: true, farbe: '#e23d4d' })}`,
-        anim: [{ id: 'z1', typ: 'pop', bei: 'geschneit' }],
+        toene: [{ name: 'kasse', bei: 'kassierst' }],
+        anim: [{ id: 'z1', typ: 'pop', bei: 'geschneit', ton: 'fehler' }],
       },
       {
         kapitel: 'DAS GRINSEN',
@@ -240,6 +240,7 @@ ${Z.figurD('macherin', { x: 880, y: 1440, s: 0.72, pose: 'hoch', blick: -1, mund
           { id: 'q2', typ: 'pop', bei: '60' },
           { id: 'q3', typ: 'pop', bei: '3.000', ton: 'kasse' },
         ],
+        toene: [{ name: 'jubel', bei: 'Glückwunsch' }],
       },
       {
         kapitel: 'DEUTSCHLAND-CHECK',
@@ -255,10 +256,10 @@ ${z('c5', `<line x1="210" y1="790" x2="960" y2="790" stroke="${K}" stroke-width=
 ${Z.deutschlandband(540, 120, 'DEUTSCHLAND-CHECK', { w: 860 })}`,
         anim: [
           { id: 'durch', typ: 'zeige', bei: 'Deutschland-Check', ton: 'scratch' },
-          { id: 'c1', typ: 'pop', bei: 'vier' },
-          { id: 'c2', typ: 'pop', bei: 'Splitt' },
-          { id: 'c3', typ: 'pop', bei: 'Haftpflicht' },
-          { id: 'c4', typ: 'pop', bei: 'Steuern' },
+          { id: 'c1', typ: 'pop', ton: 'kritzel', bei: 'vier' },
+          { id: 'c2', typ: 'pop', ton: 'kritzel', bei: 'Splitt' },
+          { id: 'c3', typ: 'pop', ton: 'kritzel', bei: 'Haftpflicht' },
+          { id: 'c4', typ: 'pop', ton: 'kritzel', bei: 'Steuern' },
           { id: 'c5', typ: 'pop', bei: 'grob', ton: 'fehler' },
         ],
       },

@@ -1,0 +1,2858 @@
+{
+ "language_code": "deu",
+ "language_probability": 1,
+ "text": "Du kassierst 15 Euro, obwohl es die ganze Nacht nicht geschneit hat. Herr Becker von nebenan drückt dir den Schein in die Hand und grinst. Drei Wochen vorher: Erster Schnee. Herr Becker, 78, steht um 6 Uhr mit Schneeschieber und kaputtem Rücken vor seinem Gehweg. Machst du das? 15 Euro. Zehn Minuten später ist alles frei. Abends postet er dich in die WhatsApp-Gruppe der Straße. Elf Nachrichten. Alle wollen dich. Problem: Um 7 Uhr muss der Gehweg frei sein. Dein Wecker klingelt um 5. Du streust Salz. Dann klingelt das Ordnungsamt. Streusalz ist hier verboten. Ab jetzt streust du Split. Dann zwei Wochen Sonne. Kein Schnee, kein Geld. Also verkaufst du eine Winterpauschale. 60 Euro im Monat, Schnee oder nicht. Und keiner kündigt. Komisch, oder? Bei 50 Häusern reicht die Schaufel nicht mehr. Du kaufst eine Schneefräse und fährst eine feste Route. 50 Häuser je 60 Euro. Glückwunsch. 3.000 Euro im Monat. Moment. Deutschland-Check. Schnee gibt's nur vier Monate. Dann Split, Fräse, Haftpflicht und Steuern. Übers Jahr bleiben grob 600 Euro im Monat. Mein Urteil: Geht so. Und warum zahlt Herr Becker ohne Schnee? Rutscht vor seinem Haus jemand aus, haftest jetzt du. Er zahlt nicht fürs Schippen. Er zahlt, damit du schuld bist.",
+ "words": [
+  {
+   "text": "Du",
+   "start": 0.1,
+   "end": 0.18,
+   "type": "word",
+   "logprob": -0.00005829164365422912
+  },
+  {
+   "text": " ",
+   "start": 0.18,
+   "end": 0.22,
+   "type": "spacing",
+   "logprob": -0.0016808680957183242
+  },
+  {
+   "text": "kassierst",
+   "start": 0.22,
+   "end": 0.6,
+   "type": "word",
+   "logprob": -0.0009776083914200878
+  },
+  {
+   "text": " ",
+   "start": 0.6,
+   "end": 0.64,
+   "type": "spacing",
+   "logprob": -0.000016212332411669195
+  },
+  {
+   "text": "15",
+   "start": 0.64,
+   "end": 1.08,
+   "type": "word",
+   "logprob": -0.000024496986043232027
+  },
+  {
+   "text": " ",
+   "start": 1.08,
+   "end": 1.16,
+   "type": "spacing",
+   "logprob": -0.00010740180005086586
+  },
+  {
+   "text": "Euro,",
+   "start": 1.16,
+   "end": 1.42,
+   "type": "word",
+   "logprob": -0.00008642211842015967
+  },
+  {
+   "text": " ",
+   "start": 1.42,
+   "end": 1.54,
+   "type": "spacing",
+   "logprob": -0.000031470757676288486
+  },
+  {
+   "text": "obwohl",
+   "start": 1.54,
+   "end": 1.84,
+   "type": "word",
+   "logprob": -0.000031470757676288486
+  },
+  {
+   "text": " ",
+   "start": 1.84,
+   "end": 1.86,
+   "type": "spacing",
+   "logprob": -0.000002264974000354414
+  },
+  {
+   "text": "es",
+   "start": 1.86,
+   "end": 1.94,
+   "type": "word",
+   "logprob": -0.000002264974000354414
+  },
+  {
+   "text": " ",
+   "start": 1.94,
+   "end": 1.98,
+   "type": "spacing",
+   "logprob": -5.960462772236497e-7
+  },
+  {
+   "text": "die",
+   "start": 1.98,
+   "end": 2.06,
+   "type": "word",
+   "logprob": -5.960462772236497e-7
+  },
+  {
+   "text": " ",
+   "start": 2.06,
+   "end": 2.08,
+   "type": "spacing",
+   "logprob": -0.000014066597032069694
+  },
+  {
+   "text": "ganze",
+   "start": 2.08,
+   "end": 2.32,
+   "type": "word",
+   "logprob": -0.000014066597032069694
+  },
+  {
+   "text": " ",
+   "start": 2.32,
+   "end": 2.38,
+   "type": "spacing",
+   "logprob": -0.000030397906812140718
+  },
+  {
+   "text": "Nacht",
+   "start": 2.38,
+   "end": 2.58,
+   "type": "word",
+   "logprob": -0.000030397906812140718
+  },
+  {
+   "text": " ",
+   "start": 2.58,
+   "end": 2.62,
+   "type": "spacing",
+   "logprob": -0.005958769004791975
+  },
+  {
+   "text": "nicht",
+   "start": 2.62,
+   "end": 2.78,
+   "type": "word",
+   "logprob": -0.005958769004791975
+  },
+  {
+   "text": " ",
+   "start": 2.78,
+   "end": 2.8,
+   "type": "spacing",
+   "logprob": -0.000456109904916957
+  },
+  {
+   "text": "geschneit",
+   "start": 2.8,
+   "end": 3.22,
+   "type": "word",
+   "logprob": -0.0006817610798558841
+  },
+  {
+   "text": " ",
+   "start": 3.22,
+   "end": 3.28,
+   "type": "spacing",
+   "logprob": -0.0000058412379075889476
+  },
+  {
+   "text": "hat.",
+   "start": 3.28,
+   "end": 3.44,
+   "type": "word",
+   "logprob": -0.000004976974196324591
+  },
+  {
+   "text": " ",
+   "start": 3.44,
+   "end": 3.76,
+   "type": "spacing",
+   "logprob": -0.00004935142715112306
+  },
+  {
+   "text": "Herr",
+   "start": 3.76,
+   "end": 3.88,
+   "type": "word",
+   "logprob": -0.00004935142715112306
+  },
+  {
+   "text": " ",
+   "start": 3.88,
+   "end": 3.94,
+   "type": "spacing",
+   "logprob": -0.02688085287809372
+  },
+  {
+   "text": "Becker",
+   "start": 3.94,
+   "end": 4.18,
+   "type": "word",
+   "logprob": -0.02688085287809372
+  },
+  {
+   "text": " ",
+   "start": 4.18,
+   "end": 4.22,
+   "type": "spacing",
+   "logprob": -0.000034689302992774174
+  },
+  {
+   "text": "von",
+   "start": 4.22,
+   "end": 4.32,
+   "type": "word",
+   "logprob": -0.000034689302992774174
+  },
+  {
+   "text": " ",
+   "start": 4.32,
+   "end": 4.36,
+   "type": "spacing",
+   "logprob": -0.0002965487365145236
+  },
+  {
+   "text": "nebenan",
+   "start": 4.36,
+   "end": 4.72,
+   "type": "word",
+   "logprob": -0.0002243201982180056
+  },
+  {
+   "text": " ",
+   "start": 4.72,
+   "end": 4.76,
+   "type": "spacing",
+   "logprob": -0.00010644822759786621
+  },
+  {
+   "text": "drückt",
+   "start": 4.76,
+   "end": 4.94,
+   "type": "word",
+   "logprob": -0.0001632628579197141
+  },
+  {
+   "text": " ",
+   "start": 4.94,
+   "end": 4.98,
+   "type": "spacing",
+   "logprob": -0.00006806619057897478
+  },
+  {
+   "text": "dir",
+   "start": 4.98,
+   "end": 5.08,
+   "type": "word",
+   "logprob": -0.00006806619057897478
+  },
+  {
+   "text": " ",
+   "start": 5.08,
+   "end": 5.1,
+   "type": "spacing",
+   "logprob": -0.000001311301275563892
+  },
+  {
+   "text": "den",
+   "start": 5.1,
+   "end": 5.22,
+   "type": "word",
+   "logprob": -0.000001311301275563892
+  },
+  {
+   "text": " ",
+   "start": 5.22,
+   "end": 5.28,
+   "type": "spacing",
+   "logprob": -0.00020239688456058502
+  },
+  {
+   "text": "Schein",
+   "start": 5.28,
+   "end": 5.5,
+   "type": "word",
+   "logprob": -0.00020239688456058502
+  },
+  {
+   "text": " ",
+   "start": 5.5,
+   "end": 5.54,
+   "type": "spacing",
+   "logprob": -4.768370445162873e-7
+  },
+  {
+   "text": "in",
+   "start": 5.54,
+   "end": 5.6,
+   "type": "word",
+   "logprob": -4.768370445162873e-7
+  },
+  {
+   "text": " ",
+   "start": 5.6,
+   "end": 5.64,
+   "type": "spacing",
+   "logprob": -3.576278118089249e-7
+  },
+  {
+   "text": "die",
+   "start": 5.64,
+   "end": 5.72,
+   "type": "word",
+   "logprob": -3.576278118089249e-7
+  },
+  {
+   "text": " ",
+   "start": 5.72,
+   "end": 5.76,
+   "type": "spacing",
+   "logprob": -0.00004386805812828243
+  },
+  {
+   "text": "Hand",
+   "start": 5.76,
+   "end": 6,
+   "type": "word",
+   "logprob": -0.00004386805812828243
+  },
+  {
+   "text": " ",
+   "start": 6,
+   "end": 6.18,
+   "type": "spacing",
+   "logprob": -0.000003099436753473128
+  },
+  {
+   "text": "und",
+   "start": 6.18,
+   "end": 6.3,
+   "type": "word",
+   "logprob": -0.000003099436753473128
+  },
+  {
+   "text": " ",
+   "start": 6.3,
+   "end": 6.34,
+   "type": "spacing",
+   "logprob": -0.001312705222517252
+  },
+  {
+   "text": "grinst.",
+   "start": 6.34,
+   "end": 6.74,
+   "type": "word",
+   "logprob": -0.0009426585165783763
+  },
+  {
+   "text": " ",
+   "start": 6.74,
+   "end": 6.94,
+   "type": "spacing",
+   "logprob": -0.00033384948619641364
+  },
+  {
+   "text": "Drei",
+   "start": 6.94,
+   "end": 7.12,
+   "type": "word",
+   "logprob": -0.00033384948619641364
+  },
+  {
+   "text": " ",
+   "start": 7.12,
+   "end": 7.16,
+   "type": "spacing",
+   "logprob": -0.000049470632802695036
+  },
+  {
+   "text": "Wochen",
+   "start": 7.16,
+   "end": 7.36,
+   "type": "word",
+   "logprob": -0.000049470632802695036
+  },
+  {
+   "text": " ",
+   "start": 7.36,
+   "end": 7.42,
+   "type": "spacing",
+   "logprob": -0.00005245071224635467
+  },
+  {
+   "text": "vorher:",
+   "start": 7.42,
+   "end": 7.74,
+   "type": "word",
+   "logprob": -0.1455344631124587
+  },
+  {
+   "text": " ",
+   "start": 7.74,
+   "end": 8.26,
+   "type": "spacing",
+   "logprob": -0.6352461576461792
+  },
+  {
+   "text": "Erster",
+   "start": 8.26,
+   "end": 8.56,
+   "type": "word",
+   "logprob": -0.2117883749936785
+  },
+  {
+   "text": " ",
+   "start": 8.56,
+   "end": 8.6,
+   "type": "spacing",
+   "logprob": -0.00008618460560683161
+  },
+  {
+   "text": "Schnee.",
+   "start": 8.6,
+   "end": 8.9,
+   "type": "word",
+   "logprob": -0.00007431529577063754
+  },
+  {
+   "text": " ",
+   "start": 8.9,
+   "end": 8.9,
+   "type": "spacing",
+   "logprob": -0.00005781483559985645
+  },
+  {
+   "text": "Herr",
+   "start": 10.16,
+   "end": 10.28,
+   "type": "word",
+   "logprob": -0.00005781483559985645
+  },
+  {
+   "text": " ",
+   "start": 10.28,
+   "end": 10.36,
+   "type": "spacing",
+   "logprob": -0.0008237544680014253
+  },
+  {
+   "text": "Becker,",
+   "start": 10.36,
+   "end": 10.62,
+   "type": "word",
+   "logprob": -0.000706381796135247
+  },
+  {
+   "text": " ",
+   "start": 10.62,
+   "end": 10.86,
+   "type": "spacing",
+   "logprob": -0.000001311301275563892
+  },
+  {
+   "text": "78,",
+   "start": 10.86,
+   "end": 11.6,
+   "type": "word",
+   "logprob": -0.0000143844484531049
+  },
+  {
+   "text": " ",
+   "start": 11.6,
+   "end": 11.74,
+   "type": "spacing",
+   "logprob": -0.00001764281842042692
+  },
+  {
+   "text": "steht",
+   "start": 11.74,
+   "end": 12.02,
+   "type": "word",
+   "logprob": -0.00001764281842042692
+  },
+  {
+   "text": " ",
+   "start": 12.02,
+   "end": 12.06,
+   "type": "spacing",
+   "logprob": -0.0009940688032656908
+  },
+  {
+   "text": "um",
+   "start": 12.06,
+   "end": 12.16,
+   "type": "word",
+   "logprob": -0.0009940688032656908
+  },
+  {
+   "text": " ",
+   "start": 12.16,
+   "end": 12.22,
+   "type": "spacing",
+   "logprob": -0.008629649877548218
+  },
+  {
+   "text": "6",
+   "start": 12.24,
+   "end": 12.44,
+   "type": "word",
+   "logprob": -0.03365291655063629
+  },
+  {
+   "text": " ",
+   "start": 12.44,
+   "end": 12.52,
+   "type": "spacing",
+   "logprob": -0.14275343716144562
+  },
+  {
+   "text": "Uhr",
+   "start": 12.52,
+   "end": 12.64,
+   "type": "word",
+   "logprob": -0.14275343716144562
+  },
+  {
+   "text": " ",
+   "start": 12.64,
+   "end": 12.72,
+   "type": "spacing",
+   "logprob": -0.000008106198947643861
+  },
+  {
+   "text": "mit",
+   "start": 12.72,
+   "end": 12.84,
+   "type": "word",
+   "logprob": -0.000008106198947643861
+  },
+  {
+   "text": " ",
+   "start": 12.84,
+   "end": 12.88,
+   "type": "spacing",
+   "logprob": -0.006809600163251162
+  },
+  {
+   "text": "Schneeschieber",
+   "start": 12.88,
+   "end": 13.48,
+   "type": "word",
+   "logprob": -0.0026593303285023595
+  },
+  {
+   "text": " ",
+   "start": 13.48,
+   "end": 13.54,
+   "type": "spacing",
+   "logprob": -4.768370445162873e-7
+  },
+  {
+   "text": "und",
+   "start": 13.54,
+   "end": 13.62,
+   "type": "word",
+   "logprob": -4.768370445162873e-7
+  },
+  {
+   "text": " ",
+   "start": 13.62,
+   "end": 13.68,
+   "type": "spacing",
+   "logprob": -0.00008368142152903602
+  },
+  {
+   "text": "kaputtem",
+   "start": 13.68,
+   "end": 14.04,
+   "type": "word",
+   "logprob": -0.0010114498190887389
+  },
+  {
+   "text": " ",
+   "start": 14.04,
+   "end": 14.08,
+   "type": "spacing",
+   "logprob": -0.000048040190449682996
+  },
+  {
+   "text": "Rücken",
+   "start": 14.08,
+   "end": 14.32,
+   "type": "word",
+   "logprob": -0.000048040190449682996
+  },
+  {
+   "text": " ",
+   "start": 14.32,
+   "end": 14.38,
+   "type": "spacing",
+   "logprob": -0.000002622600959512056
+  },
+  {
+   "text": "vor",
+   "start": 14.38,
+   "end": 14.48,
+   "type": "word",
+   "logprob": -0.000002622600959512056
+  },
+  {
+   "text": " ",
+   "start": 14.48,
+   "end": 14.54,
+   "type": "spacing",
+   "logprob": -0.00013410145766101778
+  },
+  {
+   "text": "seinem",
+   "start": 14.54,
+   "end": 14.78,
+   "type": "word",
+   "logprob": -0.00013410145766101778
+  },
+  {
+   "text": " ",
+   "start": 14.78,
+   "end": 14.82,
+   "type": "spacing",
+   "logprob": -0.0004338276921771467
+  },
+  {
+   "text": "Gehweg.",
+   "start": 14.82,
+   "end": 15.22,
+   "type": "word",
+   "logprob": -0.0003417770494706929
+  },
+  {
+   "text": " ",
+   "start": 15.22,
+   "end": 15.78,
+   "type": "spacing",
+   "logprob": -0.4305020868778229
+  },
+  {
+   "text": "Machst",
+   "start": 15.78,
+   "end": 15.96,
+   "type": "word",
+   "logprob": -0.2870077887558485
+  },
+  {
+   "text": " ",
+   "start": 15.96,
+   "end": 16,
+   "type": "spacing",
+   "logprob": -0.0000907141511561349
+  },
+  {
+   "text": "du",
+   "start": 16,
+   "end": 16.079,
+   "type": "word",
+   "logprob": -0.0000907141511561349
+  },
+  {
+   "text": " ",
+   "start": 16.079,
+   "end": 16.12,
+   "type": "spacing",
+   "logprob": -0.000007033323527139146
+  },
+  {
+   "text": "das?",
+   "start": 16.12,
+   "end": 16.3,
+   "type": "word",
+   "logprob": -0.000011563203543119016
+  },
+  {
+   "text": " ",
+   "start": 16.3,
+   "end": 16.66,
+   "type": "spacing",
+   "logprob": -0.000002622600959512056
+  },
+  {
+   "text": "15",
+   "start": 16.66,
+   "end": 17.06,
+   "type": "word",
+   "logprob": -0.0000035166675615982967
+  },
+  {
+   "text": " ",
+   "start": 17.06,
+   "end": 17.14,
+   "type": "spacing",
+   "logprob": -0.00006747018051100895
+  },
+  {
+   "text": "Euro.",
+   "start": 17.14,
+   "end": 17.44,
+   "type": "word",
+   "logprob": -0.00006379874830599874
+  },
+  {
+   "text": " ",
+   "start": 17.44,
+   "end": 18.36,
+   "type": "spacing",
+   "logprob": -0.05606048181653023
+  },
+  {
+   "text": "Zehn",
+   "start": 18.36,
+   "end": 18.52,
+   "type": "word",
+   "logprob": -0.028075478785467567
+  },
+  {
+   "text": " ",
+   "start": 18.52,
+   "end": 18.56,
+   "type": "spacing",
+   "logprob": -0.00005495397272170521
+  },
+  {
+   "text": "Minuten",
+   "start": 18.56,
+   "end": 18.88,
+   "type": "word",
+   "logprob": -0.00005495397272170521
+  },
+  {
+   "text": " ",
+   "start": 18.88,
+   "end": 18.92,
+   "type": "spacing",
+   "logprob": -0.000015735502529423684
+  },
+  {
+   "text": "später",
+   "start": 18.92,
+   "end": 19.22,
+   "type": "word",
+   "logprob": -0.000015735502529423684
+  },
+  {
+   "text": " ",
+   "start": 19.22,
+   "end": 19.26,
+   "type": "spacing",
+   "logprob": -0.00011264643399044871
+  },
+  {
+   "text": "ist",
+   "start": 19.26,
+   "end": 19.4,
+   "type": "word",
+   "logprob": -0.00011264643399044871
+  },
+  {
+   "text": " ",
+   "start": 19.4,
+   "end": 19.46,
+   "type": "spacing",
+   "logprob": -0.0000040531076592742465
+  },
+  {
+   "text": "alles",
+   "start": 19.46,
+   "end": 19.66,
+   "type": "word",
+   "logprob": -0.0000040531076592742465
+  },
+  {
+   "text": " ",
+   "start": 19.66,
+   "end": 19.7,
+   "type": "spacing",
+   "logprob": -0.000026702524337451905
+  },
+  {
+   "text": "frei.",
+   "start": 19.7,
+   "end": 19.94,
+   "type": "word",
+   "logprob": -0.000021505070571947725
+  },
+  {
+   "text": " ",
+   "start": 19.94,
+   "end": 20.34,
+   "type": "spacing",
+   "logprob": -0.00011574551899684593
+  },
+  {
+   "text": "Abends",
+   "start": 20.34,
+   "end": 20.58,
+   "type": "word",
+   "logprob": -0.00010311067793130253
+  },
+  {
+   "text": " ",
+   "start": 20.58,
+   "end": 20.68,
+   "type": "spacing",
+   "logprob": -0.00033420699764974415
+  },
+  {
+   "text": "postet",
+   "start": 20.68,
+   "end": 21,
+   "type": "word",
+   "logprob": -0.00022431464594774297
+  },
+  {
+   "text": " ",
+   "start": 21,
+   "end": 21.04,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "er",
+   "start": 21.04,
+   "end": 21.12,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 21.12,
+   "end": 21.16,
+   "type": "spacing",
+   "logprob": -0.00004577531944960356
+  },
+  {
+   "text": "dich",
+   "start": 21.16,
+   "end": 21.3,
+   "type": "word",
+   "logprob": -0.00004577531944960356
+  },
+  {
+   "text": " ",
+   "start": 21.3,
+   "end": 21.32,
+   "type": "spacing",
+   "logprob": -0.000001311301275563892
+  },
+  {
+   "text": "in",
+   "start": 21.32,
+   "end": 21.38,
+   "type": "word",
+   "logprob": -0.000001311301275563892
+  },
+  {
+   "text": " ",
+   "start": 21.38,
+   "end": 21.42,
+   "type": "spacing",
+   "logprob": -0.00000250339189733495
+  },
+  {
+   "text": "die",
+   "start": 21.42,
+   "end": 21.52,
+   "type": "word",
+   "logprob": -0.00000250339189733495
+  },
+  {
+   "text": " ",
+   "start": 21.52,
+   "end": 21.56,
+   "type": "spacing",
+   "logprob": -0.00009572047565598041
+  },
+  {
+   "text": "WhatsApp-Gruppe",
+   "start": 21.56,
+   "end": 22.2,
+   "type": "word",
+   "logprob": -0.00026127284315104286
+  },
+  {
+   "text": " ",
+   "start": 22.2,
+   "end": 22.24,
+   "type": "spacing",
+   "logprob": -0.0000014305104514278355
+  },
+  {
+   "text": "der",
+   "start": 22.24,
+   "end": 22.34,
+   "type": "word",
+   "logprob": -0.0000014305104514278355
+  },
+  {
+   "text": " ",
+   "start": 22.34,
+   "end": 22.38,
+   "type": "spacing",
+   "logprob": -0.00011574551899684593
+  },
+  {
+   "text": "Straße.",
+   "start": 22.38,
+   "end": 22.78,
+   "type": "word",
+   "logprob": -0.00012950342248326967
+  },
+  {
+   "text": " ",
+   "start": 22.78,
+   "end": 23.16,
+   "type": "spacing",
+   "logprob": -0.005511564668267965
+  },
+  {
+   "text": "Elf",
+   "start": 23.16,
+   "end": 23.36,
+   "type": "word",
+   "logprob": -0.005511564668267965
+  },
+  {
+   "text": " ",
+   "start": 23.36,
+   "end": 23.42,
+   "type": "spacing",
+   "logprob": -0.00005781483559985645
+  },
+  {
+   "text": "Nachrichten.",
+   "start": 23.42,
+   "end": 23.94,
+   "type": "word",
+   "logprob": -0.00011560795458838886
+  },
+  {
+   "text": " ",
+   "start": 23.94,
+   "end": 24.3,
+   "type": "spacing",
+   "logprob": -0.00006544376083184034
+  },
+  {
+   "text": "Alle",
+   "start": 24.3,
+   "end": 24.46,
+   "type": "word",
+   "logprob": -0.00006544376083184034
+  },
+  {
+   "text": " ",
+   "start": 24.46,
+   "end": 24.5,
+   "type": "spacing",
+   "logprob": -0.000056622808187967166
+  },
+  {
+   "text": "wollen",
+   "start": 24.5,
+   "end": 24.74,
+   "type": "word",
+   "logprob": -0.000056622808187967166
+  },
+  {
+   "text": " ",
+   "start": 24.74,
+   "end": 24.78,
+   "type": "spacing",
+   "logprob": -0.0000358813522325363
+  },
+  {
+   "text": "dich.",
+   "start": 24.78,
+   "end": 24.96,
+   "type": "word",
+   "logprob": -0.000029444178017001833
+  },
+  {
+   "text": " ",
+   "start": 24.96,
+   "end": 25.44,
+   "type": "spacing",
+   "logprob": -0.00021801002731081098
+  },
+  {
+   "text": "Problem:",
+   "start": 25.44,
+   "end": 25.84,
+   "type": "word",
+   "logprob": -0.0005438938551378669
+  },
+  {
+   "text": " ",
+   "start": 25.84,
+   "end": 26.2,
+   "type": "spacing",
+   "logprob": -0.00023064337437972426
+  },
+  {
+   "text": "Um",
+   "start": 26.2,
+   "end": 26.28,
+   "type": "word",
+   "logprob": -0.00023064337437972426
+  },
+  {
+   "text": " ",
+   "start": 26.28,
+   "end": 26.34,
+   "type": "spacing",
+   "logprob": -0.00014149141497910023
+  },
+  {
+   "text": "7",
+   "start": 26.34,
+   "end": 26.56,
+   "type": "word",
+   "logprob": -0.0000805822346592322
+  },
+  {
+   "text": " ",
+   "start": 26.56,
+   "end": 26.64,
+   "type": "spacing",
+   "logprob": -0.00010680581908673048
+  },
+  {
+   "text": "Uhr",
+   "start": 26.64,
+   "end": 26.78,
+   "type": "word",
+   "logprob": -0.00010680581908673048
+  },
+  {
+   "text": " ",
+   "start": 26.78,
+   "end": 26.84,
+   "type": "spacing",
+   "logprob": -0.00007414542778860778
+  },
+  {
+   "text": "muss",
+   "start": 26.84,
+   "end": 26.98,
+   "type": "word",
+   "logprob": -0.00007414542778860778
+  },
+  {
+   "text": " ",
+   "start": 26.98,
+   "end": 27.02,
+   "type": "spacing",
+   "logprob": -1.1920928244535389e-7
+  },
+  {
+   "text": "der",
+   "start": 27.02,
+   "end": 27.12,
+   "type": "word",
+   "logprob": -1.1920928244535389e-7
+  },
+  {
+   "text": " ",
+   "start": 27.12,
+   "end": 27.18,
+   "type": "spacing",
+   "logprob": -0.00022873646230436862
+  },
+  {
+   "text": "Gehweg",
+   "start": 27.18,
+   "end": 27.48,
+   "type": "word",
+   "logprob": -0.000179929040314164
+  },
+  {
+   "text": " ",
+   "start": 27.48,
+   "end": 27.52,
+   "type": "spacing",
+   "logprob": -0.000042199197196168825
+  },
+  {
+   "text": "frei",
+   "start": 27.52,
+   "end": 27.72,
+   "type": "word",
+   "logprob": -0.000042199197196168825
+  },
+  {
+   "text": " ",
+   "start": 27.72,
+   "end": 27.78,
+   "type": "spacing",
+   "logprob": -0.000015735502529423684
+  },
+  {
+   "text": "sein.",
+   "start": 27.78,
+   "end": 28,
+   "type": "word",
+   "logprob": -0.00001273145312552515
+  },
+  {
+   "text": " ",
+   "start": 28,
+   "end": 28.44,
+   "type": "spacing",
+   "logprob": -0.00011312322021694854
+  },
+  {
+   "text": "Dein",
+   "start": 28.44,
+   "end": 28.6,
+   "type": "word",
+   "logprob": -0.00011312322021694854
+  },
+  {
+   "text": " ",
+   "start": 28.6,
+   "end": 28.64,
+   "type": "spacing",
+   "logprob": -0.000023603161025675945
+  },
+  {
+   "text": "Wecker",
+   "start": 28.64,
+   "end": 28.88,
+   "type": "word",
+   "logprob": -0.00019245762026306087
+  },
+  {
+   "text": " ",
+   "start": 28.88,
+   "end": 28.94,
+   "type": "spacing",
+   "logprob": -0.00011932138295378536
+  },
+  {
+   "text": "klingelt",
+   "start": 28.94,
+   "end": 29.24,
+   "type": "word",
+   "logprob": -0.00008432109689238132
+  },
+  {
+   "text": " ",
+   "start": 29.24,
+   "end": 29.28,
+   "type": "spacing",
+   "logprob": -0.000846266164444387
+  },
+  {
+   "text": "um",
+   "start": 29.28,
+   "end": 29.36,
+   "type": "word",
+   "logprob": -0.000846266164444387
+  },
+  {
+   "text": " ",
+   "start": 29.36,
+   "end": 29.42,
+   "type": "spacing",
+   "logprob": -0.011058235540986061
+  },
+  {
+   "text": "5.",
+   "start": 29.42,
+   "end": 29.66,
+   "type": "word",
+   "logprob": -0.0019803890681941994
+  },
+  {
+   "text": " ",
+   "start": 29.66,
+   "end": 29.98,
+   "type": "spacing",
+   "logprob": -0.0000612716976320371
+  },
+  {
+   "text": "Du",
+   "start": 29.98,
+   "end": 30.04,
+   "type": "word",
+   "logprob": -0.0000612716976320371
+  },
+  {
+   "text": " ",
+   "start": 30.04,
+   "end": 30.1,
+   "type": "spacing",
+   "logprob": -0.0005528590409085155
+  },
+  {
+   "text": "streust",
+   "start": 30.1,
+   "end": 30.42,
+   "type": "word",
+   "logprob": -0.0013588206909064735
+  },
+  {
+   "text": " ",
+   "start": 30.42,
+   "end": 30.48,
+   "type": "spacing",
+   "logprob": -0.00010668662434909493
+  },
+  {
+   "text": "Salz.",
+   "start": 30.48,
+   "end": 30.8,
+   "type": "word",
+   "logprob": -0.00019620704697445034
+  },
+  {
+   "text": " ",
+   "start": 30.8,
+   "end": 31.16,
+   "type": "spacing",
+   "logprob": -0.000008702239938429557
+  },
+  {
+   "text": "Dann",
+   "start": 31.16,
+   "end": 31.34,
+   "type": "word",
+   "logprob": -0.000008702239938429557
+  },
+  {
+   "text": " ",
+   "start": 31.34,
+   "end": 31.42,
+   "type": "spacing",
+   "logprob": -0.00006294052582234144
+  },
+  {
+   "text": "klingelt",
+   "start": 31.42,
+   "end": 31.7,
+   "type": "word",
+   "logprob": -0.00005087115005153464
+  },
+  {
+   "text": " ",
+   "start": 31.7,
+   "end": 31.74,
+   "type": "spacing",
+   "logprob": -0.000004410734163684538
+  },
+  {
+   "text": "das",
+   "start": 31.74,
+   "end": 31.88,
+   "type": "word",
+   "logprob": -0.000004410734163684538
+  },
+  {
+   "text": " ",
+   "start": 31.88,
+   "end": 31.94,
+   "type": "spacing",
+   "logprob": -0.00021526881027966738
+  },
+  {
+   "text": "Ordnungsamt.",
+   "start": 31.94,
+   "end": 32.5,
+   "type": "word",
+   "logprob": -0.00037815790286307066
+  },
+  {
+   "text": " ",
+   "start": 32.5,
+   "end": 32.86,
+   "type": "spacing",
+   "logprob": -0.0014146092580631375
+  },
+  {
+   "text": "Streusalz",
+   "start": 32.86,
+   "end": 33.46,
+   "type": "word",
+   "logprob": -0.0008610863896036688
+  },
+  {
+   "text": " ",
+   "start": 33.46,
+   "end": 33.62,
+   "type": "spacing",
+   "logprob": -0.000005245195097813848
+  },
+  {
+   "text": "ist",
+   "start": 33.62,
+   "end": 33.76,
+   "type": "word",
+   "logprob": -0.000005245195097813848
+  },
+  {
+   "text": " ",
+   "start": 33.76,
+   "end": 33.78,
+   "type": "spacing",
+   "logprob": -9.536738616588991e-7
+  },
+  {
+   "text": "hier",
+   "start": 33.78,
+   "end": 33.92,
+   "type": "word",
+   "logprob": -9.536738616588991e-7
+  },
+  {
+   "text": " ",
+   "start": 33.92,
+   "end": 33.96,
+   "type": "spacing",
+   "logprob": -0.00004577531944960356
+  },
+  {
+   "text": "verboten.",
+   "start": 33.96,
+   "end": 34.42,
+   "type": "word",
+   "logprob": -0.00019050835963854397
+  },
+  {
+   "text": " ",
+   "start": 34.42,
+   "end": 34.78,
+   "type": "spacing",
+   "logprob": -0.00004029192859889008
+  },
+  {
+   "text": "Ab",
+   "start": 34.78,
+   "end": 34.88,
+   "type": "word",
+   "logprob": -0.00004029192859889008
+  },
+  {
+   "text": " ",
+   "start": 34.88,
+   "end": 34.92,
+   "type": "spacing",
+   "logprob": -0.0008411445305682719
+  },
+  {
+   "text": "jetzt",
+   "start": 34.92,
+   "end": 35.14,
+   "type": "word",
+   "logprob": -0.0008411445305682719
+  },
+  {
+   "text": " ",
+   "start": 35.14,
+   "end": 35.18,
+   "type": "spacing",
+   "logprob": -0.0005235493299551308
+  },
+  {
+   "text": "streust",
+   "start": 35.18,
+   "end": 35.5,
+   "type": "word",
+   "logprob": -0.0010959910827555827
+  },
+  {
+   "text": " ",
+   "start": 35.5,
+   "end": 35.52,
+   "type": "spacing",
+   "logprob": -0.000019073304429184645
+  },
+  {
+   "text": "du",
+   "start": 35.52,
+   "end": 35.6,
+   "type": "word",
+   "logprob": -0.000019073304429184645
+  },
+  {
+   "text": " ",
+   "start": 35.6,
+   "end": 35.64,
+   "type": "spacing",
+   "logprob": -0.22702224552631378
+  },
+  {
+   "text": "Split.",
+   "start": 35.64,
+   "end": 35.92,
+   "type": "word",
+   "logprob": -0.18918878084544608
+  },
+  {
+   "text": " ",
+   "start": 35.92,
+   "end": 36.3,
+   "type": "spacing",
+   "logprob": -0.000010967194612021558
+  },
+  {
+   "text": "Dann",
+   "start": 36.3,
+   "end": 36.5,
+   "type": "word",
+   "logprob": -0.000010967194612021558
+  },
+  {
+   "text": " ",
+   "start": 36.5,
+   "end": 36.62,
+   "type": "spacing",
+   "logprob": -0.00004684815212385729
+  },
+  {
+   "text": "zwei",
+   "start": 36.62,
+   "end": 36.8,
+   "type": "word",
+   "logprob": -0.00004684815212385729
+  },
+  {
+   "text": " ",
+   "start": 36.8,
+   "end": 36.86,
+   "type": "spacing",
+   "logprob": -0.000045060096454108134
+  },
+  {
+   "text": "Wochen",
+   "start": 36.86,
+   "end": 37.06,
+   "type": "word",
+   "logprob": -0.000045060096454108134
+  },
+  {
+   "text": " ",
+   "start": 37.06,
+   "end": 37.12,
+   "type": "spacing",
+   "logprob": -0.0000655629628454335
+  },
+  {
+   "text": "Sonne.",
+   "start": 37.12,
+   "end": 37.36,
+   "type": "word",
+   "logprob": -0.002736079580548297
+  },
+  {
+   "text": " ",
+   "start": 37.36,
+   "end": 37.68,
+   "type": "spacing",
+   "logprob": -0.00009262132516596466
+  },
+  {
+   "text": "Kein",
+   "start": 37.68,
+   "end": 37.86,
+   "type": "word",
+   "logprob": -0.00009262132516596466
+  },
+  {
+   "text": " ",
+   "start": 37.86,
+   "end": 37.92,
+   "type": "spacing",
+   "logprob": -0.00005721882189391181
+  },
+  {
+   "text": "Schnee,",
+   "start": 37.92,
+   "end": 38.2,
+   "type": "word",
+   "logprob": -0.000049691839129601636
+  },
+  {
+   "text": " ",
+   "start": 38.2,
+   "end": 38.42,
+   "type": "spacing",
+   "logprob": -0.000015020257706055418
+  },
+  {
+   "text": "kein",
+   "start": 38.42,
+   "end": 38.58,
+   "type": "word",
+   "logprob": -0.000015020257706055418
+  },
+  {
+   "text": " ",
+   "start": 38.58,
+   "end": 38.64,
+   "type": "spacing",
+   "logprob": -0.000017523612768854946
+  },
+  {
+   "text": "Geld.",
+   "start": 38.64,
+   "end": 38.92,
+   "type": "word",
+   "logprob": -0.000014376517765413154
+  },
+  {
+   "text": " ",
+   "start": 38.92,
+   "end": 39.44,
+   "type": "spacing",
+   "logprob": -0.000004887569048150908
+  },
+  {
+   "text": "Also",
+   "start": 39.44,
+   "end": 39.62,
+   "type": "word",
+   "logprob": -0.000004887569048150908
+  },
+  {
+   "text": " ",
+   "start": 39.62,
+   "end": 39.66,
+   "type": "spacing",
+   "logprob": -0.0005003153928555548
+  },
+  {
+   "text": "verkaufst",
+   "start": 39.66,
+   "end": 40.04,
+   "type": "word",
+   "logprob": -0.000656467620501644
+  },
+  {
+   "text": " ",
+   "start": 40.04,
+   "end": 40.08,
+   "type": "spacing",
+   "logprob": -0.000005602820692729438
+  },
+  {
+   "text": "du",
+   "start": 40.08,
+   "end": 40.16,
+   "type": "word",
+   "logprob": -0.000005602820692729438
+  },
+  {
+   "text": " ",
+   "start": 40.16,
+   "end": 40.2,
+   "type": "spacing",
+   "logprob": -0.000010013530300057027
+  },
+  {
+   "text": "eine",
+   "start": 40.2,
+   "end": 40.36,
+   "type": "word",
+   "logprob": -0.000010013530300057027
+  },
+  {
+   "text": " ",
+   "start": 40.36,
+   "end": 40.4,
+   "type": "spacing",
+   "logprob": -0.00011991735664196312
+  },
+  {
+   "text": "Winterpauschale.",
+   "start": 40.4,
+   "end": 41.14,
+   "type": "word",
+   "logprob": -0.0031449411219455214
+  },
+  {
+   "text": " ",
+   "start": 41.14,
+   "end": 41.46,
+   "type": "spacing",
+   "logprob": -0.0000010728830375228426
+  },
+  {
+   "text": "60",
+   "start": 41.46,
+   "end": 41.82,
+   "type": "word",
+   "logprob": -0.000003993499262833211
+  },
+  {
+   "text": " ",
+   "start": 41.82,
+   "end": 41.9,
+   "type": "spacing",
+   "logprob": -0.0000561460001335945
+  },
+  {
+   "text": "Euro",
+   "start": 41.9,
+   "end": 42.1,
+   "type": "word",
+   "logprob": -0.0000561460001335945
+  },
+  {
+   "text": " ",
+   "start": 42.1,
+   "end": 42.14,
+   "type": "spacing",
+   "logprob": -0.0001003691868390888
+  },
+  {
+   "text": "im",
+   "start": 42.14,
+   "end": 42.22,
+   "type": "word",
+   "logprob": -0.0001003691868390888
+  },
+  {
+   "text": " ",
+   "start": 42.22,
+   "end": 42.26,
+   "type": "spacing",
+   "logprob": -0.000055549986427649856
+  },
+  {
+   "text": "Monat,",
+   "start": 42.26,
+   "end": 42.58,
+   "type": "word",
+   "logprob": -0.046908287908687875
+  },
+  {
+   "text": " ",
+   "start": 42.58,
+   "end": 42.82,
+   "type": "spacing",
+   "logprob": -0.00014745102089364082
+  },
+  {
+   "text": "Schnee",
+   "start": 42.82,
+   "end": 43.06,
+   "type": "word",
+   "logprob": -0.00014745102089364082
+  },
+  {
+   "text": " ",
+   "start": 43.06,
+   "end": 43.12,
+   "type": "spacing",
+   "logprob": -0.0000040531076592742465
+  },
+  {
+   "text": "oder",
+   "start": 43.12,
+   "end": 43.28,
+   "type": "word",
+   "logprob": -0.0000040531076592742465
+  },
+  {
+   "text": " ",
+   "start": 43.28,
+   "end": 43.32,
+   "type": "spacing",
+   "logprob": -0.00004160317621426657
+  },
+  {
+   "text": "nicht.",
+   "start": 43.32,
+   "end": 43.56,
+   "type": "word",
+   "logprob": -0.00013840870451531373
+  },
+  {
+   "text": " ",
+   "start": 43.56,
+   "end": 43.96,
+   "type": "spacing",
+   "logprob": -0.0000015497195136049413
+  },
+  {
+   "text": "Und",
+   "start": 43.96,
+   "end": 44.08,
+   "type": "word",
+   "logprob": -0.0000015497195136049413
+  },
+  {
+   "text": " ",
+   "start": 44.08,
+   "end": 44.16,
+   "type": "spacing",
+   "logprob": -0.00003814624506048858
+  },
+  {
+   "text": "keiner",
+   "start": 44.16,
+   "end": 44.44,
+   "type": "word",
+   "logprob": -0.00003814624506048858
+  },
+  {
+   "text": " ",
+   "start": 44.44,
+   "end": 44.48,
+   "type": "spacing",
+   "logprob": -0.00010334911348763853
+  },
+  {
+   "text": "kündigt.",
+   "start": 44.48,
+   "end": 44.9,
+   "type": "word",
+   "logprob": -0.00014905109048868326
+  },
+  {
+   "text": " ",
+   "start": 44.9,
+   "end": 45.08,
+   "type": "spacing",
+   "logprob": -0.00018130090029444546
+  },
+  {
+   "text": "Komisch,",
+   "start": 45.08,
+   "end": 45.4,
+   "type": "word",
+   "logprob": -0.00007472312586287444
+  },
+  {
+   "text": " ",
+   "start": 45.4,
+   "end": 45.5,
+   "type": "spacing",
+   "logprob": -0.000013232143828645349
+  },
+  {
+   "text": "oder?",
+   "start": 45.5,
+   "end": 45.66,
+   "type": "word",
+   "logprob": -0.000010967184425680899
+  },
+  {
+   "text": " ",
+   "start": 45.66,
+   "end": 46.1,
+   "type": "spacing",
+   "logprob": -0.000042914423829643056
+  },
+  {
+   "text": "Bei",
+   "start": 46.1,
+   "end": 46.24,
+   "type": "word",
+   "logprob": -0.000042914423829643056
+  },
+  {
+   "text": " ",
+   "start": 46.24,
+   "end": 46.3,
+   "type": "spacing",
+   "logprob": -0.000005364403477869928
+  },
+  {
+   "text": "50",
+   "start": 46.3,
+   "end": 46.66,
+   "type": "word",
+   "logprob": -0.000002622599595270003
+  },
+  {
+   "text": " ",
+   "start": 46.66,
+   "end": 46.7,
+   "type": "spacing",
+   "logprob": -0.00007760223525110632
+  },
+  {
+   "text": "Häusern",
+   "start": 46.7,
+   "end": 47.04,
+   "type": "word",
+   "logprob": -0.00027255284034514
+  },
+  {
+   "text": " ",
+   "start": 47.04,
+   "end": 47.34,
+   "type": "spacing",
+   "logprob": -0.00006794698856538162
+  },
+  {
+   "text": "reicht",
+   "start": 47.34,
+   "end": 47.54,
+   "type": "word",
+   "logprob": -0.00006794698856538162
+  },
+  {
+   "text": " ",
+   "start": 47.54,
+   "end": 47.58,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "die",
+   "start": 47.58,
+   "end": 47.66,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 47.66,
+   "end": 47.72,
+   "type": "spacing",
+   "logprob": -0.00003111314072157256
+  },
+  {
+   "text": "Schaufel",
+   "start": 47.72,
+   "end": 48.02,
+   "type": "word",
+   "logprob": -0.00010841024095498142
+  },
+  {
+   "text": " ",
+   "start": 48.02,
+   "end": 48.08,
+   "type": "spacing",
+   "logprob": -0.0006462631281465292
+  },
+  {
+   "text": "nicht",
+   "start": 48.08,
+   "end": 48.24,
+   "type": "word",
+   "logprob": -0.0006462631281465292
+  },
+  {
+   "text": " ",
+   "start": 48.24,
+   "end": 48.28,
+   "type": "spacing",
+   "logprob": -0.000004887569048150908
+  },
+  {
+   "text": "mehr.",
+   "start": 48.28,
+   "end": 48.46,
+   "type": "word",
+   "logprob": -0.000004005422647423984
+  },
+  {
+   "text": " ",
+   "start": 48.46,
+   "end": 49.02,
+   "type": "spacing",
+   "logprob": -0.00001537788011773955
+  },
+  {
+   "text": "Du",
+   "start": 49.02,
+   "end": 49.08,
+   "type": "word",
+   "logprob": -0.00001537788011773955
+  },
+  {
+   "text": " ",
+   "start": 49.08,
+   "end": 49.16,
+   "type": "spacing",
+   "logprob": -0.00013660451804753393
+  },
+  {
+   "text": "kaufst",
+   "start": 49.16,
+   "end": 49.42,
+   "type": "word",
+   "logprob": -0.00003917830675466879
+  },
+  {
+   "text": " ",
+   "start": 49.42,
+   "end": 49.46,
+   "type": "spacing",
+   "logprob": -0.000010967194612021558
+  },
+  {
+   "text": "eine",
+   "start": 49.46,
+   "end": 49.62,
+   "type": "word",
+   "logprob": -0.000010967194612021558
+  },
+  {
+   "text": " ",
+   "start": 49.62,
+   "end": 49.68,
+   "type": "spacing",
+   "logprob": -0.004780529998242855
+  },
+  {
+   "text": "Schneefräse",
+   "start": 49.68,
+   "end": 50.26,
+   "type": "word",
+   "logprob": -0.002803022021411876
+  },
+  {
+   "text": " ",
+   "start": 50.26,
+   "end": 50.66,
+   "type": "spacing",
+   "logprob": -0.0000015497195136049413
+  },
+  {
+   "text": "und",
+   "start": 50.66,
+   "end": 50.76,
+   "type": "word",
+   "logprob": -0.0000015497195136049413
+  },
+  {
+   "text": " ",
+   "start": 50.76,
+   "end": 50.82,
+   "type": "spacing",
+   "logprob": -0.00012039413559250534
+  },
+  {
+   "text": "fährst",
+   "start": 50.82,
+   "end": 51.06,
+   "type": "word",
+   "logprob": -0.00018969182497130532
+  },
+  {
+   "text": " ",
+   "start": 51.06,
+   "end": 51.1,
+   "type": "spacing",
+   "logprob": -0.000010013530300057027
+  },
+  {
+   "text": "eine",
+   "start": 51.1,
+   "end": 51.24,
+   "type": "word",
+   "logprob": -0.000010013530300057027
+  },
+  {
+   "text": " ",
+   "start": 51.24,
+   "end": 51.3,
+   "type": "spacing",
+   "logprob": -0.0001517419150331989
+  },
+  {
+   "text": "feste",
+   "start": 51.3,
+   "end": 51.58,
+   "type": "word",
+   "logprob": -0.0001517419150331989
+  },
+  {
+   "text": " ",
+   "start": 51.58,
+   "end": 51.62,
+   "type": "spacing",
+   "logprob": -0.0005763299996033311
+  },
+  {
+   "text": "Route.",
+   "start": 51.64,
+   "end": 51.92,
+   "type": "word",
+   "logprob": -0.00048182471315764513
+  },
+  {
+   "text": " ",
+   "start": 51.92,
+   "end": 52.54,
+   "type": "spacing",
+   "logprob": -0.00005280832192511298
+  },
+  {
+   "text": "50",
+   "start": 52.54,
+   "end": 52.92,
+   "type": "word",
+   "logprob": -0.0000028014133022224996
+  },
+  {
+   "text": " ",
+   "start": 52.92,
+   "end": 52.96,
+   "type": "spacing",
+   "logprob": -0.00009142934868577868
+  },
+  {
+   "text": "Häuser",
+   "start": 52.96,
+   "end": 53.26,
+   "type": "word",
+   "logprob": -0.00013497507219047597
+  },
+  {
+   "text": " ",
+   "start": 53.26,
+   "end": 53.52,
+   "type": "spacing",
+   "logprob": -0.049450092017650604
+  },
+  {
+   "text": "je",
+   "start": 53.52,
+   "end": 53.6,
+   "type": "word",
+   "logprob": -0.049450092017650604
+  },
+  {
+   "text": " ",
+   "start": 53.6,
+   "end": 53.66,
+   "type": "spacing",
+   "logprob": -4.768370445162873e-7
+  },
+  {
+   "text": "60",
+   "start": 53.66,
+   "end": 54,
+   "type": "word",
+   "logprob": -0.00000405310248652313
+  },
+  {
+   "text": " ",
+   "start": 54,
+   "end": 54.1,
+   "type": "spacing",
+   "logprob": -0.000048636207793606445
+  },
+  {
+   "text": "Euro.",
+   "start": 54.1,
+   "end": 54.34,
+   "type": "word",
+   "logprob": -0.000039576537164975886
+  },
+  {
+   "text": " ",
+   "start": 54.34,
+   "end": 54.78,
+   "type": "spacing",
+   "logprob": -0.000858415151014924
+  },
+  {
+   "text": "Glückwunsch.",
+   "start": 54.78,
+   "end": 55.28,
+   "type": "word",
+   "logprob": -0.023589720231636118
+  },
+  {
+   "text": " ",
+   "start": 55.28,
+   "end": 55.5,
+   "type": "spacing",
+   "logprob": -9.536738616588991e-7
+  },
+  {
+   "text": "3.000",
+   "start": 55.5,
+   "end": 56.04,
+   "type": "word",
+   "logprob": -0.0032109804419178543
+  },
+  {
+   "text": " ",
+   "start": 56.04,
+   "end": 56.14,
+   "type": "spacing",
+   "logprob": -0.0001070442158379592
+  },
+  {
+   "text": "Euro",
+   "start": 56.14,
+   "end": 56.34,
+   "type": "word",
+   "logprob": -0.0001070442158379592
+  },
+  {
+   "text": " ",
+   "start": 56.34,
+   "end": 56.38,
+   "type": "spacing",
+   "logprob": -0.00005745722592109814
+  },
+  {
+   "text": "im",
+   "start": 56.38,
+   "end": 56.46,
+   "type": "word",
+   "logprob": -0.00005745722592109814
+  },
+  {
+   "text": " ",
+   "start": 56.46,
+   "end": 56.5,
+   "type": "spacing",
+   "logprob": -0.00008225102646974847
+  },
+  {
+   "text": "Monat.",
+   "start": 56.5,
+   "end": 56.8,
+   "type": "word",
+   "logprob": -0.00006870146770173353
+  },
+  {
+   "text": " ",
+   "start": 56.8,
+   "end": 57.3,
+   "type": "spacing",
+   "logprob": -0.00008368142152903602
+  },
+  {
+   "text": "Moment.",
+   "start": 57.3,
+   "end": 57.64,
+   "type": "word",
+   "logprob": -0.0032802502828417346
+  },
+  {
+   "text": " ",
+   "start": 57.64,
+   "end": 58.12,
+   "type": "spacing",
+   "logprob": -0.00009011816291604191
+  },
+  {
+   "text": "Deutschland-Check.",
+   "start": 58.12,
+   "end": 58.82,
+   "type": "word",
+   "logprob": -0.009090890056136737
+  },
+  {
+   "text": " ",
+   "start": 58.82,
+   "end": 59.2,
+   "type": "spacing",
+   "logprob": -0.00012158608296886086
+  },
+  {
+   "text": "Schnee",
+   "start": 59.2,
+   "end": 59.42,
+   "type": "word",
+   "logprob": -0.00012158608296886086
+  },
+  {
+   "text": " ",
+   "start": 59.42,
+   "end": 59.46,
+   "type": "spacing",
+   "logprob": -0.0011859057703986764
+  },
+  {
+   "text": "gibt's",
+   "start": 59.48,
+   "end": 59.7,
+   "type": "word",
+   "logprob": -0.0008635244287233945
+  },
+  {
+   "text": " ",
+   "start": 59.7,
+   "end": 59.74,
+   "type": "spacing",
+   "logprob": -0.0000040531076592742465
+  },
+  {
+   "text": "nur",
+   "start": 59.74,
+   "end": 59.86,
+   "type": "word",
+   "logprob": -0.0000040531076592742465
+  },
+  {
+   "text": " ",
+   "start": 59.86,
+   "end": 59.94,
+   "type": "spacing",
+   "logprob": -0.00009727005090098828
+  },
+  {
+   "text": "vier",
+   "start": 59.94,
+   "end": 60.1,
+   "type": "word",
+   "logprob": -0.00009727005090098828
+  },
+  {
+   "text": " ",
+   "start": 60.1,
+   "end": 60.14,
+   "type": "spacing",
+   "logprob": -0.00007772143726469949
+  },
+  {
+   "text": "Monate.",
+   "start": 60.14,
+   "end": 60.54,
+   "type": "word",
+   "logprob": -0.0001283894879244534
+  },
+  {
+   "text": " ",
+   "start": 60.54,
+   "end": 60.92,
+   "type": "spacing",
+   "logprob": -0.00000965590606938349
+  },
+  {
+   "text": "Dann",
+   "start": 60.92,
+   "end": 61.08,
+   "type": "word",
+   "logprob": -0.00000965590606938349
+  },
+  {
+   "text": " ",
+   "start": 61.08,
+   "end": 61.12,
+   "type": "spacing",
+   "logprob": -0.007311609573662281
+  },
+  {
+   "text": "Split,",
+   "start": 61.12,
+   "end": 61.42,
+   "type": "word",
+   "logprob": -0.006093127187303556
+  },
+  {
+   "text": " ",
+   "start": 61.42,
+   "end": 61.66,
+   "type": "spacing",
+   "logprob": -0.00013696208770852536
+  },
+  {
+   "text": "Fräse,",
+   "start": 61.66,
+   "end": 62.04,
+   "type": "word",
+   "logprob": -0.000099094996883764
+  },
+  {
+   "text": " ",
+   "start": 62.04,
+   "end": 62.32,
+   "type": "spacing",
+   "logprob": -0.00011252723925281316
+  },
+  {
+   "text": "Haftpflicht",
+   "start": 62.32,
+   "end": 62.92,
+   "type": "word",
+   "logprob": -0.0013888204861855643
+  },
+  {
+   "text": " ",
+   "start": 62.92,
+   "end": 63.16,
+   "type": "spacing",
+   "logprob": -0.0000014305104514278355
+  },
+  {
+   "text": "und",
+   "start": 63.16,
+   "end": 63.26,
+   "type": "word",
+   "logprob": -0.0000014305104514278355
+  },
+  {
+   "text": " ",
+   "start": 63.26,
+   "end": 63.32,
+   "type": "spacing",
+   "logprob": -0.00004625213477993384
+  },
+  {
+   "text": "Steuern.",
+   "start": 63.32,
+   "end": 63.7,
+   "type": "word",
+   "logprob": -0.00007004738517935039
+  },
+  {
+   "text": " ",
+   "start": 63.7,
+   "end": 64.04,
+   "type": "spacing",
+   "logprob": -0.0035259476862847805
+  },
+  {
+   "text": "Übers",
+   "start": 64.04,
+   "end": 64.26,
+   "type": "word",
+   "logprob": -0.0035259476862847805
+  },
+  {
+   "text": " ",
+   "start": 64.26,
+   "end": 64.3,
+   "type": "spacing",
+   "logprob": -0.00008689979586051777
+  },
+  {
+   "text": "Jahr",
+   "start": 64.3,
+   "end": 64.42,
+   "type": "word",
+   "logprob": -0.00008689979586051777
+  },
+  {
+   "text": " ",
+   "start": 64.42,
+   "end": 64.459,
+   "type": "spacing",
+   "logprob": -0.00004172238186583854
+  },
+  {
+   "text": "bleiben",
+   "start": 64.459,
+   "end": 64.7,
+   "type": "word",
+   "logprob": -0.00004172238186583854
+  },
+  {
+   "text": " ",
+   "start": 64.7,
+   "end": 64.739,
+   "type": "spacing",
+   "logprob": -0.0005057962844148278
+  },
+  {
+   "text": "grob",
+   "start": 64.739,
+   "end": 64.94,
+   "type": "word",
+   "logprob": -0.0003815823774857563
+  },
+  {
+   "text": " ",
+   "start": 64.94,
+   "end": 65,
+   "type": "spacing",
+   "logprob": -5.960462772236497e-7
+  },
+  {
+   "text": "600",
+   "start": 65,
+   "end": 65.44,
+   "type": "word",
+   "logprob": -0.0000028610162985387433
+  },
+  {
+   "text": " ",
+   "start": 65.44,
+   "end": 65.519,
+   "type": "spacing",
+   "logprob": -0.00005769562994828448
+  },
+  {
+   "text": "Euro",
+   "start": 65.519,
+   "end": 65.74,
+   "type": "word",
+   "logprob": -0.00005769562994828448
+  },
+  {
+   "text": " ",
+   "start": 65.74,
+   "end": 65.78,
+   "type": "spacing",
+   "logprob": -0.00003755022044060752
+  },
+  {
+   "text": "im",
+   "start": 65.78,
+   "end": 65.86,
+   "type": "word",
+   "logprob": -0.00003755022044060752
+  },
+  {
+   "text": " ",
+   "start": 65.86,
+   "end": 65.9,
+   "type": "spacing",
+   "logprob": -0.000053165931603871286
+  },
+  {
+   "text": "Monat.",
+   "start": 65.9,
+   "end": 66.2,
+   "type": "word",
+   "logprob": -0.00004442415225488124
+  },
+  {
+   "text": " ",
+   "start": 66.2,
+   "end": 66.8,
+   "type": "spacing",
+   "logprob": -0.00006508615479106084
+  },
+  {
+   "text": "Mein",
+   "start": 66.8,
+   "end": 66.96,
+   "type": "word",
+   "logprob": -0.00006508615479106084
+  },
+  {
+   "text": " ",
+   "start": 66.96,
+   "end": 67.02,
+   "type": "spacing",
+   "logprob": -0.0004295380203984678
+  },
+  {
+   "text": "Urteil:",
+   "start": 67.02,
+   "end": 67.38,
+   "type": "word",
+   "logprob": -0.0003606223742411073
+  },
+  {
+   "text": " ",
+   "start": 67.38,
+   "end": 67.66,
+   "type": "spacing",
+   "logprob": -0.07021164149045944
+  },
+  {
+   "text": "Geht",
+   "start": 67.66,
+   "end": 67.86,
+   "type": "word",
+   "logprob": -0.035130138849126524
+  },
+  {
+   "text": " ",
+   "start": 67.86,
+   "end": 67.92,
+   "type": "spacing",
+   "logprob": -0.000032543604902457446
+  },
+  {
+   "text": "so.",
+   "start": 67.92,
+   "end": 68.12,
+   "type": "word",
+   "logprob": -0.00002570909176332255
+  },
+  {
+   "text": " ",
+   "start": 68.12,
+   "end": 68.84,
+   "type": "spacing",
+   "logprob": -0.0000019073468138230965
+  },
+  {
+   "text": "Und",
+   "start": 68.84,
+   "end": 68.94,
+   "type": "word",
+   "logprob": -0.0000019073468138230965
+  },
+  {
+   "text": " ",
+   "start": 68.94,
+   "end": 69,
+   "type": "spacing",
+   "logprob": -0.000059602869441732764
+  },
+  {
+   "text": "warum",
+   "start": 69,
+   "end": 69.24,
+   "type": "word",
+   "logprob": -0.000059602869441732764
+  },
+  {
+   "text": " ",
+   "start": 69.24,
+   "end": 69.28,
+   "type": "spacing",
+   "logprob": -0.00019012074335478246
+  },
+  {
+   "text": "zahlt",
+   "start": 69.28,
+   "end": 69.5,
+   "type": "word",
+   "logprob": -0.00013586331042461097
+  },
+  {
+   "text": " ",
+   "start": 69.5,
+   "end": 69.52,
+   "type": "spacing",
+   "logprob": -0.00008201262971851975
+  },
+  {
+   "text": "Herr",
+   "start": 69.52,
+   "end": 69.62,
+   "type": "word",
+   "logprob": -0.00008201262971851975
+  },
+  {
+   "text": " ",
+   "start": 69.62,
+   "end": 69.68,
+   "type": "spacing",
+   "logprob": -0.000812915270216763
+  },
+  {
+   "text": "Becker",
+   "start": 69.68,
+   "end": 69.92,
+   "type": "word",
+   "logprob": -0.000812915270216763
+  },
+  {
+   "text": " ",
+   "start": 69.92,
+   "end": 70,
+   "type": "spacing",
+   "logprob": -0.000017404405298293568
+  },
+  {
+   "text": "ohne",
+   "start": 70,
+   "end": 70.14,
+   "type": "word",
+   "logprob": -0.000017404405298293568
+  },
+  {
+   "text": " ",
+   "start": 70.14,
+   "end": 70.2,
+   "type": "spacing",
+   "logprob": -0.00005864924969500862
+  },
+  {
+   "text": "Schnee?",
+   "start": 70.2,
+   "end": 70.46,
+   "type": "word",
+   "logprob": -0.000051701289781444105
+  },
+  {
+   "text": " ",
+   "start": 70.46,
+   "end": 70.9,
+   "type": "spacing",
+   "logprob": -0.00221055606380105
+  },
+  {
+   "text": "Rutscht",
+   "start": 70.9,
+   "end": 71.16,
+   "type": "word",
+   "logprob": -0.0011206511408090591
+  },
+  {
+   "text": " ",
+   "start": 71.16,
+   "end": 71.2,
+   "type": "spacing",
+   "logprob": -0.000004291525328881107
+  },
+  {
+   "text": "vor",
+   "start": 71.2,
+   "end": 71.3,
+   "type": "word",
+   "logprob": -0.000004291525328881107
+  },
+  {
+   "text": " ",
+   "start": 71.3,
+   "end": 71.34,
+   "type": "spacing",
+   "logprob": -0.0000792710343375802
+  },
+  {
+   "text": "seinem",
+   "start": 71.34,
+   "end": 71.58,
+   "type": "word",
+   "logprob": -0.0000792710343375802
+  },
+  {
+   "text": " ",
+   "start": 71.58,
+   "end": 71.62,
+   "type": "spacing",
+   "logprob": -0.00002682172998902388
+  },
+  {
+   "text": "Haus",
+   "start": 71.62,
+   "end": 71.82,
+   "type": "word",
+   "logprob": -0.00002682172998902388
+  },
+  {
+   "text": " ",
+   "start": 71.82,
+   "end": 71.88,
+   "type": "spacing",
+   "logprob": -0.00008129743218887597
+  },
+  {
+   "text": "jemand",
+   "start": 71.88,
+   "end": 72.14,
+   "type": "word",
+   "logprob": -0.00008129743218887597
+  },
+  {
+   "text": " ",
+   "start": 72.14,
+   "end": 72.22,
+   "type": "spacing",
+   "logprob": -0.000028967437174287625
+  },
+  {
+   "text": "aus,",
+   "start": 72.22,
+   "end": 72.4,
+   "type": "word",
+   "logprob": -0.0005749296155954653
+  },
+  {
+   "text": " ",
+   "start": 72.4,
+   "end": 72.62,
+   "type": "spacing",
+   "logprob": -0.0009457168052904308
+  },
+  {
+   "text": "haftest",
+   "start": 72.62,
+   "end": 72.98,
+   "type": "word",
+   "logprob": -0.00073435328418522
+  },
+  {
+   "text": " ",
+   "start": 72.98,
+   "end": 73.02,
+   "type": "spacing",
+   "logprob": -0.00007080780778778717
+  },
+  {
+   "text": "jetzt",
+   "start": 73.02,
+   "end": 73.26,
+   "type": "word",
+   "logprob": -0.00007080780778778717
+  },
+  {
+   "text": " ",
+   "start": 73.26,
+   "end": 73.3,
+   "type": "spacing",
+   "logprob": -0.00001490105023549404
+  },
+  {
+   "text": "du.",
+   "start": 73.3,
+   "end": 73.46,
+   "type": "word",
+   "logprob": -0.00012586477654015957
+  },
+  {
+   "text": " ",
+   "start": 73.46,
+   "end": 73.66,
+   "type": "spacing",
+   "logprob": -0.000009417489309271332
+  },
+  {
+   "text": "Er",
+   "start": 73.66,
+   "end": 73.76,
+   "type": "word",
+   "logprob": -0.000009417489309271332
+  },
+  {
+   "text": " ",
+   "start": 73.76,
+   "end": 73.82,
+   "type": "spacing",
+   "logprob": -0.0001461399078834802
+  },
+  {
+   "text": "zahlt",
+   "start": 73.82,
+   "end": 74.06,
+   "type": "word",
+   "logprob": -0.00010346694325562567
+  },
+  {
+   "text": " ",
+   "start": 74.06,
+   "end": 74.08,
+   "type": "spacing",
+   "logprob": -0.00008308542601298541
+  },
+  {
+   "text": "nicht",
+   "start": 74.08,
+   "end": 74.26,
+   "type": "word",
+   "logprob": -0.00008308542601298541
+  },
+  {
+   "text": " ",
+   "start": 74.26,
+   "end": 74.3,
+   "type": "spacing",
+   "logprob": -0.0010787388309836388
+  },
+  {
+   "text": "fürs",
+   "start": 74.3,
+   "end": 74.46,
+   "type": "word",
+   "logprob": -0.0010787388309836388
+  },
+  {
+   "text": " ",
+   "start": 74.46,
+   "end": 74.48,
+   "type": "spacing",
+   "logprob": -0.025329720228910446
+  },
+  {
+   "text": "Schippen.",
+   "start": 74.48,
+   "end": 74.78,
+   "type": "word",
+   "logprob": -0.00871300766498785
+  },
+  {
+   "text": " ",
+   "start": 74.78,
+   "end": 75.02,
+   "type": "spacing",
+   "logprob": -0.0000033378546504536644
+  },
+  {
+   "text": "Er",
+   "start": 75.02,
+   "end": 75.12,
+   "type": "word",
+   "logprob": -0.0000033378546504536644
+  },
+  {
+   "text": " ",
+   "start": 75.12,
+   "end": 75.18,
+   "type": "spacing",
+   "logprob": -0.00013147920253686607
+  },
+  {
+   "text": "zahlt,",
+   "start": 75.18,
+   "end": 75.42,
+   "type": "word",
+   "logprob": -0.00007879283324048932
+  },
+  {
+   "text": " ",
+   "start": 75.42,
+   "end": 75.44,
+   "type": "spacing",
+   "logprob": -0.000004172316494077677
+  },
+  {
+   "text": "damit",
+   "start": 75.44,
+   "end": 75.64,
+   "type": "word",
+   "logprob": -0.000004172316494077677
+  },
+  {
+   "text": " ",
+   "start": 75.64,
+   "end": 75.68,
+   "type": "spacing",
+   "logprob": -0.000010609570381348021
+  },
+  {
+   "text": "du",
+   "start": 75.68,
+   "end": 75.76,
+   "type": "word",
+   "logprob": -0.000010609570381348021
+  },
+  {
+   "text": " ",
+   "start": 75.76,
+   "end": 75.8,
+   "type": "spacing",
+   "logprob": -0.004594721365720034
+  },
+  {
+   "text": "schuld",
+   "start": 75.8,
+   "end": 76.02,
+   "type": "word",
+   "logprob": -0.0026184669695794582
+  },
+  {
+   "text": " ",
+   "start": 76.02,
+   "end": 76.06,
+   "type": "spacing",
+   "logprob": -0.00006568216485902667
+  },
+  {
+   "text": "bist.",
+   "start": 76.06,
+   "end": 76.36,
+   "type": "word",
+   "logprob": -0.00005433386322692968
+  }
+ ],
+ "transcription_id": "w16o7Kj8zI59L0TPXGh6",
+ "audio_duration_secs": 76.625875
+}
