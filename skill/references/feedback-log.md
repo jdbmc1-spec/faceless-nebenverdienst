@@ -13,6 +13,16 @@ Format je Eintrag:
 
 ---
 
+## 2026-12-03: Hook-Auswahl, Hook im ersten Bild, offene Frage
+- Feedback (sinngemäß): 10 Hooks nach verschiedenen Formeln (Schock-Zahl, Frage, falsche Annahme, Verbot, Geheimnis) schreiben und je 1–10 bewerten, ob sie neugierig machen, ohne die Antwort zu verraten; den besten nehmen. Hook = erster Satz, höchstens 12 Wörter, ab Sekunde 0 groß im Bild, erstes Bild nie leer. Eine Frage öffnen, die erst ganz am Ende aufgelöst wird, und alle 5–7 Sekunden einen neuen Reiz bringen (Zahl, Wendung, neues Bild).
+- Regel: Immer 10 Hooks (je 2 pro Formel) mit Note und Begründung in `skript.md`, der beste wird Satz 1 (≤ 12 Wörter). Der Hook steht ab Frame 0 als großer Untertitel über einem fertigen Bild. Jedes Skript öffnet eine Frage im Hook, erinnert einmal in der Mitte daran und löst sie erst im letzten Satz. In der Szenenliste steht pro Kapitel der neue Reiz; keine Lücke über 7 s.
+- Geändert in SKILL.md: Abschnitt 2, 4 und 9
+
+## 2026-12-03: Beibehalten – saisonale Deutschland-Themen
+- Feedback (sinngemäß): Winterdienst ist eine super Idee.
+- Regel: Beibehalten: Ideen bevorzugen, die zur Jahreszeit passen und eine typisch deutsche Regel enthalten (Räumpflicht, Pfand, Friedhofssatzung).
+- Geändert in SKILL.md: Abschnitt 8
+
 ## 2026-12-02: Vorschaubild fürs Hochladen
 - Feedback (sinngemäß): Es fehlt noch ein Vorschaubild fürs Hochladen; dabei an den Referenzvideos orientieren.
 - Regel: Immer zu jedem Video ein Vorschaubild `titelbild.png` (1080×1920) bauen, mit `scripts/titelbild.mjs`. Aufbau wie die Referenz-Titelbilder (heller Streifen oben, Zeile 1 Job schwarz, Zeile 2 Geldbetrag farbig mit Unterstrich, darunter Hauptfigur groß mit dem Schlüsselobjekt), aber mit eigener Figur, eigener Akzentfarbe (Orange statt Blau) und dem Band „DEUTSCHLAND-CHECK“. Wichtiges nur im 3:4-Bereich y 240–1680.

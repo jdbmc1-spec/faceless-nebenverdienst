@@ -42,6 +42,8 @@ Das Vorbild liefert nur Tempo und Dramaturgie. Jedes Video braucht das eigene Ka
 - **Im ersten Satz steckt eine kleine Ungereimtheit oder ein Geldbetrag**: weggeworfener Wert (Ball im Teich), absurder Job (Hundehaufen für 20 $), eine Frage von außen („Hey, was nimmst du für meine?“).
 - Starker Trick aus Video 2: **mit der Nachfrage beginnen, dann zurückspringen** („Vor einer Stunde wusstest du noch nicht mal, was du verlangen sollst.“).
 - Das erste Bild zeigt sofort die Hauptfigur in der Szene, kein Logo, kein Titelbild.
+- **Hook-Auswahl (Feedback 2026-12-03):** Immer 10 Hooks schreiben, je 2 pro Formel (Schock-Zahl, Frage, falsche Annahme, Verbot, Geheimnis), jeden 1–10 bewerten: Macht er neugierig, ohne die Antwort zu verraten? Der beste wird Satz 1, **höchstens 12 Wörter**. Tabelle in `skript.md`.
+- **Hook ab Sekunde 0 groß im Bild:** Der Hook-Satz steht ab Frame 0 als großer Untertitel über einem fertig gezeichneten Bild. Das erste Bild ist nie leer, nichts blendet erst ein.
 
 ## 3. Dramaturgie (fester Ablauf)
 
@@ -64,6 +66,8 @@ Das Vorbild liefert nur Tempo und Dramaturgie. Jedes Video braucht das eigene Ka
 - **Kapitelnummer oben links** („■ 04 / DER BETONMISCHER“) zeigt Fortschritt und lädt zum Dranbleiben ein.
 - **Zeitsprünge als Taktgeber:** „Am Samstag …“, „Am Abend …“, „Am nächsten Morgen …“, „Eine Woche später …“.
 - **Nie zwei ruhige Kapitel hintereinander:** auf jede Erklärung folgt ein Problem, ein Gag oder eine neue Zahl.
+- **Offene Frage bis zum Schluss (Feedback 2026-12-03):** Der Hook öffnet eine Frage, die Mitte erinnert einmal daran, aufgelöst wird sie erst im letzten Satz (am besten im Urteil mit Rückbezug aufs erste Bild).
+- **Alle 5–7 Sekunden ein neuer Reiz:** neue Zahl, Wendung oder neues Bild. In der Szenenliste pro Kapitel die Spalte „Neuer Reiz“; keine Lücke über 7 s.
 - **Die Beschreibung verrät den Konflikt, nicht die Lösung** („Im dritten Monat zahlt der Mieter von Box 4 plötzlich nicht mehr.“).
 
 ## 5. Sprache
@@ -110,13 +114,14 @@ Gute Themen haben alle vier Merkmale:
 2. **Einstieg mit 20 Dollar** oder einem kostenlosen Angebot.
 3. **Wiederkehrende Einnahmen** als Aha-Moment (es passiert jede Woche wieder).
 4. **Ein sichtbares Bild** für den Hook, das man in 1 Sekunde versteht.
+- **Beibehalten (2026-12-03):** Saisonale Themen mit typisch deutscher Regel bevorzugen (Räumpflicht, Pfand, Friedhofssatzung).
 Rein abstrakte Finanz-Themen (Investieren, Aktien, Immobilien allgemein) nur mit einem sehr konkreten Bild im ersten Satz.
 
 ## 9. Ablauf für ein neues Video
 
 1. Idee nach Abschnitt 8 prüfen, 3 Hook-Varianten vorschlagen.
-2. Skript schreiben (180–220 Wörter), danach Wörter zählen und Länge schätzen (Wörter ÷ 3 = Sekunden).
-3. Szenenliste: pro Kapitel Nummer, Kapitelname (1–3 Wörter, Versalien), Zeitfenster, Sprechtext, Bildbeschreibung, Schlüsselwörter in Blau, Stand des Preis-Zählers.
+2. 10 Hooks schreiben und bewerten (Abschnitt 2), offene Frage festlegen, dann Skript schreiben (180–220 Wörter), danach Wörter zählen und Länge schätzen (Wörter ÷ 3 = Sekunden).
+3. Szenenliste: pro Kapitel Nummer, Kapitelname (1–3 Wörter, Versalien), Zeitfenster, neuer Reiz, Sprechtext, Bildbeschreibung, Schlüsselwörter in Blau, Stand des Preis-Zählers.
 4. Rechnungen gegenprüfen.
 5. Vorschaubild (`titelbild.png`), Titel, Beschreibung und Hashtags nach Abschnitt 7, Text als `tiktok.md` im Videoordner.
 6. Check gegen `references/feedback-log.md`.
