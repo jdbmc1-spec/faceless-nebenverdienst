@@ -17,6 +17,7 @@ Format je Eintrag:
 - Feedback (sinngemäß): 10 Hooks nach verschiedenen Formeln (Schock-Zahl, Frage, falsche Annahme, Verbot, Geheimnis) schreiben und je 1–10 bewerten, ob sie neugierig machen, ohne die Antwort zu verraten; den besten nehmen. Hook = erster Satz, höchstens 12 Wörter, ab Sekunde 0 groß im Bild, erstes Bild nie leer. Eine Frage öffnen, die erst ganz am Ende aufgelöst wird, und alle 5–7 Sekunden einen neuen Reiz bringen (Zahl, Wendung, neues Bild).
 - Regel: Immer 10 Hooks (je 2 pro Formel) mit Note und Begründung in `skript.md`, der beste wird Satz 1 (≤ 12 Wörter). Der Hook steht ab Frame 0 als großer Untertitel über einem fertigen Bild. Jedes Skript öffnet eine Frage im Hook, erinnert einmal in der Mitte daran und löst sie erst im letzten Satz. In der Szenenliste steht pro Kapitel der neue Reiz; keine Lücke über 7 s.
 - Geändert in SKILL.md: Abschnitt 2, 4 und 9
+- Bestätigt am 2026-12-04 (Lichterketten-Folge, gleiche Vorgaben erneut gegeben): gilt dauerhaft für jedes Video.
 
 ## 2026-12-03: Beibehalten – saisonale Deutschland-Themen
 - Feedback (sinngemäß): Winterdienst ist eine super Idee.
