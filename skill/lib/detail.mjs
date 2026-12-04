@@ -689,3 +689,75 @@ ${[0, 1, 2].map((i) => `<path d="M-190 ${80 + i * 40} H190" stroke="#d6cfc3" str
 export function eisD(x, y, s = 1, { id, versteckt } = {}) {
   return `<g${id ? ` id="${id}"` : ''}${versteckt ? ' style="visibility:hidden"' : ''}><g transform="translate(${x} ${y}) scale(${s})"><ellipse cx="0" cy="0" rx="170" ry="34" fill="#bfe6fb" stroke="${K}" stroke-width="4"/><path d="M-110 -8 q40 -12 80 -4 M30 6 q40 -10 70 0" stroke="#fff" stroke-width="8" stroke-linecap="round"/></g></g>`;
 }
+
+// ---------- Lichterketten (Folge 4) ----------
+const LICHTFARBEN = ['#ffd23f', '#e23d4d', '#4cc2ea', '#5fd068', '#ff9f3a'];
+export function lichterD(punkte, { an = true, dunkelAb = 2, abstand = 38, durchhang = 18, s = 1, id, versteckt, glow = true } = {}) {
+  // Kabel durch die Punkte mit leichtem Durchhang, Lämpchen in festem Abstand.
+  // dunkelAb: Anteil (0–1), ab dem die Lämpchen aus sind (für „halbe Kette dunkel“); 2 = alle an
+  let kabel = '', lampen = '', n = 0, gesamt = 0;
+  const seg = [];
+  for (let i = 0; i < punkte.length - 1; i++) { const [x1, y1] = punkte[i], [x2, y2] = punkte[i + 1]; const l = Math.hypot(x2 - x1, y2 - y1); seg.push([x1, y1, x2, y2, l]); gesamt += l; }
+  let gelaufen = 0;
+  for (const [x1, y1, x2, y2, l] of seg) {
+    const mx = (x1 + x2) / 2, my = (y1 + y2) / 2 + durchhang;
+    kabel += `M${x1} ${y1} Q${f(mx)} ${f(my + durchhang)} ${x2} ${y2} `;
+    const k = Math.max(1, Math.round(l / abstand));
+    for (let j = 0; j < k; j++) {
+      const t = (j + 0.5) / k;
+      const x = (1 - t) * (1 - t) * x1 + 2 * (1 - t) * t * mx + t * t * x2;
+      const y = (1 - t) * (1 - t) * y1 + 2 * (1 - t) * t * (my + durchhang) + t * t * y2;
+      const leuchtet = an && (gelaufen + t * l) / gesamt < dunkelAb;
+      const c = LICHTFARBEN[n++ % LICHTFARBEN.length];
+      lampen += `${leuchtet && glow ? `<circle cx="${f(x)}" cy="${f(y + 12 * s)}" r="${f(22 * s)}" fill="${c}" opacity=".35"/>` : ''}<rect x="${f(x - 5 * s)}" y="${f(y - 2 * s)}" width="${f(10 * s)}" height="${f(8 * s)}" fill="#2d6b3a"/><ellipse cx="${f(x)}" cy="${f(y + 12 * s)}" rx="${f(8 * s)}" ry="${f(12 * s)}" fill="${leuchtet ? c : '#8a8f9c'}" stroke="${K}" stroke-width="${f(2.5 * s)}"/>${leuchtet ? `<ellipse cx="${f(x - 3 * s)}" cy="${f(y + 7 * s)}" rx="${f(2.5 * s)}" ry="${f(4 * s)}" fill="#fff" opacity=".8"/>` : ''}`;
+    }
+    gelaufen += l;
+  }
+  return `<g${id ? ` id="${id}"` : ''}${versteckt ? ' style="visibility:hidden"' : ''}><path d="${kabel}" fill="none" stroke="#2d6b3a" stroke-width="${f(4 * s)}"/>${lampen}</g>`;
+}
+export function leiterD(x, y, h = 500, { rot = 0, breite = 110 } = {}) {
+  // Ursprung = Fußmitte
+  let s = `<rect x="${-breite / 2 - 10}" y="${-h}" width="18" height="${h}" rx="5" fill="#c6ced6" stroke="${K}" stroke-width="4"/><rect x="${breite / 2 - 8}" y="${-h}" width="18" height="${h}" rx="5" fill="#c6ced6" stroke="${K}" stroke-width="4"/>`;
+  for (let yy = -40; yy > -h + 20; yy -= 64) s += `<rect x="${-breite / 2}" y="${yy - 7}" width="${breite}" height="14" rx="4" fill="#9aa5b4" stroke="${K}" stroke-width="3.5"/>`;
+  s += `<rect x="${-breite / 2 - 14}" y="-10" width="26" height="12" rx="4" fill="#2d2a3e"/><rect x="${breite / 2 - 12}" y="-10" width="26" height="12" rx="4" fill="#2d2a3e"/>`;
+  return `<g transform="translate(${x} ${y}) rotate(${rot})">${s}</g>`;
+}
+export function knotenD(x, y, s = 1, { id, versteckt } = {}) {
+  // Kabelsalat mit Gesicht
+  const r = zufall(91);
+  let d = 'M-150 20';
+  for (let i = 0; i < 26; i++) d += ` Q${f(-160 + r() * 320)} ${f(-120 + r() * 240)} ${f(-150 + r() * 300)} ${f(-110 + r() * 220)}`;
+  let lampen = '';
+  for (let i = 0; i < 16; i++) { const lx = f(-140 + r() * 280), ly = f(-100 + r() * 200); lampen += `<ellipse cx="${lx}" cy="${ly}" rx="7" ry="10" fill="${LICHTFARBEN[i % 5]}" stroke="${K}" stroke-width="2.5"/>`; }
+  return `<g${id ? ` id="${id}"` : ''}${versteckt ? ' style="visibility:hidden"' : ''}><g transform="translate(${x} ${y}) scale(${s})">
+<path d="${d}" fill="none" stroke="${K}" stroke-width="13" stroke-linecap="round"/><path d="${d}" fill="none" stroke="#3f8a4e" stroke-width="8" stroke-linecap="round"/>${lampen}
+<ellipse cx="-34" cy="-10" rx="22" ry="25" fill="#fff" stroke="${K}" stroke-width="4"/><ellipse cx="34" cy="-10" rx="22" ry="25" fill="#fff" stroke="${K}" stroke-width="4"/><circle cx="-28" cy="-4" r="10" fill="${K}"/><circle cx="28" cy="-4" r="10" fill="${K}"/>
+<path d="M-60 -48 L-14 -34 M60 -48 L14 -34" stroke="${K}" stroke-width="8" stroke-linecap="round"/><path d="M-30 46 Q0 26 30 46" fill="none" stroke="${K}" stroke-width="7" stroke-linecap="round"/></g></g>`;
+}
+export function pruefD(x, y, s = 1, { id, versteckt, rot = 0 } = {}) {
+  return `<g${id ? ` id="${id}"` : ''}${versteckt ? ' style="visibility:hidden"' : ''}><g transform="translate(${x} ${y}) rotate(${rot}) scale(${s})">
+<rect x="-70" y="-150" width="140" height="300" rx="34" fill="#ffc83d" stroke="${K}" stroke-width="${KW}"/><rect x="30" y="-146" width="36" height="290" rx="18" fill="#e0a21a"/>
+<rect x="-48" y="-118" width="96" height="70" rx="10" fill="#2d2a3e"/><text x="0" y="-70" text-anchor="middle" font-family="Inter" font-weight="900" font-size="38" fill="#5fd068">OK</text>
+<circle cx="0" cy="10" r="30" fill="#e23d4d" stroke="${K}" stroke-width="4"/><circle cx="-8" cy="2" r="8" fill="#fff" opacity=".6"/>
+<path d="M0 150 L0 230" stroke="${K}" stroke-width="10"/><path d="M0 230 L-14 260 M0 230 L14 260" stroke="${K}" stroke-width="6" stroke-linecap="round"/></g></g>`;
+}
+export function steckdoseD(x, y, s = 1, { id, versteckt, funken = false } = {}) {
+  const fk = funken ? [[-90, -70], [90, -80], [-100, 40], [100, 30], [0, -120]].map(([a, b]) => `<path d="M${a * 0.5} ${b * 0.5} L${a} ${b}" stroke="#ffc83d" stroke-width="9" stroke-linecap="round"/><path d="M${a * 0.5} ${b * 0.5} L${a} ${b}" stroke="#fff" stroke-width="3" stroke-linecap="round"/>`).join('') : '';
+  return `<g${id ? ` id="${id}"` : ''}${versteckt ? ' style="visibility:hidden"' : ''}><g transform="translate(${x} ${y}) scale(${s})">${fk}
+<rect x="-70" y="-70" width="140" height="140" rx="18" fill="#9aa5b4" stroke="${K}" stroke-width="${KW}"/><rect x="-54" y="-54" width="108" height="108" rx="54" fill="#eef1f4" stroke="${K}" stroke-width="4"/>
+<circle cx="-18" cy="0" r="8" fill="${K}"/><circle cx="18" cy="0" r="8" fill="${K}"/><path d="M-70 -70 Q0 -100 70 -70" fill="#6f7a88" stroke="${K}" stroke-width="4"/></g></g>`;
+}
+export function kisteD(x, y, s = 1, text = '', { id, versteckt } = {}) {
+  return `<g${id ? ` id="${id}"` : ''}${versteckt ? ' style="visibility:hidden"' : ''}><g transform="translate(${x} ${y}) scale(${s})">
+<rect x="-110" y="-150" width="220" height="150" rx="8" fill="#d9a76a" stroke="${K}" stroke-width="${KW}"/><rect x="50" y="-146" width="56" height="142" fill="#c08a55"/><path d="M-110 -150 L-90 -176 H90 L110 -150" fill="#e6bb85" stroke="${K}" stroke-width="4" stroke-linejoin="round"/><rect x="-14" y="-150" width="28" height="60" fill="#c9b27a" stroke="${K}" stroke-width="2"/>
+${text ? `<rect x="-86" y="-84" width="172" height="54" rx="6" fill="#fff" stroke="${K}" stroke-width="3"/><text x="0" y="-46" text-anchor="middle" font-family="Inter" font-weight="900" font-size="${text.length > 7 ? 24 : 30}" fill="${K}">${text}</text>` : ''}</g></g>`;
+}
+export function ladenD(x, y, { breite = 440, hoehe = 420, name = 'BÄCKEREI', farbe = '#f4d6a8', markise = '#e23d4d', nacht = false, id } = {}) {
+  // x = Mitte, y = Boden
+  const l = -breite / 2;
+  let st = '';
+  for (let i = 0; i < 8; i++) st += `<path d="M${l + i * breite / 8} ${-hoehe + 150} h${breite / 8} v44 q${-breite / 16} 20 ${-breite / 8} 0 Z" fill="${i % 2 ? '#fff' : markise}" stroke="${K}" stroke-width="3.5"/>`;
+  return `<g${id ? ` id="${id}"` : ''} transform="translate(${x} ${y})"><rect x="${l}" y="${-hoehe}" width="${breite}" height="${hoehe}" fill="${farbe}" stroke="${K}" stroke-width="${KW}"/>
+<rect x="${l + 30}" y="${-hoehe + 40}" width="${breite - 60}" height="80" rx="10" fill="#2d2a3e" stroke="${K}" stroke-width="4"/><text x="0" y="${-hoehe + 96}" text-anchor="middle" font-family="Inter" font-weight="900" font-size="${name.length > 8 ? 40 : 48}" fill="#ffc83d">${name}</text>${st}
+<rect x="${l + 30}" y="${-hoehe + 220}" width="${breite * 0.5}" height="${hoehe - 220}" fill="${nacht ? '#ffe28a' : '#bfe4f5'}" stroke="${K}" stroke-width="${KW}"/><rect x="${-l - 130}" y="${-hoehe + 220}" width="100" height="${hoehe - 220}" fill="#7a5236" stroke="${K}" stroke-width="${KW}"/></g>`;
+}

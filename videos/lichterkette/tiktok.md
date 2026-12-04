@@ -1,6 +1,6 @@
 # TikTok-Text: Lichterketten-Folge
 
-**Vorschaubild:** `titelbild.png` (wird mit dem Video gebaut)
+**Vorschaubild:** `titelbild.png` (beim Hochladen unter „Titelbild bearbeiten“ → „Hochladen“ auswählen)
 
 **Titel:** Lichterketten = 2.700 € im Dezember?
 
