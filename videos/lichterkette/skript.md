@@ -16,44 +16,36 @@ Bewertung 1–10: Macht er neugierig, ohne die Antwort zu verraten?
 | 9 | **Geheimnis** | **Du hängst Lichterketten auf, aber das große Geld kommt erst im Januar.** | 12 | **9** | Klares Bild (Leiter, Lichter) + Widerspruch (Geld nach Weihnachten?), die Antwort fehlt komplett |
 | 10 | Geheimnis | Dein Nachbar kauft 300 Lämpchen und ruft dann dich an. | 10 | 7 | Neugierig, aber die Frage ist schnell beantwortet |
 
-**Gewählt: #9.** Die offene Frage „Warum kommt das große Geld erst im Januar?“ trägt bis zum letzten Satz.
+**Gewählt: #9**, für die neue 10-Wörter-Grenze gekürzt auf: **„Du verdienst an Lichterketten erst im Januar.“** (7 Wörter, ca. 2,5 s). Die offene Frage „Warum erst im Januar?“ trägt bis zum Schluss.
 
-## 2. Offene Frage
-- **Wird geöffnet:** Satz 1 (das große Geld kommt erst im Januar).
-- **Erinnerung in der Mitte:** Kapitel 09 – alle Kunden sagen zum Abschied „Bis Januar!“ – „Komisch, oder?“
-- **Wird aufgelöst:** letztes Kapitel. Im Januar zahlen alle noch mal fürs Abhängen (40 €) und fürs Einlagern bis November (20 €). Die Ketten liegen in Kims Garage, also kommen nächsten Advent alle Kunden von allein wieder. Letztes Bild: Garage voller beschrifteter Kisten (Rückbezug auf das Lichterhaus aus Bild 1).
+## 2. Aufbau (Fassung 2, Feedback 2026-12-04: 50–60 s)
+- **Hook (0–2,5 s):** überraschende Behauptung, 7 Wörter, steht ab Frame 0 groß im Bild.
+- **Open Loop direkt danach:** „Den Trick verrate ich dir ganz am Ende.“
+- **Erinnerung in der Mitte:** alle Kunden sagen „Bis Januar!“
+- **Auflösung am Ende:** Im Januar zahlen alle noch mal, fürs Abhängen und fürs Einlagern; nächsten Advent kommen alle von allein.
+- **Schluss:** Kommentar-Frage „Würdest du für 40 Euro auf die Leiter? Schreib's in die Kommentare.“
 
-## 3. Skript (183 Wörter, ca. 70 s mit Stimme)
-Du hängst *Lichterketten* auf, aber das große *Geld* kommt erst im *Januar*.
-Ende November wackelt Herr Becker auf der *Leiter*, *300 Lämpchen* um den Hals.
-Du hältst die Leiter fest. Er keucht: „Mach du das. *40 Euro*.“
-Erst entknotest du eine *Stunde* *Kabelsalat*. Dann leuchtet nur die *Hälfte*.
-Ein *Lämpchen* kaputt, die ganze Kette *dunkel*. Du kaufst einen *Prüfer* für *15 Euro*.
-Abends *strahlt* Beckers Haus. Am nächsten Morgen klingeln *sieben* Nachbarn.
-Bei Familie Wolf fliegt die *Sicherung*, die halbe Straße ist *dunkel*. Ab jetzt nur *Außensteckdose* und *Zeitschaltuhr*.
-Dann ruft der *Bäcker* an. Dann das *Autohaus*. Firmen zahlen *300 Euro* pro Fassade.
-Und alle sagen zum Abschied denselben Satz: „*Bis Januar!*“ Komisch, oder?
-*30 Häuser* je *40 Euro*, *fünf Firmen* je *300*. *Glückwunsch*: *2.700 Euro* im Dezember.
-Moment. *Deutschland-Check*. Das ist *ein Monat* im Jahr. Dann *Leiter*, *Prüfer*, *Unfallversicherung* und *Steuern*. Übers Jahr bleiben grob *130 Euro* im Monat.
-Mein Urteil: *Geht so*. Und das große Geld im Januar? *Abhängen* kostet nochmal *40 Euro*, *Einlagern* bis November *20*. Alle Ketten liegen jetzt in deiner *Garage*. Nächsten Advent rufen alle wieder *dich* an.
+## 3. Skript (Fassung 2: 149 Wörter, ca. 57 s mit Stimme)
+| Zeit (ca.) | Kapitel | Text | Neue Info / Reiz |
+|---|---|---|---|
+| 0,0 s | DER TRICK | Du verdienst an *Lichterketten* erst im *Januar*. | Hook: Geld nach Weihnachten? Bild: Kim auf der Leiter am Lichterhaus, Kalender „JANUAR ?“ |
+| 2,7 s | DER TRICK | Den *Trick* verrate ich dir ganz am *Ende*. | Open Loop, Schloss-Symbol auf dem Kalender |
+| 5,8 s | DIE LEITER | Ende November wackelt Herr *Becker* auf der *Leiter*, *300 Lämpchen* um den Hals. | Becker wackelt, Zahl 300 |
+| 10,7 s | DER DEAL | „Mach du das“, keucht er. „*40 Euro*.“ | Deal, Preis-Zähler 40 € |
+| 13,4 s | KABELSALAT | Erst eine *Stunde* *Kabelsalat*. Dann bleibt die *halbe* Kette *dunkel*. | Knoten mit Gesicht, Stoppuhr, halbe Kette aus |
+| 17,2 s | DER PRÜFER | Ein *Prüfer* für *15 Euro* rettet dich. | Prüfgerät, alles leuchtet |
+| 19,9 s | SIEBEN NACHBARN | Am nächsten Morgen klingeln *sieben* Nachbarn. | Zähler 7 |
+| 22,2 s | DIE SICHERUNG | Bei Familie Wolf fliegt die *Sicherung*. Ab jetzt nur noch *Außensteckdose*. | „PENG!“, Straße dunkel, Lösung |
+| 26,4 s | DIE FIRMEN | Dann ruft der *Bäcker* an. Firmen zahlen *300 Euro* pro Fassade. | Bäckerei mit Lichterfassade, Preis 300 € |
+| 30,6 s | BIS JANUAR | Und alle sagen zum Abschied: „*Bis Januar!*“ | Fünf Kunden winken, Open Loop erinnert |
+| 33,3 s | GLÜCKWUNSCH | *30 Häuser*, *fünf Firmen*. *Glückwunsch*: *2.700 Euro* im Dezember. | Große Zahl |
+| 36,7 s | DEUTSCHLAND-CHECK | Moment. *Deutschland-Check*. Nur *ein Monat* im Jahr. Minus *Leiter*, *Versicherung*, *Steuern*. Bleiben grob *130 Euro* im Monat. | Zahl stürzt ab |
+| 43,2 s | DAS URTEIL | Mein Urteil: *Geht so*. Und der *Trick*? Im *Januar* zahlen alle *nochmal*. Fürs *Abhängen* und fürs *Einlagern*. Nächsten Advent kommen alle von *allein* wieder. | Stempel „GEHT SO“ → Januar: Abhängen +40 €, Einlagern +20 €, Garage voller Kisten, Stempel „× 2“ |
+| 52,3 s | DEINE MEINUNG | Würdest du für *40 Euro* auf die *Leiter*? Schreib's in die *Kommentare*. | Kim auf der Leiter, Sprechblase „JA ODER NEIN?“ |
 
-## 4. Szenenliste (neuer Reiz alle 5–7 s, Zeiten geschätzt)
-| # | Kapitel | Zeit | Bild | Neuer Reiz | Preis |
-|---|---|---|---|---|---|
-| 01 | DAS GROSSE GELD | 0–4 s | **Ab Bild 1:** Hook groß als Untertitel. Abend, Beckers Haus leuchtet, Kim oben auf der Leiter mit Lichterkette; Kalenderblatt „JANUAR“ mit Fragezeichen schwebt daneben | Widerspruch: Geld erst nach Weihnachten | – |
-| 02 | DIE LEITER | 4–9 s | Becker wackelt auf der Leiter, Lichterkette wie ein Schal um den Hals, Zeiger „300 LÄMPCHEN“ | Wackel-Gag, Zahl 300 | – |
-| 03 | DER DEAL | 9–14 s | Kim hält die Leiter, Becker schwitzt, Sprechblase „40 €?“, Geldschein | Deal, Preis springt auf 40 € | 40 € |
-| 04 | KABELSALAT | 14–18 s | Riesiger Kabelknoten mit Gesicht, Stoppuhr „1 STUNDE“, dann halbe Kette leuchtet | Gag-Bild, Uhr | 40 € |
-| 05 | DER PRÜFER | 18–24 s | Nahaufnahme: ein kaputtes Lämpchen (Zeiger „KAPUTT“), Kette wird dunkel, Prüfer-Gerät mit Preisschild „15 €“ | Problem → Lösung | 40 € |
-| 06 | SIEBEN NACHBARN | 24–28 s | Beckers Haus strahlt nachts; Morgen: sieben Nachbarn vor der Tür, Zähler „7“ | Nacht → Morgen, Zahl 7 | 40 € |
-| 07 | DIE SICHERUNG | 28–34 s | Haus Wolf: Funken an der Steckdose, Knall „PENG!“, Straße dunkel; dann Außensteckdose + Zeitschaltuhr mit Zeiger | Problem, Dunkelheit, Lösung | 40 € |
-| 08 | DIE FIRMEN | 34–39 s | Bäckerei und Autohaus mit Lichterfassade, Etikett „300 € PRO FASSADE“ | Neue Kundengruppe, Zahl 300 | 300 €/FIRMA |
-| 09 | BIS JANUAR | 39–43 s | Fünf Kunden winken, alle mit Sprechblase „BIS JANUAR!“, Knall „KOMISCH?“ | Offene Frage wird erinnert | 300 €/FIRMA |
-| 10 | GLÜCKWUNSCH | 43–48 s | Notizblatt: 30 × 40 € = 1.200 €, 5 × 300 € = 1.500 €, = 2.700 € IM DEZEMBER, Wimpelkette | Große Zahl | 300 €/FIRMA |
-| 11 | DEUTSCHLAND-CHECK | 48–57 s | Notizblatt: 2.700 € (1 Monat im Jahr), − 300 € LEITER + PRÜFER, − 150 € UNFALLVERSICHERUNG, − 675 € STEUERN, = 1.575 € im Jahr ≈ 130 € IM MONAT, „GROB GESCHÄTZT“ | Zahl stürzt ab | 300 €/FIRMA |
-| 12 | DAS URTEIL | 57–70 s | Stempel „GEHT SO“ → Kalender „JANUAR“: Kim hängt ab, Etikett „+40 € ABHÄNGEN“, „+20 € EINLAGERN“ → Garage voller Kisten „BECKER“, „WOLF“, „BÄCKER“, „AUTOHAUS“; Stempel „× 2“ | Auflösung der offenen Frage | 40 € + 20 € |
+Die Zeiten sind aus dem Sprechtempo der Winterdienst-Folge geschätzt (204 Wörter in 77,6 s). Fassung 1 (183 Wörter, 70 s) ist durch diese ersetzt.
 
-## 5. Rechnung (gegengeprüft)
+## 4. Rechnung (gegengeprüft)
 **Dezember (im Video bis zum Deutschland-Check):**
 - 30 Häuser × 40 € = 1.200 €, 5 Firmen × 300 € = 1.500 € → **2.700 € im Dezember**
 - − 300 € Leiter, Prüfer, Zeitschaltuhren, Außensteckdosen-Adapter

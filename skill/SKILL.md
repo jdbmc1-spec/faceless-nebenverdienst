@@ -30,8 +30,9 @@ Das Vorbild liefert nur Tempo und Dramaturgie. Jedes Video braucht das eigene Ka
 
 ## 1. Länge und Tempo
 
-- **Länge 60–80 Sekunden**, Ziel 70 s. Alle 5 Referenzen liegen zwischen 64 und 81 s, also knapp über einer Minute.
-- **Sprechtempo ca. 3 Wörter pro Sekunde**, ohne Pausen zwischen den Sätzen. Skript daher **180–220 Wörter**.
+- **Länge 50–60 Sekunden (Feedback 2026-12-04, ersetzt 60–80 s).** Die Referenzen liegen zwar bei 64–81 s, der Nutzer will kürzer.
+- **Sprechtempo:** Die Kanal-Stimme schafft gemessen ca. 2,6 Wörter pro Sekunde (Winterdienst: 204 Wörter = 77,6 s). Skript daher **140–155 Wörter**.
+- **Alle 5–7 Sekunden eine neue überraschende Info** (Zahl, Wendung, neues Bild).
 - **Kapitel alle 4–7 Sekunden** (10–14 Kapitel pro Video). Jedes Kapitel ist ein neues Bild oder eine neue Kameraeinstellung.
 - **Ein Satz = höchstens 2 Untertitel-Zeilen** (ca. 1,5–2 s Sprechzeit pro Satzteil). Kein Satz länger als ca. 15 Wörter.
 
@@ -42,7 +43,8 @@ Das Vorbild liefert nur Tempo und Dramaturgie. Jedes Video braucht das eigene Ka
 - **Im ersten Satz steckt eine kleine Ungereimtheit oder ein Geldbetrag**: weggeworfener Wert (Ball im Teich), absurder Job (Hundehaufen für 20 $), eine Frage von außen („Hey, was nimmst du für meine?“).
 - Starker Trick aus Video 2: **mit der Nachfrage beginnen, dann zurückspringen** („Vor einer Stunde wusstest du noch nicht mal, was du verlangen sollst.“).
 - Das erste Bild zeigt sofort die Hauptfigur in der Szene, kein Logo, kein Titelbild.
-- **Hook-Auswahl (Feedback 2026-12-03):** Immer 10 Hooks schreiben, je 2 pro Formel (Schock-Zahl, Frage, falsche Annahme, Verbot, Geheimnis), jeden 1–10 bewerten: Macht er neugierig, ohne die Antwort zu verraten? Der beste wird Satz 1, **höchstens 12 Wörter**. Tabelle in `skript.md`.
+- **Hook-Auswahl (Feedback 2026-12-03/04):** Immer 10 Hooks schreiben, je 2 pro Formel (Schock-Zahl, Frage, falsche Annahme, Verbot, Geheimnis), jeden 1–10 bewerten: Macht er neugierig, ohne die Antwort zu verraten? Der beste wird Satz 1: überraschende Frage oder Behauptung, **höchstens 10 Wörter**, in den ersten 2–3 Sekunden gesprochen.
+- **Open Loop direkt nach dem Hook (Feedback 2026-12-04):** Satz 2 verspricht etwas, das erst ganz am Ende aufgelöst wird (z. B. „Den Trick verrate ich dir ganz am Ende.“). Tabelle in `skript.md`.
 - **Hook ab Sekunde 0 groß im Bild:** Der Hook-Satz steht ab Frame 0 als großer Untertitel über einem fertig gezeichneten Bild. Das erste Bild ist nie leer, nichts blendet erst ein.
 
 ## 3. Dramaturgie (fester Ablauf)
@@ -55,7 +57,7 @@ Das Vorbild liefert nur Tempo und Dramaturgie. Jedes Video braucht das eigene Ka
 6. **Hochskalieren mit Rechnung:** Zahlen werden laut vorgerechnet und auf einem Notizblatt gezeigt (Einnahmen grün, Kosten rot mit Etikett, Ergebnis riesig).
 7. **„Glückwunsch“-Auflösung:** „Was als 20-Dollar-Job angefangen hat, ist jetzt eine …-Firma mit 15.000 Dollar Umsatz im Monat.“
 7b. **Deutschland-Check und Urteil-Stempel** (Pflicht, siehe Twist oben). Dafür Szenen in der Mitte kürzen, damit das Video unter 80 s bleibt.
-8. **Schluss beim Vorbild (nur noch als Ergänzung zum Stempel), eine von zwei Varianten:**
+8. **Schluss (Feedback 2026-12-04, Pflicht):** Erst den Open Loop auflösen, dann als allerletzter Satz eine **Frage für die Kommentare** („Würdest du für 40 Euro auf die Leiter? Schreib's in die Kommentare.“). Der Rückbezug aufs erste Bild bleibt im Bild. Früher beim Vorbild, eine von zwei Varianten:
    - **Rückbezug auf das erste Bild** (Golfer an Loch 7 schlägt wieder einen Ball ins Wasser, „einen, den er bei dir gekauft hat“; „und du hast immer noch keine einzige Toilette repariert“). Erzeugt Schleifen und erneutes Ansehen. Bevorzugt.
    - **Kommentar-Frage:** „Würdest du's machen? Schreib Ja oder Nein und wie viel du pro Garten nehmen würdest.“
    Kein Abspann, kein „Folgt mir“, das Video endet auf der Pointe.
@@ -120,7 +122,7 @@ Rein abstrakte Finanz-Themen (Investieren, Aktien, Immobilien allgemein) nur mit
 ## 9. Ablauf für ein neues Video
 
 1. Idee nach Abschnitt 8 prüfen, 3 Hook-Varianten vorschlagen.
-2. 10 Hooks schreiben und bewerten (Abschnitt 2), offene Frage festlegen, dann Skript schreiben (180–220 Wörter), danach Wörter zählen und Länge schätzen (Wörter ÷ 3 = Sekunden).
+2. 10 Hooks schreiben und bewerten (Abschnitt 2), Open Loop festlegen, dann Skript schreiben (140–155 Wörter, 50–60 s), danach Wörter zählen und Länge schätzen (Wörter ÷ 3 = Sekunden).
 3. Szenenliste: pro Kapitel Nummer, Kapitelname (1–3 Wörter, Versalien), Zeitfenster, neuer Reiz, Sprechtext, Bildbeschreibung, Schlüsselwörter in Blau, Stand des Preis-Zählers.
 4. Rechnungen gegenprüfen.
 5. Vorschaubild (`titelbild.png`), Titel, Beschreibung und Hashtags nach Abschnitt 7, Text als `tiktok.md` im Videoordner.
