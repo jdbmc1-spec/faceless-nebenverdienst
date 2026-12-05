@@ -13,6 +13,18 @@ Format je Eintrag:
 
 ---
 
+## 2026-12-05: TikTok-Analyse Winterdienst – Kommentare, Shares, Schleife
+- Feedback (sinngemäß): Das Winterdienst-Video blieb bei 424 Aufrufen stehen (Ø 25,1 s von 60 s, 26,8 % ganz angesehen, 27 Likes, 0 Kommentare, 1 Share, 4 Saves, 1 Follower). Fast alle Aufrufe in den ersten 1–2 Stunden, dann flach: Der erste Test bei TikTok wurde nicht bestanden. Ursachen: kein Kommentar-Anlass, kein Teil-Anlass, zu langer Einstieg vor Sekunde 20, kein Wiederschauen. Die 5 Verbesserungen sollen ab dem Lichterketten-Video gelten und hier stehen. Details in `videos/winterdienst/analyse.md`.
+- Regel (gilt für jedes Video):
+  1. **Rate-Pause in der Mitte:** Vor der größten Zahl kurz fragen („Was glaubst du, was der Bäcker zahlt?“), im Bild groß „? €“, 1 Sekunde später die Zahl. Bringt Schätz-Kommentare.
+  2. **Kommentar-Frage mit null Aufwand:** Letzte Frage per Ja/Nein oder Zahl beantwortbar, mit „Ein Wort reicht.“ statt „Schreib's in die Kommentare“.
+  3. **Teil-Anlass:** Im letzten Bild eine Sprechblase „Schick das …“ an eine konkrete Person (Nachbar, Kollege, Freundin), derselbe Satz in der Beschreibung.
+  4. **Speicher-Anlass:** Am Ende kurz ein Spickzettel mit den Preisen und „Speichern für <Saison>“.
+  5. **Endlos-Schleife:** Letztes Bild = erstes Bild, letzter Satz führt in den Hook zurück.
+  - Nach dem Posten: eigenen Kommentar mit Frage anpinnen, in der ersten Stunde auf jeden Kommentar antworten.
+  - Hashtags: kein #FürDich, stattdessen 4–5 thematische (Job, Saison, #Nebenjob, #Nebenverdienst, #GeldVerdienen).
+- Geändert in SKILL.md: Abschnitt 3 (Schluss), 4 und 7 (Hashtags, Beschreibung)
+
 ## 2026-12-04: Kürzer, Hook ≤ 10 Wörter, Open Loop, Kommentar-Frage
 - Feedback (sinngemäß): Skript 50–60 Sekunden. Hook in den ersten 2 Sekunden, überraschende Frage oder Behauptung, höchstens 10 Wörter. Direkt danach ein Open Loop, der erst ganz am Ende aufgelöst wird. Kurze Sätze, gesprochene Sprache, alle 5–7 Sekunden eine neue überraschende Info. Am Ende Open Loop auflösen plus Frage für die Kommentare.
 - Regel: Immer 50–60 s (140–155 Wörter bei der Kanal-Stimme). Hook ≤ 10 Wörter. Satz 2 = Open Loop. Letzter Satz = Kommentar-Frage nach der Auflösung. Ersetzt die alte Länge 60–80 s und die 12-Wörter-Grenze.

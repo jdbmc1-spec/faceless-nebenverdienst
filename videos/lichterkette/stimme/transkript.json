@@ -1,0 +1,2172 @@
+{
+ "language_code": "deu",
+ "language_probability": 1,
+ "text": "Du verdienst an Lichterketten erst im Januar. Den Trick verrate ich dir ganz am Ende. Ende November wackelt Herr Becker auf der Leiter, 300 Lämpchen um den Hals. „Mach du das“, keucht er. 40 Euro. Erst eine Stunde Kabelsalat, dann bleibt die halbe Kette dunkel. Ein Prüfer für 15 Euro rettet dich. Am nächsten Morgen klingeln sieben Nachbarn. Bei Familie Wolf fliegt die Sicherung. Ab jetzt nur noch Außensteckdose. Dann ruft der Becker an. Rate mal, was er pro Fassade zahlt. 300 Euro. Alle sagen: „Bis Januar.“ 30 Häuser, fünf Firmen. Glückwunsch. 2.700 Euro im Dezember. Moment. Deutschland-Check. Nur ein Monat im Jahr. Minus Leiter, Versicherung, Steuern bleiben grob 130 Euro im Monat. Mein Urteil: Geht so. Und der Trick? Im Januar zahlen alle noch mal fürs Abhängen und fürs Einlagern. Nächsten Advent kommen alle von allein wieder. Würdest du für 40 Euro auf die Leiter? Ja oder nein? Ein Wort reicht. Und denk dran.",
+ "words": [
+  {
+   "text": "Du",
+   "start": 0.08,
+   "end": 0.16,
+   "type": "word",
+   "logprob": -0.00008892617915989831
+  },
+  {
+   "text": " ",
+   "start": 0.16,
+   "end": 0.2,
+   "type": "spacing",
+   "logprob": -0.0003181189822498709
+  },
+  {
+   "text": "verdienst",
+   "start": 0.2,
+   "end": 0.6,
+   "type": "word",
+   "logprob": -0.001354934971055223
+  },
+  {
+   "text": " ",
+   "start": 0.6,
+   "end": 0.64,
+   "type": "spacing",
+   "logprob": -0.000007986990567587782
+  },
+  {
+   "text": "an",
+   "start": 0.64,
+   "end": 0.72,
+   "type": "word",
+   "logprob": -0.000007986990567587782
+  },
+  {
+   "text": " ",
+   "start": 0.72,
+   "end": 0.76,
+   "type": "spacing",
+   "logprob": -0.00009691245941212401
+  },
+  {
+   "text": "Lichterketten",
+   "start": 0.76,
+   "end": 1.3,
+   "type": "word",
+   "logprob": -0.00038123702919480053
+  },
+  {
+   "text": " ",
+   "start": 1.3,
+   "end": 1.34,
+   "type": "spacing",
+   "logprob": -0.00001537788011773955
+  },
+  {
+   "text": "erst",
+   "start": 1.34,
+   "end": 1.54,
+   "type": "word",
+   "logprob": -0.00001537788011773955
+  },
+  {
+   "text": " ",
+   "start": 1.54,
+   "end": 1.56,
+   "type": "spacing",
+   "logprob": -0.000020861407392658293
+  },
+  {
+   "text": "im",
+   "start": 1.56,
+   "end": 1.66,
+   "type": "word",
+   "logprob": -0.000020861407392658293
+  },
+  {
+   "text": " ",
+   "start": 1.66,
+   "end": 1.7,
+   "type": "spacing",
+   "logprob": -0.0002203936892328784
+  },
+  {
+   "text": "Januar.",
+   "start": 1.7,
+   "end": 2.08,
+   "type": "word",
+   "logprob": -0.00020145936079123721
+  },
+  {
+   "text": " ",
+   "start": 2.08,
+   "end": 2.44,
+   "type": "spacing",
+   "logprob": -0.00004541770613286644
+  },
+  {
+   "text": "Den",
+   "start": 2.44,
+   "end": 2.62,
+   "type": "word",
+   "logprob": -0.00004541770613286644
+  },
+  {
+   "text": " ",
+   "start": 2.62,
+   "end": 2.66,
+   "type": "spacing",
+   "logprob": -0.0002901133266277611
+  },
+  {
+   "text": "Trick",
+   "start": 2.66,
+   "end": 2.88,
+   "type": "word",
+   "logprob": -0.0002901133266277611
+  },
+  {
+   "text": " ",
+   "start": 2.88,
+   "end": 2.92,
+   "type": "spacing",
+   "logprob": -0.0002076410164590925
+  },
+  {
+   "text": "verrate",
+   "start": 2.92,
+   "end": 3.26,
+   "type": "word",
+   "logprob": -0.00030789754652817337
+  },
+  {
+   "text": " ",
+   "start": 3.26,
+   "end": 3.3,
+   "type": "spacing",
+   "logprob": -0.000005125986263010418
+  },
+  {
+   "text": "ich",
+   "start": 3.3,
+   "end": 3.38,
+   "type": "word",
+   "logprob": -0.000005125986263010418
+  },
+  {
+   "text": " ",
+   "start": 3.38,
+   "end": 3.42,
+   "type": "spacing",
+   "logprob": -0.000011205610462639015
+  },
+  {
+   "text": "dir",
+   "start": 3.42,
+   "end": 3.52,
+   "type": "word",
+   "logprob": -0.000011205610462639015
+  },
+  {
+   "text": " ",
+   "start": 3.52,
+   "end": 3.56,
+   "type": "spacing",
+   "logprob": -0.000009179073458653875
+  },
+  {
+   "text": "ganz",
+   "start": 3.56,
+   "end": 3.76,
+   "type": "word",
+   "logprob": -0.000009179073458653875
+  },
+  {
+   "text": " ",
+   "start": 3.76,
+   "end": 3.8,
+   "type": "spacing",
+   "logprob": -0.00005173549288883805
+  },
+  {
+   "text": "am",
+   "start": 3.8,
+   "end": 3.9,
+   "type": "word",
+   "logprob": -0.00005173549288883805
+  },
+  {
+   "text": " ",
+   "start": 3.9,
+   "end": 3.96,
+   "type": "spacing",
+   "logprob": -0.00004494089080253616
+  },
+  {
+   "text": "Ende.",
+   "start": 3.96,
+   "end": 4.2,
+   "type": "word",
+   "logprob": -0.00003683485947476583
+  },
+  {
+   "text": " ",
+   "start": 4.2,
+   "end": 4.9,
+   "type": "spacing",
+   "logprob": -0.00008809178689261898
+  },
+  {
+   "text": "Ende",
+   "start": 4.9,
+   "end": 5.08,
+   "type": "word",
+   "logprob": -0.00008809178689261898
+  },
+  {
+   "text": " ",
+   "start": 5.08,
+   "end": 5.14,
+   "type": "spacing",
+   "logprob": -0.00017629499780014157
+  },
+  {
+   "text": "November",
+   "start": 5.14,
+   "end": 5.54,
+   "type": "word",
+   "logprob": -0.00017629499780014157
+  },
+  {
+   "text": " ",
+   "start": 5.54,
+   "end": 5.62,
+   "type": "spacing",
+   "logprob": -0.00016473367577418685
+  },
+  {
+   "text": "wackelt",
+   "start": 5.62,
+   "end": 5.92,
+   "type": "word",
+   "logprob": -0.00012136259673362864
+  },
+  {
+   "text": " ",
+   "start": 5.92,
+   "end": 5.96,
+   "type": "spacing",
+   "logprob": -0.00010168035078095272
+  },
+  {
+   "text": "Herr",
+   "start": 5.96,
+   "end": 6.1,
+   "type": "word",
+   "logprob": -0.00010168035078095272
+  },
+  {
+   "text": " ",
+   "start": 6.1,
+   "end": 6.16,
+   "type": "spacing",
+   "logprob": -0.03411064296960831
+  },
+  {
+   "text": "Becker",
+   "start": 6.16,
+   "end": 6.4,
+   "type": "word",
+   "logprob": -0.03411064296960831
+  },
+  {
+   "text": " ",
+   "start": 6.4,
+   "end": 6.46,
+   "type": "spacing",
+   "logprob": -0.000002145764938177308
+  },
+  {
+   "text": "auf",
+   "start": 6.46,
+   "end": 6.56,
+   "type": "word",
+   "logprob": -0.000002145764938177308
+  },
+  {
+   "text": " ",
+   "start": 6.56,
+   "end": 6.6,
+   "type": "spacing",
+   "logprob": -2.3841855067985307e-7
+  },
+  {
+   "text": "der",
+   "start": 6.6,
+   "end": 6.68,
+   "type": "word",
+   "logprob": -2.3841855067985307e-7
+  },
+  {
+   "text": " ",
+   "start": 6.68,
+   "end": 6.72,
+   "type": "spacing",
+   "logprob": -0.00024303820100612938
+  },
+  {
+   "text": "Leiter,",
+   "start": 6.72,
+   "end": 7.02,
+   "type": "word",
+   "logprob": -0.001410140747403992
+  },
+  {
+   "text": " ",
+   "start": 7.02,
+   "end": 7.26,
+   "type": "spacing",
+   "logprob": -0.0000023841830625315197
+  },
+  {
+   "text": "300",
+   "start": 7.26,
+   "end": 7.78,
+   "type": "word",
+   "logprob": -0.000004768348238333904
+  },
+  {
+   "text": " ",
+   "start": 7.78,
+   "end": 7.82,
+   "type": "spacing",
+   "logprob": -0.000962032878305763
+  },
+  {
+   "text": "Lämpchen",
+   "start": 7.82,
+   "end": 8.14,
+   "type": "word",
+   "logprob": -0.0009003325940284412
+  },
+  {
+   "text": " ",
+   "start": 8.14,
+   "end": 8.18,
+   "type": "spacing",
+   "logprob": -0.0032326129730790854
+  },
+  {
+   "text": "um",
+   "start": 8.18,
+   "end": 8.26,
+   "type": "word",
+   "logprob": -0.0032326129730790854
+  },
+  {
+   "text": " ",
+   "start": 8.26,
+   "end": 8.3,
+   "type": "spacing",
+   "logprob": -0.000007033323527139146
+  },
+  {
+   "text": "den",
+   "start": 8.3,
+   "end": 8.42,
+   "type": "word",
+   "logprob": -0.000007033323527139146
+  },
+  {
+   "text": " ",
+   "start": 8.42,
+   "end": 8.44,
+   "type": "spacing",
+   "logprob": -0.00010334911348763853
+  },
+  {
+   "text": "Hals.",
+   "start": 8.44,
+   "end": 8.74,
+   "type": "word",
+   "logprob": -0.00008878271328285336
+  },
+  {
+   "text": " ",
+   "start": 8.74,
+   "end": 9.12,
+   "type": "spacing",
+   "logprob": -0.0003057250869460404
+  },
+  {
+   "text": "„Mach",
+   "start": 9.12,
+   "end": 9.36,
+   "type": "word",
+   "logprob": -0.0015830956981517375
+  },
+  {
+   "text": " ",
+   "start": 9.36,
+   "end": 9.42,
+   "type": "spacing",
+   "logprob": -0.00036090059438720345
+  },
+  {
+   "text": "du",
+   "start": 9.42,
+   "end": 9.5,
+   "type": "word",
+   "logprob": -0.00036090059438720345
+  },
+  {
+   "text": " ",
+   "start": 9.5,
+   "end": 9.56,
+   "type": "spacing",
+   "logprob": -0.000012516897186287679
+  },
+  {
+   "text": "das“,",
+   "start": 9.56,
+   "end": 9.86,
+   "type": "word",
+   "logprob": -0.007571373832979589
+  },
+  {
+   "text": " ",
+   "start": 9.86,
+   "end": 10.1,
+   "type": "spacing",
+   "logprob": -0.0002712835557758808
+  },
+  {
+   "text": "keucht",
+   "start": 10.1,
+   "end": 10.4,
+   "type": "word",
+   "logprob": -0.0003357948929381867
+  },
+  {
+   "text": " ",
+   "start": 10.4,
+   "end": 10.46,
+   "type": "spacing",
+   "logprob": -4.768370445162873e-7
+  },
+  {
+   "text": "er.",
+   "start": 10.46,
+   "end": 10.58,
+   "type": "word",
+   "logprob": -0.008771778394702778
+  },
+  {
+   "text": " ",
+   "start": 10.58,
+   "end": 10.9,
+   "type": "spacing",
+   "logprob": -0.0008080316474661231
+  },
+  {
+   "text": "40",
+   "start": 10.9,
+   "end": 11.26,
+   "type": "word",
+   "logprob": -0.000004827957752695511
+  },
+  {
+   "text": " ",
+   "start": 11.26,
+   "end": 11.32,
+   "type": "spacing",
+   "logprob": -0.00013517419574782252
+  },
+  {
+   "text": "Euro.",
+   "start": 11.32,
+   "end": 11.58,
+   "type": "word",
+   "logprob": -0.00011617390118772164
+  },
+  {
+   "text": " ",
+   "start": 11.58,
+   "end": 12.4,
+   "type": "spacing",
+   "logprob": -0.000058410845667822286
+  },
+  {
+   "text": "Erst",
+   "start": 12.4,
+   "end": 12.64,
+   "type": "word",
+   "logprob": -0.000058410845667822286
+  },
+  {
+   "text": " ",
+   "start": 12.64,
+   "end": 12.72,
+   "type": "spacing",
+   "logprob": -0.0002195594133809209
+  },
+  {
+   "text": "eine",
+   "start": 12.72,
+   "end": 12.88,
+   "type": "word",
+   "logprob": -0.0002195594133809209
+  },
+  {
+   "text": " ",
+   "start": 12.88,
+   "end": 12.92,
+   "type": "spacing",
+   "logprob": -0.00015507926582358778
+  },
+  {
+   "text": "Stunde",
+   "start": 12.92,
+   "end": 13.2,
+   "type": "word",
+   "logprob": -0.00015507926582358778
+  },
+  {
+   "text": " ",
+   "start": 13.2,
+   "end": 13.3,
+   "type": "spacing",
+   "logprob": -0.0020638848654925823
+  },
+  {
+   "text": "Kabelsalat,",
+   "start": 13.3,
+   "end": 13.96,
+   "type": "word",
+   "logprob": -0.0006404452202663048
+  },
+  {
+   "text": " ",
+   "start": 13.96,
+   "end": 14.2,
+   "type": "spacing",
+   "logprob": -0.0000036954811548639555
+  },
+  {
+   "text": "dann",
+   "start": 14.2,
+   "end": 14.36,
+   "type": "word",
+   "logprob": -0.0000036954811548639555
+  },
+  {
+   "text": " ",
+   "start": 14.36,
+   "end": 14.4,
+   "type": "spacing",
+   "logprob": -0.00004684815212385729
+  },
+  {
+   "text": "bleibt",
+   "start": 14.4,
+   "end": 14.62,
+   "type": "word",
+   "logprob": -0.00004684815212385729
+  },
+  {
+   "text": " ",
+   "start": 14.62,
+   "end": 14.66,
+   "type": "spacing",
+   "logprob": -2.3841855067985307e-7
+  },
+  {
+   "text": "die",
+   "start": 14.66,
+   "end": 14.74,
+   "type": "word",
+   "logprob": -2.3841855067985307e-7
+  },
+  {
+   "text": " ",
+   "start": 14.74,
+   "end": 14.78,
+   "type": "spacing",
+   "logprob": -0.00012361239350866526
+  },
+  {
+   "text": "halbe",
+   "start": 14.78,
+   "end": 15.04,
+   "type": "word",
+   "logprob": -0.00007583636270283022
+  },
+  {
+   "text": " ",
+   "start": 15.04,
+   "end": 15.08,
+   "type": "spacing",
+   "logprob": -0.00008940297266235575
+  },
+  {
+   "text": "Kette",
+   "start": 15.08,
+   "end": 15.28,
+   "type": "word",
+   "logprob": -0.00006460927106672898
+  },
+  {
+   "text": " ",
+   "start": 15.28,
+   "end": 15.34,
+   "type": "spacing",
+   "logprob": -0.00011062010162277147
+  },
+  {
+   "text": "dunkel.",
+   "start": 15.34,
+   "end": 15.66,
+   "type": "word",
+   "logprob": -0.00009490237943055035
+  },
+  {
+   "text": " ",
+   "start": 15.66,
+   "end": 16.02,
+   "type": "spacing",
+   "logprob": -0.00002777537883957848
+  },
+  {
+   "text": "Ein",
+   "start": 16.02,
+   "end": 16.2,
+   "type": "word",
+   "logprob": -0.00002777537883957848
+  },
+  {
+   "text": " ",
+   "start": 16.2,
+   "end": 16.239,
+   "type": "spacing",
+   "logprob": -0.0008094609947875142
+  },
+  {
+   "text": "Prüfer",
+   "start": 16.239,
+   "end": 16.54,
+   "type": "word",
+   "logprob": -0.0004518159512372222
+  },
+  {
+   "text": " ",
+   "start": 16.54,
+   "end": 16.6,
+   "type": "spacing",
+   "logprob": -0.000005722029527532868
+  },
+  {
+   "text": "für",
+   "start": 16.6,
+   "end": 16.74,
+   "type": "word",
+   "logprob": -0.000005722029527532868
+  },
+  {
+   "text": " ",
+   "start": 16.74,
+   "end": 16.76,
+   "type": "spacing",
+   "logprob": -0.000002622600959512056
+  },
+  {
+   "text": "15",
+   "start": 16.76,
+   "end": 17.2,
+   "type": "word",
+   "logprob": -0.000006854507546449895
+  },
+  {
+   "text": " ",
+   "start": 17.2,
+   "end": 17.28,
+   "type": "spacing",
+   "logprob": -0.00008153582894010469
+  },
+  {
+   "text": "Euro",
+   "start": 17.28,
+   "end": 17.52,
+   "type": "word",
+   "logprob": -0.00008153582894010469
+  },
+  {
+   "text": " ",
+   "start": 17.52,
+   "end": 17.6,
+   "type": "spacing",
+   "logprob": -0.0004812512779608369
+  },
+  {
+   "text": "rettet",
+   "start": 17.6,
+   "end": 17.86,
+   "type": "word",
+   "logprob": -0.00032127128573241254
+  },
+  {
+   "text": " ",
+   "start": 17.86,
+   "end": 17.9,
+   "type": "spacing",
+   "logprob": -0.00006913899414939806
+  },
+  {
+   "text": "dich.",
+   "start": 17.9,
+   "end": 18.12,
+   "type": "word",
+   "logprob": -0.00005538272088188023
+  },
+  {
+   "text": " ",
+   "start": 18.12,
+   "end": 18.52,
+   "type": "spacing",
+   "logprob": -0.00011097769311163574
+  },
+  {
+   "text": "Am",
+   "start": 18.52,
+   "end": 18.62,
+   "type": "word",
+   "logprob": -0.00011097769311163574
+  },
+  {
+   "text": " ",
+   "start": 18.62,
+   "end": 18.68,
+   "type": "spacing",
+   "logprob": -0.000042676016164477915
+  },
+  {
+   "text": "nächsten",
+   "start": 18.68,
+   "end": 18.98,
+   "type": "word",
+   "logprob": -0.000042676016164477915
+  },
+  {
+   "text": " ",
+   "start": 18.98,
+   "end": 19.04,
+   "type": "spacing",
+   "logprob": -0.00005447716102935374
+  },
+  {
+   "text": "Morgen",
+   "start": 19.04,
+   "end": 19.3,
+   "type": "word",
+   "logprob": -0.00005447716102935374
+  },
+  {
+   "text": " ",
+   "start": 19.3,
+   "end": 19.4,
+   "type": "spacing",
+   "logprob": -0.00006151010165922344
+  },
+  {
+   "text": "klingeln",
+   "start": 19.4,
+   "end": 19.72,
+   "type": "word",
+   "logprob": -0.00007509887745982269
+  },
+  {
+   "text": " ",
+   "start": 19.72,
+   "end": 19.78,
+   "type": "spacing",
+   "logprob": -0.00019441144831944257
+  },
+  {
+   "text": "sieben",
+   "start": 19.78,
+   "end": 20,
+   "type": "word",
+   "logprob": -0.00019441144831944257
+  },
+  {
+   "text": " ",
+   "start": 20,
+   "end": 20.04,
+   "type": "spacing",
+   "logprob": -0.00003838465272565372
+  },
+  {
+   "text": "Nachbarn.",
+   "start": 20.04,
+   "end": 20.46,
+   "type": "word",
+   "logprob": -0.00016975912957503978
+  },
+  {
+   "text": " ",
+   "start": 20.46,
+   "end": 20.74,
+   "type": "spacing",
+   "logprob": -0.0001554368354845792
+  },
+  {
+   "text": "Bei",
+   "start": 20.74,
+   "end": 20.88,
+   "type": "word",
+   "logprob": -0.0001554368354845792
+  },
+  {
+   "text": " ",
+   "start": 20.88,
+   "end": 20.92,
+   "type": "spacing",
+   "logprob": -0.00003480850500636734
+  },
+  {
+   "text": "Familie",
+   "start": 20.92,
+   "end": 21.3,
+   "type": "word",
+   "logprob": -0.00003480850500636734
+  },
+  {
+   "text": " ",
+   "start": 21.3,
+   "end": 21.36,
+   "type": "spacing",
+   "logprob": -0.07922063022851944
+  },
+  {
+   "text": "Wolf",
+   "start": 21.36,
+   "end": 21.6,
+   "type": "word",
+   "logprob": -0.07922063022851944
+  },
+  {
+   "text": " ",
+   "start": 21.6,
+   "end": 21.72,
+   "type": "spacing",
+   "logprob": -0.00019012074335478246
+  },
+  {
+   "text": "fliegt",
+   "start": 21.72,
+   "end": 21.92,
+   "type": "word",
+   "logprob": -0.00014514462115281881
+  },
+  {
+   "text": " ",
+   "start": 21.92,
+   "end": 21.96,
+   "type": "spacing",
+   "logprob": -1.1920928244535389e-7
+  },
+  {
+   "text": "die",
+   "start": 21.96,
+   "end": 22.04,
+   "type": "word",
+   "logprob": -1.1920928244535389e-7
+  },
+  {
+   "text": " ",
+   "start": 22.04,
+   "end": 22.08,
+   "type": "spacing",
+   "logprob": -0.0008291144040413201
+  },
+  {
+   "text": "Sicherung.",
+   "start": 22.08,
+   "end": 22.54,
+   "type": "word",
+   "logprob": -0.000500317733576594
+  },
+  {
+   "text": " ",
+   "start": 22.54,
+   "end": 22.88,
+   "type": "spacing",
+   "logprob": -0.000059602869441732764
+  },
+  {
+   "text": "Ab",
+   "start": 22.88,
+   "end": 23.02,
+   "type": "word",
+   "logprob": -0.000059602869441732764
+  },
+  {
+   "text": " ",
+   "start": 23.02,
+   "end": 23.06,
+   "type": "spacing",
+   "logprob": -0.0005900310934521258
+  },
+  {
+   "text": "jetzt",
+   "start": 23.06,
+   "end": 23.28,
+   "type": "word",
+   "logprob": -0.0005900310934521258
+  },
+  {
+   "text": " ",
+   "start": 23.28,
+   "end": 23.34,
+   "type": "spacing",
+   "logprob": -0.000003099436753473128
+  },
+  {
+   "text": "nur",
+   "start": 23.34,
+   "end": 23.44,
+   "type": "word",
+   "logprob": -0.000003099436753473128
+  },
+  {
+   "text": " ",
+   "start": 23.44,
+   "end": 23.48,
+   "type": "spacing",
+   "logprob": -0.000003933898824470816
+  },
+  {
+   "text": "noch",
+   "start": 23.48,
+   "end": 23.62,
+   "type": "word",
+   "logprob": -0.000003933898824470816
+  },
+  {
+   "text": " ",
+   "start": 23.62,
+   "end": 23.68,
+   "type": "spacing",
+   "logprob": -0.002236486179754138
+  },
+  {
+   "text": "Außensteckdose.",
+   "start": 23.68,
+   "end": 24.48,
+   "type": "word",
+   "logprob": -0.0009855114339491896
+  },
+  {
+   "text": " ",
+   "start": 24.48,
+   "end": 24.48,
+   "type": "spacing",
+   "logprob": -0.000004529942543740617
+  },
+  {
+   "text": "Dann",
+   "start": 25.46,
+   "end": 25.62,
+   "type": "word",
+   "logprob": -0.000004529942543740617
+  },
+  {
+   "text": " ",
+   "start": 25.62,
+   "end": 25.7,
+   "type": "spacing",
+   "logprob": -0.00019667598826345056
+  },
+  {
+   "text": "ruft",
+   "start": 25.7,
+   "end": 25.9,
+   "type": "word",
+   "logprob": -0.00010465604646014981
+  },
+  {
+   "text": " ",
+   "start": 25.9,
+   "end": 25.94,
+   "type": "spacing",
+   "logprob": -0.000004410734163684538
+  },
+  {
+   "text": "der",
+   "start": 25.94,
+   "end": 26.04,
+   "type": "word",
+   "logprob": -0.000004410734163684538
+  },
+  {
+   "text": " ",
+   "start": 26.04,
+   "end": 26.1,
+   "type": "spacing",
+   "logprob": -0.4293125569820404
+  },
+  {
+   "text": "Becker",
+   "start": 26.1,
+   "end": 26.36,
+   "type": "word",
+   "logprob": -0.4293125569820404
+  },
+  {
+   "text": " ",
+   "start": 26.36,
+   "end": 26.48,
+   "type": "spacing",
+   "logprob": -0.000007152531907195225
+  },
+  {
+   "text": "an.",
+   "start": 26.48,
+   "end": 26.62,
+   "type": "word",
+   "logprob": -0.00016300099135454124
+  },
+  {
+   "text": " ",
+   "start": 26.62,
+   "end": 26.9,
+   "type": "spacing",
+   "logprob": -0.0022432657424360514
+  },
+  {
+   "text": "Rate",
+   "start": 26.9,
+   "end": 27.12,
+   "type": "word",
+   "logprob": -0.0022432657424360514
+  },
+  {
+   "text": " ",
+   "start": 27.12,
+   "end": 27.18,
+   "type": "spacing",
+   "logprob": -0.00003111314072157256
+  },
+  {
+   "text": "mal,",
+   "start": 27.18,
+   "end": 27.3,
+   "type": "word",
+   "logprob": -0.000023573274006594147
+  },
+  {
+   "text": " ",
+   "start": 27.3,
+   "end": 27.36,
+   "type": "spacing",
+   "logprob": -0.000014424220353248529
+  },
+  {
+   "text": "was",
+   "start": 27.36,
+   "end": 27.48,
+   "type": "word",
+   "logprob": -0.000014424220353248529
+  },
+  {
+   "text": " ",
+   "start": 27.48,
+   "end": 27.52,
+   "type": "spacing",
+   "logprob": -4.768370445162873e-7
+  },
+  {
+   "text": "er",
+   "start": 27.52,
+   "end": 27.64,
+   "type": "word",
+   "logprob": -4.768370445162873e-7
+  },
+  {
+   "text": " ",
+   "start": 27.64,
+   "end": 27.66,
+   "type": "spacing",
+   "logprob": -0.00009226373367710039
+  },
+  {
+   "text": "pro",
+   "start": 27.68,
+   "end": 27.82,
+   "type": "word",
+   "logprob": -0.00009226373367710039
+  },
+  {
+   "text": " ",
+   "start": 27.82,
+   "end": 27.86,
+   "type": "spacing",
+   "logprob": -0.00022373080719262362
+  },
+  {
+   "text": "Fassade",
+   "start": 27.88,
+   "end": 28.26,
+   "type": "word",
+   "logprob": -0.00014153799565974623
+  },
+  {
+   "text": " ",
+   "start": 28.26,
+   "end": 28.34,
+   "type": "spacing",
+   "logprob": -0.00012289722508285195
+  },
+  {
+   "text": "zahlt.",
+   "start": 28.34,
+   "end": 28.66,
+   "type": "word",
+   "logprob": -0.05908689497058125
+  },
+  {
+   "text": " ",
+   "start": 28.66,
+   "end": 28.88,
+   "type": "spacing",
+   "logprob": -0.0000014305104514278355
+  },
+  {
+   "text": "300",
+   "start": 28.88,
+   "end": 29.42,
+   "type": "word",
+   "logprob": -0.000003059696837226511
+  },
+  {
+   "text": " ",
+   "start": 29.42,
+   "end": 29.48,
+   "type": "spacing",
+   "logprob": -0.00005364274329622276
+  },
+  {
+   "text": "Euro.",
+   "start": 29.48,
+   "end": 29.74,
+   "type": "word",
+   "logprob": -0.00004501226721913554
+  },
+  {
+   "text": " ",
+   "start": 29.74,
+   "end": 30.04,
+   "type": "spacing",
+   "logprob": -0.00006460934673668817
+  },
+  {
+   "text": "Alle",
+   "start": 30.04,
+   "end": 30.2,
+   "type": "word",
+   "logprob": -0.00006460934673668817
+  },
+  {
+   "text": " ",
+   "start": 30.2,
+   "end": 30.26,
+   "type": "spacing",
+   "logprob": -0.00003504691630951129
+  },
+  {
+   "text": "sagen:",
+   "start": 30.26,
+   "end": 30.58,
+   "type": "word",
+   "logprob": -0.00018769859828656385
+  },
+  {
+   "text": " ",
+   "start": 30.58,
+   "end": 30.92,
+   "type": "spacing",
+   "logprob": -0.0016058895271271467
+  },
+  {
+   "text": "„Bis",
+   "start": 30.92,
+   "end": 31.12,
+   "type": "word",
+   "logprob": -0.0010208068852080032
+  },
+  {
+   "text": " ",
+   "start": 31.12,
+   "end": 31.18,
+   "type": "spacing",
+   "logprob": -0.0003177614707965404
+  },
+  {
+   "text": "Januar.“",
+   "start": 31.18,
+   "end": 32.2,
+   "type": "word",
+   "logprob": -0.00886271180206677
+  },
+  {
+   "text": " ",
+   "start": 32.2,
+   "end": 32.22,
+   "type": "spacing",
+   "logprob": -0.00009941560711013153
+  },
+  {
+   "text": "30",
+   "start": 32.22,
+   "end": 32.619,
+   "type": "word",
+   "logprob": -0.0000025033916699612746
+  },
+  {
+   "text": " ",
+   "start": 32.619,
+   "end": 32.64,
+   "type": "spacing",
+   "logprob": -0.000120751719805412
+  },
+  {
+   "text": "Häuser,",
+   "start": 32.659,
+   "end": 32.96,
+   "type": "word",
+   "logprob": -0.0001309158702237515
+  },
+  {
+   "text": " ",
+   "start": 32.96,
+   "end": 33.32,
+   "type": "spacing",
+   "logprob": -0.001807366730645299
+  },
+  {
+   "text": "fünf",
+   "start": 33.32,
+   "end": 33.5,
+   "type": "word",
+   "logprob": -0.001807366730645299
+  },
+  {
+   "text": " ",
+   "start": 33.5,
+   "end": 33.6,
+   "type": "spacing",
+   "logprob": -0.00017569905321579427
+  },
+  {
+   "text": "Firmen.",
+   "start": 33.6,
+   "end": 33.92,
+   "type": "word",
+   "logprob": -0.00015107602484931704
+  },
+  {
+   "text": " ",
+   "start": 33.92,
+   "end": 34.36,
+   "type": "spacing",
+   "logprob": -0.0003375437227077782
+  },
+  {
+   "text": "Glückwunsch.",
+   "start": 34.36,
+   "end": 34.82,
+   "type": "word",
+   "logprob": -0.0007507887542791044
+  },
+  {
+   "text": " ",
+   "start": 34.82,
+   "end": 35.18,
+   "type": "spacing",
+   "logprob": -0.0000015497195136049413
+  },
+  {
+   "text": "2.700",
+   "start": 35.36,
+   "end": 36.3,
+   "type": "word",
+   "logprob": -0.0019734110056219833
+  },
+  {
+   "text": " ",
+   "start": 36.3,
+   "end": 36.38,
+   "type": "spacing",
+   "logprob": -0.00009023735765367746
+  },
+  {
+   "text": "Euro",
+   "start": 36.38,
+   "end": 36.58,
+   "type": "word",
+   "logprob": -0.00009023735765367746
+  },
+  {
+   "text": " ",
+   "start": 36.58,
+   "end": 36.62,
+   "type": "spacing",
+   "logprob": -0.00005793403761344962
+  },
+  {
+   "text": "im",
+   "start": 36.62,
+   "end": 36.7,
+   "type": "word",
+   "logprob": -0.00005793403761344962
+  },
+  {
+   "text": " ",
+   "start": 36.7,
+   "end": 36.74,
+   "type": "spacing",
+   "logprob": -0.00007438383181579411
+  },
+  {
+   "text": "Dezember.",
+   "start": 36.74,
+   "end": 37.18,
+   "type": "word",
+   "logprob": -0.00006618518897817517
+  },
+  {
+   "text": " ",
+   "start": 37.18,
+   "end": 37.7,
+   "type": "spacing",
+   "logprob": -0.00008856858039507642
+  },
+  {
+   "text": "Moment.",
+   "start": 37.7,
+   "end": 38.04,
+   "type": "word",
+   "logprob": -0.006372754958907275
+  },
+  {
+   "text": " ",
+   "start": 38.04,
+   "end": 38.52,
+   "type": "spacing",
+   "logprob": -0.00013398226292338222
+  },
+  {
+   "text": "Deutschland-Check.",
+   "start": 38.52,
+   "end": 39.2,
+   "type": "word",
+   "logprob": -0.033953402758116785
+  },
+  {
+   "text": " ",
+   "start": 39.2,
+   "end": 39.5,
+   "type": "spacing",
+   "logprob": -0.0000247952248173533
+  },
+  {
+   "text": "Nur",
+   "start": 39.5,
+   "end": 39.64,
+   "type": "word",
+   "logprob": -0.0000247952248173533
+  },
+  {
+   "text": " ",
+   "start": 39.64,
+   "end": 39.76,
+   "type": "spacing",
+   "logprob": -0.011157501488924026
+  },
+  {
+   "text": "ein",
+   "start": 39.76,
+   "end": 39.9,
+   "type": "word",
+   "logprob": -0.011157501488924026
+  },
+  {
+   "text": " ",
+   "start": 39.9,
+   "end": 39.94,
+   "type": "spacing",
+   "logprob": -0.00006651657167822123
+  },
+  {
+   "text": "Monat",
+   "start": 39.94,
+   "end": 40.22,
+   "type": "word",
+   "logprob": -0.00006651657167822123
+  },
+  {
+   "text": " ",
+   "start": 40.22,
+   "end": 40.26,
+   "type": "spacing",
+   "logprob": -0.000018715683836489916
+  },
+  {
+   "text": "im",
+   "start": 40.26,
+   "end": 40.34,
+   "type": "word",
+   "logprob": -0.000018715683836489916
+  },
+  {
+   "text": " ",
+   "start": 40.34,
+   "end": 40.4,
+   "type": "spacing",
+   "logprob": -0.00001168244216387393
+  },
+  {
+   "text": "Jahr.",
+   "start": 40.4,
+   "end": 40.56,
+   "type": "word",
+   "logprob": -0.000545354971109191
+  },
+  {
+   "text": " ",
+   "start": 40.56,
+   "end": 40.9,
+   "type": "spacing",
+   "logprob": -0.0005127069307491183
+  },
+  {
+   "text": "Minus",
+   "start": 40.9,
+   "end": 41.16,
+   "type": "word",
+   "logprob": -0.0005127069307491183
+  },
+  {
+   "text": " ",
+   "start": 41.16,
+   "end": 41.22,
+   "type": "spacing",
+   "logprob": -0.00038342276820912957
+  },
+  {
+   "text": "Leiter,",
+   "start": 41.22,
+   "end": 41.52,
+   "type": "word",
+   "logprob": -0.0003289886846167584
+  },
+  {
+   "text": " ",
+   "start": 41.52,
+   "end": 41.62,
+   "type": "spacing",
+   "logprob": -0.00018761781393550336
+  },
+  {
+   "text": "Versicherung,",
+   "start": 41.62,
+   "end": 42.16,
+   "type": "word",
+   "logprob": -0.0001732406940566132
+  },
+  {
+   "text": " ",
+   "start": 42.16,
+   "end": 42.26,
+   "type": "spacing",
+   "logprob": -0.00005769562994828448
+  },
+  {
+   "text": "Steuern",
+   "start": 42.26,
+   "end": 42.66,
+   "type": "word",
+   "logprob": -0.00008378333482791536
+  },
+  {
+   "text": " ",
+   "start": 42.66,
+   "end": 43.04,
+   "type": "spacing",
+   "logprob": -0.4411674439907074
+  },
+  {
+   "text": "bleiben",
+   "start": 43.04,
+   "end": 43.32,
+   "type": "word",
+   "logprob": -0.4411674439907074
+  },
+  {
+   "text": " ",
+   "start": 43.32,
+   "end": 43.38,
+   "type": "spacing",
+   "logprob": -0.0009447640040889382
+  },
+  {
+   "text": "grob",
+   "start": 43.38,
+   "end": 43.6,
+   "type": "word",
+   "logprob": -0.0007106591569936427
+  },
+  {
+   "text": " ",
+   "start": 43.6,
+   "end": 43.66,
+   "type": "spacing",
+   "logprob": -0.0000017881377516459906
+  },
+  {
+   "text": "130",
+   "start": 43.66,
+   "end": 44.32,
+   "type": "word",
+   "logprob": -0.000019271918138959638
+  },
+  {
+   "text": " ",
+   "start": 44.32,
+   "end": 44.4,
+   "type": "spacing",
+   "logprob": -0.00007188061863416806
+  },
+  {
+   "text": "Euro",
+   "start": 44.4,
+   "end": 44.6,
+   "type": "word",
+   "logprob": -0.00007188061863416806
+  },
+  {
+   "text": " ",
+   "start": 44.6,
+   "end": 44.66,
+   "type": "spacing",
+   "logprob": -0.00004577531944960356
+  },
+  {
+   "text": "im",
+   "start": 44.66,
+   "end": 44.74,
+   "type": "word",
+   "logprob": -0.00004577531944960356
+  },
+  {
+   "text": " ",
+   "start": 44.74,
+   "end": 44.78,
+   "type": "spacing",
+   "logprob": -0.00007855583680793643
+  },
+  {
+   "text": "Monat.",
+   "start": 44.78,
+   "end": 45.08,
+   "type": "word",
+   "logprob": -0.00006564201117953417
+  },
+  {
+   "text": " ",
+   "start": 45.08,
+   "end": 45.44,
+   "type": "spacing",
+   "logprob": -0.00004827859811484814
+  },
+  {
+   "text": "Mein",
+   "start": 45.44,
+   "end": 45.62,
+   "type": "word",
+   "logprob": -0.00004827859811484814
+  },
+  {
+   "text": " ",
+   "start": 45.62,
+   "end": 45.68,
+   "type": "spacing",
+   "logprob": -0.00035470392322167754
+  },
+  {
+   "text": "Urteil:",
+   "start": 45.68,
+   "end": 46.04,
+   "type": "word",
+   "logprob": -0.0006845780008006841
+  },
+  {
+   "text": " ",
+   "start": 46.04,
+   "end": 46.3,
+   "type": "spacing",
+   "logprob": -0.062273453921079636
+  },
+  {
+   "text": "Geht",
+   "start": 46.3,
+   "end": 46.48,
+   "type": "word",
+   "logprob": -0.031161104665443418
+  },
+  {
+   "text": " ",
+   "start": 46.48,
+   "end": 46.54,
+   "type": "spacing",
+   "logprob": -0.00002098061486321967
+  },
+  {
+   "text": "so.",
+   "start": 46.54,
+   "end": 46.72,
+   "type": "word",
+   "logprob": -0.00001768254393634076
+  },
+  {
+   "text": " ",
+   "start": 46.72,
+   "end": 47.22,
+   "type": "spacing",
+   "logprob": -0.0000015497195136049413
+  },
+  {
+   "text": "Und",
+   "start": 47.22,
+   "end": 47.32,
+   "type": "word",
+   "logprob": -0.0000015497195136049413
+  },
+  {
+   "text": " ",
+   "start": 47.32,
+   "end": 47.36,
+   "type": "spacing",
+   "logprob": -4.768370445162873e-7
+  },
+  {
+   "text": "der",
+   "start": 47.36,
+   "end": 47.5,
+   "type": "word",
+   "logprob": -4.768370445162873e-7
+  },
+  {
+   "text": " ",
+   "start": 47.5,
+   "end": 47.54,
+   "type": "spacing",
+   "logprob": -0.00020215852418914437
+  },
+  {
+   "text": "Trick?",
+   "start": 47.54,
+   "end": 47.78,
+   "type": "word",
+   "logprob": -0.005783086380688474
+  },
+  {
+   "text": " ",
+   "start": 47.78,
+   "end": 48.22,
+   "type": "spacing",
+   "logprob": -0.00004577531944960356
+  },
+  {
+   "text": "Im",
+   "start": 48.22,
+   "end": 48.32,
+   "type": "word",
+   "logprob": -0.00004577531944960356
+  },
+  {
+   "text": " ",
+   "start": 48.32,
+   "end": 48.36,
+   "type": "spacing",
+   "logprob": -0.00020621081057470292
+  },
+  {
+   "text": "Januar",
+   "start": 48.36,
+   "end": 48.66,
+   "type": "word",
+   "logprob": -0.00020621081057470292
+  },
+  {
+   "text": " ",
+   "start": 48.66,
+   "end": 48.74,
+   "type": "spacing",
+   "logprob": -0.0008224442135542631
+  },
+  {
+   "text": "zahlen",
+   "start": 48.74,
+   "end": 49.02,
+   "type": "word",
+   "logprob": -0.0008224442135542631
+  },
+  {
+   "text": " ",
+   "start": 49.02,
+   "end": 49.08,
+   "type": "spacing",
+   "logprob": -0.000003576272320060525
+  },
+  {
+   "text": "alle",
+   "start": 49.08,
+   "end": 49.22,
+   "type": "word",
+   "logprob": -0.000003576272320060525
+  },
+  {
+   "text": " ",
+   "start": 49.22,
+   "end": 49.26,
+   "type": "spacing",
+   "logprob": -0.008721474558115005
+  },
+  {
+   "text": "noch",
+   "start": 49.26,
+   "end": 49.4,
+   "type": "word",
+   "logprob": -0.008721474558115005
+  },
+  {
+   "text": " ",
+   "start": 49.4,
+   "end": 49.44,
+   "type": "spacing",
+   "logprob": -0.0019665679428726435
+  },
+  {
+   "text": "mal",
+   "start": 49.44,
+   "end": 49.66,
+   "type": "word",
+   "logprob": -0.0019665679428726435
+  },
+  {
+   "text": " ",
+   "start": 49.66,
+   "end": 49.96,
+   "type": "spacing",
+   "logprob": -0.007896870374679565
+  },
+  {
+   "text": "fürs",
+   "start": 49.96,
+   "end": 50.18,
+   "type": "word",
+   "logprob": -0.007896870374679565
+  },
+  {
+   "text": " ",
+   "start": 50.18,
+   "end": 50.26,
+   "type": "spacing",
+   "logprob": -0.08127101510763168
+  },
+  {
+   "text": "Abhängen",
+   "start": 50.26,
+   "end": 50.62,
+   "type": "word",
+   "logprob": -0.060953648760602164
+  },
+  {
+   "text": " ",
+   "start": 50.62,
+   "end": 50.86,
+   "type": "spacing",
+   "logprob": -0.000001311301275563892
+  },
+  {
+   "text": "und",
+   "start": 50.86,
+   "end": 50.96,
+   "type": "word",
+   "logprob": -0.000001311301275563892
+  },
+  {
+   "text": " ",
+   "start": 50.96,
+   "end": 51,
+   "type": "spacing",
+   "logprob": -0.0002044230350293219
+  },
+  {
+   "text": "fürs",
+   "start": 51,
+   "end": 51.18,
+   "type": "word",
+   "logprob": -0.0002044230350293219
+  },
+  {
+   "text": " ",
+   "start": 51.18,
+   "end": 51.28,
+   "type": "spacing",
+   "logprob": -0.0007745603215880692
+  },
+  {
+   "text": "Einlagern.",
+   "start": 51.28,
+   "end": 51.82,
+   "type": "word",
+   "logprob": -0.000259594505575933
+  },
+  {
+   "text": " ",
+   "start": 51.82,
+   "end": 52.24,
+   "type": "spacing",
+   "logprob": -0.00003683499380713329
+  },
+  {
+   "text": "Nächsten",
+   "start": 52.24,
+   "end": 52.56,
+   "type": "word",
+   "logprob": -0.00010978533919114852
+  },
+  {
+   "text": " ",
+   "start": 52.56,
+   "end": 52.6,
+   "type": "spacing",
+   "logprob": -0.00021514961554203182
+  },
+  {
+   "text": "Advent",
+   "start": 52.6,
+   "end": 52.92,
+   "type": "word",
+   "logprob": -0.00021514961554203182
+  },
+  {
+   "text": " ",
+   "start": 52.92,
+   "end": 52.96,
+   "type": "spacing",
+   "logprob": -0.000017523612768854946
+  },
+  {
+   "text": "kommen",
+   "start": 52.96,
+   "end": 53.16,
+   "type": "word",
+   "logprob": -0.000017523612768854946
+  },
+  {
+   "text": " ",
+   "start": 53.16,
+   "end": 53.22,
+   "type": "spacing",
+   "logprob": -0.000001311301275563892
+  },
+  {
+   "text": "alle",
+   "start": 53.22,
+   "end": 53.38,
+   "type": "word",
+   "logprob": -0.000001311301275563892
+  },
+  {
+   "text": " ",
+   "start": 53.38,
+   "end": 53.42,
+   "type": "spacing",
+   "logprob": -0.000005006777428206988
+  },
+  {
+   "text": "von",
+   "start": 53.42,
+   "end": 53.54,
+   "type": "word",
+   "logprob": -0.000005006777428206988
+  },
+  {
+   "text": " ",
+   "start": 53.54,
+   "end": 53.58,
+   "type": "spacing",
+   "logprob": -0.00027616979787126184
+  },
+  {
+   "text": "allein",
+   "start": 53.58,
+   "end": 53.88,
+   "type": "word",
+   "logprob": -0.00027616979787126184
+  },
+  {
+   "text": " ",
+   "start": 53.88,
+   "end": 53.9,
+   "type": "spacing",
+   "logprob": -0.000015020257706055418
+  },
+  {
+   "text": "wieder.",
+   "start": 53.9,
+   "end": 54.16,
+   "type": "word",
+   "logprob": -0.000013010745728284487
+  },
+  {
+   "text": " ",
+   "start": 54.16,
+   "end": 54.66,
+   "type": "spacing",
+   "logprob": -0.00015245705435518175
+  },
+  {
+   "text": "Würdest",
+   "start": 54.66,
+   "end": 54.92,
+   "type": "word",
+   "logprob": -0.0002048306362537135
+  },
+  {
+   "text": " ",
+   "start": 54.92,
+   "end": 54.96,
+   "type": "spacing",
+   "logprob": -0.000016689160474925302
+  },
+  {
+   "text": "du",
+   "start": 54.96,
+   "end": 55.04,
+   "type": "word",
+   "logprob": -0.000016689160474925302
+  },
+  {
+   "text": " ",
+   "start": 55.04,
+   "end": 55.08,
+   "type": "spacing",
+   "logprob": -0.0000019073468138230965
+  },
+  {
+   "text": "für",
+   "start": 55.08,
+   "end": 55.2,
+   "type": "word",
+   "logprob": -0.0000019073468138230965
+  },
+  {
+   "text": " ",
+   "start": 55.2,
+   "end": 55.24,
+   "type": "spacing",
+   "logprob": -5.960462772236497e-7
+  },
+  {
+   "text": "40",
+   "start": 55.24,
+   "end": 55.54,
+   "type": "word",
+   "logprob": -0.000003278247106663912
+  },
+  {
+   "text": " ",
+   "start": 55.54,
+   "end": 55.6,
+   "type": "spacing",
+   "logprob": -0.00004637133679352701
+  },
+  {
+   "text": "Euro",
+   "start": 55.6,
+   "end": 55.76,
+   "type": "word",
+   "logprob": -0.00004637133679352701
+  },
+  {
+   "text": " ",
+   "start": 55.76,
+   "end": 55.82,
+   "type": "spacing",
+   "logprob": -0.0000019073468138230965
+  },
+  {
+   "text": "auf",
+   "start": 55.82,
+   "end": 55.9,
+   "type": "word",
+   "logprob": -0.0000019073468138230965
+  },
+  {
+   "text": " ",
+   "start": 55.9,
+   "end": 55.94,
+   "type": "spacing",
+   "logprob": -2.3841855067985307e-7
+  },
+  {
+   "text": "die",
+   "start": 55.94,
+   "end": 56,
+   "type": "word",
+   "logprob": -2.3841855067985307e-7
+  },
+  {
+   "text": " ",
+   "start": 56,
+   "end": 56.04,
+   "type": "spacing",
+   "logprob": -0.00012694983161054552
+  },
+  {
+   "text": "Leiter?",
+   "start": 56.04,
+   "end": 56.36,
+   "type": "word",
+   "logprob": -0.00011215196250954509
+  },
+  {
+   "text": " ",
+   "start": 56.36,
+   "end": 56.82,
+   "type": "spacing",
+   "logprob": -0.000014424220353248529
+  },
+  {
+   "text": "Ja",
+   "start": 56.82,
+   "end": 56.94,
+   "type": "word",
+   "logprob": -0.000014424220353248529
+  },
+  {
+   "text": " ",
+   "start": 56.94,
+   "end": 56.98,
+   "type": "spacing",
+   "logprob": -0.000028371408916427754
+  },
+  {
+   "text": "oder",
+   "start": 56.98,
+   "end": 57.14,
+   "type": "word",
+   "logprob": -0.000028371408916427754
+  },
+  {
+   "text": " ",
+   "start": 57.14,
+   "end": 57.2,
+   "type": "spacing",
+   "logprob": -0.05494583398103714
+  },
+  {
+   "text": "nein?",
+   "start": 57.2,
+   "end": 57.44,
+   "type": "word",
+   "logprob": -0.04401490436284803
+  },
+  {
+   "text": " ",
+   "start": 57.44,
+   "end": 57.62,
+   "type": "spacing",
+   "logprob": -0.00003516612196108326
+  },
+  {
+   "text": "Ein",
+   "start": 57.62,
+   "end": 57.76,
+   "type": "word",
+   "logprob": -0.00003516612196108326
+  },
+  {
+   "text": " ",
+   "start": 57.76,
+   "end": 57.8,
+   "type": "spacing",
+   "logprob": -0.000021576648578047752
+  },
+  {
+   "text": "Wort",
+   "start": 57.8,
+   "end": 57.98,
+   "type": "word",
+   "logprob": -0.000021576648578047752
+  },
+  {
+   "text": " ",
+   "start": 57.98,
+   "end": 58.04,
+   "type": "spacing",
+   "logprob": -0.00005817244164063595
+  },
+  {
+   "text": "reicht.",
+   "start": 58.04,
+   "end": 58.34,
+   "type": "word",
+   "logprob": -0.000057440196542302147
+  },
+  {
+   "text": " ",
+   "start": 58.34,
+   "end": 58.66,
+   "type": "spacing",
+   "logprob": -0.00011240804451517761
+  },
+  {
+   "text": "Und",
+   "start": 58.66,
+   "end": 58.78,
+   "type": "word",
+   "logprob": -0.00011240804451517761
+  },
+  {
+   "text": " ",
+   "start": 58.78,
+   "end": 58.82,
+   "type": "spacing",
+   "logprob": -0.0034057253506034613
+  },
+  {
+   "text": "denk",
+   "start": 58.82,
+   "end": 58.98,
+   "type": "word",
+   "logprob": -0.0034057253506034613
+  },
+  {
+   "text": " ",
+   "start": 58.98,
+   "end": 59.04,
+   "type": "spacing",
+   "logprob": -0.0005192600074224174
+  },
+  {
+   "text": "dran.",
+   "start": 59.04,
+   "end": 59.26,
+   "type": "word",
+   "logprob": -0.0089209312107414
+  }
+ ],
+ "transcription_id": "VxMy4HkuoSqxwYOzOK0p",
+ "audio_duration_secs": 59.536
+}

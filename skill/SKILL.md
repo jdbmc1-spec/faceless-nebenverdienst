@@ -61,6 +61,11 @@ Das Vorbild liefert nur Tempo und Dramaturgie. Jedes Video braucht das eigene Ka
    - **Rückbezug auf das erste Bild** (Golfer an Loch 7 schlägt wieder einen Ball ins Wasser, „einen, den er bei dir gekauft hat“; „und du hast immer noch keine einzige Toilette repariert“). Erzeugt Schleifen und erneutes Ansehen. Bevorzugt.
    - **Kommentar-Frage:** „Würdest du's machen? Schreib Ja oder Nein und wie viel du pro Garten nehmen würdest.“
    Kein Abspann, kein „Folgt mir“, das Video endet auf der Pointe.
+9. **Interaktions-Paket (Feedback 2026-12-05, Pflicht):** Das Winterdienst-Video hatte 0 Kommentare und 1 Share und kam nicht über den ersten TikTok-Test. Darum in jedem Video:
+   - **Kommentar-Frage mit null Aufwand:** per Ja/Nein oder Zahl beantwortbar, endet mit „Ein Wort reicht.“
+   - **Teil-Anlass:** im letzten Bild Sprechblase „Schick das <konkrete Person> …“ (z. B. „dem Nachbarn mit der wackeligen Leiter“), derselbe Satz in der Beschreibung.
+   - **Speicher-Anlass:** bei der Auflösung kurz ein Spickzettel mit den Preisen und „SPEICHERN FÜR <SAISON>“.
+   - **Endlos-Schleife:** das letzte Bild sieht aus wie das erste, der letzte Satz führt in den Hook zurück (z. B. „Und genau deshalb: …“ → Hook).
 
 ## 4. Spannung bis zum Ende halten
 
@@ -70,6 +75,8 @@ Das Vorbild liefert nur Tempo und Dramaturgie. Jedes Video braucht das eigene Ka
 - **Nie zwei ruhige Kapitel hintereinander:** auf jede Erklärung folgt ein Problem, ein Gag oder eine neue Zahl.
 - **Offene Frage bis zum Schluss (Feedback 2026-12-03):** Der Hook öffnet eine Frage, die Mitte erinnert einmal daran, aufgelöst wird sie erst im letzten Satz (am besten im Urteil mit Rückbezug aufs erste Bild).
 - **Alle 5–7 Sekunden ein neuer Reiz:** neue Zahl, Wendung oder neues Bild. In der Szenenliste pro Kapitel die Spalte „Neuer Reiz“; keine Lücke über 7 s.
+- **Rate-Pause (Feedback 2026-12-05):** Vor der größten Zahl in der Mitte kurz fragen („Was glaubst du, was der Bäcker zahlt?“), im Bild groß „? €“, eine Sekunde später die Zahl. Bringt Schätz-Kommentare und hält die Leute im Video.
+- **Bis Sekunde 20 kein Leerlauf (Feedback 2026-12-05):** Beim Winterdienst-Video war die Hälfte der Leute vor Sekunde 20 weg. Keine Rückblende und keine reine Stimmungsszene in den ersten 20 s; spätestens bei 10 s fällt die erste Geldzahl.
 - **Die Beschreibung verrät den Konflikt, nicht die Lösung** („Im dritten Monat zahlt der Mieter von Box 4 plötzlich nicht mehr.“).
 
 ## 5. Sprache
@@ -105,8 +112,9 @@ Das Vorbild liefert nur Tempo und Dramaturgie. Jedes Video braucht das eigene Ka
   - eigenes Kanal-Merkmal: Band „DEUTSCHLAND-CHECK“ mit Flaggenstreifen im Bild;
   - alles Wichtige im sicheren Bereich y 240–1680 (das Profilraster zeigt nur die 3:4-Mitte). Nach dem Bauen das Bild und den 3:4-Ausschnitt ansehen.
 - **Titel:** höchstens 6 Wörter, nennt Job und Geld-Spannung, neugierig statt verraten (z. B. „Grüne Pools = 12.000 €?“). Für das Titelfeld beim Posten und als Text aufs Titelbild.
-- **Beschreibung:** ein Satz, der Hook oder Konflikt anteasert, plus ein passendes Emoji. Beispiele: „Warum Ben sich freut, wenn dein Golfball im Wasser landet ⛳.“ / „Hundehaufen sammeln und damit 10.000 $ Umsatz im Monat? 🐶“
-- **Hashtags (Vorlage):** #Nebenverdienst #GeldVerdienen #TikTokDeutschland #FürDich, plus ein thematischer Hashtag. Die Vorlage nutzt #Rechtstipps; nur verwenden, wenn das Video wirklich einen Rechtsaspekt hat.
+- **Beschreibung:** ein Satz, der Hook oder Konflikt anteasert, plus ein passendes Emoji, danach der Teil-Satz („Schick das …“). Beispiele: „Warum Ben sich freut, wenn dein Golfball im Wasser landet ⛳.“ / „Hundehaufen sammeln und damit 10.000 $ Umsatz im Monat? 🐶“
+- **Nach dem Posten (Feedback 2026-12-05):** eigenen Kommentar mit der Frage anpinnen und in der ersten Stunde auf jeden Kommentar antworten. Den Text für den Pin-Kommentar in `tiktok.md` mitliefern.
+- **Hashtags (Feedback 2026-12-05):** 4–5 thematische statt allgemeiner: #Nebenjob #Nebenverdienst #GeldVerdienen plus 1–2 zu Job und Saison (z. B. #Lichterkette #Weihnachten). Kein #FürDich, kein #TikTokDeutschland. Die Vorlage nutzt #Rechtstipps; nur verwenden, wenn das Video wirklich einen Rechtsaspekt hat.
 - Ton: Originalton (Stimme), keine Trend-Musik als Hauptspur.
 
 ## 8. Ideen auswählen

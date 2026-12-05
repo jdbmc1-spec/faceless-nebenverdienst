@@ -1,4 +1,4 @@
-// Folge 4: Lichterketten aufhängen (Fassung 2: 50–60 s). Skript, Hooks und Rechnung: skript.md
+// Folge 4: Lichterketten aufhängen (Fassung 3: 50–60 s, mit Interaktions-Paket). Skript, Hooks und Rechnung: skript.md
 // Bauen: node <skill>/scripts/build.mjs <dieser Ordner>
 export default (Z) => {
   const { K, AKZENT } = Z;
@@ -26,7 +26,6 @@ ${Z.figurD('macherin', { x: 222, y: 840, s: 0.62, pose: 'hoch', blick: 1, mund, 
 
   return {
     tempo: 1.08,
-    sounds: false, // stumme Fassung; für die Tonfassung entfernen
     titelbild: {
       zeile1: 'Lichterketten aufhängen',
       zeile2: '2.700 € im Dezember?',
@@ -47,7 +46,8 @@ ${Z.deutschlandband(590, 1010, 'DEUTSCHLAND-CHECK', { w: 860 })}`,
         zoomPunkt: [400, 600], zoom: 1.06,
         bild: () => schluss(`${Z.kalenderD(880, 300, { titel: 'JANUAR', stempel: '?', s: 0.85, rot: 6 })}
 ${Z.etikett(880, 470, 'GEHEIM', { gross: 40, id: 'e1', versteckt: true, farbe: '#e23d4d', schrift: '#fff', rot: -6 })}`),
-        anim: [{ id: 'e1', typ: 'pop', bei: 'Trick' }],
+        toene: [{ name: 'glitzer', bei: 0.1 }],
+        anim: [{ id: 'e1', typ: 'pop', bei: 'Trick', ton: 'stempel' }],
       },
       {
         kapitel: 'DIE LEITER',
@@ -59,7 +59,7 @@ ${Z.figurD('becker', { x: 560, y: 780, s: 0.62, pose: 'ratlos', blick: 0, mund: 
 ${Z.lichterD([[490, 470], [520, 520], [600, 520], [630, 470]], { durchhang: 14, s: 0.8, abstand: 22 })}${Z.lichterD([[600, 520], [640, 640], [620, 760], [660, 900]], { durchhang: 10, s: 0.8, abstand: 30 })}</g>
 ${Z.zeiger(860, 330, '300 LÄMPCHEN', 640, 520, { id: 'z2', versteckt: true })}`,
         anim: [
-          { id: 'wk2', typ: 'wackel', bei: 'wackelt', dauer: 1.6, grad: 3 },
+          { id: 'wk2', typ: 'wackel', bei: 'wackelt', dauer: 1.6, grad: 3, ton: 'quietsch' },
           { id: 'z2', typ: 'pop', bei: '300' },
         ],
       },
@@ -74,7 +74,7 @@ ${Z.blase(300, 250, 'MACH DU DAS!', { gross: 50, id: 'b3', versteckt: true })}
 ${Z.geldscheinD(820, 520, '40 €', { rot: 8, s: 0.9, id: 'g3', versteckt: true })}`,
         anim: [
           { id: 'b3', typ: 'pop', bei: 'Mach' },
-          { id: 'g3', typ: 'pop', bei: '40' },
+          { id: 'g3', typ: 'pop', bei: '40', ton: 'kasse' },
         ],
       },
       {
@@ -88,9 +88,9 @@ ${Z.lichterD([[60, 1000], [360, 1000], [700, 1000], [1020, 1000]], { durchhang: 
 ${Z.figurD('macherin', { x: 170, y: 1790, s: 1.05, pose: 'ratlos', blick: 1, mund: 'flach', brauen: 'besorgt', nurOben: true })}`,
         anim: [
           { id: 'u4', typ: 'pop', bei: 'Stunde' },
-          { id: 'kn4', typ: 'wackel', bei: 'Kabelsalat', dauer: 1, grad: 4 },
+          { id: 'kn4', typ: 'wackel', bei: 'Kabelsalat', dauer: 1, grad: 4, ton: 'boing' },
           { id: 'kn4', typ: 'weg', bei: 'halbe' },
-          { id: 'halb', typ: 'pop', bei: 'halbe' },
+          { id: 'halb', typ: 'pop', bei: 'halbe', ton: 'fehler' },
         ],
       },
       {
@@ -105,8 +105,8 @@ ${Z.etikett(330, 360, '15 €', { gross: 80, id: 'e5', versteckt: true, farbe: '
 ${Z.figurD('macherin', { x: 170, y: 1790, s: 1.05, pose: 'unten', blick: 1, mund: 'lachen', brauen: 'hoch', nurOben: true })}`,
         anim: [
           { id: 'p5', typ: 'pop', bei: 'Prüfer' },
-          { id: 'e5', typ: 'pop', bei: '15' },
-          { id: 'alle', typ: 'zeige', bei: 'rettet' },
+          { id: 'e5', typ: 'pop', bei: '15', ton: 'kasse' },
+          { id: 'alle', typ: 'zeige', bei: 'rettet', ton: 'glitzer' },
         ],
       },
       {
@@ -117,7 +117,7 @@ ${[['nachbar', 90], ['kundin', 230], ['beamter', 370], ['kundin', 640], ['nachba
 ${Z.knall(860, 250, '7', { w: 220, h: 180, gross: 110, id: 'k6', versteckt: true })}`,
         anim: [
           ...[0, 1, 2, 3, 4, 5, 6].map((i) => ({ id: `n6${i}`, typ: 'pop', bei: ['Am', 'nächsten', 'Morgen', 'klingeln', 'klingeln', 'sieben', 'Nachbarn'][i] })),
-          { id: 'k6', typ: 'pop', bei: 'sieben' },
+          { id: 'k6', typ: 'pop', bei: 'sieben', ton: 'klingel' },
         ],
       },
       {
@@ -128,7 +128,7 @@ ${Z.etikett(540, 180, 'FAMILIE WOLF', { gross: 44 })}
 ${z('aus', `<rect width="1080" height="1450" fill="#0d1230" opacity=".78"/>${Z.steckdoseD(300, 820, 1, { funken: true })}${Z.knall(560, 560, 'PENG!', { w: 380, h: 200, gross: 80, farbe: '#ffc83d' })}`)}
 ${Z.steckdoseD(200, 850, 1.1, { id: 'sd7', versteckt: true })}${Z.zeiger(330, 1080, 'AUSSEN-STECKDOSE', 200, 920, { id: 'z7', versteckt: true, gross: 32 })}`,
         anim: [
-          { id: 'aus', typ: 'zeige', bei: 'Sicherung' },
+          { id: 'aus', typ: 'zeige', bei: 'Sicherung', ton: 'fehler' },
           { id: 'aus', typ: 'weg', bei: 'Außensteckdose' },
           { id: 'sd7', typ: 'pop', bei: 'Außensteckdose' },
           { id: 'z7', typ: 'pop', bei: 'Außensteckdose' },
@@ -136,25 +136,29 @@ ${Z.steckdoseD(200, 850, 1.1, { id: 'sd7', versteckt: true })}${Z.zeiger(330, 10
       },
       {
         kapitel: 'DIE FIRMEN', preis: '300 €/FIRMA', preisBei: '300',
-        text: 'Dann ruft der *Bäcker* an. Firmen zahlen *300 Euro* pro Fassade.',
+        text: 'Dann ruft der *Bäcker* an. *Rate mal*, was er pro Fassade zahlt. *300 Euro*!',
         bild: () => `${Z.himmelD(560, { nacht: true })}${Z.mondD(540, 110, 46)}${Z.rasen(520, 1000, { dicht: 0, hell: '#4f7d52', dunkel: '#467349' })}
 ${Z.ladenD(285, 980, { breite: 470, hoehe: 520, name: 'BÄCKEREI', nacht: true })}
 ${Z.lichterD([[60, 470], [510, 470]], { durchhang: 14 })}${Z.lichterD([[60, 470], [60, 980]], { durchhang: 0 })}${Z.lichterD([[510, 470], [510, 980]], { durchhang: 0 })}
 <g id="ah8" style="visibility:hidden">${Z.ladenD(800, 980, { breite: 470, hoehe: 560, name: 'AUTOHAUS', farbe: '#dfe6ee', markise: '#2f6fb3', nacht: true })}${Z.lichterD([[575, 430], [1025, 430]], { durchhang: 14 })}${Z.lichterD([[575, 430], [575, 980]], { durchhang: 0 })}${Z.lichterD([[1025, 430], [1025, 980]], { durchhang: 0 })}</g>
 ${Z.strasseD(1000)}
-${Z.etikett(540, 220, '300 € PRO FASSADE', { gross: 54, id: 'e8', versteckt: true, farbe: '#ffc83d' })}`,
+${Z.etikett(540, 220, '300 € PRO FASSADE', { gross: 54, id: 'e8', versteckt: true, farbe: '#ffc83d' })}
+${z('rate8', `<circle cx="540" cy="250" r="150" fill="#ffc83d" stroke="${K}" stroke-width="10"/><text x="540" y="300" text-anchor="middle" font-family="Inter" font-weight="900" font-size="150" fill="${K}">? €</text>${Z.etikett(540, 450, 'RATE MAL!', { gross: 44, farbe: '#fff' })}`)}`,
+        toene: [{ name: 'handy', bei: 'Bäcker' }],
         anim: [
-          { id: 'ah8', typ: 'pop', bei: 'Firmen' },
-          { id: 'e8', typ: 'pop', bei: '300' },
+          { id: 'rate8', typ: 'pop', bei: 'Rate', ton: 'ding' },
+          { id: 'rate8', typ: 'weg', bei: '300' },
+          { id: 'e8', typ: 'pop', bei: '300', ton: 'kasse' },
+          { id: 'ah8', typ: 'pop', bei: 'Euro', ton: 'glitzer' },
         ],
       },
       {
         kapitel: 'BIS JANUAR',
-        text: 'Und alle sagen zum Abschied: „*Bis Januar!*“',
+        text: 'Alle sagen: „*Bis Januar!*“',
         bild: () => `${strasse({ lichter: dachLichter() })}
 ${[['becker', 140], ['kundin', 330], ['nachbar', 520], ['beamter', 710], ['kundin', 900]].map(([f, x], i) => Z.figurD(f, { x, y: 1150, s: 0.6, pose: 'winken', blick: 0, mund: 'lachen', brauen: 'hoch', spiegel: i % 2 === 1 })).join('')}
 ${z('bj', [140, 520, 900].map((x, i) => Z.blase(x + 40, 330 + (i % 2) * 120, 'BIS JANUAR!', { gross: 36, spitze: i === 2 ? 'rechts' : 'links' })).join(''))}`,
-        anim: [{ id: 'bj', typ: 'pop', bei: 'Bis' }],
+        anim: [{ id: 'bj', typ: 'pop', bei: 'Bis', ton: 'boing' }],
       },
       {
         kapitel: 'GLÜCKWUNSCH',
@@ -168,8 +172,9 @@ ${Z.figurD('macherin', { x: 880, y: 1440, s: 0.72, pose: 'hoch', blick: -1, mund
         anim: [
           { id: 'q1', typ: 'pop', bei: '30' },
           { id: 'q2', typ: 'pop', bei: 'fünf' },
-          { id: 'q3', typ: 'pop', bei: '2.700' },
+          { id: 'q3', typ: 'pop', bei: '2.700', ton: 'kasse' },
         ],
+        toene: [{ name: 'jubel', bei: 'Glückwunsch' }],
       },
       {
         kapitel: 'DEUTSCHLAND-CHECK', preis: '≈130 €/MONAT', preisBei: 'grob',
@@ -184,12 +189,13 @@ ${z('c4', `${text(220, 700, '− 675 €', { gross: 56, farbe: '#e23d4d' })}${Z.
 ${z('c5', `<line x1="210" y1="750" x2="960" y2="750" stroke="${K}" stroke-width="8"/>${text(220, 830, '= 1.575 € im Jahr', { gross: 50 })}<text x="560" y="1010" text-anchor="middle" font-family="Inter" font-weight="900" font-size="150" fill="${AKZENT}" stroke="${K}" stroke-width="10" paint-order="stroke">≈ 130 €</text>${text(560, 1080, 'IM MONAT, ÜBERS JAHR', { gross: 40, anker: 'middle', farbe: '#5b544c' })}${text(560, 1150, 'GROB GESCHÄTZT · KEINE STEUERBERATUNG', { gross: 26, anker: 'middle', farbe: '#9a938a', gewicht: 800 })}`)}
 ${Z.deutschlandband(540, 120, 'DEUTSCHLAND-CHECK', { w: 860 })}`,
         anim: [
-          { id: 'c1', typ: 'pop', bei: 'Monat' },
-          { id: 'c2', typ: 'pop', bei: 'Leiter' },
-          { id: 'c3', typ: 'pop', bei: 'Versicherung' },
-          { id: 'c4', typ: 'pop', bei: 'Steuern' },
-          { id: 'c5', typ: 'pop', bei: 'grob' },
+          { id: 'c1', typ: 'pop', bei: 'Monat', ton: 'kritzel' },
+          { id: 'c2', typ: 'pop', bei: 'Leiter', ton: 'kritzel' },
+          { id: 'c3', typ: 'pop', bei: 'Versicherung', ton: 'kritzel' },
+          { id: 'c4', typ: 'pop', bei: 'Steuern', ton: 'kritzel' },
+          { id: 'c5', typ: 'pop', bei: 'grob', ton: 'fehler' },
         ],
+        toene: [{ name: 'scratch', bei: 'Moment' }],
       },
       {
         kapitel: 'DAS URTEIL', preis: '+40 € +20 €', preisBei: 'Abhängen',
@@ -201,28 +207,38 @@ ${Z.etikett(760, 520, '+40 € ABHÄNGEN', { gross: 40, id: 'e12a', versteckt: t
 ${Z.etikett(760, 620, '+20 € EINLAGERN', { gross: 40, id: 'e12b', versteckt: true, farbe: '#5fd068' })}
 ${Z.stempel(540, 230, 'GEHT SO', { id: 'st12', versteckt: true, gross: 110, farbe: '#e0a21a' })}
 ${z('garage', `<rect width="1080" height="1450" fill="#c9c2b6"/>${[0, 1, 2, 3, 4, 5, 6].map((i) => `<line x1="0" y1="${i * 200}" x2="1080" y2="${i * 200}" stroke="#b5ad9f" stroke-width="4"/>`).join('')}
-<rect x="60" y="500" width="960" height="20" fill="#8a5a3a" stroke="${K}" stroke-width="4"/><rect x="60" y="880" width="960" height="20" fill="#8a5a3a" stroke="${K}" stroke-width="4"/>
-${['BECKER', 'WOLF', 'BÄCKEREI', 'AUTOHAUS'].map((t, i) => Z.kisteD(180 + i * 240, 500, 0.95, t)).join('')}${['MÜLLER', 'SCHMIDT', 'NR. 12', 'NR. 7'].map((t, i) => Z.kisteD(180 + i * 240, 880, 0.95, t)).join('')}
-${Z.etikett(540, 200, 'DEINE GARAGE', { gross: 54 })}${Z.stempel(540, 1080, '× 2', { gross: 130, farbe: '#1f9d55', rot: -8 })}`)}`,
+<rect x="60" y="400" width="960" height="20" fill="#8a5a3a" stroke="${K}" stroke-width="4"/><rect x="60" y="700" width="960" height="20" fill="#8a5a3a" stroke="${K}" stroke-width="4"/>
+${['BECKER', 'WOLF', 'BÄCKEREI', 'AUTOHAUS'].map((t, i) => Z.kisteD(180 + i * 240, 400, 0.95, t)).join('')}${['MÜLLER', 'SCHMIDT', 'NR. 12', 'NR. 7'].map((t, i) => Z.kisteD(180 + i * 240, 700, 0.95, t)).join('')}
+${Z.etikett(540, 120, 'DEINE GARAGE', { gross: 54 })}`)}
+${z('zettel', `<g transform="translate(0 -200)"><g transform="rotate(-3 540 1120)"><rect x="150" y="960" width="780" height="330" rx="14" fill="#fffdf6" stroke="${K}" stroke-width="8"/><rect x="150" y="960" width="780" height="70" rx="14" fill="#ffc83d" stroke="${K}" stroke-width="8"/>${text(540, 1010, 'SPICKZETTEL', { gross: 40, anker: 'middle' })}${text(200, 1095, 'Aufhängen', { gross: 44 })}${text(880, 1095, '40 €', { gross: 44, anker: 'end', farbe: '#1f9d55' })}${text(200, 1160, 'Abhängen', { gross: 44 })}${text(880, 1160, '40 €', { gross: 44, anker: 'end', farbe: '#1f9d55' })}${text(200, 1225, 'Einlagern', { gross: 44 })}${text(880, 1225, '20 €', { gross: 44, anker: 'end', farbe: '#1f9d55' })}</g>${Z.etikett(540, 1350, 'SPEICHERN FÜR NOVEMBER', { gross: 40, farbe: '#e23d4d', schrift: '#fff', rot: -3 })}</g>`)}`,
         anim: [
-          { id: 'st12', typ: 'pop', bei: 'Geht' },
+          { id: 'st12', typ: 'pop', bei: 'Geht', ton: 'stempel' },
           { id: 'st12', typ: 'weg', bei: 'Januar' },
           { id: 'kal12', typ: 'pop', bei: 'Januar' },
-          { id: 'e12a', typ: 'pop', bei: 'Abhängen' },
-          { id: 'e12b', typ: 'pop', bei: 'Einlagern' },
-          { id: 'garage', typ: 'zeige', bei: 'Advent' },
+          { id: 'e12a', typ: 'pop', bei: 'Abhängen', ton: 'kasse' },
+          { id: 'e12b', typ: 'pop', bei: 'Einlagern', ton: 'kasse' },
+          { id: 'garage', typ: 'zeige', bei: 'Advent', ton: 'whoosh' },
+          { id: 'zettel', typ: 'pop', bei: 'Advent', ton: 'ding' },
         ],
       },
       {
         kapitel: 'DEINE MEINUNG',
-        text: 'Würdest du für *40 Euro* auf die *Leiter*? Schreib\'s in die *Kommentare*.',
+        text: 'Würdest du für *40 Euro* auf die *Leiter*? *Ja* oder *Nein*, ein Wort reicht. Und denk dran:',
         zoomPunkt: [400, 600], zoom: 1.06,
-        bild: () => schluss(`${Z.stempel(800, 250, 'GEHT SO', { gross: 70, farbe: '#e0a21a', rot: 8 })}
+        bild: () => schluss(`<g id="ende13">${Z.stempel(800, 250, 'GEHT SO', { gross: 70, farbe: '#e0a21a', rot: 8 })}
 ${Z.etikett(820, 470, '40 €', { gross: 70, id: 'e13', versteckt: true, farbe: '#ffc83d' })}
-${Z.blase(600, 780, 'JA ODER NEIN?', { gross: 56, id: 'b13', versteckt: true })}`),
+${Z.blase(620, 720, 'JA ODER NEIN?', { gross: 56, id: 'b13', versteckt: true })}
+${z('s13', `<g transform="rotate(-2 690 1000)"><rect x="370" y="910" width="660" height="170" rx="30" fill="#ffc83d" stroke="${K}" stroke-width="8"/>${text(700, 985, 'SCHICK DAS DEM NACHBARN', { gross: 42, anker: 'middle' })}${text(700, 1045, 'MIT DER WACKELIGEN LEITER', { gross: 42, anker: 'middle' })}</g>`)}</g>
+${Z.kalenderD(880, 300, { titel: 'JANUAR', stempel: '?', s: 0.85, rot: 6, id: 'kal13', versteckt: true })}`),
         anim: [
-          { id: 'e13', typ: 'pop', bei: '40' },
-          { id: 'b13', typ: 'pop', bei: 'Kommentare' },
+          { id: 'e13', typ: 'pop', bei: '40', ton: 'kasse' },
+          { id: 'b13', typ: 'pop', bei: 'Ja' },
+          { id: 's13', typ: 'pop', bei: 'Wort', ton: 'handy' },
+          { id: 'ende13', typ: 'weg', bei: 'denk' },
+          { id: 'e13', typ: 'weg', bei: 'denk', ton: false },
+          { id: 'b13', typ: 'weg', bei: 'denk', ton: false },
+          { id: 's13', typ: 'weg', bei: 'denk', ton: false },
+          { id: 'kal13', typ: 'zeige', bei: 'denk', ton: 'whoosh' },
         ],
       },
     ],

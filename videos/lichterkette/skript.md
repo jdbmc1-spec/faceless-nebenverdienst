@@ -25,7 +25,7 @@ Bewertung 1–10: Macht er neugierig, ohne die Antwort zu verraten?
 - **Auflösung am Ende:** Im Januar zahlen alle noch mal, fürs Abhängen und fürs Einlagern; nächsten Advent kommen alle von allein.
 - **Schluss:** Kommentar-Frage „Würdest du für 40 Euro auf die Leiter? Schreib's in die Kommentare.“
 
-## 3. Skript (Fassung 2: 149 Wörter, ca. 57 s mit Stimme)
+## 3. Skript (Fassung 3: 154 Wörter, 59,3 s gesprochen, Zeiten aus der echten Stimme)
 | Zeit (ca.) | Kapitel | Text | Neue Info / Reiz |
 |---|---|---|---|
 | 0,0 s | DER TRICK | Du verdienst an *Lichterketten* erst im *Januar*. | Hook: Geld nach Weihnachten? Bild: Kim auf der Leiter am Lichterhaus, Kalender „JANUAR ?“ |
@@ -36,14 +36,21 @@ Bewertung 1–10: Macht er neugierig, ohne die Antwort zu verraten?
 | 17,2 s | DER PRÜFER | Ein *Prüfer* für *15 Euro* rettet dich. | Prüfgerät, alles leuchtet |
 | 19,9 s | SIEBEN NACHBARN | Am nächsten Morgen klingeln *sieben* Nachbarn. | Zähler 7 |
 | 22,2 s | DIE SICHERUNG | Bei Familie Wolf fliegt die *Sicherung*. Ab jetzt nur noch *Außensteckdose*. | „PENG!“, Straße dunkel, Lösung |
-| 26,4 s | DIE FIRMEN | Dann ruft der *Bäcker* an. Firmen zahlen *300 Euro* pro Fassade. | Bäckerei mit Lichterfassade, Preis 300 € |
-| 30,6 s | BIS JANUAR | Und alle sagen zum Abschied: „*Bis Januar!*“ | Fünf Kunden winken, Open Loop erinnert |
+| 25,3 s | DIE FIRMEN | Dann ruft der *Bäcker* an. *Rate mal*, was er pro Fassade zahlt. *300 Euro*! | **Rate-Pause:** großes „? €“, dann 300 € und Autohaus |
+| 29,9 s | BIS JANUAR | Alle sagen: „*Bis Januar!*“ | Fünf Kunden winken, Open Loop erinnert |
 | 33,3 s | GLÜCKWUNSCH | *30 Häuser*, *fünf Firmen*. *Glückwunsch*: *2.700 Euro* im Dezember. | Große Zahl |
 | 36,7 s | DEUTSCHLAND-CHECK | Moment. *Deutschland-Check*. Nur *ein Monat* im Jahr. Minus *Leiter*, *Versicherung*, *Steuern*. Bleiben grob *130 Euro* im Monat. | Zahl stürzt ab |
 | 43,2 s | DAS URTEIL | Mein Urteil: *Geht so*. Und der *Trick*? Im *Januar* zahlen alle *nochmal*. Fürs *Abhängen* und fürs *Einlagern*. Nächsten Advent kommen alle von *allein* wieder. | Stempel „GEHT SO“ → Januar: Abhängen +40 €, Einlagern +20 €, Garage voller Kisten, Stempel „× 2“ |
-| 52,3 s | DEINE MEINUNG | Würdest du für *40 Euro* auf die *Leiter*? Schreib's in die *Kommentare*. | Kim auf der Leiter, Sprechblase „JA ODER NEIN?“ |
+| 54,5 s | DEINE MEINUNG | Würdest du für *40 Euro* auf die *Leiter*? *Ja* oder *Nein*, ein Wort reicht. Und denk dran: | „JA ODER NEIN?“, Teil-Blase „SCHICK DAS DEM NACHBARN MIT DER WACKELIGEN LEITER“, dann **Schleife:** Bild wird wieder das erste Bild, „Und denk dran:“ führt in den Hook |
 
 Die Zeiten sind aus dem Sprechtempo der Winterdienst-Folge geschätzt (204 Wörter in 77,6 s). Fassung 1 (183 Wörter, 70 s) ist durch diese ersetzt.
+
+## 3b. Interaktions-Paket (Feedback 2026-12-05, aus der Winterdienst-Analyse)
+- **Rate-Pause** in Kapitel 8 (Kommentare mit Schätzungen).
+- **Kommentar-Frage mit null Aufwand:** „Ja oder Nein, ein Wort reicht.“
+- **Teil-Anlass:** Blase „Schick das dem Nachbarn mit der wackeligen Leiter“, auch in der Beschreibung.
+- **Speicher-Anlass:** Spickzettel in der Garage (Aufhängen 40 €, Abhängen 40 €, Einlagern 20 €) mit „SPEICHERN FÜR NOVEMBER“.
+- **Endlos-Schleife:** letztes Bild = erstes Bild, letzter Satz „Und denk dran:“ → Hook.
 
 ## 4. Rechnung (gegengeprüft)
 **Dezember (im Video bis zum Deutschland-Check):**
