@@ -16,6 +16,9 @@ const stil = fs.readFileSync(path.join(hier, '../lib/stil.css'), 'utf8');
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const fmt = (n) => +n.toFixed(3);
 const NACHLAUF = video.nachlauf ?? 1.2;
+// Vollbild (Feedback 2026-12-06, Analyse Eiskratzen): Bild füllt 1080 × 1920, Untertitel im Bild, Kapitel und Preis klein als Pille.
+const VOLL = video.layout === 'vollbild';
+const BILD_H = VOLL ? 1920 : 1450;
 
 // Sprechzeit schätzen, solange es keine Stimme gibt: rund 3 Wörter pro Sekunde, ohne Pausen.
 function dauerVon(wort) {
@@ -148,12 +151,13 @@ const szenenHtml = szenen.map((s, i) => {
   const dauer = s.ende - s.start;
   tl.push(`tl.fromTo('#sz${s.nr} .leben',{y:0},{y:-8,duration:.4,repeat:${Math.ceil(dauer / 0.4)},yoyo:true,ease:'sine.inOut'},${fmt(s.start)});`);
   // Kamera: langsamer Zoom
-  const [ox, oy] = s.zoomPunkt || [540, 725];
+  const [ox, oy] = s.zoomPunkt || [540, BILD_H / 2];
   tl.push(`tl.fromTo('#k${s.nr}',{scale:1.03},{scale:${s.zoom ?? 1.09},transformOrigin:'${ox}px ${oy}px',duration:${fmt(dauer)},ease:'none'},${fmt(s.start)});`);
   if (i > 0) tl.push(`tl.set('#sz${s.nr}',{visibility:'visible'},${fmt(s.start)});`);
   if (i < szenen.length - 1) tl.push(`tl.set('#sz${s.nr}',{visibility:'hidden'},${fmt(s.ende)});`);
   const kopf = `<div class="kopf"><span class="kapitel"><i></i>${String(s.kapNr).padStart(2, '0')} / ${esc(s.kapitel)}</span></div>`;
-  return `<section class="szene" id="sz${s.nr}" style="${i === 0 ? 'visibility:visible' : ''}">${kopf}${untertitel(s)}<div class="bild"><div class="kamera" id="k${s.nr}"><svg viewBox="0 0 1080 1450" width="1080" height="1450">${svg}</svg></div></div></section>`;
+  const bildHtml = `<div class="bild"><div class="kamera" id="k${s.nr}"><svg viewBox="0 0 1080 ${BILD_H}" width="1080" height="${BILD_H}">${svg}</svg></div></div>`;
+  return `<section class="szene" id="sz${s.nr}" style="${i === 0 ? 'visibility:visible' : ''}">${VOLL ? bildHtml + kopf + untertitel(s) : kopf + untertitel(s) + bildHtml}</section>`;
 }).join('\n');
 
 const projekt = path.join(ordner, 'projekt');
@@ -193,7 +197,7 @@ const html = `<!doctype html>
 <html lang="de"><head><meta charset="UTF-8"><meta name="viewport" content="width=1080, height=1920">
 <script src="gsap.min.js"></script>
 <style>${stil}</style></head>
-<body><div id="root" data-composition-id="main" data-start="0" data-duration="${gesamt}" data-width="1080" data-height="1920" data-fps="30">
+<body><div id="root"${VOLL ? ' class="vollbild"' : ''} data-composition-id="main" data-start="0" data-duration="${gesamt}" data-width="1080" data-height="1920" data-fps="30">
 ${szenenHtml}
 <div class="preis">PREIS ${preisHtml}</div>
 ${audioHtml}

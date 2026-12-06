@@ -924,3 +924,78 @@ export function balkenD(x, y, w, wert, max, { text, id, versteckt, farbe = '#5fd
 <rect x="8" y="8" width="${b}" height="${hoehe - 16}" rx="${(hoehe - 16) / 2}" fill="${farbe}"/>
 <rect x="${w / 2 - 110}" y="-78" width="220" height="64" rx="16" fill="${K}"/><text x="${w / 2}" y="-32" text-anchor="middle" font-family="Inter" font-weight="900" font-size="44" fill="#fff">${text ?? `${wert} / ${max}`}</text></g></g>`;
 }
+
+// ---------- Folge 6: Weihnachtsmann ----------
+const dunkler = (hex, faktor = 0.8) => '#' + [1, 3, 5].map((i) => Math.round(parseInt(hex.slice(i, i + 2), 16) * faktor).toString(16).padStart(2, '0')).join('');
+const heller = (hex, faktor = 0.35) => '#' + [1, 3, 5].map((i) => { const v = parseInt(hex.slice(i, i + 2), 16); return Math.round(v + (255 - v) * faktor).toString(16).padStart(2, '0'); }).join('');
+
+// Kind: großer Kopf, kurzer Körper. Ursprung = Füße. Posen wie figurD (Arme), z. B. [[10, 8], [150, -20]] zeigt nach oben.
+export function kindD(x, y, { s = 1, haut = '#f1c4a3', haar = '#6b3e26', frisur = 'kurz', zopf = false, shirt = '#5fa86a', hose = '#3b6aa3', schuh = '#e23d4d', mund = 'oh', brauen = 'hoch', blick = 0, pose = 'unten', spiegel = false, id, versteckt, extraL = '', extraR = '' } = {}) {
+  const o = { haut, hautS: dunkler(haut, 0.88), haar, haarL: heller(haar), frisur, zopf, shirt, shirtS: dunkler(shirt), shirtL: heller(shirt), hose, hoseS: dunkler(hose), hoseL: heller(hose), schuh, schuhAkzent: dunkler(schuh) };
+  const [l, r] = POSEN[pose] || pose;
+  const beine = `<path d="M-46 -190 L-48 -40 L-6 -40 L-2 -150 L2 -150 L6 -40 L48 -40 L46 -190 Z" fill="${hose}" stroke="${K}" stroke-width="${KW}" stroke-linejoin="round"/><path d="M30 -186 L34 -44 L46 -44 L44 -186 Z" fill="${o.hoseS}"/>
+<path d="M-60 -6 C-62 -34 -46 -44 -26 -44 L-6 -44 L-4 -6 Z M60 -6 C62 -34 46 -44 26 -44 L6 -44 L4 -6 Z" fill="${schuh}" stroke="${K}" stroke-width="${KW}" stroke-linejoin="round"/>`;
+  const rumpf = `<path d="M-70 -320 C-82 -310 -84 -270 -80 -240 L-76 -180 Q0 -170 76 -180 L80 -240 C84 -270 82 -310 70 -320 Q40 -336 18 -334 Q0 -316 -18 -334 Q-40 -336 -70 -320 Z" fill="${shirt}" stroke="${K}" stroke-width="${KW}" stroke-linejoin="round"/>
+<path d="M46 -326 C66 -316 76 -290 76 -240 L72 -184 Q60 -180 50 -180 C56 -230 58 -290 46 -326 Z" fill="${o.shirtS}"/><path d="M-60 -250 H60" stroke="${o.shirtL}" stroke-width="10" opacity=".8"/>`;
+  const arme = `<g transform="translate(0 -318) scale(.62) translate(0 530)">${arm(o, -1, l[0], l[1], extraL, l[2] ?? 1)}${arm(o, 1, r[0], r[1], extraR, r[2] ?? 1)}</g>`;
+  const kopfG = `<g transform="translate(0 214)">${kopf(o, { blick, mund, brauen })}</g>`;
+  return `<g${gid(id, versteckt)}><g transform="translate(${x} ${y}) scale(${spiegel ? -s : s} ${s})"><g class="leben">${beine}${rumpf}${kopfG}${arme}</g></g></g>`;
+}
+
+// Weihnachtsmann-Kostüm über eine Figur: roter Anzug, Gürtel, Bart, Mütze. zopf: Pferdeschwanz guckt raus (Pointe).
+export function weihnachtsmannD(name, { x = 540, y = 1300, s = 1, pose = 'unten', blick = 0, mund = 'laecheln', brauen = 'normal', spiegel = false, bart = true, zopf = false, id, versteckt, extraL = '', extraR = '', uhr = false } = {}) {
+  const basis = FIGUREN2[name];
+  const o = { ...basis, shirt: '#d62f3a', shirtS: '#a8202a', shirtL: '#ff6b6b', mantel: false, tasche: false, hose: '#d62f3a', hoseS: '#a8202a', hoseL: '#ffffff', schuh: '#2a2622', schuhAkzent: '#2a2622', zopf, bart: bart ? null : basis.bart, ohrring: null };
+  const figur = figurD(o, { x: 0, y: 0, s: 1, pose, blick, mund, brauen, extraL, extraR });
+  const extra = `<rect x="-12" y="-560" width="24" height="200" fill="#fff" stroke="${K}" stroke-width="3"/>
+<rect x="-100" y="-404" width="200" height="34" rx="6" fill="#2a2622"/><rect x="-24" y="-410" width="48" height="46" rx="6" fill="none" stroke="#ffc83d" stroke-width="8"/>
+<path d="M-70 -64 L70 -64" stroke="#fff" stroke-width="14" stroke-linecap="round"/>
+${bart ? `<path d="M-64 -640 C-74 -600 -60 -540 -30 -508 C-16 -494 -6 -486 0 -470 C6 -486 16 -494 30 -508 C60 -540 74 -600 64 -640 C50 -612 30 -606 0 -606 C-30 -606 -50 -612 -64 -640 Z" fill="#fbfbfb" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>
+<path d="M-40 -560 q10 14 4 30 M0 -540 q8 16 0 34 M40 -560 q-10 14 -4 30" stroke="#d9dde6" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M-4 -618 C-20 -636 -48 -628 -52 -612 C-36 -604 -16 -606 -4 -612 Z M4 -618 C20 -636 48 -628 52 -612 C36 -604 16 -606 4 -612 Z" fill="#fff" stroke="${K}" stroke-width="3.5" stroke-linejoin="round"/>` : ''}
+<path d="M-66 -720 C-60 -800 0 -840 50 -830 C90 -822 110 -790 120 -750 C100 -770 80 -780 66 -770 C70 -750 66 -730 66 -720 Z" fill="#d62f3a" stroke="${K}" stroke-width="${KW}" stroke-linejoin="round"/>
+<path d="M20 -826 C60 -818 80 -800 96 -770" stroke="#a8202a" stroke-width="10" fill="none"/>
+<circle cx="122" cy="-748" r="24" fill="#fff" stroke="${K}" stroke-width="4"/>
+<rect x="-78" y="-736" width="156" height="40" rx="20" fill="#fff" stroke="${K}" stroke-width="4"/>`;
+  return `<g${gid(id, versteckt)}><g transform="translate(${x} ${y}) scale(${spiegel ? -s : s} ${s})">${figur}<g class="leben">${extra}</g></g></g>`;
+}
+
+// Haustür mit Kranz, Klingel und Fußmatte. Ursprung = Mitte unten (Boden). offen: Tür nach innen, warmes Licht.
+export function haustuerD(x, y, { s = 1, farbe = '#2f6b4f', offen = false, kranz = true, matte = true, id, versteckt } = {}) {
+  const innen = offen ? `<rect x="-130" y="-520" width="260" height="520" fill="#ffd98a"/><rect x="-130" y="-520" width="260" height="520" fill="url(#tuerlicht)" opacity=".6"/><path d="M130 -520 L190 -500 L190 -10 L130 0 Z" fill="${farbe}" stroke="${K}" stroke-width="${KW}" stroke-linejoin="round"/>` : `<rect x="-130" y="-520" width="260" height="520" fill="${farbe}" stroke="${K}" stroke-width="${KW}"/>
+<rect x="-96" y="-480" width="192" height="200" rx="8" fill="${dunkler(farbe, 0.85)}" stroke="${K}" stroke-width="4"/><rect x="-96" y="-250" width="192" height="210" rx="8" fill="${dunkler(farbe, 0.85)}" stroke="${K}" stroke-width="4"/>
+<circle cx="96" cy="-260" r="13" fill="#ffc83d" stroke="${K}" stroke-width="4"/>
+${kranz ? `<g transform="translate(0 -400)"><circle r="78" fill="none" stroke="#2f7a3e" stroke-width="40"/><circle r="78" fill="none" stroke="${K}" stroke-width="3" stroke-dasharray="6 10"/>${[0, 1, 2, 3, 4, 5, 6, 7].map((i) => { const a = (i / 8) * Math.PI * 2; return `<circle cx="${f(Math.cos(a) * 78)}" cy="${f(Math.sin(a) * 78)}" r="10" fill="#e23d4d" stroke="${K}" stroke-width="3"/>`; }).join('')}<path d="M-30 70 L0 54 L30 70 L18 100 M-30 70 L-18 100" fill="#e23d4d" stroke="${K}" stroke-width="4" stroke-linejoin="round"/></g>` : ''}`;
+  return `<g${gid(id, versteckt)}><g transform="translate(${x} ${y}) scale(${s})">
+<defs><radialGradient id="tuerlicht"><stop offset="0" stop-color="#fff6d0"/><stop offset="1" stop-color="#f5b85c"/></radialGradient></defs>
+<rect x="-170" y="-560" width="340" height="560" fill="#ece3d4" stroke="${K}" stroke-width="${KW}"/>${innen}
+<rect x="-150" y="-546" width="300" height="26" fill="#d7ccb8"/>
+<g transform="translate(150 -290)"><rect x="-6" y="-30" width="48" height="70" rx="8" fill="#d8d2c8" stroke="${K}" stroke-width="4"/><circle cx="18" cy="5" r="11" fill="#ffc83d" stroke="${K}" stroke-width="3"/></g>
+${matte ? `<path d="M-170 0 L170 0 L200 40 L-200 40 Z" fill="#a8743f" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>` : ''}
+</g></g>`;
+}
+
+// Briefkasten (Wandmodell). zettel: weißer Zettel steckt im Schlitz.
+export function briefkastenD(x, y, { s = 1, farbe = '#3b4a6b', zettel = false, id, versteckt } = {}) {
+  return `<g${gid(id, versteckt)}><g transform="translate(${x} ${y}) scale(${s})">
+<rect x="-150" y="-110" width="300" height="230" rx="20" fill="#000" opacity=".15" transform="translate(10 12)"/>
+<rect x="-150" y="-110" width="300" height="230" rx="20" fill="${farbe}" stroke="${K}" stroke-width="${KW}"/>
+<path d="M-150 -60 Q0 -130 150 -60 L150 -90 Q150 -110 130 -110 L-130 -110 Q-150 -110 -150 -90 Z" fill="${heller(farbe, 0.2)}" stroke="${K}" stroke-width="${KW}"/>
+<rect x="-100" y="-40" width="200" height="22" rx="8" fill="#1d2233" stroke="${K}" stroke-width="4"/>
+<rect x="-60" y="30" width="120" height="44" rx="6" fill="#fff" stroke="${K}" stroke-width="4"/><text x="0" y="62" text-anchor="middle" font-family="Inter" font-weight="900" font-size="26" fill="${K}">HUBER</text>
+<path d="M120 -60 L120 100" stroke="${dunkler(farbe, 0.8)}" stroke-width="10"/>
+${zettel ? `<g transform="rotate(-6)"><rect x="-70" y="-120" width="140" height="96" rx="4" fill="#fffdf2" stroke="${K}" stroke-width="4"/><path d="M-50 -96 h90 M-50 -76 h70 M-50 -56 h84" stroke="#7b4fd6" stroke-width="5" stroke-linecap="round"/></g>` : ''}
+</g></g>`;
+}
+
+// Geschenk mit Schleife und Namensschild
+export function geschenkD(x, y, { s = 1, farbe = '#e23d4d', band = '#ffc83d', schild = '', rot = 0, id, versteckt } = {}) {
+  return `<g${gid(id, versteckt)}><g transform="translate(${x} ${y}) rotate(${rot}) scale(${s})">
+<ellipse cx="0" cy="4" rx="120" ry="16" fill="#000" opacity=".15"/>
+<rect x="-100" y="-160" width="200" height="160" rx="10" fill="${farbe}" stroke="${K}" stroke-width="${KW}"/><rect x="40" y="-156" width="56" height="152" fill="${dunkler(farbe)}"/>
+<rect x="-112" y="-200" width="224" height="50" rx="10" fill="${heller(farbe, 0.15)}" stroke="${K}" stroke-width="${KW}"/>
+<rect x="-16" y="-200" width="32" height="200" fill="${band}" stroke="${K}" stroke-width="4"/>
+<path d="M0 -200 C-30 -250 -90 -250 -70 -214 C-56 -196 -20 -200 0 -200 C20 -200 56 -196 70 -214 C90 -250 30 -250 0 -200 Z" fill="${band}" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>
+${schild ? `<g transform="translate(-70 -110) rotate(-10)"><rect x="-56" y="-26" width="112" height="52" rx="8" fill="#fffdf2" stroke="${K}" stroke-width="4"/><text x="0" y="10" text-anchor="middle" font-family="Inter" font-weight="900" font-size="28" fill="${K}">${schild}</text></g>` : ''}
+</g></g>`;
+}
