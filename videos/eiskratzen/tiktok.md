@@ -1,6 +1,6 @@
 # TikTok-Text: Eiskratz-Folge
 
-**Vorschaubild:** `titelbild.png` (wird mit dem Video gebaut)
+**Vorschaubild:** `titelbild.png` (beim Hochladen unter „Titelbild bearbeiten“ → „Hochladen“ auswählen)
 
 **Titel:** Eiskratzen = 1.200 € im Monat?
 

@@ -2,6 +2,8 @@
 // Baut aus <ordner>/video.mjs ein HyperFrames-Projekt: node build.mjs <ordner>
 // video.mjs: export default (Z) => ({ szenen: [{ kapitel, text, preis?, bild: (s) => svg, anim?: [...] }] })
 // Im Text markiert *Wort* ein Schlüsselwort (Akzentfarbe, unterstrichen).
+// Einstellungen (Feedback 2026-12-06): Eine Szene ohne `kapitel` ist eine neue Einstellung im selben Kapitel
+// (gleiche Kapitelnummer und -name, eigenes Bild, kein Whoosh). So geht „ein Satz = ein Bild“.
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
@@ -32,7 +34,10 @@ const spur = mitTon ? JSON.parse(fs.readFileSync(wortDatei, 'utf8')) : null;
 let spurPos = 0;
 
 let uhr = 0;
+let kapName = '', kapNr = 0;
 const szenen = video.szenen.map((s, i) => {
+  const neuesKapitel = !!s.kapitel || i === 0;
+  if (neuesKapitel) { kapName = s.kapitel ?? ''; kapNr++; }
   const woerter = zerlege(s.text);
   let start = uhr;
   if (mitTon) {
@@ -57,7 +62,7 @@ const szenen = video.szenen.map((s, i) => {
     if (!treffer[nr - 1]) throw new Error(`Szene ${i + 1}: Wort "${bei}" nicht gefunden`);
     return treffer[nr - 1].t0;
   };
-  return { ...s, nr: i + 1, woerter, start, zeit };
+  return { ...s, nr: i + 1, kapitel: kapName, kapNr, neuesKapitel, woerter, start, zeit };
 });
 const gesamt = +(uhr + NACHLAUF).toFixed(2);
 szenen.forEach((s, i) => { s.ende = i < szenen.length - 1 ? szenen[i + 1].start : gesamt; });
@@ -117,7 +122,7 @@ const animListe = [];
 const toene = []; // Soundeffekte: { name, t }
 const szenenHtml = szenen.map((s, i) => {
   const svg = s.bild(s);
-  if (i > 0 && s.whoosh !== false) toene.push({ name: 'whoosh', t: s.start });
+  if (i > 0 && (s.whoosh ?? s.neuesKapitel)) toene.push({ name: 'whoosh', t: s.start });
   for (const tn of s.toene || []) toene.push({ name: tn.name, t: s.zeit(tn.bei) + (tn.versatz ?? 0), wo: `Kap ${s.nr} „${tn.bei}“` });
   for (const a of s.anim || []) {
     const t = s.zeit(a.bei);
@@ -147,7 +152,7 @@ const szenenHtml = szenen.map((s, i) => {
   tl.push(`tl.fromTo('#k${s.nr}',{scale:1.03},{scale:${s.zoom ?? 1.09},transformOrigin:'${ox}px ${oy}px',duration:${fmt(dauer)},ease:'none'},${fmt(s.start)});`);
   if (i > 0) tl.push(`tl.set('#sz${s.nr}',{visibility:'visible'},${fmt(s.start)});`);
   if (i < szenen.length - 1) tl.push(`tl.set('#sz${s.nr}',{visibility:'hidden'},${fmt(s.ende)});`);
-  const kopf = `<div class="kopf"><span class="kapitel"><i></i>${String(s.nr).padStart(2, '0')} / ${esc(s.kapitel)}</span></div>`;
+  const kopf = `<div class="kopf"><span class="kapitel"><i></i>${String(s.kapNr).padStart(2, '0')} / ${esc(s.kapitel)}</span></div>`;
   return `<section class="szene" id="sz${s.nr}" style="${i === 0 ? 'visibility:visible' : ''}">${kopf}${untertitel(s)}<div class="bild"><div class="kamera" id="k${s.nr}"><svg viewBox="0 0 1080 1450" width="1080" height="1450">${svg}</svg></div></div></section>`;
 }).join('\n');
 
@@ -206,7 +211,7 @@ fs.copyFileSync(path.join(hier, '../lib/gsap.min.js'), path.join(projekt, 'gsap.
 if (!fs.existsSync(path.join(projekt, 'hyperframes.json'))) fs.writeFileSync(path.join(projekt, 'hyperframes.json'), '{}\n');
 const anzahl = szenen.reduce((n, s) => n + s.woerter.length, 0);
 console.log(`Gebaut: ${projekt}`);
-console.log(`Dauer ${gesamt}s · ${szenen.length} Kapitel · ${anzahl} Wörter`);
+console.log(`Dauer ${gesamt}s · ${kapNr} Kapitel · ${szenen.length} Einstellungen (alle ${(gesamt / szenen.length).toFixed(1)} s) · ${anzahl} Wörter`);
 console.log(`Kapitel-Start: ${szenen.map((s) => `${s.nr}@${s.start.toFixed(1)}`).join(' ')}`);
 console.log(mitTon ? 'Timing: echte Wortzeiten aus stimme/woerter.json, Stimme als Tonspur' : 'Timing: geschätzt (stumm)');
 if (process.argv.includes('--anim')) console.log('Animationen:\n  ' + animListe.join('\n  '));

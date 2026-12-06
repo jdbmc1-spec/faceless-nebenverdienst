@@ -9,6 +9,9 @@ export function zufall(seed = 1) {
   return () => ((s = (s * 1664525 + 1013904223) >>> 0) / 4294967296);
 }
 const f = (n) => +n.toFixed(1);
+// Eindeutige IDs für clipPath: gleiche IDs in versteckten Szenen lassen den Inhalt verschwinden
+let uidZaehler = 0;
+const uid = (p) => `${p}${++uidZaehler}`;
 
 // ---------- Figur ----------
 export const FIGUREN2 = {
@@ -372,11 +375,12 @@ export function eimerD(x, y, text = 'CHLOR', s = 1) {
 <path d="M-70 -140 L-60 -20" stroke="#fff" stroke-width="8" opacity=".8" stroke-linecap="round"/></g>`;
 }
 export function kescherD(x, y, s = 1, rot = 0) {
+  const kn = uid('kn');
   let netz = '';
   for (let i = -3; i <= 3; i++) netz += `<path d="M${i * 22} -76 L${i * 16} 76" stroke="#fff" stroke-width="2.5" opacity=".9"/>`;
   for (let j = -2; j <= 2; j++) netz += `<path d="M-92 ${j * 28} L92 ${j * 28}" stroke="#fff" stroke-width="2.5" opacity=".9"/>`;
   return `<g transform="translate(${x} ${y}) rotate(${rot}) scale(${s})"><rect x="-10" y="80" width="20" height="520" rx="8" fill="#c6ced6" stroke="${K}" stroke-width="4"/><path d="M-4 90 V590" stroke="#fff" stroke-width="4" opacity=".7"/><rect x="-14" y="560" width="28" height="60" rx="8" fill="#2f8fd6" stroke="${K}" stroke-width="4"/>
-<clipPath id="kn${x}${y}"><ellipse cx="0" cy="0" rx="96" ry="80"/></clipPath><ellipse cx="0" cy="0" rx="96" ry="80" fill="#2f8fd6" fill-opacity=".35"/><g clip-path="url(#kn${x}${y})">${netz}</g><ellipse cx="0" cy="0" rx="96" ry="80" fill="none" stroke="#2f8fd6" stroke-width="12"/><ellipse cx="0" cy="0" rx="96" ry="80" fill="none" stroke="${K}" stroke-width="3.5"/></g>`;
+<clipPath id="${kn}"><ellipse cx="0" cy="0" rx="96" ry="80"/></clipPath><ellipse cx="0" cy="0" rx="96" ry="80" fill="#2f8fd6" fill-opacity=".35"/><g clip-path="url(#${kn})">${netz}</g><ellipse cx="0" cy="0" rx="96" ry="80" fill="none" stroke="#2f8fd6" stroke-width="12"/><ellipse cx="0" cy="0" rx="96" ry="80" fill="none" stroke="${K}" stroke-width="3.5"/></g>`;
 }
 export function enteD(x, y, s = 1) {
   return `<g transform="translate(${x} ${y}) scale(${s})"><path d="M-70 10 C-80 -30 -40 -40 0 -30 C40 -20 70 -30 80 -50 C90 -10 80 50 20 56 C-30 60 -66 46 -70 10 Z" fill="#ffd23f" stroke="${K}" stroke-width="${KW}" stroke-linejoin="round"/>
@@ -433,10 +437,11 @@ export function blockD(x, y, w, h, { zeilen = 12, abstand = 84, oben = 110 } = {
   return s;
 }
 export function handyD(x, y, inhalt, { s = 1, rot = 0, id, versteckt } = {}) {
+  const cid = uid('hc');
   return `<g${id ? ` id="${id}"` : ''}${versteckt ? ' style="visibility:hidden"' : ''}><g transform="translate(${x} ${y}) rotate(${rot}) scale(${s})">
 <rect x="-206" y="-400" width="420" height="820" rx="56" fill="#000" opacity=".14" transform="translate(12 16)"/>
 <rect x="-210" y="-404" width="420" height="820" rx="56" fill="#3a3f5c" stroke="${K}" stroke-width="${KW}"/><rect x="-200" y="-394" width="400" height="800" rx="48" fill="#4a5070"/>
-<clipPath id="hc${x}${y}"><rect x="-186" y="-374" width="372" height="760" rx="34"/></clipPath><g clip-path="url(#hc${x}${y})"><rect x="-186" y="-374" width="372" height="760" fill="#fff"/>${inhalt}</g>
+<clipPath id="${cid}"><rect x="-186" y="-374" width="372" height="760" rx="34"/></clipPath><g clip-path="url(#${cid})"><rect x="-186" y="-374" width="372" height="760" fill="#fff"/>${inhalt}</g>
 <rect x="-50" y="-370" width="100" height="22" rx="11" fill="#2d2a3e"/><path d="M-170 -300 L-150 -360" stroke="#fff" stroke-width="10" opacity=".25" stroke-linecap="round"/>
 <rect x="210" y="-250" width="10" height="70" rx="4" fill="#3a3f5c" stroke="${K}" stroke-width="3"/></g></g>`;
 }
@@ -760,4 +765,162 @@ export function ladenD(x, y, { breite = 440, hoehe = 420, name = 'BÄCKEREI', fa
   return `<g${id ? ` id="${id}"` : ''} transform="translate(${x} ${y})"><rect x="${l}" y="${-hoehe}" width="${breite}" height="${hoehe}" fill="${farbe}" stroke="${K}" stroke-width="${KW}"/>
 <rect x="${l + 30}" y="${-hoehe + 40}" width="${breite - 60}" height="80" rx="10" fill="#2d2a3e" stroke="${K}" stroke-width="4"/><text x="0" y="${-hoehe + 96}" text-anchor="middle" font-family="Inter" font-weight="900" font-size="${name.length > 8 ? 40 : 48}" fill="#ffc83d">${name}</text>${st}
 <rect x="${l + 30}" y="${-hoehe + 220}" width="${breite * 0.5}" height="${hoehe - 220}" fill="${nacht ? '#ffe28a' : '#bfe4f5'}" stroke="${K}" stroke-width="${KW}"/><rect x="${-l - 130}" y="${-hoehe + 220}" width="100" height="${hoehe - 220}" fill="#7a5236" stroke="${K}" stroke-width="${KW}"/></g>`;
+}
+
+// ---------- Eiskratz-Folge (Winter, Auto) ----------
+const gid = (id, versteckt) => `${id ? ` id="${id}"` : ''}${versteckt ? ' style="visibility:hidden"' : ''}`;
+
+// Frost-Textur in einem Rechteck: Kristalle und Eisblumen
+function frost(x, y, w, h, { r = zufall(5), n = 40 } = {}) {
+  let s = '';
+  for (let i = 0; i < n; i++) {
+    const cx = f(x + r() * w), cy = f(y + r() * h), g = f(6 + r() * 18);
+    s += `<path d="M${cx - g} ${cy} H${cx + g} M${cx} ${cy - g} V${cy + g} M${f(cx - g * 0.7)} ${f(cy - g * 0.7)} L${f(cx + g * 0.7)} ${f(cy + g * 0.7)} M${f(cx + g * 0.7)} ${f(cy - g * 0.7)} L${f(cx - g * 0.7)} ${f(cy + g * 0.7)}" stroke="#ffffff" stroke-width="${f(2 + r() * 2)}" stroke-linecap="round" opacity="${f(0.6 + r() * 0.4)}"/>`;
+  }
+  for (let i = 0; i < n / 3; i++) {
+    const cx = f(x + r() * w), cy = f(y + r() * h);
+    s += `<path d="M${cx} ${cy} q${f(20 + r() * 30)} ${f(-10 - r() * 20)} ${f(50 + r() * 40)} ${f(-5 + r() * 10)} M${cx + 20} ${cy - 8} q6 -16 18 -22 M${cx + 40} ${cy - 10} q10 8 22 6" stroke="#eaf6ff" stroke-width="3" fill="none" stroke-linecap="round" opacity=".8"/>`;
+  }
+  return s;
+}
+function karo(x, y, w, h, { a = '#c0392b', b = '#7f1d1d' } = {}) {
+  let s = `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${a}"/>`;
+  for (let xx = x + 20; xx < x + w; xx += 70) s += `<rect x="${xx}" y="${y}" width="22" height="${h}" fill="${b}" opacity=".55"/>`;
+  for (let yy = y + 20; yy < y + h; yy += 70) s += `<rect x="${x}" y="${yy}" width="${w}" height="22" fill="${b}" opacity=".55"/>`;
+  for (let xx = x + 52; xx < x + w; xx += 70) s += `<rect x="${xx}" y="${y}" width="5" height="${h}" fill="#f4e3c1" opacity=".7"/>`;
+  return s;
+}
+
+// Auto von der Seite (Kleinwagen). zustand: 'frei' | 'eis' | 'folie' | 'decke'
+export function autoD(x, y, { s = 1, farbe = '#4f86c6', schatten = '#3b6aa3', zustand = 'frei', tueten = false, id, versteckt, spiegel = false, r = zufall(9) } = {}) {
+  const dk = uid('dk');
+  const glas = { frei: '#bfe3f7', eis: '#e4f1fa', folie: '#c9ced8', decke: '#bfe3f7' }[zustand];
+  const scheibe = `<path d="M-150 -150 L-60 -230 L110 -230 L180 -150 Z" fill="${glas}" stroke="${K}" stroke-width="${KW}" stroke-linejoin="round"/><path d="M20 -230 L20 -150" stroke="${K}" stroke-width="${KW}"/>`;
+  let ueber = '';
+  if (zustand === 'eis') ueber = `<g>${frost(-140, -225, 310, 70, { r, n: 14 })}</g><path d="M-150 -150 L-60 -232 L110 -232 L180 -150" fill="none" stroke="#fff" stroke-width="10" stroke-linejoin="round" opacity=".9"/><path d="M-250 -146 Q-120 -160 0 -150 Q120 -160 250 -146" stroke="#fff" stroke-width="12" fill="none" stroke-linecap="round"/>`;
+  if (zustand === 'folie') ueber = `<path d="M-160 -146 L-62 -238 L116 -238 L192 -146 L196 -120 L-164 -120 Z" fill="#d7dce6" stroke="${K}" stroke-width="4" stroke-linejoin="round" opacity=".95"/><path d="M-110 -200 L150 -200 M-140 -170 L175 -170" stroke="#aeb6c6" stroke-width="5"/><path d="M-60 -238 L-30 -120 M110 -238 L90 -120" stroke="#f4f6fa" stroke-width="6" opacity=".8"/>`;
+  if (zustand === 'decke') ueber = `<clipPath id="${dk}"><path d="M-160 -146 L-62 -238 L116 -238 L192 -146 L196 -120 L-164 -120 Z"/></clipPath><g clip-path="url(#${dk})">${karo(-170, -240, 370, 125)}</g><path d="M-160 -146 L-62 -238 L116 -238 L192 -146 L196 -120 L-164 -120 Z" fill="none" stroke="${K}" stroke-width="4" stroke-linejoin="round"/>`;
+  const tuete = tueten ? `<path d="M168 -168 q20 -30 46 -6 l4 40 q-26 14 -50 -2 Z" fill="#f2f2f2" stroke="${K}" stroke-width="4"/><path d="M172 -140 q20 6 44 -2" stroke="#e23d4d" stroke-width="4" fill="none"/>` : `<path d="M172 -160 h30 v22 h-30 Z" fill="${farbe}" stroke="${K}" stroke-width="4"/>`;
+  return `<g${gid(id, versteckt)}><g transform="translate(${x} ${y}) scale(${spiegel ? -s : s} ${s})">
+<ellipse cx="0" cy="8" rx="290" ry="26" fill="#000" opacity=".16"/>
+<path d="M-280 -40 C-284 -110 -250 -146 -170 -150 L-60 -232 L110 -232 L190 -150 C250 -146 286 -120 288 -60 L288 -36 C288 -18 276 -10 260 -10 L-262 -10 C-276 -10 -282 -20 -280 -40 Z" fill="${farbe}" stroke="${K}" stroke-width="${KW}" stroke-linejoin="round"/>
+<path d="M-270 -60 L280 -60 L280 -30 C270 -16 -262 -16 -272 -30 Z" fill="${schatten}"/>
+${scheibe}${ueber}
+<path d="M-30 -140 L-30 -30 M-250 -100 L270 -100" stroke="${schatten}" stroke-width="4"/>
+<rect x="-10" y="-122" width="34" height="10" rx="4" fill="${K}"/>
+<path d="M262 -110 q20 4 22 26 h-26 Z" fill="#ffe9a6" stroke="${K}" stroke-width="4"/><path d="M-276 -104 q-6 14 -4 28 h16 v-28 Z" fill="#e23d4d" stroke="${K}" stroke-width="4"/>
+${tuete}
+${[-170, 175].map((wx) => `<circle cx="${wx}" cy="-14" r="62" fill="${K}"/><circle cx="${wx}" cy="-14" r="44" fill="#3f4258"/><circle cx="${wx}" cy="-14" r="24" fill="#c9ccd6" stroke="${K}" stroke-width="4"/><path d="M${wx - 30} -50 a62 62 0 0 1 60 0" stroke="#5b5f78" stroke-width="6" fill="none"/>`).join('')}
+${zustand === 'eis' ? `<path d="M-262 -20 l6 22 l6 -22 M240 -20 l6 24 l6 -24" fill="#e4f1fa" stroke="${K}" stroke-width="3"/>` : ''}
+</g></g>`;
+}
+
+// Windschutzscheibe groß von vorn (füllt das Bild). zustand: 'eis' | 'frei' | 'riss' | 'decke' | 'folie'
+export function scheibeNahD({ zustand = 'eis', farbe = '#4f86c6', schatten = '#3b6aa3', nacht = false, id, versteckt, r = zufall(12), wischer = true, riss = false } = {}) {
+  const himmel = nacht ? '#2f3a66' : '#cfe6f6';
+  const c1 = uid('gl'), c2 = uid('glde');
+  const glasPfad = 'M150 330 L930 330 L1020 980 L60 980 Z';
+  let glas = `<path d="${glasPfad}" fill="${zustand === 'frei' ? '#9fd2ee' : '#dcecf7'}"/>`;
+  if (zustand === 'frei') glas += `<path d="M260 380 L420 380 L300 900 L140 900 Z" fill="#fff" opacity=".35"/><path d="M500 380 L560 380 L460 900 L400 900 Z" fill="#fff" opacity=".25"/>`;
+  if (zustand === 'eis' || zustand === 'riss') glas += `<clipPath id="${c1}"><path d="${glasPfad}"/></clipPath><g clip-path="url(#${c1})">${frost(60, 330, 960, 650, { r, n: 70 })}</g>`;
+  if (zustand === 'decke') glas += `<clipPath id="${c2}"><path d="M140 320 L940 320 L1035 990 L45 990 Z"/></clipPath><g clip-path="url(#${c2})">${karo(40, 310, 1000, 690)}</g><path d="M140 320 L940 320 L1035 990 L45 990 Z" fill="none" stroke="${K}" stroke-width="5"/><path d="M200 990 q30 40 -10 90 M880 990 q-30 40 10 90" stroke="#c0392b" stroke-width="40" fill="none" stroke-linecap="round"/>`;
+  if (zustand === 'folie') glas += `<path d="M140 320 L940 320 L1035 990 L45 990 Z" fill="#d7dce6" stroke="${K}" stroke-width="5"/><path d="M180 420 L900 420 M160 560 L920 560 M130 720 L950 720 M110 880 L975 880" stroke="#b5bccb" stroke-width="6"/><path d="M380 330 L330 980 M700 330 L760 980" stroke="#f4f6fa" stroke-width="10" opacity=".8"/>`;
+  if (zustand === 'riss' || riss) glas += `<path d="M560 600 L470 470 L420 360 M560 600 L700 520 L820 470 L900 360 M560 600 L520 760 L460 960 M560 600 L760 700 L1000 760 M560 600 L360 650 L120 700 M470 470 L380 520 M700 520 L720 420" stroke="${K}" stroke-width="5" fill="none" stroke-linejoin="round"/><circle cx="560" cy="600" r="18" fill="#fff" stroke="${K}" stroke-width="4"/>`;
+  const w = wischer ? `<path d="M170 1000 L520 905" stroke="${K}" stroke-width="16" stroke-linecap="round"/><path d="M170 1000 L520 905" stroke="#3f4258" stroke-width="8" stroke-linecap="round"/><path d="M600 1000 L950 905" stroke="${K}" stroke-width="16" stroke-linecap="round"/><path d="M600 1000 L950 905" stroke="#3f4258" stroke-width="8" stroke-linecap="round"/>` : '';
+  return `<g${gid(id, versteckt)}><rect width="1080" height="1450" fill="${himmel}"/>
+<path d="M0 260 L1080 260 L1080 1450 L0 1450 Z" fill="${farbe}"/>
+<path d="M100 300 L980 300 L1080 1000 L0 1000 Z" fill="${schatten}" stroke="${K}" stroke-width="${KW}" stroke-linejoin="round"/>
+${glas}<path d="${glasPfad}" fill="none" stroke="${K}" stroke-width="${KW + 1}" stroke-linejoin="round"/>
+<path d="M0 1000 L1080 1000 L1080 1450 L0 1450 Z" fill="${farbe}" stroke="${K}" stroke-width="${KW}"/>
+<path d="M0 1060 Q540 1020 1080 1060" stroke="${schatten}" stroke-width="10" fill="none"/>
+${zustand === 'eis' || zustand === 'riss' ? `<path d="M0 1004 Q270 990 540 1004 Q810 990 1080 1004 L1080 1030 L0 1030 Z" fill="#f6f9fc" stroke="${K}" stroke-width="4"/>` : ''}
+${w}</g>`;
+}
+
+// Wasserkocher mit Dampf und Wasserstrahl
+export function wasserkocherD(x, y, s = 1, { rot = 0, strahl = true, dampf = true, id, versteckt, hand = null } = {}) {
+  return `<g${gid(id, versteckt)}><g transform="translate(${x} ${y}) rotate(${rot}) scale(${s})">
+${strahl ? `<path d="M-150 -40 C-200 -10 -230 80 -240 200" stroke="#bfe6fb" stroke-width="34" fill="none" stroke-linecap="round" opacity=".85"/><path d="M-150 -40 C-200 -10 -230 80 -240 200" stroke="#fff" stroke-width="8" fill="none" stroke-linecap="round" opacity=".7"/>` : ''}
+<path d="M-90 -120 L90 -120 L110 100 L-110 100 Z" fill="#e9edf3" stroke="${K}" stroke-width="${KW}" stroke-linejoin="round"/>
+<path d="M50 -116 L70 96 L106 96 L88 -116 Z" fill="#c9cfda"/>
+<path d="M-90 -100 L-150 -60 L-140 -40 L-96 -60" fill="#e9edf3" stroke="${K}" stroke-width="${KW}" stroke-linejoin="round"/>
+<path d="M90 -90 C170 -90 170 60 100 60" stroke="${K}" stroke-width="30" fill="none" stroke-linecap="round"/><path d="M90 -90 C170 -90 170 60 100 60" stroke="#3f4258" stroke-width="18" fill="none" stroke-linecap="round"/>
+<rect x="-80" y="-150" width="160" height="34" rx="12" fill="#3f4258" stroke="${K}" stroke-width="${KW}"/>
+<rect x="-40" y="-20" width="20" height="90" rx="8" fill="#9fd2ee" stroke="${K}" stroke-width="3"/>
+<rect x="-110" y="96" width="220" height="24" rx="8" fill="#3f4258" stroke="${K}" stroke-width="4"/>
+${dampf ? `<path d="M-130 -110 q-30 -40 0 -80 q30 -40 0 -80 M-60 -170 q-26 -36 0 -72 q26 -36 0 -72 M10 -170 q-20 -30 0 -60" stroke="#fff" stroke-width="14" fill="none" stroke-linecap="round" opacity=".85"/>` : ''}
+${hand ?? ''}</g></g>`;
+}
+
+// Arm aus dem Bildrand (Blick durch die eigenen Augen): Ärmel + Hand
+export function armD(x, y, { rot = 0, s = 1, o = FIGUREN2.macherin, aermel = null, lang = 420, id, versteckt, faust = false } = {}) {
+  if (typeof o === 'string') o = FIGUREN2[o];
+  const a = aermel ?? o.shirt;
+  return `<g${gid(id, versteckt)}><g transform="translate(${x} ${y}) rotate(${rot}) scale(${s})">
+<path d="M-62 ${lang} L-58 40 C-58 10 -36 0 0 0 C36 0 58 10 58 40 L62 ${lang} Z" fill="${a}" stroke="${K}" stroke-width="${KW}" stroke-linejoin="round"/>
+<path d="M30 ${lang} L32 40" stroke="#000" stroke-opacity=".15" stroke-width="22"/>
+<rect x="-50" y="-10" width="100" height="40" rx="14" fill="${a}" stroke="${K}" stroke-width="${KW}"/>
+<g transform="translate(0 -6) rotate(180) scale(2.4)">${hand(o.haut, o.hautS)}</g>
+</g></g>`;
+}
+
+export function thermometerD(x, y, s = 1, { text = '−8 °C', id, versteckt } = {}) {
+  return `<g${gid(id, versteckt)}><g transform="translate(${x} ${y}) scale(${s})">
+<rect x="-90" y="-330" width="180" height="620" rx="40" fill="#fffdf7" stroke="${K}" stroke-width="${KW}"/>
+${[0, 1, 2, 3, 4, 5, 6, 7, 8].map((i) => `<line x1="20" y1="${-260 + i * 50}" x2="${i % 2 ? 46 : 60}" y2="${-260 + i * 50}" stroke="${K}" stroke-width="4"/>`).join('')}
+<rect x="-22" y="-280" width="44" height="440" rx="22" fill="#fff" stroke="${K}" stroke-width="4"/>
+<rect x="-14" y="40" width="28" height="140" rx="14" fill="#2f8fe0"/><circle cx="0" cy="200" r="52" fill="#2f8fe0" stroke="${K}" stroke-width="${KW}"/>
+<rect x="-150" y="-430" width="300" height="90" rx="20" fill="#2f8fe0" stroke="${K}" stroke-width="${KW}"/><text x="0" y="-367" text-anchor="middle" font-family="Inter" font-weight="900" font-size="58" fill="#fff">${text}</text>
+<path d="M-90 -200 l-30 -14 M-90 -100 l-30 -14" stroke="#cfe6f6" stroke-width="8" stroke-linecap="round"/></g></g>`;
+}
+
+export function kratzerD(x, y, s = 1, { rot = 0, id, versteckt } = {}) {
+  return `<g${gid(id, versteckt)}><g transform="translate(${x} ${y}) rotate(${rot}) scale(${s})">
+<path d="M-110 -40 L110 -40 L90 30 L-90 30 Z" fill="#ffc83d" stroke="${K}" stroke-width="${KW}" stroke-linejoin="round"/><path d="M-110 -40 L110 -40 L104 -26 L-104 -26 Z" fill="#fff" opacity=".6"/>
+<rect x="-30" y="26" width="60" height="170" rx="22" fill="#e23d4d" stroke="${K}" stroke-width="${KW}"/><path d="M-12 50 V180 M12 50 V180" stroke="#b52a39" stroke-width="5"/></g></g>`;
+}
+
+// Seitenspiegel groß, optional mit Supermarkt-Tüte und Gummiband
+export function spiegelNahD(x, y, s = 1, { tuete = false, eis = true, farbe = '#4f86c6', id, versteckt } = {}) {
+  return `<g${gid(id, versteckt)}><g transform="translate(${x} ${y}) scale(${s})">
+<path d="M-260 120 L-120 40 L-120 140 L-260 200 Z" fill="${farbe}" stroke="${K}" stroke-width="${KW}" stroke-linejoin="round"/>
+<path d="M-160 -150 C-160 -200 -110 -220 0 -220 C150 -220 200 -190 200 -110 L200 120 C200 170 150 190 0 190 C-110 190 -160 170 -160 120 Z" fill="${farbe}" stroke="${K}" stroke-width="${KW}" stroke-linejoin="round"/>
+<path d="M-130 -150 C-130 -180 -100 -190 0 -190 C130 -190 170 -170 170 -110 L170 110 C170 150 130 160 0 160 C-100 160 -130 150 -130 120 Z" fill="${eis ? '#e4f1fa' : '#9fd2ee'}" stroke="${K}" stroke-width="4"/>
+${eis ? frost(-120, -180, 280, 330, { n: 18 }) : '<path d="M-90 -160 L-20 -160 L-80 130 L-120 130 Z" fill="#fff" opacity=".4"/>'}
+${tuete ? `<path d="M-200 -230 C-220 -300 -120 -330 0 -330 C140 -330 250 -300 240 -230 L250 150 C260 230 140 250 0 250 C-150 250 -230 230 -210 150 Z" fill="#f4f4f4" stroke="${K}" stroke-width="${KW}" stroke-linejoin="round" opacity=".97"/><path d="M-120 -330 q-20 -50 20 -70 M120 -330 q20 -50 -20 -70" stroke="${K}" stroke-width="10" fill="none" stroke-linecap="round"/><text x="20" y="-20" text-anchor="middle" font-family="Inter" font-weight="900" font-size="60" fill="#e23d4d">SUPER</text><text x="20" y="50" text-anchor="middle" font-family="Inter" font-weight="900" font-size="60" fill="#e23d4d">MARKT</text><path d="M-215 170 Q20 210 255 160" stroke="#e23d4d" stroke-width="16" fill="none"/>` : ''}
+</g></g>`;
+}
+
+// Auspuff mit Abgaswolke (von hinten unten)
+export function auspuffD({ farbe = '#4f86c6', schatten = '#3b6aa3', id, versteckt } = {}) {
+  return `<g${gid(id, versteckt)}><rect width="1080" height="1450" fill="#cfd8e3"/>${schneeDecke(1080)}
+<path d="M0 200 L1080 200 L1080 900 Q1080 960 1020 960 L0 960 Z" fill="${farbe}" stroke="${K}" stroke-width="${KW}"/>
+<path d="M0 760 L1080 760 L1080 900 Q1080 960 1020 960 L0 960 Z" fill="${schatten}"/>
+<rect x="120" y="420" width="200" height="110" rx="14" fill="#e23d4d" stroke="${K}" stroke-width="${KW}"/>
+<rect x="380" y="560" width="300" height="80" rx="10" fill="#fff" stroke="${K}" stroke-width="${KW}"/><text x="530" y="616" text-anchor="middle" font-family="Inter" font-weight="900" font-size="44" fill="${K}">K · WO 123</text>
+<rect x="760" y="900" width="190" height="80" rx="34" fill="#9aa0ad" stroke="${K}" stroke-width="${KW}"/><ellipse cx="760" cy="940" rx="22" ry="38" fill="${K}"/>
+<g opacity=".92"><circle cx="640" cy="950" r="80" fill="#eef1f5" stroke="#b9c0cc" stroke-width="6"/><circle cx="520" cy="900" r="110" fill="#eef1f5" stroke="#b9c0cc" stroke-width="6"/><circle cx="360" cy="960" r="130" fill="#eef1f5" stroke="#b9c0cc" stroke-width="6"/><circle cx="180" cy="900" r="120" fill="#eef1f5" stroke="#b9c0cc" stroke-width="6"/><circle cx="420" cy="1060" r="110" fill="#eef1f5"/></g></g>`;
+}
+
+// Straßenkarte von oben. pins: [[x,y]], route: true verbindet sie gestrichelt
+export function karteD({ pins = [], route = false, uhr = '', strassen = 1, id, versteckt, r = zufall(4), heim = [540, 760], pinIds = false } = {}) {
+  let s = `<rect width="1080" height="1450" fill="#eee8dc"/>`;
+  for (let i = 0; i < 60; i++) { const x = f(r() * 1000), y = f(r() * 1400); s += `<rect x="${x}" y="${y}" width="${f(40 + r() * 50)}" height="${f(30 + r() * 40)}" rx="6" fill="#ddd4c4"/>`; }
+  const hs = [460, 760, 1060].slice(0, Math.max(1, strassen)), vs = [180, 900];
+  for (const y of [460, 760, 1060]) s += `<rect x="0" y="${y - 34}" width="1080" height="68" fill="${hs.includes(y) ? '#fff' : '#f6f2ea'}" stroke="#cfc6b4" stroke-width="4"/>`;
+  for (const x of vs) s += `<rect x="${x - 30}" y="0" width="60" height="1450" fill="#f6f2ea" stroke="#cfc6b4" stroke-width="4"/>`;
+  s += `<path d="M0 1300 Q300 1250 540 1320 T1080 1290 L1080 1450 L0 1450 Z" fill="#a8d5f0"/><rect x="760" y="140" width="220" height="160" rx="30" fill="#bfe3a8"/>`;
+  if (route && pins.length) s += `<path d="M${pins.map((p) => p.join(' ')).join(' L')}" fill="none" stroke="#2f6fb3" stroke-width="10" stroke-dasharray="26 18" stroke-linecap="round" stroke-linejoin="round"/>`;
+  s += pins.map((p, i) => `<g${pinIds ? ` id="${pinIds}${i}"` : ''} transform="translate(${p[0]} ${p[1]})"><path d="M0 0 C-30 -40 -32 -54 -32 -66 A32 32 0 1 1 32 -66 C32 -54 30 -40 0 0 Z" fill="#e23d4d" stroke="${K}" stroke-width="4"/><circle cx="0" cy="-66" r="12" fill="#fff"/>${uhr ? `<rect x="-52" y="-150" width="104" height="44" rx="12" fill="#fff" stroke="${K}" stroke-width="4"/><text x="0" y="-117" text-anchor="middle" font-family="Inter" font-weight="900" font-size="30" fill="${K}">${uhr}</text>` : ''}</g>`).join('');
+  s += `<g transform="translate(${heim[0]} ${heim[1]})"><path d="M-44 0 L-44 -50 L0 -86 L44 -50 L44 0 Z" fill="#7b4fd6" stroke="${K}" stroke-width="5" stroke-linejoin="round"/><rect x="-12" y="-30" width="24" height="30" fill="#fff"/></g>`;
+  return `<g${gid(id, versteckt)}>${s}</g>`;
+}
+
+// Fortschrittsbalken mit Zähler „wert / max“
+export function balkenD(x, y, w, wert, max, { text, id, versteckt, farbe = '#5fd068', hoehe = 70 } = {}) {
+  const b = f((w - 16) * Math.min(1, wert / max));
+  return `<g${gid(id, versteckt)}><g transform="translate(${x} ${y})">
+<rect x="0" y="0" width="${w}" height="${hoehe}" rx="${hoehe / 2}" fill="#fff" stroke="${K}" stroke-width="${KW}"/>
+<rect x="8" y="8" width="${b}" height="${hoehe - 16}" rx="${(hoehe - 16) / 2}" fill="${farbe}"/>
+<rect x="${w / 2 - 110}" y="-78" width="220" height="64" rx="16" fill="${K}"/><text x="${w / 2}" y="-32" text-anchor="middle" font-family="Inter" font-weight="900" font-size="44" fill="#fff">${text ?? `${wert} / ${max}`}</text></g></g>`;
 }
