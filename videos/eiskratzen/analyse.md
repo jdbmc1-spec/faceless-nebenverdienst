@@ -37,7 +37,7 @@ Gepostet am 6. Dez. 2026, 16:06. Stand der Zahlen: 6. Dez. 2026, 21:09 (Screensh
 
 Hinweis: Das ist ein einzelnes Video mit kleinen Zahlen. Die Richtung ist trotzdem klar, denn der Absprung in Sekunde 1 ist der größte Hebel.
 
-## Vorschläge (warten auf Freigabe)
+## Vorschläge (freigegeben am 6. Dez., im Skill)
 
 1. **Sekunde 0 sofort lesbar.** Das erste Bild zeigt Person, Gegenstand und Problem so, dass man es in einer halben Sekunde versteht (mittlere Einstellung, Gesicht sichtbar, Auto als Auto erkennbar). Ab Bild 0 bewegt sich etwas, und ab 0,0 s ist ein Ton zu hören.
 2. **Satz 1 beginnt mit „Dein …“ oder mit dem Knall, Geld spätestens in Sekunde 2.** Beispiel: „Knack. Dein Nachbar hat kochendes Wasser auf die Scheibe gekippt. Er hält dir 5 Euro hin.“

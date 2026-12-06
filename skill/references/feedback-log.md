@@ -17,8 +17,8 @@ Format je Eintrag:
 - Feedback (sinngemäß): Analyse des Eiskratz-Videos gewünscht. Der Umstieg auf Blender wird wieder gestrichen.
 - Daten: 1.140 Aufrufe (bisher bestes Video), Ø 19,9 s (34 %), 19,9 % ganz angesehen (Lichterketten 2,0 %), 0 Kommentare, 2 Shares. Die meisten springen bei 0:01 ab, danach verläuft die Kurve flach.
 - Regel: Bildstil bleibt bei den Code-Zeichnungen (`lib/detail.mjs`), kein Blender. Die Regeln vom 6. Dezember (2-s-Bildwechsel, Telegrammstil) haben sich bestätigt und bleiben.
-- Offen (Vorschläge in `videos/eiskratzen/analyse.md`, warten auf Freigabe): Sekunde 0 sofort lesbar, Satz 1 mit „Dein …“ oder dem Knall, Vollbild statt Textkasten, Pointe sichtbar zeigen und als Schleife zum Anfang.
-- Geändert in SKILL.md: nein (erst nach Freigabe)
+- Freigegeben (alle 5 Vorschläge aus `videos/eiskratzen/analyse.md`): Sekunde 0 sofort lesbar (Person mit Gesicht + Gegenstand + Problem, Bewegung und Ton ab 0,0 s), Satz 1 mit „Dein …“ oder dem Knall und Geld spätestens in Sekunde 2, Vollbild statt Textkasten, Pointe sichtbar zeigen und als Schleife zum Anfang, selbst unter dem Pin-Kommentar antworten und eine streitbare Frage stellen.
+- Geändert in SKILL.md: Abschnitt 2, 3 (Punkt 8), 6 (Vollbild), 7 (Nach dem Posten)
 
 ## 2026-12-06: Vorbild-Vergleich – Situation, 2-s-Bildwechsel, Pointe statt Fragen
 - Feedback (sinngemäß): Lichterketten-Video: 660 Aufrufe, Ø 9,8 s, 2 % ganz angesehen. Vergleich mit zwei aktuellen Vorbild-Videos (Weihnachtsbäume abholen, Möbel aufbauen) gewünscht; alle Vorschläge aus dem Bericht `analyse-2026-12-06.md` freigegeben („Ja, übernimm die Vorschläge als Regel“).
