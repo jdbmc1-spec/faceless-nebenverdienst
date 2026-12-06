@@ -1,0 +1,2242 @@
+{
+ "language_code": "deu",
+ "language_probability": 1,
+ "text": "Herr Wolf kippt heißes Wasser auf die Scheibe. Knack. Er hält dir fünf Euro hin. Mach du das morgen. Nächster Morgen, minus acht Grad. Du kratzt zehn Minuten. Deine Finger sind taub. Also gehst du abends raus. Alte Decke auf die Scheibe, Scheibenwischer drauf, Plastiktüten über die Spiegel. Morgens Decke runter, Scheibe frei. Zehn Sekunden. Ein Foto in die Straßengruppe. Warmlaufen lassen? Kostet zehn Euro Bußgeld. Am Abend 14 Nachrichten. Alle wollen um 6:50 Uhr los. Morgens schaffst du sechs Autos. Also kommst du abends. Folie drauf, zwei Minuten pro Auto. Nachts kommt Wind. Die Folien fliegen weg. Trick: Enden in die Türen klemmen. 14 Autos in 45 Minuten. 30 Euro im Monat pauschal. Drei Straßen, 40 Autos. Das sind 1.200 Euro Umsatz im Monat. Deutschland-Check: Nur drei Wintermonate, Folien, Steuern. Bleiben grob 175 Euro im Monat. Letzter Morgen im Februar. 40 Autos, alle frei. Herr Wolf winkt. Dann stehst du vor deinem eigenen Auto. Eisblock. Du holst den Wasserkocher.",
+ "words": [
+  {
+   "text": "Herr",
+   "start": 0.08,
+   "end": 0.2,
+   "type": "word",
+   "logprob": -0.0003734129713848233
+  },
+  {
+   "text": " ",
+   "start": 0.2,
+   "end": 0.24,
+   "type": "spacing",
+   "logprob": -0.038399744778871536
+  },
+  {
+   "text": "Wolf",
+   "start": 0.24,
+   "end": 0.46,
+   "type": "word",
+   "logprob": -0.038399744778871536
+  },
+  {
+   "text": " ",
+   "start": 0.46,
+   "end": 0.54,
+   "type": "spacing",
+   "logprob": -0.0013394916895776987
+  },
+  {
+   "text": "kippt",
+   "start": 0.54,
+   "end": 0.7,
+   "type": "word",
+   "logprob": -0.000608319224556908
+  },
+  {
+   "text": " ",
+   "start": 0.7,
+   "end": 0.74,
+   "type": "spacing",
+   "logprob": -0.0005839549703523517
+  },
+  {
+   "text": "heißes",
+   "start": 0.74,
+   "end": 1,
+   "type": "word",
+   "logprob": -0.00039045566806332016
+  },
+  {
+   "text": " ",
+   "start": 1,
+   "end": 1.04,
+   "type": "spacing",
+   "logprob": -0.00003969590397900902
+  },
+  {
+   "text": "Wasser",
+   "start": 1.04,
+   "end": 1.24,
+   "type": "word",
+   "logprob": -0.00003969590397900902
+  },
+  {
+   "text": " ",
+   "start": 1.24,
+   "end": 1.28,
+   "type": "spacing",
+   "logprob": -0.0000027418097943154862
+  },
+  {
+   "text": "auf",
+   "start": 1.28,
+   "end": 1.38,
+   "type": "word",
+   "logprob": -0.0000027418097943154862
+  },
+  {
+   "text": " ",
+   "start": 1.38,
+   "end": 1.4,
+   "type": "spacing",
+   "logprob": -4.768370445162873e-7
+  },
+  {
+   "text": "die",
+   "start": 1.4,
+   "end": 1.5,
+   "type": "word",
+   "logprob": -4.768370445162873e-7
+  },
+  {
+   "text": " ",
+   "start": 1.5,
+   "end": 1.54,
+   "type": "spacing",
+   "logprob": -0.00017152745567727834
+  },
+  {
+   "text": "Scheibe.",
+   "start": 1.54,
+   "end": 1.84,
+   "type": "word",
+   "logprob": -0.00010076893977384316
+  },
+  {
+   "text": " ",
+   "start": 1.84,
+   "end": 2.14,
+   "type": "spacing",
+   "logprob": -0.0006438804557546973
+  },
+  {
+   "text": "Knack.",
+   "start": 2.14,
+   "end": 2.42,
+   "type": "word",
+   "logprob": -0.0019087445543846115
+  },
+  {
+   "text": " ",
+   "start": 2.42,
+   "end": 2.96,
+   "type": "spacing",
+   "logprob": -0.0000883301836438477
+  },
+  {
+   "text": "Er",
+   "start": 2.96,
+   "end": 3.02,
+   "type": "word",
+   "logprob": -0.0000883301836438477
+  },
+  {
+   "text": " ",
+   "start": 3.02,
+   "end": 3.04,
+   "type": "spacing",
+   "logprob": -0.00022551853908225894
+  },
+  {
+   "text": "hält",
+   "start": 3.04,
+   "end": 3.18,
+   "type": "word",
+   "logprob": -0.00022551853908225894
+  },
+  {
+   "text": " ",
+   "start": 3.18,
+   "end": 3.2,
+   "type": "spacing",
+   "logprob": -0.0012179345358163118
+  },
+  {
+   "text": "dir",
+   "start": 3.2,
+   "end": 3.32,
+   "type": "word",
+   "logprob": -0.0012179345358163118
+  },
+  {
+   "text": " ",
+   "start": 3.32,
+   "end": 3.36,
+   "type": "spacing",
+   "logprob": -0.4287746548652649
+  },
+  {
+   "text": "fünf",
+   "start": 3.36,
+   "end": 3.58,
+   "type": "word",
+   "logprob": -0.4287746548652649
+  },
+  {
+   "text": " ",
+   "start": 3.58,
+   "end": 3.64,
+   "type": "spacing",
+   "logprob": -0.0001586549769854173
+  },
+  {
+   "text": "Euro",
+   "start": 3.64,
+   "end": 3.86,
+   "type": "word",
+   "logprob": -0.0001586549769854173
+  },
+  {
+   "text": " ",
+   "start": 3.86,
+   "end": 3.9,
+   "type": "spacing",
+   "logprob": -0.000046967357775429264
+  },
+  {
+   "text": "hin.",
+   "start": 3.9,
+   "end": 4.059,
+   "type": "word",
+   "logprob": -0.0006559518978974666
+  },
+  {
+   "text": " ",
+   "start": 4.059,
+   "end": 4.78,
+   "type": "spacing",
+   "logprob": -0.0720042809844017
+  },
+  {
+   "text": "Mach",
+   "start": 4.78,
+   "end": 4.9,
+   "type": "word",
+   "logprob": -0.0720042809844017
+  },
+  {
+   "text": " ",
+   "start": 4.9,
+   "end": 4.94,
+   "type": "spacing",
+   "logprob": -0.004868794698268175
+  },
+  {
+   "text": "du",
+   "start": 4.94,
+   "end": 5.02,
+   "type": "word",
+   "logprob": -0.004868794698268175
+  },
+  {
+   "text": " ",
+   "start": 5.02,
+   "end": 5.06,
+   "type": "spacing",
+   "logprob": -0.0000029802276912960224
+  },
+  {
+   "text": "das",
+   "start": 5.06,
+   "end": 5.18,
+   "type": "word",
+   "logprob": -0.0000029802276912960224
+  },
+  {
+   "text": " ",
+   "start": 5.18,
+   "end": 5.22,
+   "type": "spacing",
+   "logprob": -0.0007869484252296388
+  },
+  {
+   "text": "morgen.",
+   "start": 5.24,
+   "end": 5.5,
+   "type": "word",
+   "logprob": -0.0006757022798150761
+  },
+  {
+   "text": " ",
+   "start": 5.5,
+   "end": 6.06,
+   "type": "spacing",
+   "logprob": -0.0000648477507638745
+  },
+  {
+   "text": "Nächster",
+   "start": 6.06,
+   "end": 6.32,
+   "type": "word",
+   "logprob": -0.0001406119272360229
+  },
+  {
+   "text": " ",
+   "start": 6.32,
+   "end": 6.38,
+   "type": "spacing",
+   "logprob": -0.00016044282529037446
+  },
+  {
+   "text": "Morgen,",
+   "start": 6.38,
+   "end": 6.62,
+   "type": "word",
+   "logprob": -0.0013897442965701754
+  },
+  {
+   "text": " ",
+   "start": 6.62,
+   "end": 6.78,
+   "type": "spacing",
+   "logprob": -0.0035353321582078934
+  },
+  {
+   "text": "minus",
+   "start": 6.78,
+   "end": 7.06,
+   "type": "word",
+   "logprob": -0.0035353321582078934
+  },
+  {
+   "text": " ",
+   "start": 7.06,
+   "end": 7.14,
+   "type": "spacing",
+   "logprob": -0.012678025290369987
+  },
+  {
+   "text": "acht",
+   "start": 7.14,
+   "end": 7.28,
+   "type": "word",
+   "logprob": -0.012678025290369987
+  },
+  {
+   "text": " ",
+   "start": 7.28,
+   "end": 7.32,
+   "type": "spacing",
+   "logprob": -0.00040820849244482815
+  },
+  {
+   "text": "Grad.",
+   "start": 7.32,
+   "end": 7.62,
+   "type": "word",
+   "logprob": -0.0003331231971969828
+  },
+  {
+   "text": " ",
+   "start": 7.62,
+   "end": 7.78,
+   "type": "spacing",
+   "logprob": -0.000030517112463712692
+  },
+  {
+   "text": "Du",
+   "start": 7.78,
+   "end": 7.84,
+   "type": "word",
+   "logprob": -0.000030517112463712692
+  },
+  {
+   "text": " ",
+   "start": 7.84,
+   "end": 7.88,
+   "type": "spacing",
+   "logprob": -0.0008952185744419694
+  },
+  {
+   "text": "kratzt",
+   "start": 7.88,
+   "end": 8.1,
+   "type": "word",
+   "logprob": -0.0012983752725025017
+  },
+  {
+   "text": " ",
+   "start": 8.1,
+   "end": 8.16,
+   "type": "spacing",
+   "logprob": -0.0008953376673161983
+  },
+  {
+   "text": "zehn",
+   "start": 8.16,
+   "end": 8.28,
+   "type": "word",
+   "logprob": -0.0008953376673161983
+  },
+  {
+   "text": " ",
+   "start": 8.28,
+   "end": 8.32,
+   "type": "spacing",
+   "logprob": -0.00004565611743601039
+  },
+  {
+   "text": "Minuten.",
+   "start": 8.32,
+   "end": 8.7,
+   "type": "word",
+   "logprob": -0.03518493755018426
+  },
+  {
+   "text": " ",
+   "start": 8.7,
+   "end": 8.86,
+   "type": "spacing",
+   "logprob": -0.00014280252798926085
+  },
+  {
+   "text": "Deine",
+   "start": 8.86,
+   "end": 9.06,
+   "type": "word",
+   "logprob": -0.00014280252798926085
+  },
+  {
+   "text": " ",
+   "start": 9.06,
+   "end": 9.1,
+   "type": "spacing",
+   "logprob": -0.0001323135511483997
+  },
+  {
+   "text": "Finger",
+   "start": 9.1,
+   "end": 9.3,
+   "type": "word",
+   "logprob": -0.0001323135511483997
+  },
+  {
+   "text": " ",
+   "start": 9.3,
+   "end": 9.34,
+   "type": "spacing",
+   "logprob": -0.000008702239938429557
+  },
+  {
+   "text": "sind",
+   "start": 9.34,
+   "end": 9.46,
+   "type": "word",
+   "logprob": -0.000008702239938429557
+  },
+  {
+   "text": " ",
+   "start": 9.46,
+   "end": 9.5,
+   "type": "spacing",
+   "logprob": -0.00027414379292167723
+  },
+  {
+   "text": "taub.",
+   "start": 9.5,
+   "end": 9.76,
+   "type": "word",
+   "logprob": -0.002965968231728766
+  },
+  {
+   "text": " ",
+   "start": 9.76,
+   "end": 10.2,
+   "type": "spacing",
+   "logprob": -0.000002622600959512056
+  },
+  {
+   "text": "Also",
+   "start": 10.2,
+   "end": 10.34,
+   "type": "word",
+   "logprob": -0.000002622600959512056
+  },
+  {
+   "text": " ",
+   "start": 10.34,
+   "end": 10.38,
+   "type": "spacing",
+   "logprob": -0.0003195490571670234
+  },
+  {
+   "text": "gehst",
+   "start": 10.38,
+   "end": 10.52,
+   "type": "word",
+   "logprob": -0.00025848261429928243
+  },
+  {
+   "text": " ",
+   "start": 10.52,
+   "end": 10.56,
+   "type": "spacing",
+   "logprob": -0.000013589766240329482
+  },
+  {
+   "text": "du",
+   "start": 10.56,
+   "end": 10.64,
+   "type": "word",
+   "logprob": -0.000013589766240329482
+  },
+  {
+   "text": " ",
+   "start": 10.64,
+   "end": 10.72,
+   "type": "spacing",
+   "logprob": -0.00006663577369181439
+  },
+  {
+   "text": "abends",
+   "start": 10.72,
+   "end": 10.94,
+   "type": "word",
+   "logprob": -0.0001260748613276519
+  },
+  {
+   "text": " ",
+   "start": 10.94,
+   "end": 10.98,
+   "type": "spacing",
+   "logprob": -0.00015245705435518175
+  },
+  {
+   "text": "raus.",
+   "start": 10.98,
+   "end": 11.26,
+   "type": "word",
+   "logprob": -0.00012442133975127946
+  },
+  {
+   "text": " ",
+   "start": 11.26,
+   "end": 11.58,
+   "type": "spacing",
+   "logprob": -0.0004979324294254184
+  },
+  {
+   "text": "Alte",
+   "start": 11.58,
+   "end": 11.8,
+   "type": "word",
+   "logprob": -0.0004979324294254184
+  },
+  {
+   "text": " ",
+   "start": 11.8,
+   "end": 11.84,
+   "type": "spacing",
+   "logprob": -0.00045253525604493916
+  },
+  {
+   "text": "Decke",
+   "start": 11.84,
+   "end": 12.02,
+   "type": "word",
+   "logprob": -0.00021784864220535382
+  },
+  {
+   "text": " ",
+   "start": 12.02,
+   "end": 12.06,
+   "type": "spacing",
+   "logprob": -7.152555099310121e-7
+  },
+  {
+   "text": "auf",
+   "start": 12.06,
+   "end": 12.16,
+   "type": "word",
+   "logprob": -7.152555099310121e-7
+  },
+  {
+   "text": " ",
+   "start": 12.16,
+   "end": 12.18,
+   "type": "spacing",
+   "logprob": -2.3841855067985307e-7
+  },
+  {
+   "text": "die",
+   "start": 12.18,
+   "end": 12.28,
+   "type": "word",
+   "logprob": -2.3841855067985307e-7
+  },
+  {
+   "text": " ",
+   "start": 12.28,
+   "end": 12.32,
+   "type": "spacing",
+   "logprob": -0.00008964136941358447
+  },
+  {
+   "text": "Scheibe,",
+   "start": 12.32,
+   "end": 12.62,
+   "type": "word",
+   "logprob": -0.00045119881474420254
+  },
+  {
+   "text": " ",
+   "start": 12.62,
+   "end": 12.92,
+   "type": "spacing",
+   "logprob": -0.00022182388056535274
+  },
+  {
+   "text": "Scheibenwischer",
+   "start": 12.92,
+   "end": 13.42,
+   "type": "word",
+   "logprob": -0.0009360268789653977
+  },
+  {
+   "text": " ",
+   "start": 13.42,
+   "end": 13.46,
+   "type": "spacing",
+   "logprob": -0.0001938155182870105
+  },
+  {
+   "text": "drauf,",
+   "start": 13.46,
+   "end": 13.7,
+   "type": "word",
+   "logprob": -0.00016914215181410933
+  },
+  {
+   "text": " ",
+   "start": 13.7,
+   "end": 13.96,
+   "type": "spacing",
+   "logprob": -0.000586695212405175
+  },
+  {
+   "text": "Plastiktüten",
+   "start": 13.96,
+   "end": 14.5,
+   "type": "word",
+   "logprob": -0.00044543449257616885
+  },
+  {
+   "text": " ",
+   "start": 14.5,
+   "end": 14.54,
+   "type": "spacing",
+   "logprob": -0.000038265450712060556
+  },
+  {
+   "text": "über",
+   "start": 14.54,
+   "end": 14.68,
+   "type": "word",
+   "logprob": -0.000038265450712060556
+  },
+  {
+   "text": " ",
+   "start": 14.68,
+   "end": 14.7,
+   "type": "spacing",
+   "logprob": -0.000004768360213347478
+  },
+  {
+   "text": "die",
+   "start": 14.7,
+   "end": 14.78,
+   "type": "word",
+   "logprob": -0.000004768360213347478
+  },
+  {
+   "text": " ",
+   "start": 14.78,
+   "end": 14.82,
+   "type": "spacing",
+   "logprob": -0.00020013237372040749
+  },
+  {
+   "text": "Spiegel.",
+   "start": 14.82,
+   "end": 15.12,
+   "type": "word",
+   "logprob": -0.00036322059168014675
+  },
+  {
+   "text": " ",
+   "start": 15.12,
+   "end": 15.52,
+   "type": "spacing",
+   "logprob": -0.00026222606538794935
+  },
+  {
+   "text": "Morgens",
+   "start": 15.52,
+   "end": 15.86,
+   "type": "word",
+   "logprob": -0.00016036781380535103
+  },
+  {
+   "text": " ",
+   "start": 15.86,
+   "end": 16.04,
+   "type": "spacing",
+   "logprob": -0.1375388354063034
+  },
+  {
+   "text": "Decke",
+   "start": 16.04,
+   "end": 16.239,
+   "type": "word",
+   "logprob": -0.055059306215844116
+  },
+  {
+   "text": " ",
+   "start": 16.239,
+   "end": 16.3,
+   "type": "spacing",
+   "logprob": -0.00012957210128661245
+  },
+  {
+   "text": "runter,",
+   "start": 16.3,
+   "end": 16.54,
+   "type": "word",
+   "logprob": -0.00011942323648587003
+  },
+  {
+   "text": " ",
+   "start": 16.54,
+   "end": 16.76,
+   "type": "spacing",
+   "logprob": -0.00018499570433050394
+  },
+  {
+   "text": "Scheibe",
+   "start": 16.76,
+   "end": 17,
+   "type": "word",
+   "logprob": -0.00012027214636743468
+  },
+  {
+   "text": " ",
+   "start": 17,
+   "end": 17.04,
+   "type": "spacing",
+   "logprob": -0.000038980677345534787
+  },
+  {
+   "text": "frei.",
+   "start": 17.04,
+   "end": 17.26,
+   "type": "word",
+   "logprob": -0.00041788301605265586
+  },
+  {
+   "text": " ",
+   "start": 17.26,
+   "end": 17.66,
+   "type": "spacing",
+   "logprob": -0.005773771554231644
+  },
+  {
+   "text": "Zehn",
+   "start": 17.66,
+   "end": 17.82,
+   "type": "word",
+   "logprob": -0.0029622203728649765
+  },
+  {
+   "text": " ",
+   "start": 17.82,
+   "end": 17.86,
+   "type": "spacing",
+   "logprob": -0.00009059495641849935
+  },
+  {
+   "text": "Sekunden.",
+   "start": 17.86,
+   "end": 18.3,
+   "type": "word",
+   "logprob": -0.00010281875115146654
+  },
+  {
+   "text": " ",
+   "start": 18.3,
+   "end": 18.62,
+   "type": "spacing",
+   "logprob": -0.00004184158387943171
+  },
+  {
+   "text": "Ein",
+   "start": 18.62,
+   "end": 18.76,
+   "type": "word",
+   "logprob": -0.00004184158387943171
+  },
+  {
+   "text": " ",
+   "start": 18.76,
+   "end": 18.82,
+   "type": "spacing",
+   "logprob": -0.00021884430316276848
+  },
+  {
+   "text": "Foto",
+   "start": 18.82,
+   "end": 19.04,
+   "type": "word",
+   "logprob": -0.00021884430316276848
+  },
+  {
+   "text": " ",
+   "start": 19.04,
+   "end": 19.06,
+   "type": "spacing",
+   "logprob": -4.768370445162873e-7
+  },
+  {
+   "text": "in",
+   "start": 19.06,
+   "end": 19.12,
+   "type": "word",
+   "logprob": -4.768370445162873e-7
+  },
+  {
+   "text": " ",
+   "start": 19.12,
+   "end": 19.14,
+   "type": "spacing",
+   "logprob": -0.0000016689286894688848
+  },
+  {
+   "text": "die",
+   "start": 19.14,
+   "end": 19.22,
+   "type": "word",
+   "logprob": -0.0000016689286894688848
+  },
+  {
+   "text": " ",
+   "start": 19.22,
+   "end": 19.24,
+   "type": "spacing",
+   "logprob": -0.0018467529444023967
+  },
+  {
+   "text": "Straßengruppe.",
+   "start": 19.24,
+   "end": 19.8,
+   "type": "word",
+   "logprob": -0.0007328457463050394
+  },
+  {
+   "text": " ",
+   "start": 19.8,
+   "end": 20.28,
+   "type": "spacing",
+   "logprob": -0.008647022768855095
+  },
+  {
+   "text": "Warmlaufen",
+   "start": 20.28,
+   "end": 20.68,
+   "type": "word",
+   "logprob": -0.002697422705386998
+  },
+  {
+   "text": " ",
+   "start": 20.68,
+   "end": 20.72,
+   "type": "spacing",
+   "logprob": -0.00022194306075107306
+  },
+  {
+   "text": "lassen?",
+   "start": 20.72,
+   "end": 20.94,
+   "type": "word",
+   "logprob": -0.034246104274643585
+  },
+  {
+   "text": " ",
+   "start": 20.94,
+   "end": 21.42,
+   "type": "spacing",
+   "logprob": -0.0009913297835737467
+  },
+  {
+   "text": "Kostet",
+   "start": 21.42,
+   "end": 21.74,
+   "type": "word",
+   "logprob": -0.0006616415137159493
+  },
+  {
+   "text": " ",
+   "start": 21.74,
+   "end": 21.8,
+   "type": "spacing",
+   "logprob": -0.016102856025099754
+  },
+  {
+   "text": "zehn",
+   "start": 21.8,
+   "end": 22,
+   "type": "word",
+   "logprob": -0.016102856025099754
+  },
+  {
+   "text": " ",
+   "start": 22,
+   "end": 22.06,
+   "type": "spacing",
+   "logprob": -0.00007748303323751315
+  },
+  {
+   "text": "Euro",
+   "start": 22.06,
+   "end": 22.2,
+   "type": "word",
+   "logprob": -0.00007748303323751315
+  },
+  {
+   "text": " ",
+   "start": 22.2,
+   "end": 22.26,
+   "type": "spacing",
+   "logprob": -0.0003631647559814155
+  },
+  {
+   "text": "Bußgeld.",
+   "start": 22.26,
+   "end": 22.64,
+   "type": "word",
+   "logprob": -0.0002055481976270812
+  },
+  {
+   "text": " ",
+   "start": 22.64,
+   "end": 23.02,
+   "type": "spacing",
+   "logprob": -0.00005531158240046352
+  },
+  {
+   "text": "Am",
+   "start": 23.02,
+   "end": 23.12,
+   "type": "word",
+   "logprob": -0.00005531158240046352
+  },
+  {
+   "text": " ",
+   "start": 23.12,
+   "end": 23.2,
+   "type": "spacing",
+   "logprob": -0.000019192511899746023
+  },
+  {
+   "text": "Abend",
+   "start": 23.2,
+   "end": 23.42,
+   "type": "word",
+   "logprob": -0.000019192511899746023
+  },
+  {
+   "text": " ",
+   "start": 23.42,
+   "end": 23.68,
+   "type": "spacing",
+   "logprob": -0.005107450764626265
+  },
+  {
+   "text": "14",
+   "start": 23.68,
+   "end": 23.96,
+   "type": "word",
+   "logprob": -0.000007629362926309113
+  },
+  {
+   "text": " ",
+   "start": 23.96,
+   "end": 24.02,
+   "type": "spacing",
+   "logprob": -0.00006675497570540756
+  },
+  {
+   "text": "Nachrichten.",
+   "start": 24.02,
+   "end": 24.46,
+   "type": "word",
+   "logprob": -0.0000625530227201428
+  },
+  {
+   "text": " ",
+   "start": 24.46,
+   "end": 24.76,
+   "type": "spacing",
+   "logprob": -0.000058053239627042785
+  },
+  {
+   "text": "Alle",
+   "start": 24.76,
+   "end": 24.9,
+   "type": "word",
+   "logprob": -0.000058053239627042785
+  },
+  {
+   "text": " ",
+   "start": 24.9,
+   "end": 24.94,
+   "type": "spacing",
+   "logprob": -0.00008070142939686775
+  },
+  {
+   "text": "wollen",
+   "start": 24.94,
+   "end": 25.16,
+   "type": "word",
+   "logprob": -0.00008070142939686775
+  },
+  {
+   "text": " ",
+   "start": 25.16,
+   "end": 25.2,
+   "type": "spacing",
+   "logprob": -0.0023292573168873787
+  },
+  {
+   "text": "um",
+   "start": 25.2,
+   "end": 25.28,
+   "type": "word",
+   "logprob": -0.0023292573168873787
+  },
+  {
+   "text": " ",
+   "start": 25.28,
+   "end": 25.34,
+   "type": "spacing",
+   "logprob": -0.0003393312799744308
+  },
+  {
+   "text": "6:50",
+   "start": 25.5,
+   "end": 26,
+   "type": "word",
+   "logprob": -0.0633189393952307
+  },
+  {
+   "text": " ",
+   "start": 26,
+   "end": 26,
+   "type": "spacing",
+   "logprob": -0.0001072826053132303
+  },
+  {
+   "text": "Uhr",
+   "start": 26,
+   "end": 26.02,
+   "type": "word",
+   "logprob": -0.0001072826053132303
+  },
+  {
+   "text": " ",
+   "start": 26.02,
+   "end": 26.06,
+   "type": "spacing",
+   "logprob": -0.00016890530241653323
+  },
+  {
+   "text": "los.",
+   "start": 26.06,
+   "end": 26.28,
+   "type": "word",
+   "logprob": -0.00012685779068988268
+  },
+  {
+   "text": " ",
+   "start": 26.28,
+   "end": 26.7,
+   "type": "spacing",
+   "logprob": -0.00019810620869975537
+  },
+  {
+   "text": "Morgens",
+   "start": 26.7,
+   "end": 27,
+   "type": "word",
+   "logprob": -0.0001223485058809664
+  },
+  {
+   "text": " ",
+   "start": 27,
+   "end": 27.04,
+   "type": "spacing",
+   "logprob": -0.00017867876158561558
+  },
+  {
+   "text": "schaffst",
+   "start": 27.04,
+   "end": 27.26,
+   "type": "word",
+   "logprob": -0.0003090560345526683
+  },
+  {
+   "text": " ",
+   "start": 27.26,
+   "end": 27.3,
+   "type": "spacing",
+   "logprob": -0.000020146166207268834
+  },
+  {
+   "text": "du",
+   "start": 27.3,
+   "end": 27.4,
+   "type": "word",
+   "logprob": -0.000020146166207268834
+  },
+  {
+   "text": " ",
+   "start": 27.4,
+   "end": 27.46,
+   "type": "spacing",
+   "logprob": -0.00008666139910928905
+  },
+  {
+   "text": "sechs",
+   "start": 27.46,
+   "end": 27.64,
+   "type": "word",
+   "logprob": -0.00008666139910928905
+  },
+  {
+   "text": " ",
+   "start": 27.64,
+   "end": 27.7,
+   "type": "spacing",
+   "logprob": -0.00010048838157672435
+  },
+  {
+   "text": "Autos.",
+   "start": 27.7,
+   "end": 28,
+   "type": "word",
+   "logprob": -0.006424205515941139
+  },
+  {
+   "text": " ",
+   "start": 28,
+   "end": 28.38,
+   "type": "spacing",
+   "logprob": -0.0000032186455882765586
+  },
+  {
+   "text": "Also",
+   "start": 28.38,
+   "end": 28.56,
+   "type": "word",
+   "logprob": -0.0000032186455882765586
+  },
+  {
+   "text": " ",
+   "start": 28.56,
+   "end": 28.62,
+   "type": "spacing",
+   "logprob": -0.0004037995240651071
+  },
+  {
+   "text": "kommst",
+   "start": 28.62,
+   "end": 28.78,
+   "type": "word",
+   "logprob": -0.000235038845858071
+  },
+  {
+   "text": " ",
+   "start": 28.78,
+   "end": 28.8,
+   "type": "spacing",
+   "logprob": -0.000006079655122448457
+  },
+  {
+   "text": "du",
+   "start": 28.8,
+   "end": 28.88,
+   "type": "word",
+   "logprob": -0.000006079655122448457
+  },
+  {
+   "text": " ",
+   "start": 28.88,
+   "end": 28.96,
+   "type": "spacing",
+   "logprob": -0.00003325883881188929
+  },
+  {
+   "text": "abends.",
+   "start": 28.96,
+   "end": 29.26,
+   "type": "word",
+   "logprob": -0.0002224436279253236
+  },
+  {
+   "text": " ",
+   "start": 29.26,
+   "end": 29.54,
+   "type": "spacing",
+   "logprob": -0.0002668739762157202
+  },
+  {
+   "text": "Folie",
+   "start": 29.54,
+   "end": 29.74,
+   "type": "word",
+   "logprob": -0.00016980406289803795
+  },
+  {
+   "text": " ",
+   "start": 29.74,
+   "end": 29.78,
+   "type": "spacing",
+   "logprob": -0.00047708096099086106
+  },
+  {
+   "text": "drauf,",
+   "start": 29.78,
+   "end": 30,
+   "type": "word",
+   "logprob": -0.0007268754852702841
+  },
+  {
+   "text": " ",
+   "start": 30,
+   "end": 30.1,
+   "type": "spacing",
+   "logprob": -0.00002777537883957848
+  },
+  {
+   "text": "zwei",
+   "start": 30.1,
+   "end": 30.24,
+   "type": "word",
+   "logprob": -0.00002777537883957848
+  },
+  {
+   "text": " ",
+   "start": 30.24,
+   "end": 30.28,
+   "type": "spacing",
+   "logprob": -0.00004351044481154531
+  },
+  {
+   "text": "Minuten",
+   "start": 30.28,
+   "end": 30.56,
+   "type": "word",
+   "logprob": -0.00004351044481154531
+  },
+  {
+   "text": " ",
+   "start": 30.56,
+   "end": 30.6,
+   "type": "spacing",
+   "logprob": -0.000024914430468925275
+  },
+  {
+   "text": "pro",
+   "start": 30.6,
+   "end": 30.72,
+   "type": "word",
+   "logprob": -0.000024914430468925275
+  },
+  {
+   "text": " ",
+   "start": 30.72,
+   "end": 30.78,
+   "type": "spacing",
+   "logprob": -0.00006925819616299123
+  },
+  {
+   "text": "Auto.",
+   "start": 30.78,
+   "end": 31,
+   "type": "word",
+   "logprob": -0.00005559729170272476
+  },
+  {
+   "text": " ",
+   "start": 31,
+   "end": 31.44,
+   "type": "spacing",
+   "logprob": -0.00009858122211880982
+  },
+  {
+   "text": "Nachts",
+   "start": 31.44,
+   "end": 31.66,
+   "type": "word",
+   "logprob": -0.00008328350281772146
+  },
+  {
+   "text": " ",
+   "start": 31.66,
+   "end": 31.72,
+   "type": "spacing",
+   "logprob": -0.000010490362910786644
+  },
+  {
+   "text": "kommt",
+   "start": 31.72,
+   "end": 31.86,
+   "type": "word",
+   "logprob": -0.000010490362910786644
+  },
+  {
+   "text": " ",
+   "start": 31.86,
+   "end": 31.9,
+   "type": "spacing",
+   "logprob": -0.00004649054244509898
+  },
+  {
+   "text": "Wind.",
+   "start": 31.9,
+   "end": 32.119,
+   "type": "word",
+   "logprob": -0.04032026740896981
+  },
+  {
+   "text": " ",
+   "start": 32.119,
+   "end": 32.42,
+   "type": "spacing",
+   "logprob": -9.536738616588991e-7
+  },
+  {
+   "text": "Die",
+   "start": 32.42,
+   "end": 32.52,
+   "type": "word",
+   "logprob": -9.536738616588991e-7
+  },
+  {
+   "text": " ",
+   "start": 32.52,
+   "end": 32.58,
+   "type": "spacing",
+   "logprob": -0.0006000387365929782
+  },
+  {
+   "text": "Folien",
+   "start": 32.58,
+   "end": 32.86,
+   "type": "word",
+   "logprob": -0.0003118805516351131
+  },
+  {
+   "text": " ",
+   "start": 32.86,
+   "end": 32.9,
+   "type": "spacing",
+   "logprob": -0.00022849810193292797
+  },
+  {
+   "text": "fliegen",
+   "start": 32.9,
+   "end": 33.1,
+   "type": "word",
+   "logprob": -0.00009593833185915303
+  },
+  {
+   "text": " ",
+   "start": 33.1,
+   "end": 33.16,
+   "type": "spacing",
+   "logprob": -0.00021336186910048127
+  },
+  {
+   "text": "weg.",
+   "start": 33.16,
+   "end": 33.36,
+   "type": "word",
+   "logprob": -0.00016028962258474166
+  },
+  {
+   "text": " ",
+   "start": 33.36,
+   "end": 33.8,
+   "type": "spacing",
+   "logprob": -0.00020787939138244838
+  },
+  {
+   "text": "Trick:",
+   "start": 33.8,
+   "end": 34,
+   "type": "word",
+   "logprob": -0.0002830480007105507
+  },
+  {
+   "text": " ",
+   "start": 34,
+   "end": 34.28,
+   "type": "spacing",
+   "logprob": -0.002345313085243106
+  },
+  {
+   "text": "Enden",
+   "start": 34.28,
+   "end": 34.56,
+   "type": "word",
+   "logprob": -0.0014077123716560891
+  },
+  {
+   "text": " ",
+   "start": 34.56,
+   "end": 34.6,
+   "type": "spacing",
+   "logprob": -0.000002264974000354414
+  },
+  {
+   "text": "in",
+   "start": 34.6,
+   "end": 34.66,
+   "type": "word",
+   "logprob": -0.000002264974000354414
+  },
+  {
+   "text": " ",
+   "start": 34.66,
+   "end": 34.68,
+   "type": "spacing",
+   "logprob": -0.000003099436753473128
+  },
+  {
+   "text": "die",
+   "start": 34.68,
+   "end": 34.76,
+   "type": "word",
+   "logprob": -0.000003099436753473128
+  },
+  {
+   "text": " ",
+   "start": 34.76,
+   "end": 34.8,
+   "type": "spacing",
+   "logprob": -0.000200609109015204
+  },
+  {
+   "text": "Türen",
+   "start": 34.82,
+   "end": 35.04,
+   "type": "word",
+   "logprob": -0.00025252400664612653
+  },
+  {
+   "text": " ",
+   "start": 35.04,
+   "end": 35.08,
+   "type": "spacing",
+   "logprob": -0.00012206286191940308
+  },
+  {
+   "text": "klemmen.",
+   "start": 35.08,
+   "end": 35.34,
+   "type": "word",
+   "logprob": -0.0003234437769492615
+  },
+  {
+   "text": " ",
+   "start": 35.34,
+   "end": 35.72,
+   "type": "spacing",
+   "logprob": -0.00012587709352374077
+  },
+  {
+   "text": "14",
+   "start": 35.72,
+   "end": 36.04,
+   "type": "word",
+   "logprob": -0.000009834713864620426
+  },
+  {
+   "text": " ",
+   "start": 36.04,
+   "end": 36.08,
+   "type": "spacing",
+   "logprob": -0.00015054999676067382
+  },
+  {
+   "text": "Autos",
+   "start": 36.08,
+   "end": 36.28,
+   "type": "word",
+   "logprob": -0.00015054999676067382
+  },
+  {
+   "text": " ",
+   "start": 36.28,
+   "end": 36.32,
+   "type": "spacing",
+   "logprob": -0.0008069596369750798
+  },
+  {
+   "text": "in",
+   "start": 36.32,
+   "end": 36.38,
+   "type": "word",
+   "logprob": -0.0008069596369750798
+  },
+  {
+   "text": " ",
+   "start": 36.38,
+   "end": 36.4,
+   "type": "spacing",
+   "logprob": -0.0000431528314948082
+  },
+  {
+   "text": "45",
+   "start": 36.4,
+   "end": 36.78,
+   "type": "word",
+   "logprob": -0.00019594639343267772
+  },
+  {
+   "text": " ",
+   "start": 36.78,
+   "end": 36.82,
+   "type": "spacing",
+   "logprob": -0.000052689116273541003
+  },
+  {
+   "text": "Minuten.",
+   "start": 36.82,
+   "end": 37.16,
+   "type": "word",
+   "logprob": -0.00019258494194218656
+  },
+  {
+   "text": " ",
+   "start": 37.16,
+   "end": 37.54,
+   "type": "spacing",
+   "logprob": -0.000047801782784517854
+  },
+  {
+   "text": "30",
+   "start": 37.54,
+   "end": 37.92,
+   "type": "word",
+   "logprob": -0.000004708750509507809
+  },
+  {
+   "text": " ",
+   "start": 37.92,
+   "end": 37.98,
+   "type": "spacing",
+   "logprob": -0.00008749579137656838
+  },
+  {
+   "text": "Euro",
+   "start": 37.98,
+   "end": 38.16,
+   "type": "word",
+   "logprob": -0.00008749579137656838
+  },
+  {
+   "text": " ",
+   "start": 38.16,
+   "end": 38.2,
+   "type": "spacing",
+   "logprob": -0.00007974783511599526
+  },
+  {
+   "text": "im",
+   "start": 38.2,
+   "end": 38.28,
+   "type": "word",
+   "logprob": -0.00007974783511599526
+  },
+  {
+   "text": " ",
+   "start": 38.28,
+   "end": 38.32,
+   "type": "spacing",
+   "logprob": -0.00003635817120084539
+  },
+  {
+   "text": "Monat",
+   "start": 38.32,
+   "end": 38.58,
+   "type": "word",
+   "logprob": -0.00003635817120084539
+  },
+  {
+   "text": " ",
+   "start": 38.58,
+   "end": 38.74,
+   "type": "spacing",
+   "logprob": -0.24401791393756866
+  },
+  {
+   "text": "pauschal.",
+   "start": 38.74,
+   "end": 39.14,
+   "type": "word",
+   "logprob": -0.054463461445872476
+  },
+  {
+   "text": " ",
+   "start": 39.14,
+   "end": 39.42,
+   "type": "spacing",
+   "logprob": -0.0007839705212973058
+  },
+  {
+   "text": "Drei",
+   "start": 39.42,
+   "end": 39.6,
+   "type": "word",
+   "logprob": -0.0007839705212973058
+  },
+  {
+   "text": " ",
+   "start": 39.6,
+   "end": 39.64,
+   "type": "spacing",
+   "logprob": -0.00009965400386136025
+  },
+  {
+   "text": "Straßen,",
+   "start": 39.64,
+   "end": 40.06,
+   "type": "word",
+   "logprob": -0.00009794052857614588
+  },
+  {
+   "text": " ",
+   "start": 40.06,
+   "end": 40.24,
+   "type": "spacing",
+   "logprob": -0.000003576272320060525
+  },
+  {
+   "text": "40",
+   "start": 40.24,
+   "end": 40.56,
+   "type": "word",
+   "logprob": -0.000004827959230624401
+  },
+  {
+   "text": " ",
+   "start": 40.56,
+   "end": 40.62,
+   "type": "spacing",
+   "logprob": -0.00012492353562265635
+  },
+  {
+   "text": "Autos.",
+   "start": 40.62,
+   "end": 40.94,
+   "type": "word",
+   "logprob": -0.00010785799652997714
+  },
+  {
+   "text": " ",
+   "start": 40.94,
+   "end": 41.32,
+   "type": "spacing",
+   "logprob": -0.000002145764938177308
+  },
+  {
+   "text": "Das",
+   "start": 41.32,
+   "end": 41.42,
+   "type": "word",
+   "logprob": -0.000002145764938177308
+  },
+  {
+   "text": " ",
+   "start": 41.42,
+   "end": 41.46,
+   "type": "spacing",
+   "logprob": -0.0000019073468138230965
+  },
+  {
+   "text": "sind",
+   "start": 41.46,
+   "end": 41.66,
+   "type": "word",
+   "logprob": -0.0000019073468138230965
+  },
+  {
+   "text": " ",
+   "start": 41.66,
+   "end": 41.74,
+   "type": "spacing",
+   "logprob": -0.000004887569048150908
+  },
+  {
+   "text": "1.200",
+   "start": 41.74,
+   "end": 42.54,
+   "type": "word",
+   "logprob": -0.0028454049366246183
+  },
+  {
+   "text": " ",
+   "start": 42.54,
+   "end": 42.6,
+   "type": "spacing",
+   "logprob": -0.00011312322021694854
+  },
+  {
+   "text": "Euro",
+   "start": 42.6,
+   "end": 42.74,
+   "type": "word",
+   "logprob": -0.00011312322021694854
+  },
+  {
+   "text": " ",
+   "start": 42.74,
+   "end": 42.8,
+   "type": "spacing",
+   "logprob": -0.00006365573790390044
+  },
+  {
+   "text": "Umsatz",
+   "start": 42.8,
+   "end": 43.06,
+   "type": "word",
+   "logprob": -0.00006365573790390044
+  },
+  {
+   "text": " ",
+   "start": 43.06,
+   "end": 43.1,
+   "type": "spacing",
+   "logprob": -0.000019907753085135482
+  },
+  {
+   "text": "im",
+   "start": 43.1,
+   "end": 43.16,
+   "type": "word",
+   "logprob": -0.000019907753085135482
+  },
+  {
+   "text": " ",
+   "start": 43.16,
+   "end": 43.2,
+   "type": "spacing",
+   "logprob": -0.00005590759246842936
+  },
+  {
+   "text": "Monat.",
+   "start": 43.2,
+   "end": 43.48,
+   "type": "word",
+   "logprob": -0.000047404255231716284
+  },
+  {
+   "text": " ",
+   "start": 43.48,
+   "end": 43.82,
+   "type": "spacing",
+   "logprob": -0.00024816294899210334
+  },
+  {
+   "text": "Deutschland-Check:",
+   "start": 43.82,
+   "end": 44.46,
+   "type": "word",
+   "logprob": -0.02946470213808223
+  },
+  {
+   "text": " ",
+   "start": 44.46,
+   "end": 44.7,
+   "type": "spacing",
+   "logprob": -0.01827380806207657
+  },
+  {
+   "text": "Nur",
+   "start": 44.7,
+   "end": 44.82,
+   "type": "word",
+   "logprob": -0.01827380806207657
+  },
+  {
+   "text": " ",
+   "start": 44.82,
+   "end": 44.88,
+   "type": "spacing",
+   "logprob": -0.00003611976353568025
+  },
+  {
+   "text": "drei",
+   "start": 44.88,
+   "end": 45.06,
+   "type": "word",
+   "logprob": -0.00003611976353568025
+  },
+  {
+   "text": " ",
+   "start": 45.06,
+   "end": 45.1,
+   "type": "spacing",
+   "logprob": -0.00009583967766957358
+  },
+  {
+   "text": "Wintermonate,",
+   "start": 45.1,
+   "end": 45.66,
+   "type": "word",
+   "logprob": -0.030156511356136225
+  },
+  {
+   "text": " ",
+   "start": 45.66,
+   "end": 45.86,
+   "type": "spacing",
+   "logprob": -0.0005566716426983476
+  },
+  {
+   "text": "Folien,",
+   "start": 45.86,
+   "end": 46.16,
+   "type": "word",
+   "logprob": -0.004513786004931067
+  },
+  {
+   "text": " ",
+   "start": 46.16,
+   "end": 46.22,
+   "type": "spacing",
+   "logprob": -0.00012635385792236775
+  },
+  {
+   "text": "Steuern.",
+   "start": 46.22,
+   "end": 46.58,
+   "type": "word",
+   "logprob": -0.09075302912788175
+  },
+  {
+   "text": " ",
+   "start": 46.58,
+   "end": 46.96,
+   "type": "spacing",
+   "logprob": -0.00027652730932459235
+  },
+  {
+   "text": "Bleiben",
+   "start": 46.96,
+   "end": 47.22,
+   "type": "word",
+   "logprob": -0.00020018125984019468
+  },
+  {
+   "text": " ",
+   "start": 47.22,
+   "end": 47.26,
+   "type": "spacing",
+   "logprob": -0.0009684640099294484
+  },
+  {
+   "text": "grob",
+   "start": 47.26,
+   "end": 47.52,
+   "type": "word",
+   "logprob": -0.0007286725776793901
+  },
+  {
+   "text": " ",
+   "start": 47.52,
+   "end": 47.58,
+   "type": "spacing",
+   "logprob": -0.0000034570634852570947
+  },
+  {
+   "text": "175",
+   "start": 47.58,
+   "end": 48.44,
+   "type": "word",
+   "logprob": -0.00008113397022195083
+  },
+  {
+   "text": " ",
+   "start": 48.44,
+   "end": 48.48,
+   "type": "spacing",
+   "logprob": -0.00006270212179515511
+  },
+  {
+   "text": "Euro",
+   "start": 48.5,
+   "end": 48.66,
+   "type": "word",
+   "logprob": -0.00006270212179515511
+  },
+  {
+   "text": " ",
+   "start": 48.66,
+   "end": 48.7,
+   "type": "spacing",
+   "logprob": -0.000033854863431770355
+  },
+  {
+   "text": "im",
+   "start": 48.7,
+   "end": 48.78,
+   "type": "word",
+   "logprob": -0.000033854863431770355
+  },
+  {
+   "text": " ",
+   "start": 48.78,
+   "end": 48.82,
+   "type": "spacing",
+   "logprob": -0.00006317892984952778
+  },
+  {
+   "text": "Monat.",
+   "start": 48.82,
+   "end": 49.14,
+   "type": "word",
+   "logprob": -0.00005274844925414376
+  },
+  {
+   "text": " ",
+   "start": 49.14,
+   "end": 49.56,
+   "type": "spacing",
+   "logprob": -0.0001728385395836085
+  },
+  {
+   "text": "Letzter",
+   "start": 49.56,
+   "end": 49.82,
+   "type": "word",
+   "logprob": -0.0014082040246908686
+  },
+  {
+   "text": " ",
+   "start": 49.82,
+   "end": 49.86,
+   "type": "spacing",
+   "logprob": -0.00016675988445058465
+  },
+  {
+   "text": "Morgen",
+   "start": 49.86,
+   "end": 50.1,
+   "type": "word",
+   "logprob": -0.00016675988445058465
+  },
+  {
+   "text": " ",
+   "start": 50.1,
+   "end": 50.14,
+   "type": "spacing",
+   "logprob": -0.00002586808113846928
+  },
+  {
+   "text": "im",
+   "start": 50.14,
+   "end": 50.22,
+   "type": "word",
+   "logprob": -0.00002586808113846928
+  },
+  {
+   "text": " ",
+   "start": 50.22,
+   "end": 50.26,
+   "type": "spacing",
+   "logprob": -0.00030155404238030314
+  },
+  {
+   "text": "Februar.",
+   "start": 50.26,
+   "end": 50.64,
+   "type": "word",
+   "logprob": -0.006386606291926
+  },
+  {
+   "text": " ",
+   "start": 50.64,
+   "end": 50.98,
+   "type": "spacing",
+   "logprob": -0.000012397689715726301
+  },
+  {
+   "text": "40",
+   "start": 50.98,
+   "end": 51.26,
+   "type": "word",
+   "logprob": -0.000003397457305709395
+  },
+  {
+   "text": " ",
+   "start": 51.26,
+   "end": 51.32,
+   "type": "spacing",
+   "logprob": -0.00008964136941358447
+  },
+  {
+   "text": "Autos,",
+   "start": 51.32,
+   "end": 51.62,
+   "type": "word",
+   "logprob": -0.00019696501355307797
+  },
+  {
+   "text": " ",
+   "start": 51.62,
+   "end": 51.86,
+   "type": "spacing",
+   "logprob": -0.0000058412379075889476
+  },
+  {
+   "text": "alle",
+   "start": 51.86,
+   "end": 52,
+   "type": "word",
+   "logprob": -0.0000058412379075889476
+  },
+  {
+   "text": " ",
+   "start": 52,
+   "end": 52.04,
+   "type": "spacing",
+   "logprob": -0.000030040289857424796
+  },
+  {
+   "text": "frei.",
+   "start": 52.06,
+   "end": 52.28,
+   "type": "word",
+   "logprob": -0.000024723644582991255
+  },
+  {
+   "text": " ",
+   "start": 52.28,
+   "end": 52.8,
+   "type": "spacing",
+   "logprob": -0.00003659658250398934
+  },
+  {
+   "text": "Herr",
+   "start": 52.8,
+   "end": 52.92,
+   "type": "word",
+   "logprob": -0.00003659658250398934
+  },
+  {
+   "text": " ",
+   "start": 52.92,
+   "end": 52.98,
+   "type": "spacing",
+   "logprob": -0.0016957441112026572
+  },
+  {
+   "text": "Wolf",
+   "start": 52.98,
+   "end": 53.2,
+   "type": "word",
+   "logprob": -0.0016957441112026572
+  },
+  {
+   "text": " ",
+   "start": 53.2,
+   "end": 53.24,
+   "type": "spacing",
+   "logprob": -0.00016652150952722877
+  },
+  {
+   "text": "winkt.",
+   "start": 53.26,
+   "end": 53.5,
+   "type": "word",
+   "logprob": -0.008215080393616367
+  },
+  {
+   "text": " ",
+   "start": 53.5,
+   "end": 53.8,
+   "type": "spacing",
+   "logprob": -0.0000069141146923357155
+  },
+  {
+   "text": "Dann",
+   "start": 53.8,
+   "end": 53.96,
+   "type": "word",
+   "logprob": -0.0000069141146923357155
+  },
+  {
+   "text": " ",
+   "start": 53.96,
+   "end": 54,
+   "type": "spacing",
+   "logprob": -0.00014888131408952177
+  },
+  {
+   "text": "stehst",
+   "start": 54,
+   "end": 54.24,
+   "type": "word",
+   "logprob": -0.0001818366945371963
+  },
+  {
+   "text": " ",
+   "start": 54.24,
+   "end": 54.26,
+   "type": "spacing",
+   "logprob": -0.000012516897186287679
+  },
+  {
+   "text": "du",
+   "start": 54.26,
+   "end": 54.34,
+   "type": "word",
+   "logprob": -0.000012516897186287679
+  },
+  {
+   "text": " ",
+   "start": 54.34,
+   "end": 54.36,
+   "type": "spacing",
+   "logprob": -0.000004410734163684538
+  },
+  {
+   "text": "vor",
+   "start": 54.36,
+   "end": 54.46,
+   "type": "word",
+   "logprob": -0.000004410734163684538
+  },
+  {
+   "text": " ",
+   "start": 54.46,
+   "end": 54.5,
+   "type": "spacing",
+   "logprob": -0.0003861635341309011
+  },
+  {
+   "text": "deinem",
+   "start": 54.5,
+   "end": 54.7,
+   "type": "word",
+   "logprob": -0.0003861635341309011
+  },
+  {
+   "text": " ",
+   "start": 54.7,
+   "end": 54.74,
+   "type": "spacing",
+   "logprob": -0.000048040190449682996
+  },
+  {
+   "text": "eigenen",
+   "start": 54.74,
+   "end": 55,
+   "type": "word",
+   "logprob": -0.000048040190449682996
+  },
+  {
+   "text": " ",
+   "start": 55,
+   "end": 55.06,
+   "type": "spacing",
+   "logprob": -0.00007748303323751315
+  },
+  {
+   "text": "Auto.",
+   "start": 55.06,
+   "end": 55.28,
+   "type": "word",
+   "logprob": -0.00019047660171054304
+  },
+  {
+   "text": " ",
+   "start": 55.28,
+   "end": 55.62,
+   "type": "spacing",
+   "logprob": -0.00018749863374978304
+  },
+  {
+   "text": "Eisblock.",
+   "start": 55.62,
+   "end": 56.04,
+   "type": "word",
+   "logprob": -0.00020802248481130745
+  },
+  {
+   "text": " ",
+   "start": 56.04,
+   "end": 56.28,
+   "type": "spacing",
+   "logprob": -0.000021576648578047752
+  },
+  {
+   "text": "Du",
+   "start": 56.28,
+   "end": 56.36,
+   "type": "word",
+   "logprob": -0.000021576648578047752
+  },
+  {
+   "text": " ",
+   "start": 56.36,
+   "end": 56.38,
+   "type": "spacing",
+   "logprob": -0.00020382710499688983
+  },
+  {
+   "text": "holst",
+   "start": 56.38,
+   "end": 56.56,
+   "type": "word",
+   "logprob": -0.00012434665750333808
+  },
+  {
+   "text": " ",
+   "start": 56.56,
+   "end": 56.6,
+   "type": "spacing",
+   "logprob": -0.0000023841830625315197
+  },
+  {
+   "text": "den",
+   "start": 56.6,
+   "end": 56.7,
+   "type": "word",
+   "logprob": -0.0000023841830625315197
+  },
+  {
+   "text": " ",
+   "start": 56.7,
+   "end": 56.72,
+   "type": "spacing",
+   "logprob": -0.00026067672297358513
+  },
+  {
+   "text": "Wasserkocher.",
+   "start": 56.72,
+   "end": 57.2,
+   "type": "word",
+   "logprob": -0.0002118641689146618
+  }
+ ],
+ "transcription_id": "1hOo3P2oXdB8RoK8KSbS",
+ "audio_duration_secs": 57.492625
+}

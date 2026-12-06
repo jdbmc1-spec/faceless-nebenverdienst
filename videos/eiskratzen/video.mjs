@@ -40,7 +40,6 @@ ${Z.armD(830, 330, { rot: -90, s: 1, o, aermel, lang: 520 })}`;
 
   return {
     tempo: 1.15,
-    sounds: false, // stumme Fassung; für die Tonfassung entfernen
     titelbild: {
       zeile1: 'Eiskratz-Service',
       zeile2: '1.200 € im Monat?',
@@ -57,11 +56,13 @@ ${Z.deutschlandband(590, 1010, 'DEUTSCHLAND-CHECK', { w: 860 })}`,
       {
         kapitel: 'KNACK', preis: '–', hook: true,
         text: 'Herr *Wolf* kippt *heißes Wasser* auf die *Scheibe*.',
+        toene: [{ name: 'platsch', bei: 'Wasser' }],
         zoomPunkt: [400, 700],
         bild: () => kocherBild({ auto: WOLF_AUTO, aermel: BADEMANTEL, o: 'nachbar' }),
       },
       {
         text: '*Knack*.',
+        toene: [{ name: 'fehler', bei: 'Knack' }],
         zoom: 1.14, zoomPunkt: [560, 600],
         bild: () => `${Z.scheibeNahD({ zustand: 'riss', ...WOLF_AUTO })}
 ${Z.knall(560, 250, 'KNACK!', { w: 420, h: 210, gross: 84, farbe: '#ffc83d' })}
@@ -72,7 +73,7 @@ ${wolfGuckt(220, 1750, 1.25)}`,
         bild: () => `${kalt('#e3edf5')}${Z.schneeD(26)}
 ${Z.armD(1000, 760, { rot: -100, s: 1.2, o: 'nachbar', aermel: BADEMANTEL, lang: 600 })}
 ${Z.geldscheinD(560, 640, '5 €', { s: 2.2, rot: -8, id: 'g3' })}`,
-        anim: [{ id: 'g3', typ: 'wackel', bei: 'hält', dauer: 1.4, grad: 3 }],
+        anim: [{ id: 'g3', typ: 'wackel', bei: 'hält', dauer: 1.4, grad: 3, ton: 'kasse' }],
       },
       {
         text: '„Mach du das *morgen*.“',
@@ -97,7 +98,7 @@ ${Z.weckerD(790, 520, 0.95, { text: '6:50' })}`,
 <g id="kr6">${Z.kratzerD(560, 600, 1.3)}${Z.armD(560, 770, { rot: 6, s: 1.1, lang: 900 })}</g>
 ${Z.stoppuhr(880, 220, '10 MIN', { s: 0.8, id: 'u6', versteckt: true })}`,
         anim: [
-          { id: 'kr6', typ: 'wackel', bei: 'kratzt', dauer: 1.6, grad: 3 },
+          { id: 'kr6', typ: 'wackel', bei: 'kratzt', dauer: 1.6, grad: 3, ton: 'scratch' },
           { id: 'u6', typ: 'pop', bei: 'Minuten' },
         ],
       },
@@ -129,7 +130,7 @@ ${Z.armD(260, 1080, { rot: 20, s: 1.15, lang: 700 })}${Z.armD(820, 1080, { rot: 
         zoom: 1.14, zoomPunkt: [540, 950],
         bild: () => `${Z.scheibeNahD({ zustand: 'decke', nacht: true, ...WOLF_AUTO })}
 ${Z.knall(800, 760, 'KLACK', { w: 300, h: 160, gross: 60, id: 'kl10', versteckt: true })}`,
-        anim: [{ id: 'kl10', typ: 'pop', bei: 'drauf' }],
+        anim: [{ id: 'kl10', typ: 'pop', bei: 'drauf', ton: 'deckel' }],
       },
       {
         text: '*Plastiktüten* über die *Spiegel*.',
@@ -144,8 +145,8 @@ ${z('t11', Z.spiegelNahD(560, 760, 1.6, { tuete: true, eis: false, ...WOLF_AUTO 
 ${z('glanz12', `${Z.glanzD(300, 500, 1.4)}${Z.glanzD(780, 700, 1)}`)}
 <g id="d12">${Z.scheibeNahD({ zustand: 'decke', ...WOLF_AUTO })}${Z.schneeD(40, { y1: 1000 })}</g>`,
         anim: [
-          { id: 'd12', typ: 'schieb', bei: 'runter', y: -1500, dauer: 0.5, ease: 'power2.in' },
-          { id: 'glanz12', typ: 'pop', bei: 'frei' },
+          { id: 'd12', typ: 'schieb', bei: 'runter', y: -1500, dauer: 0.5, ease: 'power2.in', ton: 'teppich' },
+          { id: 'glanz12', typ: 'pop', bei: 'frei', ton: 'glitzer' },
         ],
       },
       {
@@ -158,6 +159,7 @@ ${wolfGuckt(540, 1800, 1.35, 'oh', 'hoch')}`,
       {
         kapitel: 'DIE GRUPPE',
         text: 'Ein *Foto* in die *Straßengruppe*.',
+        toene: [{ name: 'handy', bei: 'Foto' }],
         bild: () => `${kalt('#dfe7ef')}${handyHand(`${kopfzeile('LINDENSTRASSE')}
 <rect x="-186" y="-278" width="372" height="664" fill="#f4f1ea"/>
 <rect x="-160" y="-250" width="320" height="300" rx="14" fill="#cfe6f6" stroke="#c9c9d2" stroke-width="3"/>
@@ -170,7 +172,7 @@ ${chat(90, 'Ohne Kratzen 😎', { ich: true })}`)}`,
         text: 'Warmlaufen lassen? Kostet *10 Euro Bußgeld*.',
         bild: () => `${Z.auspuffD(WOLF_AUTO)}
 ${Z.stempel(540, 260, '10 € BUSSGELD', { gross: 84, id: 'st15', versteckt: true })}`,
-        anim: [{ id: 'st15', typ: 'pop', bei: 'Bußgeld', von: 1.8 }],
+        anim: [{ id: 'st15', typ: 'pop', bei: 'Bußgeld', von: 1.8, ton: 'stempel' }],
       },
       {
         text: 'Am Abend: *14 Nachrichten*.',
@@ -179,7 +181,7 @@ ${['Machst du meins auch?', 'Ich zahl!', 'Bei mir auch bitte', 'Nr. 12 hier 🙋
 ${Z.knall(860, 230, '14', { w: 220, h: 180, gross: 100, id: 'n16', versteckt: true })}`,
         anim: [
           ...[0, 1, 2, 3, 4, 5].map((i) => ({ id: `m16${i}`, typ: 'pop', bei: i * 0.25 })),
-          { id: 'n16', typ: 'pop', bei: '14' },
+          { id: 'n16', typ: 'pop', bei: '14', ton: 'handy' },
         ],
       },
       {
@@ -216,7 +218,7 @@ ${Z.stoppuhr(870, 200, '2 MIN', { s: 0.75, id: 'u20', versteckt: true })}`,
 ${Z.autoD(540, 1110, { s: 1.1, zustand: 'frei', ...WOLF_AUTO })}
 <path d="M60 360 q120 -40 240 0 t240 0 M120 520 q120 -40 240 0 t240 0 M520 260 q120 -40 240 0" stroke="#cfd8f0" stroke-width="10" fill="none" stroke-linecap="round" opacity=".8"/>
 <g id="f21">${[[300, 640, -20], [620, 470, 15], [860, 300, -30]].map(([x, y, r]) => `<g transform="translate(${x} ${y}) rotate(${r})"><path d="M-120 -50 Q-40 -90 40 -50 T160 -40 L150 60 Q70 30 -10 70 T-130 50 Z" fill="#d7dce6" stroke="${K}" stroke-width="5" stroke-linejoin="round"/><path d="M-90 -20 L130 -10 M-100 20 L120 30" stroke="#b5bccb" stroke-width="5"/></g>`).join('')}</g>`,
-        anim: [{ id: 'f21', typ: 'schieb', bei: 'fliegen', x: 260, y: -260, dauer: 1.2, ease: 'power1.in' }],
+        anim: [{ id: 'f21', typ: 'schieb', bei: 'fliegen', x: 260, y: -260, dauer: 1.2, ease: 'power1.in', ton: 'fliegen' }],
       },
       {
         text: '*Trick*: Enden in die *Türen* klemmen.',
@@ -230,7 +232,7 @@ ${Z.autoD(540, 1110, { s: 1.1, zustand: 'frei', ...WOLF_AUTO })}
 ${Z.armD(330, 760, { rot: -60, s: 1.25, lang: 900 })}
 <path d="M200 820 l-70 0 m22 -22 l-22 22 l22 22" stroke="#ffc83d" stroke-width="14" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 ${Z.etikett(600, 1150, 'FOLIE IN DIE TÜR KLEMMEN', { gross: 44, farbe: '#ffc83d', id: 'e22', versteckt: true })}`,
-        anim: [{ id: 'e22', typ: 'pop', bei: 'Türen' }],
+        anim: [{ id: 'e22', typ: 'pop', bei: 'Türen', ton: 'ding' }],
       },
       {
         text: '*14 Autos* in *45 Minuten*.',
@@ -241,6 +243,7 @@ ${Z.stoppuhr(880, 1260, '45 MIN', { s: 0.7, id: 'u23', versteckt: true })}`,
       },
       {
         text: '*30 Euro* im Monat, *pauschal*.', preis: '30 €/MONAT', preisBei: '30',
+        toene: [{ name: 'kasse', bei: '30' }],
         bild: () => `${kalt('#dfe7ef')}${handyHand(`${kopfzeile('BANKING', '#2f6fb3')}<rect x="-186" y="-278" width="372" height="664" fill="#f7f8fb"/>
 ${text(0, -190, 'Neuer Dauerauftrag', { gross: 28, gewicht: 700, farbe: '#5b544c' })}
 ${text(0, -80, '+ 30,00 €', { gross: 72, farbe: '#1f9d55' })}
@@ -266,7 +269,7 @@ ${text(0, -150, '40 × 30 €', { gross: 54 })}<line x1="-140" y1="-110" x2="140
 <g id="r26" style="visibility:hidden">${text(0, -10, '= 1.200 €', { gross: 64, farbe: '#1f9d55' })}${text(0, 50, 'Umsatz im Monat', { gross: 28, gewicht: 700, farbe: '#5b544c' })}</g>`)}
 ${z('geld26', [[150, 300, -20], [900, 260, 15], [130, 1100, 10], [940, 1050, -12]].map(([x, y, r]) => Z.geldscheinD(x, y, '50 €', { rot: r, s: 0.8 })).join(''))}`,
         anim: [
-          { id: 'r26', typ: 'pop', bei: '1.200' },
+          { id: 'r26', typ: 'pop', bei: '1.200', ton: 'kasse' },
           { id: 'geld26', typ: 'pop', bei: 'Umsatz' },
         ],
       },
@@ -279,9 +282,9 @@ ${z('c2', text(0, -50, '− 600 € Folien', { gross: 38, farbe: '#e23d4d' }))}
 ${z('c3', text(0, 20, '− 900 € Steuern', { gross: 38, farbe: '#e23d4d' }))}`)}
 ${Z.deutschlandband(540, 110, 'DEUTSCHLAND-CHECK', { w: 860 })}`,
         anim: [
-          { id: 'c1', typ: 'pop', bei: 'Wintermonate' },
-          { id: 'c2', typ: 'pop', bei: 'Folien' },
-          { id: 'c3', typ: 'pop', bei: 'Steuern' },
+          { id: 'c1', typ: 'pop', bei: 'Wintermonate', ton: 'kritzel' },
+          { id: 'c2', typ: 'pop', bei: 'Folien', ton: 'kritzel' },
+          { id: 'c3', typ: 'pop', bei: 'Steuern', ton: 'kritzel' },
         ],
       },
       {
@@ -295,7 +298,7 @@ ${Z.deutschlandband(540, 110, 'DEUTSCHLAND-CHECK', { w: 860 })}
 ${Z.stempel(560, 1150, 'GEHT SO', { gross: 90, farbe: '#e0a21a', rot: -10, id: 'st28', versteckt: true })}`,
         anim: [
           { id: 'r28', typ: 'pop', bei: '175' },
-          { id: 'st28', typ: 'pop', bei: 'Monat', von: 2 },
+          { id: 'st28', typ: 'pop', bei: 'Monat', von: 2, ton: 'stempel' },
         ],
       },
       // ---------- 07 DEIN AUTO ----------
@@ -314,7 +317,7 @@ ${Z.strasseD(1000)}
 ${autoReihe(780, 5, 'frei', { s: 0.42, start: 110, abstand: 215 })}${autoReihe(960, 5, 'frei', { s: 0.42, start: 120, abstand: 215 })}
 ${z('f30', [[150, 420, -20], [420, 330, 10], [700, 400, -10], [930, 320, 18]].map(([x, y, r]) => `<g transform="translate(${x} ${y}) rotate(${r})"><path d="M-80 -30 Q-20 -60 40 -30 T110 -24 L100 40 Q40 20 -10 46 T-86 34 Z" fill="#d7dce6" stroke="${K}" stroke-width="4" stroke-linejoin="round"/></g>`).join(''))}
 ${Z.etikett(540, 220, 'ALLE FREI', { gross: 70, farbe: '#5fd068' })}`,
-        anim: [{ id: 'f30', typ: 'pop', bei: 'frei' }],
+        anim: [{ id: 'f30', typ: 'pop', bei: 'frei', ton: 'jubel' }],
       },
       {
         text: 'Herr *Wolf* winkt.',
@@ -331,6 +334,7 @@ ${hinten(300, 1480, 1.05)}`,
       },
       {
         text: '*Eisblock*.',
+        toene: [{ name: 'fehler', bei: 'Eisblock' }],
         zoom: 1.14,
         bild: () => `${Z.scheibeNahD({ zustand: 'eis', ...KIM_AUTO, r: Z.zufall(3) })}
 ${Z.etikett(540, 200, 'EISBLOCK', { gross: 90, farbe: '#9fd3f0' })}
@@ -338,6 +342,7 @@ ${Z.etikett(540, 200, 'EISBLOCK', { gross: 90, farbe: '#9fd3f0' })}
       },
       {
         text: 'Du holst den *Wasserkocher*.',
+        toene: [{ name: 'platsch', bei: 'Wasserkocher', versatz: 0.4 }],
         zoomPunkt: [400, 700],
         bild: () => kocherBild({ auto: KIM_AUTO, aermel: '#7b4fd6', o: 'macherin' }),
       },
