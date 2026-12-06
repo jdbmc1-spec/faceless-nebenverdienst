@@ -13,6 +13,21 @@ Format je Eintrag:
 
 ---
 
+## 2026-12-06: Vorbild-Vergleich – Situation, 2-s-Bildwechsel, Pointe statt Fragen
+- Feedback (sinngemäß): Lichterketten-Video: 660 Aufrufe, Ø 9,8 s, 2 % ganz angesehen. Vergleich mit zwei aktuellen Vorbild-Videos (Weihnachtsbäume abholen, Möbel aufbauen) gewünscht; alle Vorschläge aus dem Bericht `analyse-2026-12-06.md` freigegeben („Ja, übernimm die Vorschläge als Regel“).
+- Befund: Bei Likes und Shares liegen wir gleichauf, das Vorbild hat selbst kaum Kommentare. Der Unterschied ist das Dranbleiben (Hook, Bildwechsel, Dichte, Pointe).
+- Regel:
+  1. Hook = Situation (Person + Geld + Problem, ≤ 8 Wörter), nie Behauptung. Bild 1 = Nahaufnahme des Problems.
+  2. Nie eine offene Frage ankündigen („verrate ich am Ende“). **Ersetzt den Open Loop vom 2026-12-04.**
+  3. Ein Satz = ein Bild, Bildwechsel alle 2 s, 5–7 Kapitel mit je 4–8 Einstellungen. Pflicht-Einstellungen: Nahaufnahmen, eigene Augen (Hände/Handy/Zettel), von hinten, Karte von oben, Fortschrittsbalken.
+  4. Probleme mit cleverem Alltags-Trick lösen, nicht mit Kaufen.
+  5. Wachstums-Mechanik zeigen, Rechnung auf dem Handy in ≤ 8 s.
+  6. Telegrammstil, keine Kommentar-Wörter, 160–175 Wörter in 50–60 s.
+  7. Deutschland-Check auf ein Bild in ≤ 6 s gekürzt, Stempel direkt darauf (Kanal-Merkmal bleibt).
+  8. Ende = Pointe mit Rückbezug aufs erste Bild. **Kommentar-Frage, Teil-Blase und Spickzettel im Video entfallen (ersetzt 2026-12-04 Schluss und 2026-12-05 Interaktions-Paket);** Frage und Teil-Satz nur noch in Pin-Kommentar und Beschreibung. Rate-Pause nur optional.
+  9. Bilder ruhiger: ein Motiv, heller Hintergrund, Figur groß, Kulisse sparsam; Detailreichtum bei Figuren und Gegenständen bleibt.
+- Geändert in SKILL.md: Twist-Abschnitt, Abschnitt 1, 2, 3, 4, 5, 6, 7 und 9
+
 ## 2026-12-05: TikTok-Analyse Winterdienst – Kommentare, Shares, Schleife
 - Feedback (sinngemäß): Das Winterdienst-Video blieb bei 424 Aufrufen stehen (Ø 25,1 s von 60 s, 26,8 % ganz angesehen, 27 Likes, 0 Kommentare, 1 Share, 4 Saves, 1 Follower). Fast alle Aufrufe in den ersten 1–2 Stunden, dann flach: Der erste Test bei TikTok wurde nicht bestanden. Ursachen: kein Kommentar-Anlass, kein Teil-Anlass, zu langer Einstieg vor Sekunde 20, kein Wiederschauen. Die 5 Verbesserungen sollen ab dem Lichterketten-Video gelten und hier stehen. Details in `videos/winterdienst/analyse.md`.
 - Regel (gilt für jedes Video):

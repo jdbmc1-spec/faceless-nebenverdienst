@@ -9,6 +9,7 @@ Format: Ein animiertes Comic-Video im Hochformat erzählt in der Du-Form, wie au
 
 Lies vor jeder Arbeit:
 - `references/feedback-log.md`: Regeln aus dem Feedback des Nutzers. **Diese schlagen alle anderen Regeln**, wenn sie sich widersprechen.
+- `references/analyse-2026-12-06.md`: Vergleich Vorbild vs. unsere Videos mit Zahlen (Bildwechsel, Wörter pro Sekunde, Hook). Grundlage der Regeln vom 2026-12-06.
 - `references/analyse.md`: die Auswertung der 5 Referenzvideos mit Transkripten, Zahlen und Zeitstempeln. Nur bei Bedarf (neue Analyse, Begründung einer Regel, ein Video schwächelt).
 
 ## Feedback einarbeiten (Pflicht)
@@ -25,15 +26,16 @@ Das Vorbild liefert nur Tempo und Dramaturgie. Jedes Video braucht das eigene Ka
 
 **Freigegebener Twist (2026-12-02): Deutschland-Check + Urteil-Stempel.**
 - Die Geschichte spielt in **Deutschland, Währung Euro** (Hecke, Gartenzwerg, WhatsApp-Gruppe der Straße statt US-Vorstadt).
-- Nach der „Glückwunsch“-Rechnung kommt immer der Wendepunkt **„Moment. Deutschland-Check.“**: 3–4 schnelle, echte Abzüge (Saison/Ausfallzeiten, Steuern, Krankenkasse, Versicherung, Gewerbe, Genehmigungen), am Ende die ehrliche Zahl „grob … Euro im Monat“. Auf dem Bild immer „GROB GESCHÄTZT“ vermerken. Zahlen plausibel halten und im Chat sagen, wie sie geschätzt sind.
-- **Letztes Bild = Urteil-Stempel:** „GOLDGRUBE“, „GEHT SO“ oder „FINGER WEG“, dazu ein Satz mit dem Haken, den die Vorbild-Videos verschweigen. Am besten mit Rückbezug auf das erste Bild („Fünf Monate Goldgrube, sieben Monate Frosch.“).
+- **Deutschland-Check kurz (Feedback 2026-12-06, ersetzt die lange Fassung):** direkt nach der Umsatz-Rechnung **ein einziges Bild** (Handy-Bildschirm oder Notizzettel) mit höchstens 3 Abzugs-Zeilen und der ehrlichen Zahl „grob … € im Monat“, gesprochen in **höchstens 6 Sekunden** („Deutschland-Check: Saison, Steuern, Versicherung. Bleiben grob 130 Euro im Monat.“). Auf dem Bild „GROB GESCHÄTZT“. Zahlen plausibel halten und im Chat erklären.
+- **Urteil-Stempel** („GOLDGRUBE“, „GEHT SO“, „FINGER WEG“) landet direkt auf diesem Bild, ohne eigenen Erklär-Satz. Danach kommt sofort die Pointe (Abschnitt 3, Punkt 8). Das Video endet nie auf Urteil und Erklärung.
 
 ## 1. Länge und Tempo
 
 - **Länge 50–60 Sekunden (Feedback 2026-12-04, ersetzt 60–80 s).** Die Referenzen liegen zwar bei 64–81 s, der Nutzer will kürzer.
-- **Sprechtempo:** Die Kanal-Stimme schafft gemessen ca. 2,6 Wörter pro Sekunde (Winterdienst: 204 Wörter = 77,6 s). Skript daher **140–155 Wörter**.
-- **Alle 5–7 Sekunden eine neue überraschende Info** (Zahl, Wendung, neues Bild).
-- **Kapitel alle 4–7 Sekunden** (10–14 Kapitel pro Video). Jedes Kapitel ist ein neues Bild oder eine neue Kameraeinstellung.
+- **Dichte statt Hast (Feedback 2026-12-06):** Das Vorbild schafft 3,0 Wörter pro Sekunde, wir 2,6 (gemessen). Ziel **160–175 Wörter** in Telegrammstil (Abschnitt 5). Nach der Stimme die Länge messen; liegt sie über 60 s, erst Sätze streichen, dann `tempo` bis höchstens 1,15 anheben.
+- **Bildwechsel alle 2 Sekunden (Feedback 2026-12-06):** Das Vorbild wechselt alle 2,2 s die Einstellung, wir lagen bei 3,4–6,5 s. **Ein Satz = ein Bild.** Ein Aufploppen auf demselben Hintergrund zählt nicht als Bildwechsel.
+- **5–7 Kapitel** (wie das Vorbild), jedes mit 4–8 Einstellungen. Der Kapitelname bleibt oben stehen, während die Bilder wechseln.
+- **Etwa alle 8 Sekunden eine kleine Wendung:** Problem → cleverer Trick → Geschäft wird größer.
 - **Ein Satz = höchstens 2 Untertitel-Zeilen** (ca. 1,5–2 s Sprechzeit pro Satzteil). Kein Satz länger als ca. 15 Wörter.
 
 ## 2. Einstieg (0–3 Sekunden)
@@ -43,8 +45,10 @@ Das Vorbild liefert nur Tempo und Dramaturgie. Jedes Video braucht das eigene Ka
 - **Im ersten Satz steckt eine kleine Ungereimtheit oder ein Geldbetrag**: weggeworfener Wert (Ball im Teich), absurder Job (Hundehaufen für 20 $), eine Frage von außen („Hey, was nimmst du für meine?“).
 - Starker Trick aus Video 2: **mit der Nachfrage beginnen, dann zurückspringen** („Vor einer Stunde wusstest du noch nicht mal, was du verlangen sollst.“).
 - Das erste Bild zeigt sofort die Hauptfigur in der Szene, kein Logo, kein Titelbild.
-- **Hook-Auswahl (Feedback 2026-12-03/04):** Immer 10 Hooks schreiben, je 2 pro Formel (Schock-Zahl, Frage, falsche Annahme, Verbot, Geheimnis), jeden 1–10 bewerten: Macht er neugierig, ohne die Antwort zu verraten? Der beste wird Satz 1: überraschende Frage oder Behauptung, **höchstens 10 Wörter**, in den ersten 2–3 Sekunden gesprochen.
-- **Open Loop direkt nach dem Hook (Feedback 2026-12-04):** Satz 2 verspricht etwas, das erst ganz am Ende aufgelöst wird (z. B. „Den Trick verrate ich dir ganz am Ende.“). Tabelle in `skript.md`.
+- **Hook = Situation statt Behauptung (Feedback 2026-12-06, ersetzt „überraschende Behauptung“):** Satz 1 zeigt **Person + Geld + Problem**, höchstens **8 Wörter**, z. B. „4. Stock, kein Aufzug. Deine Nachbarin hält dir 20 Euro hin.“ / „Herr Becker, 78, auf der Leiter. Er hält dir 40 Euro hin.“ Nie eine Behauptung („Du verdienst an … erst im Januar“). Beleg: Lichterketten-Hook als Behauptung hielt im Schnitt nur 9,8 s.
+- **Hook-Auswahl (Feedback 2026-12-03/04, angepasst 2026-12-06):** Immer 10 Hooks schreiben, je 2 pro Formel (Schock-Zahl, Frage, falsche Annahme, Verbot, Geheimnis), aber **jeder als sichtbare Situation**, nicht als Behauptung. Jeden 1–10 bewerten: Sieht man ihn in 1 Sekunde? Macht er neugierig, ohne die Antwort zu verraten? Der beste wird Satz 1.
+- **Keine angekündigte offene Frage (Feedback 2026-12-06, ersetzt den Open Loop vom 2026-12-04):** Nie „Den Trick verrate ich dir am Ende“ oder Ähnliches. Die offene Frage ist das Problem im Hook selbst („Wie kriegst du den Baum runter?“). Aufgelöst wird still über den Rückbezug am Ende.
+- **Bild 1 ist eine Nahaufnahme des Problems** mit Geld im Bild (Hand mit Schein, Figur auf Zehenspitzen), keine Totale.
 - **Hook ab Sekunde 0 groß im Bild:** Der Hook-Satz steht ab Frame 0 als großer Untertitel über einem fertig gezeichneten Bild. Das erste Bild ist nie leer, nichts blendet erst ein.
 
 ## 3. Dramaturgie (fester Ablauf)
@@ -54,18 +58,10 @@ Das Vorbild liefert nur Tempo und Dramaturgie. Jedes Video braucht das eigene Ka
 3. **Die Arbeit, mit Humor-Details (15–30 s):** sinnliche, lustige Kleinigkeiten in Dreierlisten („ein Schuh, ein Frosch und Golfbälle“, „Neoprenanzug zwei Nummern zu groß“).
 4. **Problem → Lösung, alle 10–15 s ein neuer Haken:** Rasenmäher gibt den Geist auf, Stein fliegt durch eine Autoscheibe, Mieter zahlt nicht, Gärten liegen quer durch die Stadt. Jedes Problem wird gelöst und macht das Geschäft größer.
 5. **Der Aha-Moment (ca. 40–60 %):** die eine Einsicht, warum das Geschäft funktioniert („Hunde hören nie auf“, „Die Golfer füllen den Teich für dich auf“, „ein legaler Cheat-Code“).
-6. **Hochskalieren mit Rechnung:** Zahlen werden laut vorgerechnet und auf einem Notizblatt gezeigt (Einnahmen grün, Kosten rot mit Etikett, Ergebnis riesig).
-7. **„Glückwunsch“-Auflösung:** „Was als 20-Dollar-Job angefangen hat, ist jetzt eine …-Firma mit 15.000 Dollar Umsatz im Monat.“
-7b. **Deutschland-Check und Urteil-Stempel** (Pflicht, siehe Twist oben). Dafür Szenen in der Mitte kürzen, damit das Video unter 80 s bleibt.
-8. **Schluss (Feedback 2026-12-04, Pflicht):** Erst den Open Loop auflösen, dann als allerletzter Satz eine **Frage für die Kommentare** („Würdest du für 40 Euro auf die Leiter? Schreib's in die Kommentare.“). Der Rückbezug aufs erste Bild bleibt im Bild. Früher beim Vorbild, eine von zwei Varianten:
-   - **Rückbezug auf das erste Bild** (Golfer an Loch 7 schlägt wieder einen Ball ins Wasser, „einen, den er bei dir gekauft hat“; „und du hast immer noch keine einzige Toilette repariert“). Erzeugt Schleifen und erneutes Ansehen. Bevorzugt.
-   - **Kommentar-Frage:** „Würdest du's machen? Schreib Ja oder Nein und wie viel du pro Garten nehmen würdest.“
-   Kein Abspann, kein „Folgt mir“, das Video endet auf der Pointe.
-9. **Interaktions-Paket (Feedback 2026-12-05, Pflicht):** Das Winterdienst-Video hatte 0 Kommentare und 1 Share und kam nicht über den ersten TikTok-Test. Darum in jedem Video:
-   - **Kommentar-Frage mit null Aufwand:** per Ja/Nein oder Zahl beantwortbar, endet mit „Ein Wort reicht.“
-   - **Teil-Anlass:** im letzten Bild Sprechblase „Schick das <konkrete Person> …“ (z. B. „dem Nachbarn mit der wackeligen Leiter“), derselbe Satz in der Beschreibung.
-   - **Speicher-Anlass:** bei der Auflösung kurz ein Spickzettel mit den Preisen und „SPEICHERN FÜR <SAISON>“.
-   - **Endlos-Schleife:** das letzte Bild sieht aus wie das erste, der letzte Satz führt in den Hook zurück (z. B. „Und genau deshalb: …“ → Hook).
+   **Jedes Problem wird mit einem cleveren Alltags-Trick gelöst (Feedback 2026-12-06):** Spannbettlaken über den Baum, Zettel im Hausflur, eine Schale pro Möbelstück für die Schrauben. Nicht mit Kaufen oder Beauftragen („Ein Prüfer für 15 Euro rettet dich“). Der Trick ist der Aha-Moment und der Grund zum Speichern.
+6. **Wachstums-Mechanik zeigen, dann rechnen (Feedback 2026-12-06):** Erst sichtbar machen, *warum* es skaliert („8 Bäume, 1 Haus, eine Fahrt.“ / „7 Möbel, 1 Besuch, keine Fahrt dazwischen.“), dann die Umsatz-Rechnung in 2–3 Zeilen auf einem Handy-Bildschirm, höchstens ca. 8 s, mit dem Wort „Umsatz“.
+7. **Deutschland-Check + Stempel** in einem Bild, höchstens 6 s (siehe Twist oben).
+8. **Schluss = Pointe mit Rückbezug (Feedback 2026-12-06, Pflicht, ersetzt Kommentar-Frage und Interaktions-Paket im Video):** Die Anfangsszene kommt mit einer Wendung zurück, als Witz: „Im Dezember steht deine Nachbarin wieder unten … Diesmal soll er hoch.“ / „Die Tür hängt immer noch verkehrt herum.“ Das letzte Bild sieht aus wie das erste. Keine Kommentar-Frage, kein „Schick das …“, kein Spickzettel, kein Abspann und kein „Folgt mir“ im Video. Kommentar-Frage und Teil-Satz stehen im Pin-Kommentar und in der Beschreibung (Abschnitt 7).
 
 ## 4. Spannung bis zum Ende halten
 
@@ -73,9 +69,10 @@ Das Vorbild liefert nur Tempo und Dramaturgie. Jedes Video braucht das eigene Ka
 - **Kapitelnummer oben links** („■ 04 / DER BETONMISCHER“) zeigt Fortschritt und lädt zum Dranbleiben ein.
 - **Zeitsprünge als Taktgeber:** „Am Samstag …“, „Am Abend …“, „Am nächsten Morgen …“, „Eine Woche später …“.
 - **Nie zwei ruhige Kapitel hintereinander:** auf jede Erklärung folgt ein Problem, ein Gag oder eine neue Zahl.
-- **Offene Frage bis zum Schluss (Feedback 2026-12-03):** Der Hook öffnet eine Frage, die Mitte erinnert einmal daran, aufgelöst wird sie erst im letzten Satz (am besten im Urteil mit Rückbezug aufs erste Bild).
-- **Alle 5–7 Sekunden ein neuer Reiz:** neue Zahl, Wendung oder neues Bild. In der Szenenliste pro Kapitel die Spalte „Neuer Reiz“; keine Lücke über 7 s.
-- **Rate-Pause (Feedback 2026-12-05):** Vor der größten Zahl in der Mitte kurz fragen („Was glaubst du, was der Bäcker zahlt?“), im Bild groß „? €“, eine Sekunde später die Zahl. Bringt Schätz-Kommentare und hält die Leute im Video.
+- **Offene Frage bis zum Schluss (Feedback 2026-12-03, angepasst 2026-12-06):** Der Hook öffnet die Frage durch das gezeigte Problem, nie durch eine Ankündigung. Aufgelöst wird sie im Rückbezug am Ende.
+- **Fortschrittsbalken als Spannung (Feedback 2026-12-06):** Zähler wie „8 / 10 Fahrten“, „0 / 7 … 4 / 7 Möbel“ oder eine Tagesleiste von 8 bis 18 Uhr, die sich füllt.
+- **Alle 2 Sekunden ein neues Bild**, alle ca. 8 Sekunden eine Wendung. In der Szenenliste pro Satz die Spalte „Bild / Einstellung“.
+- **Rate-Pause** (2026-12-05) nur noch optional, höchstens ein kurzer Satz, und nie, wenn sie den Bildwechsel-Takt bricht.
 - **Bis Sekunde 20 kein Leerlauf (Feedback 2026-12-05):** Beim Winterdienst-Video war die Hälfte der Leute vor Sekunde 20 weg. Keine Rückblende und keine reine Stimmungsszene in den ersten 20 s; spätestens bei 10 s fällt die erste Geldzahl.
 - **Die Beschreibung verrät den Konflikt, nicht die Lösung** („Im dritten Monat zahlt der Mieter von Box 4 plötzlich nicht mehr.“).
 
@@ -85,7 +82,8 @@ Das Vorbild liefert nur Tempo und Dramaturgie. Jedes Video braucht das eigene Ka
 - **Konkret statt allgemein:** Loch 7, Box 4, 3.000 Bälle, Zwölferpacks, Betonmischer, Facebook-Gruppe der Nachbarschaft.
 - **Schauplatz Deutschland, Währung Euro** (siehe Twist). Rechnungen müssen aufgehen.
 - Zahlen im Skript als Ziffern ausschreiben, die beim Vorlesen eindeutig sind („10.000 Dollar“, nicht „10k“).
-- Feste Formeln: „Glückwunsch.“, „Da verstehst du's.“, „Also …“, „Dann fragt dich ein Typ …“.
+- **Telegrammstil (Feedback 2026-12-06):** Sätze mit 2–6 Wörtern, jeder Satz eine Handlung, die man zeichnen kann („Du packst ihn in der Mitte. Er bleibt im Türrahmen hängen. Nadeln überall.“). Satzfragmente sind erlaubt („Foto vorher, eins nachher.“).
+- **Keine Kommentar-Wörter (Feedback 2026-12-06):** kein „Glückwunsch“, „Moment“, „Mein Urteil“, „Komisch, oder?“, „Da verstehst du's“. Nur erzählen, was passiert.
 
 ## 6. Bildsprache
 
@@ -98,8 +96,10 @@ Das Vorbild liefert nur Tempo und Dramaturgie. Jedes Video braucht das eigene Ka
 - **Eine feste Hauptfigur in jeder Szene:** die Macherin (dunkler Pferdeschwanz, lila Shirt, Jeans, weiße Sneaker), im Detailstil als `figurD('macherin', …)` in `lib/detail.mjs`. Sie ist das Gesicht des Kanals und das Profilbild. Name noch offen. Nebenfiguren dürfen ihr nicht ähneln.
 - **Hook-Bilder groß und eindeutig:** In den ersten 3 Kapiteln füllt das Hauptobjekt mindestens die halbe Bildfläche, nah und frontal, nichts davor. Die Handlung muss ohne Ton und Untertitel verständlich sein. Lieber Totale und dann Nahaufnahme als ein überladenes Bild.
 - **Erklär-Elemente im Bild:** Beschriftungen mit Linien („TAUCHERBRILLE“, „2 NUMMERN ZU GROSS“), Sprechblasen („RASEN MÄHEN?“, „HUST!“), Split-Screen für Vergleiche (10 Min. Garten | 20 Min. Auto), Kalender-Stapel für Wiederholungen.
-- **Rechen-Szene:** liniertes Notizpapier, Zeile für Zeile aufgebaut, Einnahmen grün, Abzüge rot mit Etikett-Chip („GOLFPLATZ“, „TAUCHER“), Ergebnis riesig in Rot/Orange mit dicker Kontur.
-- **Finale:** Jubel-Szene mit Wimpelkette, Firmenlogo auf Anhänger oder Wagen, Unterstützer jubeln, riesiges Geld-Schild.
+- **Kamerasprache (Feedback 2026-12-06, Pflicht):** Einstellungen wechseln wie im Film. Pro Video mindestens: 3 Nahaufnahmen (Hand mit Schein, Füße auf Zehenspitzen, Uhr), 2 Einstellungen durch die eigenen Augen (Hände halten das Handy, Finger schreibt auf den Zettel), 1 Figur von hinten, 1 Karte von oben mit Route oder Pins, 1 Fortschrittsbalken. Die „Bühne“ (Haus + Zaun + Straße in der Totalen) höchstens 2-mal pro Video.
+- **Ruhige Bilder (Feedback 2026-12-06):** ein Motiv pro Bild, heller, ruhiger Hintergrund, Figur groß, viel Luft. Detailreich bleiben die Figuren und Gegenstände selbst (Regel vom 2026-12-02), nicht die Menge an Kulisse. Nachtszenen sparsam.
+- **Rechen-Szene (Feedback 2026-12-06):** auf einem Handy-Bildschirm („RECHNUNG“), 2–3 Zeilen, Ergebnis groß, dazu fliegende Geldscheine. Der Deutschland-Check ist das nächste Bild auf demselben Handy.
+- **Finale:** das erste Bild mit Wendung (Rückbezug), kein Jubel-Bild.
 - Stimmung folgt der Geschichte (Nacht bei Problemen, Sonne beim Erfolg).
 
 ## 7. TikTok-Text
@@ -112,7 +112,7 @@ Das Vorbild liefert nur Tempo und Dramaturgie. Jedes Video braucht das eigene Ka
   - eigenes Kanal-Merkmal: Band „DEUTSCHLAND-CHECK“ mit Flaggenstreifen im Bild;
   - alles Wichtige im sicheren Bereich y 240–1680 (das Profilraster zeigt nur die 3:4-Mitte). Nach dem Bauen das Bild und den 3:4-Ausschnitt ansehen.
 - **Titel:** höchstens 6 Wörter, nennt Job und Geld-Spannung, neugierig statt verraten (z. B. „Grüne Pools = 12.000 €?“). Für das Titelfeld beim Posten und als Text aufs Titelbild.
-- **Beschreibung:** ein Satz, der Hook oder Konflikt anteasert, plus ein passendes Emoji, danach der Teil-Satz („Schick das …“). Beispiele: „Warum Ben sich freut, wenn dein Golfball im Wasser landet ⛳.“ / „Hundehaufen sammeln und damit 10.000 $ Umsatz im Monat? 🐶“
+- **Beschreibung:** ein Satz, der Hook oder Konflikt anteasert, plus ein passendes Emoji, danach der Teil-Satz („Schick das …“). Die Kommentar-Frage steht im Pin-Kommentar, nicht im Video. Beispiele: „Warum Ben sich freut, wenn dein Golfball im Wasser landet ⛳.“ / „Hundehaufen sammeln und damit 10.000 $ Umsatz im Monat? 🐶“
 - **Nach dem Posten (Feedback 2026-12-05):** eigenen Kommentar mit der Frage anpinnen und in der ersten Stunde auf jeden Kommentar antworten. Den Text für den Pin-Kommentar in `tiktok.md` mitliefern.
 - **Hashtags (Feedback 2026-12-05):** 4–5 thematische statt allgemeiner: #Nebenjob #Nebenverdienst #GeldVerdienen plus 1–2 zu Job und Saison (z. B. #Lichterkette #Weihnachten). Kein #FürDich, kein #TikTokDeutschland. Die Vorlage nutzt #Rechtstipps; nur verwenden, wenn das Video wirklich einen Rechtsaspekt hat.
 - Ton: Originalton (Stimme), keine Trend-Musik als Hauptspur.
@@ -130,8 +130,8 @@ Rein abstrakte Finanz-Themen (Investieren, Aktien, Immobilien allgemein) nur mit
 ## 9. Ablauf für ein neues Video
 
 1. Idee nach Abschnitt 8 prüfen, 3 Hook-Varianten vorschlagen.
-2. 10 Hooks schreiben und bewerten (Abschnitt 2), Open Loop festlegen, dann Skript schreiben (140–155 Wörter, 50–60 s), danach Wörter zählen und Länge schätzen (Wörter ÷ 3 = Sekunden).
-3. Szenenliste: pro Kapitel Nummer, Kapitelname (1–3 Wörter, Versalien), Zeitfenster, neuer Reiz, Sprechtext, Bildbeschreibung, Schlüsselwörter in Blau, Stand des Preis-Zählers.
+2. 10 Hooks als Situationen schreiben und bewerten (Abschnitt 2), Trick(s) und Wachstums-Mechanik festlegen, Pointe für den Rückbezug festlegen, dann Skript schreiben (160–175 Wörter im Telegrammstil, 50–60 s), danach Wörter zählen.
+3. Szenenliste: pro **Satz** eine Zeile mit Zeit, Kapitel (5–7 Kapitel, Name 1–3 Wörter in Versalien), Sprechtext, **Einstellung** (Nah / eigene Augen / von hinten / Karte / Totale / Handy), Bildbeschreibung, Schlüsselwörter, Stand des Preis-Zählers. Prüfen: alle 2 s ein neues Bild, mindestens die Pflicht-Einstellungen aus Abschnitt 6.
 4. Rechnungen gegenprüfen.
 5. Vorschaubild (`titelbild.png`), Titel, Beschreibung und Hashtags nach Abschnitt 7, Text als `tiktok.md` im Videoordner.
 6. Check gegen `references/feedback-log.md`.
