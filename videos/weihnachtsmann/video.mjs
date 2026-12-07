@@ -68,7 +68,6 @@ ${text(0, -200, '500 € an 1 Abend', { gross: 34, farbe: '#9a938a' })}${inhalt}
   return {
     layout: 'vollbild',
     tempo: 1.15,
-    sounds: false, // stumme Testfassung; für die Tonfassung entfernen
     titelbild: {
       zeile1: 'Weihnachtsmann',
       zeile2: '500 € an einem Abend?',
@@ -91,6 +90,7 @@ ${Z.figurD('beamter', { x: 560, y: 1680, s: 1.15, pose: [[95, -10], [95, -10]], 
 ${Z.kindD(760, 1690, { s: 0.8, ...MIA, mund: 'laecheln' })}
 ${Z.geldscheinD(900, 1010, '50 €', { s: 0.95, rot: -10, id: 'g1' })}
 ${bartProp(195, 1080, 0.75, 8)}`),
+        toene: [{ name: 'gloeckchen', bei: 0 }, { name: 'kasse', bei: '50' }],
         anim: [{ id: 'g1', typ: 'wackel', bei: 0, dauer: 2.4, grad: 4 }],
       },
       {
@@ -124,6 +124,7 @@ ${Z.etikett(540, 700, 'PAPAS UHR', { gross: 50, farbe: '#ffc83d', id: 'e4', vers
       },
       {
         text: '„Papa, das ist *deine Uhr*!“',
+        toene: [{ name: 'scratch', bei: 'Papa' }],
         zoom: 1.12, zoomPunkt: [540, 1000],
         bild: () => `${warm()}${tanne(150, 1500, 1.1)}${Z.kindD(540, 2350, { s: 2.6, ...MIA, mund: 'oh', brauen: 'hoch', pose: [[10, 8], [150, -20]] })}`,
       },
@@ -184,6 +185,7 @@ ${z('g10', `${text(-340, 130, 'Gute Tat: hat Oma', { gross: 60, farbe: '#e23d4d'
       {
         kapitel: 'DIE TÜR',
         text: '*Heiligabend*, 18 Uhr. Du *klingelst*.',
+        toene: [{ name: 'klingel', bei: 'klingelst' }],
         bild: () => `${nacht()}${Z.mondD(900, 640, 44)}
 <rect x="0" y="700" width="1080" height="1100" fill="#e9dcc8"/>
 ${Z.haustuerD(600, 1560, { s: 1.4 })}
@@ -278,6 +280,7 @@ ${Z.knall(820, 760, 'KLICK!', { w: 300, h: 170, gross: 60, id: 'f20', versteckt:
       },
       {
         text: 'Viertel vor neun: *neun von zehn*.',
+        toene: [{ name: 'ding', bei: 'zehn' }],
         bild: () => `${nacht()}
 ${Array.from({ length: 10 }, (_, i) => { const x = 130 + (i % 5) * 205, y = 760 + Math.floor(i / 5) * 290; return `<rect x="${x - 60}" y="${y}" width="120" height="200" rx="10" fill="${['#2f6b4f', '#7b4fd6', '#c0504d', '#3b6aa3', '#a8743f'][i % 5]}" stroke="${K}" stroke-width="5"/><circle cx="${x + 36}" cy="${y + 110}" r="8" fill="#ffc83d"/>${i < 9 ? check(x, y + 100, 34) : text(x, y + 120, '10', { gross: 56, farbe: '#fff' })}`; }).join('')}
 ${Z.balkenD(140, 1400, 800, 9, 10, { farbe: '#5fd068' })}
@@ -343,7 +346,7 @@ ${santaHinten(640, 1900, 0.75)}`,
 ${Z.weihnachtsmannD('macherin', { x: 540, y: 1680, s: 1.15, zopf: true, mund: 'oh', brauen: 'hoch' })}
 ${Z.kindD(800, 1690, { s: 0.8, ...BEN, mund: 'lachen', pose: [[10, 8], [150, -30]] })}
 ${Z.zeiger(860, 640, 'ZOPF!', 660, 920, { gross: 48, id: 'p30', versteckt: true })}`),
-        anim: [{ id: 'p30', typ: 'pop', bei: 'Zopf' }],
+        anim: [{ id: 'p30', typ: 'pop', bei: 'Zopf', ton: 'gloeckchen' }],
       },
     ],
   };

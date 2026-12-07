@@ -13,6 +13,11 @@ Format je Eintrag:
 
 ---
 
+## 2026-12-07: Beibehalten – Vollbild-Look
+- Feedback (sinngemäß): Stumme Testfassung Weihnachtsmann im Vollbild gesehen, mit „ja“ freigegeben (Tonfassung soll kommen).
+- Regel: Beibehalten: Vollbild (`layout: 'vollbild'`), Untertitel groß im Bild, Kapitel und Preis als kleine Pillen. Vorlage ist `videos/weihnachtsmann/video.mjs`.
+- Geändert in SKILL.md: nein (Abschnitt 6 beschreibt es schon)
+
 ## 2026-12-06: TikTok-Analyse Eiskratzen – erste Sekunde ist der Engpass, Blender gestrichen
 - Feedback (sinngemäß): Analyse des Eiskratz-Videos gewünscht. Der Umstieg auf Blender wird wieder gestrichen.
 - Daten: 1.140 Aufrufe (bisher bestes Video), Ø 19,9 s (34 %), 19,9 % ganz angesehen (Lichterketten 2,0 %), 0 Kommentare, 2 Shares. Die meisten springen bei 0:01 ab, danach verläuft die Kurve flach.
