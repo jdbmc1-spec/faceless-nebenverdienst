@@ -1,0 +1,827 @@
+{
+  "version": 1,
+  "historyId": "9e7920af-494e-4b30-a629-393fb3ee8075",
+  "currentRevision": "30d1dcac-221c-4caf-9d82-00586ac1b8dd",
+  "pendingChanges": false,
+  "files": {
+    "gsap.min.js": {
+      "hash": "92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb",
+      "content": "/root/.cache/hyperframes/history/9e7920af-494e-4b30-a629-393fb3ee8075/blobs/92/92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb"
+    },
+    "hyperframes.json": {
+      "hash": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+      "content": "/root/.cache/hyperframes/history/9e7920af-494e-4b30-a629-393fb3ee8075/blobs/ca/ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    },
+    "index.html": {
+      "hash": "769ca9bd021b4456ec5235109174189ef33c006faecf7caccdf37c7f35777d19",
+      "content": "/root/.cache/hyperframes/history/9e7920af-494e-4b30-a629-393fb3ee8075/blobs/76/769ca9bd021b4456ec5235109174189ef33c006faecf7caccdf37c7f35777d19"
+    }
+  },
+  "revisions": {
+    "30d1dcac-221c-4caf-9d82-00586ac1b8dd": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796742762922,
+      "endedAt": 1796742762923,
+      "files": {
+        "index.html": {
+          "before": "/root/.cache/hyperframes/history/9e7920af-494e-4b30-a629-393fb3ee8075/blobs/00/009662cf216a9f5b0fd94fd3cb0bf8bc385d9755111b56cf36e199f5c2ab464a",
+          "after": "/root/.cache/hyperframes/history/9e7920af-494e-4b30-a629-393fb3ee8075/blobs/76/769ca9bd021b4456ec5235109174189ef33c006faecf7caccdf37c7f35777d19"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": {
+      "revision": "30d1dcac-221c-4caf-9d82-00586ac1b8dd",
+      "id": "e0b4dc6b-fd44-4c3d-a231-7b9ce96467b5-4"
+    },
+    "revisions": {
+      "30d1dcac-221c-4caf-9d82-00586ac1b8dd": [
+        {
+          "scope": "full",
+          "id": "e0b4dc6b-fd44-4c3d-a231-7b9ce96467b5-0",
+          "image": "/tmp/claude-0/-home-user-faceless-nebenverdienst/660dd8ac-82a0-5c42-9bfe-2e5f096ff953/scratchpad/lego2/frame-00-at-1.8s.png",
+          "time": 1.8,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796742771502,
+          "contentHash": "d88f840b01dcff67aaf46d0de1b8aacc730f3ad6631d2467c9d7015278aaf366",
+          "revision": "30d1dcac-221c-4caf-9d82-00586ac1b8dd",
+          "inputFingerprint": "2797e1e6f4e036f8227dbd916fa01bf7f9a7a0b8420396b08121b254a9b41455",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "e0b4dc6b-fd44-4c3d-a231-7b9ce96467b5-1",
+          "image": "/tmp/claude-0/-home-user-faceless-nebenverdienst/660dd8ac-82a0-5c42-9bfe-2e5f096ff953/scratchpad/lego2/frame-01-at-41.25s.png",
+          "time": 41.25,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796742771502,
+          "contentHash": "981fa8b57c0ae8ab96abf6d129f994bb19060fa6164963360b02a30c273f2972",
+          "revision": "30d1dcac-221c-4caf-9d82-00586ac1b8dd",
+          "inputFingerprint": "2797e1e6f4e036f8227dbd916fa01bf7f9a7a0b8420396b08121b254a9b41455",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "e0b4dc6b-fd44-4c3d-a231-7b9ce96467b5-2",
+          "image": "/tmp/claude-0/-home-user-faceless-nebenverdienst/660dd8ac-82a0-5c42-9bfe-2e5f096ff953/scratchpad/lego2/frame-02-at-47.7s.png",
+          "time": 47.7,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796742771502,
+          "contentHash": "dd785e5ad87d14d272a4ca8f58e009b614f0918aaab3ba136ff609883b36f6f3",
+          "revision": "30d1dcac-221c-4caf-9d82-00586ac1b8dd",
+          "inputFingerprint": "2797e1e6f4e036f8227dbd916fa01bf7f9a7a0b8420396b08121b254a9b41455",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "e0b4dc6b-fd44-4c3d-a231-7b9ce96467b5-3",
+          "image": "/tmp/claude-0/-home-user-faceless-nebenverdienst/660dd8ac-82a0-5c42-9bfe-2e5f096ff953/scratchpad/lego2/frame-03-at-50.65s.png",
+          "time": 50.65,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796742771502,
+          "contentHash": "9bf7930d56b691516fba1f1907e88e976a1b8e8523676605fd81c2d99215cb77",
+          "revision": "30d1dcac-221c-4caf-9d82-00586ac1b8dd",
+          "inputFingerprint": "2797e1e6f4e036f8227dbd916fa01bf7f9a7a0b8420396b08121b254a9b41455",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "e0b4dc6b-fd44-4c3d-a231-7b9ce96467b5-4",
+          "image": "/tmp/claude-0/-home-user-faceless-nebenverdienst/660dd8ac-82a0-5c42-9bfe-2e5f096ff953/scratchpad/lego2/frame-04-at-59.06s.png",
+          "time": 59.06,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796742771502,
+          "contentHash": "be268b1f262f81aa156c60edced450de1c3d665a169d482de00ea6f5e91cdeb0",
+          "revision": "30d1dcac-221c-4caf-9d82-00586ac1b8dd",
+          "inputFingerprint": "2797e1e6f4e036f8227dbd916fa01bf7f9a7a0b8420396b08121b254a9b41455",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ]
+    },
+    "unversioned": [
+      {
+        "scope": "full",
+        "id": "7ccea5fb-3420-47fa-85a4-bf3494fc1cf5-0",
+        "image": "/tmp/claude-0/-home-user-faceless-nebenverdienst/660dd8ac-82a0-5c42-9bfe-2e5f096ff953/scratchpad/lego/frame-00-at-1.8s.png",
+        "time": 1.8,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1796742729948,
+        "contentHash": "5ab5e731bddf40b139b7cb0e95f978ed3fe6f73e0867653b6585a6a118e145dd",
+        "revision": null,
+        "inputFingerprint": "8fbbd2b253050e7963757a2c5bcd579af4c9e0685d7c285f5dfd6638571a5150",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "7ccea5fb-3420-47fa-85a4-bf3494fc1cf5-1",
+        "image": "/tmp/claude-0/-home-user-faceless-nebenverdienst/660dd8ac-82a0-5c42-9bfe-2e5f096ff953/scratchpad/lego/frame-01-at-4.1s.png",
+        "time": 4.1,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1796742729949,
+        "contentHash": "14ca0f95348a830c6a3695a8078559acb026b6dbcfab0d48fc62d5f9f16e2eae",
+        "revision": null,
+        "inputFingerprint": "8fbbd2b253050e7963757a2c5bcd579af4c9e0685d7c285f5dfd6638571a5150",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "7ccea5fb-3420-47fa-85a4-bf3494fc1cf5-2",
+        "image": "/tmp/claude-0/-home-user-faceless-nebenverdienst/660dd8ac-82a0-5c42-9bfe-2e5f096ff953/scratchpad/lego/frame-02-at-5.65s.png",
+        "time": 5.65,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1796742729949,
+        "contentHash": "e1aafdac71ed546d77509dcaa5fea48794cd1046f90264c4a14b4a1f4950a91f",
+        "revision": null,
+        "inputFingerprint": "8fbbd2b253050e7963757a2c5bcd579af4c9e0685d7c285f5dfd6638571a5150",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "7ccea5fb-3420-47fa-85a4-bf3494fc1cf5-3",
+        "image": "/tmp/claude-0/-home-user-faceless-nebenverdienst/660dd8ac-82a0-5c42-9bfe-2e5f096ff953/scratchpad/lego/frame-03-at-6.45s.png",
+        "time": 6.45,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1796742729949,
+        "contentHash": "5626cc51aa176e1f913e7488c638b6b9e2e1c5ec10e6ae732ea4b657eeadb4e3",
+        "revision": null,
+        "inputFingerprint": "8fbbd2b253050e7963757a2c5bcd579af4c9e0685d7c285f5dfd6638571a5150",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "7ccea5fb-3420-47fa-85a4-bf3494fc1cf5-4",
+        "image": "/tmp/claude-0/-home-user-faceless-nebenverdienst/660dd8ac-82a0-5c42-9bfe-2e5f096ff953/scratchpad/lego/frame-04-at-7.95s.png",
+        "time": 7.95,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1796742729949,
+        "contentHash": "04e11608699194d89485de9a48d474edef07f89119639727c9eefa20329a04e0",
+        "revision": null,
+        "inputFingerprint": "8fbbd2b253050e7963757a2c5bcd579af4c9e0685d7c285f5dfd6638571a5150",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "7ccea5fb-3420-47fa-85a4-bf3494fc1cf5-5",
+        "image": "/tmp/claude-0/-home-user-faceless-nebenverdienst/660dd8ac-82a0-5c42-9bfe-2e5f096ff953/scratchpad/lego/frame-05-at-9.9s.png",
+        "time": 9.9,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1796742729949,
+        "contentHash": "b724c179577ae75cffb99adcb73017bd8700c3e6b4853154020f2a029ebb0f7b",
+        "revision": null,
+        "inputFingerprint": "8fbbd2b253050e7963757a2c5bcd579af4c9e0685d7c285f5dfd6638571a5150",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "7ccea5fb-3420-47fa-85a4-bf3494fc1cf5-6",
+        "image": "/tmp/claude-0/-home-user-faceless-nebenverdienst/660dd8ac-82a0-5c42-9bfe-2e5f096ff953/scratchpad/lego/frame-06-at-12s.png",
+        "time": 12,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1796742729949,
+        "contentHash": "c610fc538a988ce60d6e4b1c5abc3906e8310b11e56b4ece3458c66e23a8138e",
+        "revision": null,
+        "inputFingerprint": "8fbbd2b253050e7963757a2c5bcd579af4c9e0685d7c285f5dfd6638571a5150",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "7ccea5fb-3420-47fa-85a4-bf3494fc1cf5-7",
+        "image": "/tmp/claude-0/-home-user-faceless-nebenverdienst/660dd8ac-82a0-5c42-9bfe-2e5f096ff953/scratchpad/lego/frame-07-at-13.25s.png",
+        "time": 13.25,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1796742729949,
+        "contentHash": "b2fcd79b0a72758f1140cde449b0f225646d5d8ba623268a823d28d034372040",
+        "revision": null,
+        "inputFingerprint": "8fbbd2b253050e7963757a2c5bcd579af4c9e0685d7c285f5dfd6638571a5150",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "7ccea5fb-3420-47fa-85a4-bf3494fc1cf5-8",
+        "image": "/tmp/claude-0/-home-user-faceless-nebenverdienst/660dd8ac-82a0-5c42-9bfe-2e5f096ff953/scratchpad/lego/frame-08-at-15.2s.png",
+        "time": 15.2,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1796742729949,
+        "contentHash": "787bf6eb1a0e5f492bfea0d37973fb70a5f9e2634ea8c29ffba81b87ca236633",
+        "revision": null,
+        "inputFingerprint": "8fbbd2b253050e7963757a2c5bcd579af4c9e0685d7c285f5dfd6638571a5150",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "7ccea5fb-3420-47fa-85a4-bf3494fc1cf5-9",
+        "image": "/tmp/claude-0/-home-user-faceless-nebenverdienst/660dd8ac-82a0-5c42-9bfe-2e5f096ff953/scratchpad/lego/frame-09-at-17.4s.png",
+        "time": 17.4,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1796742729949,
+        "contentHash": "4abff8a7574fbbc67b3919566db132db9b7a665e1874f67b7e9d46093e6ea136",
+        "revision": null,
+        "inputFingerprint": "8fbbd2b253050e7963757a2c5bcd579af4c9e0685d7c285f5dfd6638571a5150",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "7ccea5fb-3420-47fa-85a4-bf3494fc1cf5-10",
+        "image": "/tmp/claude-0/-home-user-faceless-nebenverdienst/660dd8ac-82a0-5c42-9bfe-2e5f096ff953/scratchpad/lego/frame-10-at-19.25s.png",
+        "time": 19.25,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1796742729949,
+        "contentHash": "5f857e40cb1da1b343732457fac8fd5fd75aae53e1086981dc11a8d1e6db2e8e",
+        "revision": null,
+        "inputFingerprint": "8fbbd2b253050e7963757a2c5bcd579af4c9e0685d7c285f5dfd6638571a5150",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "7ccea5fb-3420-47fa-85a4-bf3494fc1cf5-11",
+        "image": "/tmp/claude-0/-home-user-faceless-nebenverdienst/660dd8ac-82a0-5c42-9bfe-2e5f096ff953/scratchpad/lego/frame-11-at-21.2s.png",
+        "time": 21.2,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1796742729949,
+        "contentHash": "800e4635477ecc97d9e3fdbeddea98edc8c54e7888597154c82f0d406887c097",
+        "revision": null,
+        "inputFingerprint": "8fbbd2b253050e7963757a2c5bcd579af4c9e0685d7c285f5dfd6638571a5150",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "7ccea5fb-3420-47fa-85a4-bf3494fc1cf5-12",
+        "image": "/tmp/claude-0/-home-user-faceless-nebenverdienst/660dd8ac-82a0-5c42-9bfe-2e5f096ff953/scratchpad/lego/frame-12-at-22.95s.png",
+        "time": 22.95,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1796742729949,
+        "contentHash": "a39f0034dc7379f2f6361d8e5d7d5623b756d9860691b9f6ba2685cbc71c9978",
+        "revision": null,
+        "inputFingerprint": "8fbbd2b253050e7963757a2c5bcd579af4c9e0685d7c285f5dfd6638571a5150",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "7ccea5fb-3420-47fa-85a4-bf3494fc1cf5-13",
+        "image": "/tmp/claude-0/-home-user-faceless-nebenverdienst/660dd8ac-82a0-5c42-9bfe-2e5f096ff953/scratchpad/lego/frame-13-at-24.9s.png",
+        "time": 24.9,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1796742729949,
+        "contentHash": "1f09c0bb5e5e16e270561ecf252418796e3b255bd8dab045588864c0be3d4b5d",
+        "revision": null,
+        "inputFingerprint": "8fbbd2b253050e7963757a2c5bcd579af4c9e0685d7c285f5dfd6638571a5150",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "7ccea5fb-3420-47fa-85a4-bf3494fc1cf5-14",
+        "image": "/tmp/claude-0/-home-user-faceless-nebenverdienst/660dd8ac-82a0-5c42-9bfe-2e5f096ff953/scratchpad/lego/frame-14-at-27s.png",
+        "time": 27,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1796742729949,
+        "contentHash": "91c0a0f9dcabbe193725cac9228cd73b032710d867cacab69588021b8c67172b",
+        "revision": null,
+        "inputFingerprint": "8fbbd2b253050e7963757a2c5bcd579af4c9e0685d7c285f5dfd6638571a5150",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "7ccea5fb-3420-47fa-85a4-bf3494fc1cf5-15",
+        "image": "/tmp/claude-0/-home-user-faceless-nebenverdienst/660dd8ac-82a0-5c42-9bfe-2e5f096ff953/scratchpad/lego/frame-15-at-28.95s.png",
+        "time": 28.95,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1796742729949,
+        "contentHash": "a594e5bd9a5060b13fa28f325a723deda950e34ed04530cb20da5c7fd2842580",
+        "revision": null,
+        "inputFingerprint": "8fbbd2b253050e7963757a2c5bcd579af4c9e0685d7c285f5dfd6638571a5150",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "7ccea5fb-3420-47fa-85a4-bf3494fc1cf5-16",
+        "image": "/tmp/claude-0/-home-user-faceless-nebenverdienst/660dd8ac-82a0-5c42-9bfe-2e5f096ff953/scratchpad/lego/frame-16-at-30.15s.png",
+        "time": 30.15,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1796742729949,
+        "contentHash": "a702fa070a828540a52208621f70e556f691b0a52321f363f411f2e5839e79ff",
+        "revision": null,
+        "inputFingerprint": "8fbbd2b253050e7963757a2c5bcd579af4c9e0685d7c285f5dfd6638571a5150",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "7ccea5fb-3420-47fa-85a4-bf3494fc1cf5-17",
+        "image": "/tmp/claude-0/-home-user-faceless-nebenverdienst/660dd8ac-82a0-5c42-9bfe-2e5f096ff953/scratchpad/lego/frame-17-at-31.75s.png",
+        "time": 31.75,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1796742729949,
+        "contentHash": "e4d227b80d0fa9034469acfb75645838c0e036f73bce55b7e21aa5538097e13e",
+        "revision": null,
+        "inputFingerprint": "8fbbd2b253050e7963757a2c5bcd579af4c9e0685d7c285f5dfd6638571a5150",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "7ccea5fb-3420-47fa-85a4-bf3494fc1cf5-18",
+        "image": "/tmp/claude-0/-home-user-faceless-nebenverdienst/660dd8ac-82a0-5c42-9bfe-2e5f096ff953/scratchpad/lego/frame-18-at-33.65s.png",
+        "time": 33.65,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1796742729949,
+        "contentHash": "f61565a72c3f119f0202ae0a3a1e77449740c1e44dbfaa2343ce561e2910024b",
+        "revision": null,
+        "inputFingerprint": "8fbbd2b253050e7963757a2c5bcd579af4c9e0685d7c285f5dfd6638571a5150",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "7ccea5fb-3420-47fa-85a4-bf3494fc1cf5-19",
+        "image": "/tmp/claude-0/-home-user-faceless-nebenverdienst/660dd8ac-82a0-5c42-9bfe-2e5f096ff953/scratchpad/lego/frame-19-at-35.6s.png",
+        "time": 35.6,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1796742729949,
+        "contentHash": "f6767c708a0107181662cbd8c4b929e40f54fa896a77b7396a26046470f28c58",
+        "revision": null,
+        "inputFingerprint": "8fbbd2b253050e7963757a2c5bcd579af4c9e0685d7c285f5dfd6638571a5150",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "7ccea5fb-3420-47fa-85a4-bf3494fc1cf5-20",
+        "image": "/tmp/claude-0/-home-user-faceless-nebenverdienst/660dd8ac-82a0-5c42-9bfe-2e5f096ff953/scratchpad/lego/frame-20-at-37.6s.png",
+        "time": 37.6,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1796742729949,
+        "contentHash": "48aaf8512e32f13ef01b262c61e475d1f0f7d46d74ecad7bb1e541f11a057424",
+        "revision": null,
+        "inputFingerprint": "8fbbd2b253050e7963757a2c5bcd579af4c9e0685d7c285f5dfd6638571a5150",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "7ccea5fb-3420-47fa-85a4-bf3494fc1cf5-21",
+        "image": "/tmp/claude-0/-home-user-faceless-nebenverdienst/660dd8ac-82a0-5c42-9bfe-2e5f096ff953/scratchpad/lego/frame-21-at-39.9s.png",
+        "time": 39.9,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1796742729949,
+        "contentHash": "9397994b30d7b37720e28c0ae233f492dc11f09fe2013d5e9c6303a29803bd5b",
+        "revision": null,
+        "inputFingerprint": "8fbbd2b253050e7963757a2c5bcd579af4c9e0685d7c285f5dfd6638571a5150",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "7ccea5fb-3420-47fa-85a4-bf3494fc1cf5-22",
+        "image": "/tmp/claude-0/-home-user-faceless-nebenverdienst/660dd8ac-82a0-5c42-9bfe-2e5f096ff953/scratchpad/lego/frame-22-at-41.25s.png",
+        "time": 41.25,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1796742729949,
+        "contentHash": "e0330fce5b027e7b81135f3416d32084a3107d926ef04cf5daa16e0c31e1f5fe",
+        "revision": null,
+        "inputFingerprint": "8fbbd2b253050e7963757a2c5bcd579af4c9e0685d7c285f5dfd6638571a5150",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "7ccea5fb-3420-47fa-85a4-bf3494fc1cf5-23",
+        "image": "/tmp/claude-0/-home-user-faceless-nebenverdienst/660dd8ac-82a0-5c42-9bfe-2e5f096ff953/scratchpad/lego/frame-23-at-43.2s.png",
+        "time": 43.2,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1796742729949,
+        "contentHash": "88cf0256048a61a6b4efbe3f3c56bd1a7b509a84a4e5b7f5b68bb2f37e06bc7c",
+        "revision": null,
+        "inputFingerprint": "8fbbd2b253050e7963757a2c5bcd579af4c9e0685d7c285f5dfd6638571a5150",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "7ccea5fb-3420-47fa-85a4-bf3494fc1cf5-24",
+        "image": "/tmp/claude-0/-home-user-faceless-nebenverdienst/660dd8ac-82a0-5c42-9bfe-2e5f096ff953/scratchpad/lego/frame-24-at-45.5s.png",
+        "time": 45.5,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1796742729949,
+        "contentHash": "9a1fde89265626eea8e8b2f7db26540251f69cf4318243d13d11ae32c1c767e2",
+        "revision": null,
+        "inputFingerprint": "8fbbd2b253050e7963757a2c5bcd579af4c9e0685d7c285f5dfd6638571a5150",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "7ccea5fb-3420-47fa-85a4-bf3494fc1cf5-25",
+        "image": "/tmp/claude-0/-home-user-faceless-nebenverdienst/660dd8ac-82a0-5c42-9bfe-2e5f096ff953/scratchpad/lego/frame-25-at-47.7s.png",
+        "time": 47.7,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1796742729949,
+        "contentHash": "28cf87b641e4e75b606117d25a70203947c4bb27df69130f182c726963903091",
+        "revision": null,
+        "inputFingerprint": "8fbbd2b253050e7963757a2c5bcd579af4c9e0685d7c285f5dfd6638571a5150",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "7ccea5fb-3420-47fa-85a4-bf3494fc1cf5-26",
+        "image": "/tmp/claude-0/-home-user-faceless-nebenverdienst/660dd8ac-82a0-5c42-9bfe-2e5f096ff953/scratchpad/lego/frame-26-at-50.65s.png",
+        "time": 50.65,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1796742729949,
+        "contentHash": "21a4dadbc923c889b51d92604471f90425ab126718899d0c6d76ade5dde28f36",
+        "revision": null,
+        "inputFingerprint": "8fbbd2b253050e7963757a2c5bcd579af4c9e0685d7c285f5dfd6638571a5150",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "7ccea5fb-3420-47fa-85a4-bf3494fc1cf5-27",
+        "image": "/tmp/claude-0/-home-user-faceless-nebenverdienst/660dd8ac-82a0-5c42-9bfe-2e5f096ff953/scratchpad/lego/frame-27-at-52.6s.png",
+        "time": 52.6,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1796742729949,
+        "contentHash": "fc132fdecb21371cbc23b4b8c75612c236ad148639a5b374b17df32b8ba55732",
+        "revision": null,
+        "inputFingerprint": "8fbbd2b253050e7963757a2c5bcd579af4c9e0685d7c285f5dfd6638571a5150",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "7ccea5fb-3420-47fa-85a4-bf3494fc1cf5-28",
+        "image": "/tmp/claude-0/-home-user-faceless-nebenverdienst/660dd8ac-82a0-5c42-9bfe-2e5f096ff953/scratchpad/lego/frame-28-at-54.75s.png",
+        "time": 54.75,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1796742729949,
+        "contentHash": "cfa3277577bf6306e301c5b1784b54959d9f781bd9ef4a779ad30ec8bfd95b91",
+        "revision": null,
+        "inputFingerprint": "8fbbd2b253050e7963757a2c5bcd579af4c9e0685d7c285f5dfd6638571a5150",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "7ccea5fb-3420-47fa-85a4-bf3494fc1cf5-29",
+        "image": "/tmp/claude-0/-home-user-faceless-nebenverdienst/660dd8ac-82a0-5c42-9bfe-2e5f096ff953/scratchpad/lego/frame-29-at-55.35s.png",
+        "time": 55.35,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1796742729949,
+        "contentHash": "a131ba61bf7a3de645801859bd3423c623359993b06269db76736af289462807",
+        "revision": null,
+        "inputFingerprint": "8fbbd2b253050e7963757a2c5bcd579af4c9e0685d7c285f5dfd6638571a5150",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "7ccea5fb-3420-47fa-85a4-bf3494fc1cf5-30",
+        "image": "/tmp/claude-0/-home-user-faceless-nebenverdienst/660dd8ac-82a0-5c42-9bfe-2e5f096ff953/scratchpad/lego/frame-30-at-56.85s.png",
+        "time": 56.85,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1796742729949,
+        "contentHash": "a80517f45692841ca9c1ae1f9f054767b1aa8bc3c94a7c816238372eac489a93",
+        "revision": null,
+        "inputFingerprint": "8fbbd2b253050e7963757a2c5bcd579af4c9e0685d7c285f5dfd6638571a5150",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "7ccea5fb-3420-47fa-85a4-bf3494fc1cf5-31",
+        "image": "/tmp/claude-0/-home-user-faceless-nebenverdienst/660dd8ac-82a0-5c42-9bfe-2e5f096ff953/scratchpad/lego/frame-31-at-58.8s.png",
+        "time": 58.8,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1796742729949,
+        "contentHash": "1f380d5de5d148c75a8660ef3f93e2ae3cc8bb39714fc07b26965c831378b795",
+        "revision": null,
+        "inputFingerprint": "8fbbd2b253050e7963757a2c5bcd579af4c9e0685d7c285f5dfd6638571a5150",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "7ccea5fb-3420-47fa-85a4-bf3494fc1cf5-32",
+        "image": "/tmp/claude-0/-home-user-faceless-nebenverdienst/660dd8ac-82a0-5c42-9bfe-2e5f096ff953/scratchpad/lego/frame-32-at-59.06s.png",
+        "time": 59.06,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1796742729949,
+        "contentHash": "be268b1f262f81aa156c60edced450de1c3d665a169d482de00ea6f5e91cdeb0",
+        "revision": null,
+        "inputFingerprint": "8fbbd2b253050e7963757a2c5bcd579af4c9e0685d7c285f5dfd6638571a5150",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "renders": {
+    "latest": {
+      "id": "75380c7f-390f-4758-8026-bd9c9d08fbaa",
+      "completedAt": 1796742922458,
+      "output": "/home/user/faceless-nebenverdienst/videos/lego/lego-stumm.mp4",
+      "status": "completed",
+      "revision": "30d1dcac-221c-4caf-9d82-00586ac1b8dd"
+    },
+    "retainedRevisions": [
+      "30d1dcac-221c-4caf-9d82-00586ac1b8dd"
+    ]
+  },
+  "pendingArtifactCleanup": []
+}

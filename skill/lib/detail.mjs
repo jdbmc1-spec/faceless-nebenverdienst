@@ -999,3 +999,97 @@ export function geschenkD(x, y, { s = 1, farbe = '#e23d4d', band = '#ffc83d', sc
 ${schild ? `<g transform="translate(-70 -110) rotate(-10)"><rect x="-56" y="-26" width="112" height="52" rx="8" fill="#fffdf2" stroke="${K}" stroke-width="4"/><text x="0" y="10" text-anchor="middle" font-family="Inter" font-weight="900" font-size="28" fill="${K}">${schild}</text></g>` : ''}
 </g></g>`;
 }
+
+// ---------- Folge 7: Lego ----------
+export const LEGOFARBEN = ['#e23d4d', '#3b6fd6', '#ffd23f', '#5fb84a', '#f6f6f6', '#2d2a3e', '#ff8a2a', '#9aa0ad'];
+
+// Legostein von vorn mit Noppen. breite = Anzahl Noppen.
+export function legoSteinD(x, y, { s = 1, farbe = '#e23d4d', breite = 4, rot = 0, id, versteckt } = {}) {
+  const w = breite * 40, h = 48, d = dunkler(farbe, 0.78), l = heller(farbe, 0.3);
+  let noppen = '';
+  for (let i = 0; i < breite; i++) { const nx = -w / 2 + 7 + i * 40; noppen += `<rect x="${nx}" y="-${h / 2 + 14}" width="26" height="16" fill="${farbe}" stroke="${K}" stroke-width="3"/><ellipse cx="${nx + 13}" cy="-${h / 2 + 14}" rx="13" ry="5" fill="${l}" stroke="${K}" stroke-width="3"/>`; }
+  return `<g${gid(id, versteckt)}><g transform="translate(${x} ${y}) rotate(${rot}) scale(${s})">${noppen}
+<rect x="${-w / 2}" y="${-h / 2}" width="${w}" height="${h}" rx="3" fill="${farbe}" stroke="${K}" stroke-width="3.5"/>
+<rect x="${w / 2 - 12}" y="${-h / 2 + 2}" width="10" height="${h - 4}" fill="${d}"/><path d="M${-w / 2 + 6} ${-h / 2 + 8} H${w / 2 - 18}" stroke="${l}" stroke-width="4" stroke-linecap="round"/></g></g>`;
+}
+
+// Haufen aus bunten Steinen (Mitte unten = cx, cy)
+export function legoHaufenD(cx, cy, { w = 600, h = 220, n = 70, s = 0.7, farben = LEGOFARBEN, r = zufall(17), id, versteckt } = {}) {
+  const teile = [];
+  for (let i = 0; i < n; i++) {
+    const u = r() * 2 - 1;
+    const hoehe = h * (1 - u * u);
+    teile.push({ x: cx + u * w / 2, y: cy - r() * hoehe, f: farben[Math.floor(r() * farben.length)], b: [2, 2, 3, 4][Math.floor(r() * 4)], rot: (r() - 0.5) * 70, sk: s * (0.8 + r() * 0.4) });
+  }
+  teile.sort((a, b) => a.y - b.y);
+  return `<g${gid(id, versteckt)}>${teile.map((t) => legoSteinD(t.x, t.y, { s: t.sk, farbe: t.f, breite: t.b, rot: t.rot })).join('')}</g>`;
+}
+
+// Küchensieb von der Seite, Griff rechts. inhalt wird über dem Rand gezeichnet (Ursprung = Mitte Rand).
+export function siebD(x, y, { s = 1, inhalt = '', farbe = '#c9ccd6', id, versteckt } = {}) {
+  const c = uid('sb');
+  let gitter = '';
+  for (let i = -260; i <= 260; i += 26) gitter += `<path d="M${i} 0 L${i + 60} 220 M${i} 0 L${i - 60} 220" stroke="#8d93a3" stroke-width="3"/>`;
+  return `<g${gid(id, versteckt)}><g transform="translate(${x} ${y}) scale(${s})">
+<path d="M240 -6 L420 -30 Q440 -32 440 -14 L440 -2 Q440 12 420 12 L240 16 Z" fill="${farbe}" stroke="${K}" stroke-width="5" stroke-linejoin="round"/>
+${inhalt}
+<clipPath id="${c}"><path d="M-240 0 A240 200 0 0 0 240 0 Z"/></clipPath>
+<path d="M-240 0 A240 200 0 0 0 240 0 Z" fill="#eef0f4"/><g clip-path="url(#${c})">${gitter}</g>
+<path d="M-240 0 A240 200 0 0 0 240 0 Z" fill="none" stroke="${K}" stroke-width="6"/>
+<rect x="-256" y="-14" width="512" height="28" rx="14" fill="${farbe}" stroke="${K}" stroke-width="5"/>
+<path d="M-60 196 L-50 220 L50 220 L60 196" fill="${farbe}" stroke="${K}" stroke-width="5"/></g></g>`;
+}
+
+// Minifigur. hut: 'helm' (Astronaut), 'ritter', 'pirat', 'haare' oder null. Ursprung = Füße.
+export function minifigD(x, y, { s = 1, torso = '#3b6fd6', beine = '#2d2a3e', hut = null, haar = '#6b3e26', logo = '', rot = 0, id, versteckt } = {}) {
+  const gelb = '#ffd23f';
+  const hutD = {
+    helm: `<path d="M-62 -300 C-66 -390 66 -390 62 -300 Z" fill="#f6f6f6" stroke="${K}" stroke-width="5"/><path d="M-48 -310 C-50 -360 50 -360 48 -310 Z" fill="#7fd0ff" opacity=".55" stroke="${K}" stroke-width="4"/><rect x="-64" y="-306" width="128" height="18" rx="6" fill="#f6f6f6" stroke="${K}" stroke-width="4"/>`,
+    ritter: `<path d="M-56 -296 C-60 -380 60 -380 56 -296 Z" fill="#b9bec9" stroke="${K}" stroke-width="5"/><rect x="-40" y="-346" width="80" height="12" rx="4" fill="${K}"/><path d="M0 -386 L0 -410" stroke="#e23d4d" stroke-width="14" stroke-linecap="round"/>`,
+    pirat: `<path d="M-90 -350 Q0 -420 90 -350 Q60 -330 0 -336 Q-60 -330 -90 -350 Z" fill="#2d2a3e" stroke="${K}" stroke-width="5"/><circle cx="0" cy="-364" r="12" fill="#fff"/><rect x="-50" y="-336" width="100" height="10" fill="#e23d4d"/>`,
+    haare: `<path d="M-52 -330 C-56 -380 56 -380 52 -330 L52 -306 L-52 -306 Z" fill="${haar}" stroke="${K}" stroke-width="5"/>`,
+  }[hut] || '';
+  const augenklappe = hut === 'pirat' ? `<path d="M-40 -330 L40 -300" stroke="${K}" stroke-width="5"/><ellipse cx="-16" cy="-318" rx="13" ry="11" fill="${K}"/>` : `<circle cx="-16" cy="-318" r="7" fill="${K}"/>`;
+  return `<g${gid(id, versteckt)}><g transform="translate(${x} ${y}) rotate(${rot}) scale(${s})">
+<rect x="-56" y="-120" width="52" height="120" rx="6" fill="${beine}" stroke="${K}" stroke-width="5"/><rect x="4" y="-120" width="52" height="120" rx="6" fill="${beine}" stroke="${K}" stroke-width="5"/>
+<rect x="-62" y="-144" width="124" height="32" rx="6" fill="${beine}" stroke="${K}" stroke-width="5"/>
+<path d="M-48 -260 L48 -260 L62 -144 L-62 -144 Z" fill="${torso}" stroke="${K}" stroke-width="5" stroke-linejoin="round"/>
+${logo ? `<circle cx="0" cy="-205" r="22" fill="#ffd23f" stroke="${K}" stroke-width="4"/><path d="M-30 -196 Q0 -230 30 -214" stroke="#e23d4d" stroke-width="6" fill="none"/>` : ''}
+<path d="M-48 -258 L-84 -170 L-70 -160 L-40 -224 Z M48 -258 L84 -170 L70 -160 L40 -224 Z" fill="${torso}" stroke="${K}" stroke-width="5" stroke-linejoin="round"/>
+<path d="M-92 -160 a16 16 0 1 0 30 6 M92 -160 a16 16 0 1 1 -30 6" fill="none" stroke="${gelb}" stroke-width="12"/><path d="M-92 -160 a16 16 0 1 0 30 6 M92 -160 a16 16 0 1 1 -30 6" fill="none" stroke="${K}" stroke-width="3"/>
+<rect x="-18" y="-276" width="36" height="20" fill="${gelb}" stroke="${K}" stroke-width="4"/>
+<rect x="-48" y="-356" width="96" height="84" rx="22" fill="${gelb}" stroke="${K}" stroke-width="5"/><rect x="-22" y="-372" width="44" height="20" rx="4" fill="${gelb}" stroke="${K}" stroke-width="4"/>
+${augenklappe}<circle cx="16" cy="-318" r="7" fill="${K}"/><path d="M-18 -298 Q0 -284 18 -298" stroke="${K}" stroke-width="5" fill="none" stroke-linecap="round"/>
+${hutD}</g></g>`;
+}
+
+// Umzugskarton (Lego-Folge). Ursprung = Mitte unten.
+export function kartonD(x, y, { s = 1, text = '', offen = true, rot = 0, inhalt = '', id, versteckt } = {}) {
+  return `<g${gid(id, versteckt)}><g transform="translate(${x} ${y}) rotate(${rot}) scale(${s})">
+<ellipse cx="0" cy="6" rx="190" ry="18" fill="#000" opacity=".15"/>
+${offen ? `<path d="M-170 -260 L-240 -330 L-200 -350 L-150 -270 Z M170 -260 L240 -330 L200 -350 L150 -270 Z" fill="#c99a5e" stroke="${K}" stroke-width="5" stroke-linejoin="round"/>` : ''}
+${inhalt}
+<rect x="-170" y="-260" width="340" height="260" fill="#d8aa6c" stroke="${K}" stroke-width="5"/><rect x="100" y="-256" width="66" height="252" fill="#c4945a"/>
+${offen ? '' : `<rect x="-30" y="-260" width="60" height="260" fill="#e8d3a8" opacity=".7"/>`}
+${text ? `<text x="-20" y="-110" text-anchor="middle" font-family="Inter" font-weight="900" font-size="54" fill="${K}" transform="rotate(-4 -20 -110)">${text}</text>` : ''}
+</g></g>`;
+}
+
+// Küchenwaage mit Anzeige
+export function waageD(x, y, { s = 1, text = '4,0 kg', inhalt = '', id, versteckt } = {}) {
+  return `<g${gid(id, versteckt)}><g transform="translate(${x} ${y}) scale(${s})">
+<ellipse cx="0" cy="8" rx="230" ry="22" fill="#000" opacity=".15"/>
+<rect x="-220" y="-90" width="440" height="90" rx="26" fill="#f2f2f5" stroke="${K}" stroke-width="5"/>
+<rect x="-90" y="-72" width="180" height="56" rx="10" fill="#1d2233" stroke="${K}" stroke-width="4"/><text x="0" y="-30" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="700" font-size="38" fill="#7dff9a">${text}</text>
+<rect x="-240" y="-120" width="480" height="30" rx="12" fill="#d9dce4" stroke="${K}" stroke-width="5"/>
+${inhalt}</g></g>`;
+}
+
+// Gefrierbeutel mit Steinen einer Farbe
+export function beutelD(x, y, { s = 1, farbe = '#e23d4d', rot = 0, id, versteckt, r = zufall(5) } = {}) {
+  let st = '';
+  for (let i = 0; i < 9; i++) st += legoSteinD(-70 + (i % 3) * 70 + (r() - 0.5) * 20, -60 - Math.floor(i / 3) * 60, { s: 0.55, farbe, breite: [2, 3, 2][i % 3], rot: (r() - 0.5) * 50 });
+  return `<g${gid(id, versteckt)}><g transform="translate(${x} ${y}) rotate(${rot}) scale(${s})">
+${st}<path d="M-130 -250 L130 -250 L140 0 Q0 20 -140 0 Z" fill="#dff1ff" fill-opacity=".45" stroke="${K}" stroke-width="5" stroke-linejoin="round"/>
+<rect x="-134" y="-262" width="268" height="20" rx="4" fill="#5fb84a" stroke="${K}" stroke-width="4"/></g></g>`;
+}
