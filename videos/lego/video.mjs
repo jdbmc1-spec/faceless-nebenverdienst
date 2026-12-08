@@ -75,7 +75,6 @@ ${[[188, -44, 22], [150, -62, 18], [116, -74, 16], [84, -82, 14], [56, -88, 12]]
   return {
     layout: 'vollbild',
     tempo: 1.15,
-    sounds: false,
     titelbild: {
       zeile1: 'Lego sortieren',
       zeile2: '1.000 € im Monat?',
@@ -92,6 +91,7 @@ ${Z.deutschlandband(540, 1620, 'DEUTSCHLAND-CHECK', { w: 860 })}</g>`,
         text: 'Dein *Nachbar* kippt *Lego* auf den Tisch.',
         zoomPunkt: [560, 1200],
         bild: () => tischBild(),
+        toene: [{ name: 'lego', bei: 0 }],
         anim: [
           { id: 'lw0', typ: 'schieb', bei: 0, y: 90, x: -40, dauer: 2.2, ease: 'power1.in' },
           { id: 'kt0', typ: 'wackel', bei: 0, dauer: 2.2, grad: 2 },
@@ -350,6 +350,7 @@ ${nachtSchleier(0.35)}`,
       },
       {
         text: 'Die *Kiste* kippt.',
+        toene: [{ name: 'lego', bei: 'Kiste' }],
         bild: () => `${tischBild({ person: false, id: '32' })}${nachtSchleier(0.3)}`,
         anim: [
           { id: 'lw32', typ: 'schieb', bei: 'Kiste', y: 90, x: -40, dauer: 1.6, ease: 'power1.in' },

@@ -1,0 +1,2214 @@
+{
+ "language_code": "deu",
+ "language_probability": 1,
+ "text": "Dein Nachbar kippt Lego auf den Tisch. Fünf Kilo, 20 Euro, alles zusammen. Sein Sohn ist 30. Du zahlst. Zu Hause 5.000 Steine. Per Hand sortieren, drei Abende. Trick: Drei Küchensiebe übereinander. Einmal schütteln. Oben die großen, unten die kleinen. 20 Minuten statt drei Abende. Im obersten Sieb 40 Figuren. Ein Astronaut, ein Ritter, ein Pirat. Du suchst sie online. Der Astronaut allein bringt 15 Euro. Der Rest geht als Kiloware raus. Nach Farben in Gefrierbeuteln. 25 Euro pro Kilo. Aus 20 Euro werden 180 Zettel im Hausflur. Kaufe Lego. Eine Woche später, zwölf Kisten. Dein Flur sieht aus wie eine Baustelle. Kiste rein, schütteln, Beutel zu. Im Monat 40 Kilo. Einkauf 10 Euro pro Kilo, Verkauf 25. Das sind 1.000 Euro Umsatz im Monat. Deutschland-Check: Einkauf, Gebühren, Steuern, Gewerbe. Bleiben grob 380 Euro im Monat. Nachts gehst du barfuß in die Küche. Ein Stein liegt auf dem Boden. Aua, du stößt an den Tisch. Die Kiste kippt.",
+ "words": [
+  {
+   "text": "Dein",
+   "start": 0.08,
+   "end": 0.22,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 0.22,
+   "end": 0.26,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Nachbar",
+   "start": 0.26,
+   "end": 0.54,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 0.54,
+   "end": 0.6,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "kippt",
+   "start": 0.6,
+   "end": 0.76,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 0.76,
+   "end": 0.8,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Lego",
+   "start": 0.8,
+   "end": 1,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 1,
+   "end": 1.04,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "auf",
+   "start": 1.04,
+   "end": 1.12,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 1.12,
+   "end": 1.14,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "den",
+   "start": 1.14,
+   "end": 1.24,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 1.24,
+   "end": 1.28,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Tisch.",
+   "start": 1.28,
+   "end": 1.48,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 1.48,
+   "end": 1.72,
+   "type": "spacing",
+   "logprob": -0.7
+  },
+  {
+   "text": "Fünf",
+   "start": 1.72,
+   "end": 1.88,
+   "type": "word",
+   "logprob": -0.18
+  },
+  {
+   "text": " ",
+   "start": 1.88,
+   "end": 1.94,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Kilo,",
+   "start": 1.94,
+   "end": 2.18,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 2.18,
+   "end": 2.48,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "20",
+   "start": 2.48,
+   "end": 2.82,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 2.82,
+   "end": 2.88,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Euro,",
+   "start": 2.88,
+   "end": 3.08,
+   "type": "word",
+   "logprob": -0.01
+  },
+  {
+   "text": " ",
+   "start": 3.08,
+   "end": 3.34,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "alles",
+   "start": 3.34,
+   "end": 3.52,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 3.52,
+   "end": 3.56,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "zusammen.",
+   "start": 3.56,
+   "end": 3.9,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 3.9,
+   "end": 4.18,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Sein",
+   "start": 4.18,
+   "end": 4.3,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 4.3,
+   "end": 4.34,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Sohn",
+   "start": 4.34,
+   "end": 4.5,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 4.5,
+   "end": 4.54,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "ist",
+   "start": 4.54,
+   "end": 4.62,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 4.62,
+   "end": 4.64,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "30.",
+   "start": 4.64,
+   "end": 5.06,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 5.06,
+   "end": 5.4,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Du",
+   "start": 5.4,
+   "end": 5.48,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 5.48,
+   "end": 5.56,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "zahlst.",
+   "start": 5.56,
+   "end": 5.96,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 5.96,
+   "end": 6.2,
+   "type": "spacing",
+   "logprob": -0.01
+  },
+  {
+   "text": "Zu",
+   "start": 6.2,
+   "end": 6.3,
+   "type": "word",
+   "logprob": -0.01
+  },
+  {
+   "text": " ",
+   "start": 6.3,
+   "end": 6.34,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Hause",
+   "start": 6.34,
+   "end": 6.6,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 6.6,
+   "end": 6.88,
+   "type": "spacing",
+   "logprob": -0.16
+  },
+  {
+   "text": "5.000",
+   "start": 7.04,
+   "end": 7.32,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 7.32,
+   "end": 7.38,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Steine.",
+   "start": 7.4,
+   "end": 7.7,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 7.7,
+   "end": 8.08,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Per",
+   "start": 8.08,
+   "end": 8.18,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 8.18,
+   "end": 8.22,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Hand",
+   "start": 8.22,
+   "end": 8.32,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 8.32,
+   "end": 8.36,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "sortieren,",
+   "start": 8.36,
+   "end": 8.74,
+   "type": "word",
+   "logprob": -0.04
+  },
+  {
+   "text": " ",
+   "start": 8.74,
+   "end": 8.94,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "drei",
+   "start": 8.94,
+   "end": 9.14,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 9.14,
+   "end": 9.26,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Abende.",
+   "start": 9.26,
+   "end": 9.52,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 9.52,
+   "end": 9.94,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Trick:",
+   "start": 9.94,
+   "end": 10.14,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 10.14,
+   "end": 10.36,
+   "type": "spacing",
+   "logprob": -0.28
+  },
+  {
+   "text": "Drei",
+   "start": 10.36,
+   "end": 10.54,
+   "type": "word",
+   "logprob": -0.28
+  },
+  {
+   "text": " ",
+   "start": 10.54,
+   "end": 10.6,
+   "type": "spacing",
+   "logprob": -0.01
+  },
+  {
+   "text": "Küchensiebe",
+   "start": 10.6,
+   "end": 11.04,
+   "type": "word",
+   "logprob": -0.01
+  },
+  {
+   "text": " ",
+   "start": 11.04,
+   "end": 11.08,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "übereinander.",
+   "start": 11.08,
+   "end": 11.56,
+   "type": "word",
+   "logprob": -0.03
+  },
+  {
+   "text": " ",
+   "start": 11.56,
+   "end": 11.9,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Einmal",
+   "start": 11.9,
+   "end": 12.12,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 12.12,
+   "end": 12.18,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "schütteln.",
+   "start": 12.18,
+   "end": 12.5,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 12.5,
+   "end": 12.82,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Oben",
+   "start": 12.82,
+   "end": 12.98,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 12.98,
+   "end": 13.02,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "die",
+   "start": 13.02,
+   "end": 13.1,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 13.1,
+   "end": 13.14,
+   "type": "spacing",
+   "logprob": -0.2
+  },
+  {
+   "text": "großen,",
+   "start": 13.14,
+   "end": 13.48,
+   "type": "word",
+   "logprob": -0.17
+  },
+  {
+   "text": " ",
+   "start": 13.48,
+   "end": 13.7,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "unten",
+   "start": 13.7,
+   "end": 13.94,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 13.94,
+   "end": 13.98,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "die",
+   "start": 13.98,
+   "end": 14.06,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 14.06,
+   "end": 14.1,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "kleinen.",
+   "start": 14.12,
+   "end": 14.44,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 14.44,
+   "end": 14.7,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "20",
+   "start": 14.72,
+   "end": 15,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 15,
+   "end": 15.04,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Minuten",
+   "start": 15.04,
+   "end": 15.32,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 15.32,
+   "end": 15.36,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "statt",
+   "start": 15.36,
+   "end": 15.56,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 15.56,
+   "end": 15.6,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "drei",
+   "start": 15.6,
+   "end": 15.76,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 15.76,
+   "end": 15.84,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Abende.",
+   "start": 15.84,
+   "end": 16.12,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 16.12,
+   "end": 16.64,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Im",
+   "start": 16.64,
+   "end": 16.76,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 16.76,
+   "end": 16.82,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "obersten",
+   "start": 16.82,
+   "end": 17.14,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 17.14,
+   "end": 17.2,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Sieb",
+   "start": 17.2,
+   "end": 17.4,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 17.4,
+   "end": 17.64,
+   "type": "spacing",
+   "logprob": -0.02
+  },
+  {
+   "text": "40",
+   "start": 17.64,
+   "end": 17.96,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 17.96,
+   "end": 18,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Figuren.",
+   "start": 18,
+   "end": 18.38,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 18.38,
+   "end": 18.76,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Ein",
+   "start": 18.76,
+   "end": 18.86,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 18.86,
+   "end": 18.9,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Astronaut,",
+   "start": 18.9,
+   "end": 19.4,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 19.4,
+   "end": 19.58,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "ein",
+   "start": 19.58,
+   "end": 19.7,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 19.7,
+   "end": 19.74,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Ritter,",
+   "start": 19.74,
+   "end": 19.96,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 19.96,
+   "end": 20.16,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "ein",
+   "start": 20.16,
+   "end": 20.3,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 20.3,
+   "end": 20.34,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Pirat.",
+   "start": 20.34,
+   "end": 20.72,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 20.72,
+   "end": 20.9,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Du",
+   "start": 20.9,
+   "end": 20.98,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 20.98,
+   "end": 21.04,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "suchst",
+   "start": 21.04,
+   "end": 21.22,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 21.22,
+   "end": 21.28,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "sie",
+   "start": 21.28,
+   "end": 21.38,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 21.38,
+   "end": 21.44,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "online.",
+   "start": 21.44,
+   "end": 21.8,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 21.8,
+   "end": 22.2,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Der",
+   "start": 22.2,
+   "end": 22.28,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 22.28,
+   "end": 22.32,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Astronaut",
+   "start": 22.32,
+   "end": 22.72,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 22.72,
+   "end": 22.78,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "allein",
+   "start": 22.78,
+   "end": 23,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 23,
+   "end": 23.04,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "bringt",
+   "start": 23.04,
+   "end": 23.22,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 23.22,
+   "end": 23.26,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "15",
+   "start": 23.26,
+   "end": 23.66,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 23.66,
+   "end": 23.72,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Euro.",
+   "start": 23.72,
+   "end": 23.94,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 23.94,
+   "end": 24.26,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Der",
+   "start": 24.26,
+   "end": 24.34,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 24.34,
+   "end": 24.4,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Rest",
+   "start": 24.4,
+   "end": 24.58,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 24.58,
+   "end": 24.62,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "geht",
+   "start": 24.62,
+   "end": 24.76,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 24.76,
+   "end": 24.8,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "als",
+   "start": 24.8,
+   "end": 24.92,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 24.92,
+   "end": 24.96,
+   "type": "spacing",
+   "logprob": -0.01
+  },
+  {
+   "text": "Kiloware",
+   "start": 24.96,
+   "end": 25.36,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 25.36,
+   "end": 25.42,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "raus.",
+   "start": 25.42,
+   "end": 25.66,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 25.66,
+   "end": 26,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Nach",
+   "start": 26,
+   "end": 26.14,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 26.14,
+   "end": 26.18,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Farben",
+   "start": 26.18,
+   "end": 26.46,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 26.46,
+   "end": 26.74,
+   "type": "spacing",
+   "logprob": -0.28
+  },
+  {
+   "text": "in",
+   "start": 26.74,
+   "end": 26.82,
+   "type": "word",
+   "logprob": -0.28
+  },
+  {
+   "text": " ",
+   "start": 26.82,
+   "end": 26.86,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Gefrierbeuteln.",
+   "start": 26.86,
+   "end": 27.52,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 27.52,
+   "end": 27.96,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "25",
+   "start": 27.96,
+   "end": 28.5,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 28.5,
+   "end": 28.56,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Euro",
+   "start": 28.56,
+   "end": 28.72,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 28.72,
+   "end": 28.78,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "pro",
+   "start": 28.78,
+   "end": 28.88,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 28.88,
+   "end": 28.92,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Kilo.",
+   "start": 28.92,
+   "end": 29.16,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 29.16,
+   "end": 29.44,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Aus",
+   "start": 29.44,
+   "end": 29.56,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 29.56,
+   "end": 29.6,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "20",
+   "start": 29.6,
+   "end": 29.92,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 29.92,
+   "end": 29.98,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Euro",
+   "start": 29.98,
+   "end": 30.14,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 30.14,
+   "end": 30.2,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "werden",
+   "start": 30.2,
+   "end": 30.42,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 30.42,
+   "end": 30.46,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "180",
+   "start": 30.46,
+   "end": 31.16,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 31.16,
+   "end": 31.26,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Zettel",
+   "start": 31.26,
+   "end": 31.46,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 31.46,
+   "end": 31.48,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "im",
+   "start": 31.48,
+   "end": 31.56,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 31.56,
+   "end": 31.58,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Hausflur.",
+   "start": 31.58,
+   "end": 31.96,
+   "type": "word",
+   "logprob": -0.02
+  },
+  {
+   "text": " ",
+   "start": 31.96,
+   "end": 32.259,
+   "type": "spacing",
+   "logprob": -0.03
+  },
+  {
+   "text": "Kaufe",
+   "start": 32.259,
+   "end": 32.52,
+   "type": "word",
+   "logprob": -0.02
+  },
+  {
+   "text": " ",
+   "start": 32.52,
+   "end": 32.56,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Lego.",
+   "start": 32.56,
+   "end": 32.82,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 32.82,
+   "end": 33.68,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Eine",
+   "start": 33.68,
+   "end": 33.84,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 33.84,
+   "end": 33.88,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Woche",
+   "start": 33.88,
+   "end": 34.04,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 34.04,
+   "end": 34.08,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "später,",
+   "start": 34.08,
+   "end": 34.42,
+   "type": "word",
+   "logprob": -0.06
+  },
+  {
+   "text": " ",
+   "start": 34.42,
+   "end": 34.72,
+   "type": "spacing",
+   "logprob": -0.01
+  },
+  {
+   "text": "zwölf",
+   "start": 34.72,
+   "end": 34.94,
+   "type": "word",
+   "logprob": -0.01
+  },
+  {
+   "text": " ",
+   "start": 34.94,
+   "end": 35,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Kisten.",
+   "start": 35,
+   "end": 35.32,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 35.32,
+   "end": 35.6,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Dein",
+   "start": 35.6,
+   "end": 35.74,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 35.74,
+   "end": 35.8,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Flur",
+   "start": 35.8,
+   "end": 35.98,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 35.98,
+   "end": 36.02,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "sieht",
+   "start": 36.02,
+   "end": 36.18,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 36.18,
+   "end": 36.24,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "aus",
+   "start": 36.24,
+   "end": 36.34,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 36.34,
+   "end": 36.36,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "wie",
+   "start": 36.36,
+   "end": 36.44,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 36.44,
+   "end": 36.46,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "eine",
+   "start": 36.46,
+   "end": 36.6,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 36.6,
+   "end": 36.64,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Baustelle.",
+   "start": 36.64,
+   "end": 37.04,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 37.04,
+   "end": 37.3,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Kiste",
+   "start": 37.3,
+   "end": 37.52,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 37.52,
+   "end": 37.58,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "rein,",
+   "start": 37.58,
+   "end": 37.76,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 37.76,
+   "end": 37.84,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "schütteln,",
+   "start": 37.84,
+   "end": 38.14,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 38.14,
+   "end": 38.22,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Beutel",
+   "start": 38.22,
+   "end": 38.44,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 38.44,
+   "end": 38.52,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "zu.",
+   "start": 38.52,
+   "end": 38.66,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 38.66,
+   "end": 38.98,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Im",
+   "start": 38.98,
+   "end": 39.04,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 39.04,
+   "end": 39.08,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Monat",
+   "start": 39.08,
+   "end": 39.34,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 39.34,
+   "end": 39.38,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "40",
+   "start": 39.4,
+   "end": 39.66,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 39.66,
+   "end": 39.72,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Kilo.",
+   "start": 39.72,
+   "end": 39.94,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 39.94,
+   "end": 40.28,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Einkauf",
+   "start": 40.28,
+   "end": 40.64,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 40.64,
+   "end": 40.7,
+   "type": "spacing",
+   "logprob": -0.02
+  },
+  {
+   "text": "10",
+   "start": 40.7,
+   "end": 40.92,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 40.92,
+   "end": 40.98,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Euro",
+   "start": 40.98,
+   "end": 41.16,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 41.16,
+   "end": 41.2,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "pro",
+   "start": 41.2,
+   "end": 41.3,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 41.3,
+   "end": 41.34,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Kilo,",
+   "start": 41.34,
+   "end": 41.56,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 41.56,
+   "end": 41.78,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Verkauf",
+   "start": 41.78,
+   "end": 42.06,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 42.06,
+   "end": 42.1,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "25.",
+   "start": 42.1,
+   "end": 42.82,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 42.82,
+   "end": 43.14,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Das",
+   "start": 43.14,
+   "end": 43.22,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 43.22,
+   "end": 43.26,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "sind",
+   "start": 43.26,
+   "end": 43.44,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 43.44,
+   "end": 43.54,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "1.000",
+   "start": 43.54,
+   "end": 43.94,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 43.94,
+   "end": 44,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Euro",
+   "start": 44,
+   "end": 44.16,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 44.16,
+   "end": 44.22,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Umsatz",
+   "start": 44.22,
+   "end": 44.48,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 44.48,
+   "end": 44.52,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "im",
+   "start": 44.52,
+   "end": 44.58,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 44.58,
+   "end": 44.62,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Monat.",
+   "start": 44.62,
+   "end": 44.9,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 44.9,
+   "end": 45.3,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Deutschland-Check:",
+   "start": 45.3,
+   "end": 45.88,
+   "type": "word",
+   "logprob": -0.04
+  },
+  {
+   "text": " ",
+   "start": 45.88,
+   "end": 46.22,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Einkauf,",
+   "start": 46.22,
+   "end": 46.6,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 46.6,
+   "end": 46.7,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Gebühren,",
+   "start": 46.7,
+   "end": 47.08,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 47.08,
+   "end": 47.16,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Steuern,",
+   "start": 47.16,
+   "end": 47.52,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 47.52,
+   "end": 47.72,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Gewerbe.",
+   "start": 47.72,
+   "end": 48.08,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 48.08,
+   "end": 48.58,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Bleiben",
+   "start": 48.58,
+   "end": 48.82,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 48.82,
+   "end": 48.86,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "grob",
+   "start": 48.86,
+   "end": 49.04,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 49.04,
+   "end": 49.08,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "380",
+   "start": 49.08,
+   "end": 49.82,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 49.82,
+   "end": 49.9,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Euro",
+   "start": 49.9,
+   "end": 50.08,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 50.08,
+   "end": 50.12,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "im",
+   "start": 50.12,
+   "end": 50.2,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 50.2,
+   "end": 50.22,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Monat.",
+   "start": 50.22,
+   "end": 50.52,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 50.52,
+   "end": 50.86,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Nachts",
+   "start": 50.86,
+   "end": 51.08,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 51.08,
+   "end": 51.1,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "gehst",
+   "start": 51.1,
+   "end": 51.26,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 51.26,
+   "end": 51.28,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "du",
+   "start": 51.28,
+   "end": 51.36,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 51.36,
+   "end": 51.38,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "barfuß",
+   "start": 51.38,
+   "end": 51.72,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 51.72,
+   "end": 51.74,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "in",
+   "start": 51.74,
+   "end": 51.8,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 51.8,
+   "end": 51.82,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "die",
+   "start": 51.82,
+   "end": 51.9,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 51.9,
+   "end": 51.94,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Küche.",
+   "start": 51.94,
+   "end": 52.2,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 52.2,
+   "end": 52.6,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Ein",
+   "start": 52.6,
+   "end": 52.72,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 52.72,
+   "end": 52.76,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Stein",
+   "start": 52.76,
+   "end": 52.96,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 52.96,
+   "end": 53,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "liegt",
+   "start": 53,
+   "end": 53.14,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 53.14,
+   "end": 53.18,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "auf",
+   "start": 53.18,
+   "end": 53.26,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 53.26,
+   "end": 53.3,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "dem",
+   "start": 53.3,
+   "end": 53.4,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 53.4,
+   "end": 53.42,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Boden.",
+   "start": 53.42,
+   "end": 53.68,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 53.68,
+   "end": 53.98,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Aua,",
+   "start": 53.98,
+   "end": 54.18,
+   "type": "word",
+   "logprob": -0.15
+  },
+  {
+   "text": " ",
+   "start": 54.18,
+   "end": 54.48,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "du",
+   "start": 54.48,
+   "end": 54.54,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 54.54,
+   "end": 54.58,
+   "type": "spacing",
+   "logprob": -0.01
+  },
+  {
+   "text": "stößt",
+   "start": 54.58,
+   "end": 54.8,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 54.8,
+   "end": 54.84,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "an",
+   "start": 54.84,
+   "end": 54.9,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 54.9,
+   "end": 54.94,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "den",
+   "start": 54.94,
+   "end": 55.04,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 55.04,
+   "end": 55.08,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Tisch.",
+   "start": 55.08,
+   "end": 55.28,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 55.28,
+   "end": 55.62,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Die",
+   "start": 55.62,
+   "end": 55.7,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 55.7,
+   "end": 55.74,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Kiste",
+   "start": 55.74,
+   "end": 55.96,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 55.96,
+   "end": 56,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "kippt.",
+   "start": 56,
+   "end": 56.22,
+   "type": "word",
+   "logprob": 0
+  }
+ ],
+ "transcription_id": "xzuIgVHO43K4yyIK2ASO",
+ "audio_duration_secs": 56.517375
+}
