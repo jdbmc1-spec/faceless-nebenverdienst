@@ -81,7 +81,6 @@ ${text(0, -210, '1.000 € zu zweit', { gross: 32, farbe: '#9a938a' })}${inhalt}
   return {
     layout: 'vollbild',
     tempo: 1.15,
-    sounds: false,
     titelbild: {
       zeile1: 'Wohnung entrümpeln',
       zeile2: '1.000 € im Monat?',
@@ -100,6 +99,7 @@ ${Z.deutschlandband(540, 1650, 'DEUTSCHLAND-CHECK', { w: 860 })}</g>`,
         kapitel: 'DIE WOHNUNG', hook: true, preis: '400 €', preisBei: '400',
         text: 'Deine *Tante* zieht ins Heim. *400 Euro*, wenn die Wohnung leer ist.',
         zoomPunkt: [540, 1150],
+        toene: [{ name: 'sessel', bei: 0 }],
         bild: () => `${vollesZimmer()}
 ${Z.figurD(TANTE, { x: 330, y: 1730, s: 1.05, pose: [[10, 8], [95, -10]], mund: 'laecheln', brauen: 'hoch', blick: 1 })}
 ${Z.geldscheinD(690, 1130, '400 €', { s: 0.95, rot: -10, id: 'g1' })}`,
@@ -333,6 +333,7 @@ ${[[180, 1180], [440, 1160], [700, 1180], [940, 1170], [120, 1420], [960, 1420]]
 ${sessel(330, 1650, 0.6)}${sessel(780, 1660, 0.75, { teil: 'hinten' })}
 ${Z.figurD('kumpel', { x: 780, y: 1660, s: 0.62, nurOben: true, mund: 'lachen' })}${sessel(780, 1660, 0.75, { teil: 'vorne' })}
 ${Z.mengeD(540, 780, '×8', { id: 'm31', versteckt: true })}`,
+        toene: [{ name: 'sessel', bei: 'Sessel' }],
         anim: [{ id: 'm31', typ: 'pop', bei: 'acht' }],
       },
     ],

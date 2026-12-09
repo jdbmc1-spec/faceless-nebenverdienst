@@ -119,5 +119,10 @@
     "prompt": "a pile of plastic toy building bricks poured out of a cardboard box onto a wooden table, bright clattering rattle, no music",
     "dauer": 1.5,
     "lautstaerke": 0.55
+  },
+  "sessel": {
+    "prompt": "someone flops into an old spring armchair, loud creaky springs boing and squeak, short, no voice, no music",
+    "dauer": 1.2,
+    "lautstaerke": 0.55
   }
 }
