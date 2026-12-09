@@ -13,6 +13,11 @@ Format je Eintrag:
 
 ---
 
+## 2026-12-09: Duo-Format (Testphase) und Serie „Nachgerechnet“
+- Feedback (sinngemäß): Auf Duo-Business-Ideen umsteigen (mehr Shares, mehr Kommentare, weiter weg vom Vorbild). Dazu 3 Referenzvideos von @orangekappe analysiert; alle Vorschläge mit „Ja“ freigegeben.
+- Regel: Immer Duo-Ideen, die wirklich zwei Leute brauchen; „Du und dein Kumpel …“; neutraler Kumpel ohne Namen; ein begründeter Markier-Moment bei 25–35 %; Zahlen zu zweit, Deutschland-Check pro Kopf mit GbR-Hinweis; Mengen als „×12“-Bild; Beschreibung beginnt mit „Markier die Person, mit der du das machen würdest“. Neue Serie „Nachgerechnet“ für zweifelhafte virale Ideen. Nach 3 Videos auswerten.
+- Geändert in SKILL.md: Eigenständigkeit (Duo-Format), Abschnitte 2, 3 (Punkt 8), 6, 7, 8. Neue Bausteine `FIGUREN2.kumpel`, `markierD`, `mengeD` in `lib/detail.mjs`.
+
 ## 2026-12-07: Beibehalten – Vollbild-Look
 - Feedback (sinngemäß): Stumme Testfassung Weihnachtsmann im Vollbild gesehen, mit „ja“ freigegeben (Tonfassung soll kommen).
 - Regel: Beibehalten: Vollbild (`layout: 'vollbild'`), Untertitel groß im Bild, Kapitel und Preis als kleine Pillen. Vorlage ist `videos/weihnachtsmann/video.mjs`.

@@ -29,6 +29,15 @@ Das Vorbild liefert nur Tempo und Dramaturgie. Jedes Video braucht das eigene Ka
 - **Deutschland-Check kurz (Feedback 2026-12-06, ersetzt die lange Fassung):** direkt nach der Umsatz-Rechnung **ein einziges Bild** (Handy-Bildschirm oder Notizzettel) mit höchstens 3 Abzugs-Zeilen und der ehrlichen Zahl „grob … € im Monat“, gesprochen in **höchstens 6 Sekunden** („Deutschland-Check: Saison, Steuern, Versicherung. Bleiben grob 130 Euro im Monat.“). Auf dem Bild „GROB GESCHÄTZT“. Zahlen plausibel halten und im Chat erklären.
 - **Urteil-Stempel** („GOLDGRUBE“, „GEHT SO“, „FINGER WEG“) landet direkt auf diesem Bild, ohne eigenen Erklär-Satz. Danach kommt sofort die Pointe (Abschnitt 3, Punkt 8). Das Video endet nie auf Urteil und Erklärung.
 
+**Duo-Format (Feedback 2026-12-09, Testphase für die nächsten 3 Videos, Analyse in `references/referenz-duo.md`):** Jede Idee wird zu zweit umgesetzt: Kim und „dein Kumpel“.
+- **Die Idee braucht wirklich zwei Leute** (einer trägt, einer sichert; einer im Kostüm, einer fotografiert). Wenn es allein genauso geht, ist es keine Duo-Idee.
+- **Der Kumpel bleibt leer:** `figurD('kumpel', …)`, weißes Shirt, kein Name, kein Charakter, höchstens 3–4 Auftritte. Jeder Zuschauer soll seinen eigenen Freund einsetzen.
+- **Erzählform:** „Du und dein Kumpel …“, spätestens ab Satz 2.
+- **Markier-Moment bei 25–35 % des Videos:** ein Satz, aus der Geschichte begründet („Allein schaffst du das nicht. Markier jetzt deinen Kumpel.“). Bild: `markierD()` (Kim hält dem Kumpel das Handy mit „@“ hin). Das ist die einzige Aufforderung im Video.
+- **Zahlen zu zweit:** Umsatz und Endzahl gelten für beide zusammen. Im Deutschland-Check wird ehrlich pro Kopf gerechnet. Fester Fakt dazu: Wer zu zweit Geld verdient, ist automatisch eine GbR (auch ohne Vertrag).
+- **Schluss:** Die Pointe trifft beide oder entsteht zwischen beiden.
+- Nach 3 Videos Shares und Kommentare pro View mit Eiskratzen, Weihnachtsmann und Lego vergleichen und dann entscheiden.
+
 ## 1. Länge und Tempo
 
 - **Länge 50–60 Sekunden (Feedback 2026-12-04, ersetzt 60–80 s).** Die Referenzen liegen zwar bei 64–81 s, der Nutzer will kürzer.
@@ -49,7 +58,7 @@ Das Vorbild liefert nur Tempo und Dramaturgie. Jedes Video braucht das eigene Ka
 - **Hook-Auswahl (Feedback 2026-12-03/04, angepasst 2026-12-06):** Immer 10 Hooks schreiben, je 2 pro Formel (Schock-Zahl, Frage, falsche Annahme, Verbot, Geheimnis), aber **jeder als sichtbare Situation**, nicht als Behauptung. Jeden 1–10 bewerten: Sieht man ihn in 1 Sekunde? Macht er neugierig, ohne die Antwort zu verraten? Der beste wird Satz 1.
 - **Keine angekündigte offene Frage (Feedback 2026-12-06, ersetzt den Open Loop vom 2026-12-04):** Nie „Den Trick verrate ich dir am Ende“ oder Ähnliches. Die offene Frage ist das Problem im Hook selbst („Wie kriegst du den Baum runter?“). Aufgelöst wird still über den Rückbezug am Ende.
 - **Sekunde 0 sofort lesbar (Feedback 2026-12-06, Analyse Eiskratzen, ersetzt „Bild 1 ist eine Nahaufnahme“):** Bild 1 ist in einer halben Sekunde verständlich: mittlere Einstellung mit **Person mit Gesicht + erkennbarem Gegenstand + Problem** (das Auto ist klar ein Auto, nicht nur eine Scheibe). Keine abstrakte Nahaufnahme als erstes Bild, die Nahaufnahme kommt als Bild 2. **Ab Frame 0 bewegt sich etwas** (Wasser, Wackeln, Dampf) und **ab 0,0 s ist ein Ton zu hören**. Beleg: Beim Eiskratz-Video (Bild 1 = Scheibe nah) war bei 0:01 rund die Hälfte weg, danach blieb die Kurve flach.
-- **Satz 1 beginnt mit „Dein …“/„Du …“ oder mit dem Knall, Geld spätestens in Sekunde 2 (Feedback 2026-12-06, Analyse Eiskratzen):** nie mit einem fremden Namen („Herr Wolf …“). Gut: „Knack. Dein Nachbar hat kochendes Wasser auf die Scheibe gekippt. Er hält dir 5 Euro hin.“ Namen von Nebenfiguren erst ab Satz 2.
+- **Satz 1 beginnt mit „Dein …“/„Du …“ (im Duo-Format gern „Du und dein Kumpel …“) oder mit dem Knall, Geld spätestens in Sekunde 2 (Feedback 2026-12-06, Analyse Eiskratzen):** nie mit einem fremden Namen („Herr Wolf …“). Gut: „Knack. Dein Nachbar hat kochendes Wasser auf die Scheibe gekippt. Er hält dir 5 Euro hin.“ Namen von Nebenfiguren erst ab Satz 2.
 - **Hook ab Sekunde 0 groß im Bild:** Der Hook-Satz steht ab Frame 0 als großer Untertitel über einem fertig gezeichneten Bild. Das erste Bild ist nie leer, nichts blendet erst ein.
 
 ## 3. Dramaturgie (fester Ablauf)
@@ -62,7 +71,7 @@ Das Vorbild liefert nur Tempo und Dramaturgie. Jedes Video braucht das eigene Ka
    **Jedes Problem wird mit einem cleveren Alltags-Trick gelöst (Feedback 2026-12-06):** Spannbettlaken über den Baum, Zettel im Hausflur, eine Schale pro Möbelstück für die Schrauben. Nicht mit Kaufen oder Beauftragen („Ein Prüfer für 15 Euro rettet dich“). Der Trick ist der Aha-Moment und der Grund zum Speichern.
 6. **Wachstums-Mechanik zeigen, dann rechnen (Feedback 2026-12-06):** Erst sichtbar machen, *warum* es skaliert („8 Bäume, 1 Haus, eine Fahrt.“ / „7 Möbel, 1 Besuch, keine Fahrt dazwischen.“), dann die Umsatz-Rechnung in 2–3 Zeilen auf einem Handy-Bildschirm, höchstens ca. 8 s, mit dem Wort „Umsatz“.
 7. **Deutschland-Check + Stempel** in einem Bild, höchstens 6 s (siehe Twist oben).
-8. **Schluss = Pointe mit Rückbezug (Feedback 2026-12-06, Pflicht, ersetzt Kommentar-Frage und Interaktions-Paket im Video):** Die Pointe wird **gezeigt, nicht angedeutet** (Analyse Eiskratzen: „Du holst den Wasserkocher“ war zu leise, keine Wiederholungen): Das Missgeschick passiert sichtbar im letzten Bild, mit Ton. Das Video **endet auf demselben Ton/Bild, mit dem es beginnt** (z. B. Knack am Ende → Knack am Anfang), damit die Schleife nahtlos läuft und zum zweiten Anschauen einlädt. Die Anfangsszene kommt mit einer Wendung zurück, als Witz: „Im Dezember steht deine Nachbarin wieder unten … Diesmal soll er hoch.“ / „Die Tür hängt immer noch verkehrt herum.“ Das letzte Bild sieht aus wie das erste. Keine Kommentar-Frage, kein „Schick das …“, kein Spickzettel, kein Abspann und kein „Folgt mir“ im Video. Kommentar-Frage und Teil-Satz stehen im Pin-Kommentar und in der Beschreibung (Abschnitt 7).
+8. **Schluss = Pointe mit Rückbezug (Feedback 2026-12-06, Pflicht, ersetzt Kommentar-Frage und Interaktions-Paket im Video):** Die Pointe wird **gezeigt, nicht angedeutet** (Analyse Eiskratzen: „Du holst den Wasserkocher“ war zu leise, keine Wiederholungen): Das Missgeschick passiert sichtbar im letzten Bild, mit Ton. Das Video **endet auf demselben Ton/Bild, mit dem es beginnt** (z. B. Knack am Ende → Knack am Anfang), damit die Schleife nahtlos läuft und zum zweiten Anschauen einlädt. Die Anfangsszene kommt mit einer Wendung zurück, als Witz: „Im Dezember steht deine Nachbarin wieder unten … Diesmal soll er hoch.“ / „Die Tür hängt immer noch verkehrt herum.“ Das letzte Bild sieht aus wie das erste. Keine Kommentar-Frage, kein „Schick das …“ (Ausnahme: der eine Markier-Moment im Duo-Format), kein Spickzettel, kein Abspann und kein „Folgt mir“ im Video. Kommentar-Frage und Teil-Satz stehen im Pin-Kommentar und in der Beschreibung (Abschnitt 7).
 
 ## 4. Spannung bis zum Ende halten
 
@@ -99,6 +108,7 @@ Das Vorbild liefert nur Tempo und Dramaturgie. Jedes Video braucht das eigene Ka
 - **Erklär-Elemente im Bild:** Beschriftungen mit Linien („TAUCHERBRILLE“, „2 NUMMERN ZU GROSS“), Sprechblasen („RASEN MÄHEN?“, „HUST!“), Split-Screen für Vergleiche (10 Min. Garten | 20 Min. Auto), Kalender-Stapel für Wiederholungen.
 - **Kamerasprache (Feedback 2026-12-06, Pflicht):** Einstellungen wechseln wie im Film. Pro Video mindestens: 3 Nahaufnahmen (Hand mit Schein, Füße auf Zehenspitzen, Uhr), 2 Einstellungen durch die eigenen Augen (Hände halten das Handy, Finger schreibt auf den Zettel), 1 Figur von hinten, 1 Karte von oben mit Route oder Pins, 1 Fortschrittsbalken. Die „Bühne“ (Haus + Zaun + Straße in der Totalen) höchstens 2-mal pro Video.
 - **Ruhige Bilder (Feedback 2026-12-06):** ein Motiv pro Bild, heller, ruhiger Hintergrund, Figur groß, viel Luft. Detailreich bleiben die Figuren und Gegenstände selbst (Regel vom 2026-12-02), nicht die Menge an Kulisse. Nachtszenen sparsam.
+- **Mengen als Bild (2026-12-09):** große Zahl „×12“, „×40“ mit dicker Kontur auf einem Stapel (`mengeD`), damit man die Menge sofort versteht.
 - **Rechen-Szene (Feedback 2026-12-06):** auf einem Handy-Bildschirm („RECHNUNG“), 2–3 Zeilen, Ergebnis groß, dazu fliegende Geldscheine. Der Deutschland-Check ist das nächste Bild auf demselben Handy.
 - **Finale:** das erste Bild mit Wendung (Rückbezug), kein Jubel-Bild.
 - Stimmung folgt der Geschichte (Nacht bei Problemen, Sonne beim Erfolg).
@@ -113,6 +123,7 @@ Das Vorbild liefert nur Tempo und Dramaturgie. Jedes Video braucht das eigene Ka
   - eigenes Kanal-Merkmal: Band „DEUTSCHLAND-CHECK“ mit Flaggenstreifen im Bild;
   - alles Wichtige im sicheren Bereich y 240–1680 (das Profilraster zeigt nur die 3:4-Mitte). Nach dem Bauen das Bild und den 3:4-Ausschnitt ansehen.
 - **Titel:** höchstens 6 Wörter, nennt Job und Geld-Spannung, neugierig statt verraten (z. B. „Grüne Pools = 12.000 €?“). Für das Titelfeld beim Posten und als Text aufs Titelbild.
+- **Beschreibung im Duo-Format (2026-12-09):** beginnt mit „Markier die Person, mit der du das machen würdest“ plus Emoji, danach ein Satz zum Konflikt. Beleg: Bei der Referenz war das Video mit Tag-Aufforderung in der Beschreibung das stärkste, das ohne das schwächste.
 - **Beschreibung:** ein Satz, der Hook oder Konflikt anteasert, plus ein passendes Emoji, danach der Teil-Satz („Schick das …“). Die Kommentar-Frage steht im Pin-Kommentar, nicht im Video. Beispiele: „Warum Ben sich freut, wenn dein Golfball im Wasser landet ⛳.“ / „Hundehaufen sammeln und damit 10.000 $ Umsatz im Monat? 🐶“
 - **Nach dem Posten (Feedback 2026-12-05, ergänzt 2026-12-06):** eigenen Kommentar mit der Frage anpinnen, **in den ersten 30 Minuten selbst darunter antworten** (startet die Unterhaltung) und in der ersten Stunde auf jeden Kommentar antworten. Die Pin-Frage ist **streitbar oder persönlich**, mit Ja/Nein beantwortbar („Heißes Wasser auf die Scheibe: schon mal gemacht?“), keine Rechenfrage. Den Text für den Pin-Kommentar in `tiktok.md` mitliefern.
 - **Hashtags (Feedback 2026-12-05):** 4–5 thematische statt allgemeiner: #Nebenjob #Nebenverdienst #GeldVerdienen plus 1–2 zu Job und Saison (z. B. #Lichterkette #Weihnachten). Kein #FürDich, kein #TikTokDeutschland. Die Vorlage nutzt #Rechtstipps; nur verwenden, wenn das Video wirklich einen Rechtsaspekt hat.
@@ -126,6 +137,8 @@ Gute Themen haben alle vier Merkmale:
 3. **Wiederkehrende Einnahmen** als Aha-Moment (es passiert jede Woche wieder).
 4. **Ein sichtbares Bild** für den Hook, das man in 1 Sekunde versteht.
 - **Beibehalten (2026-12-03):** Saisonale Themen mit typisch deutscher Regel bevorzugen (Räumpflicht, Pfand, Friedhofssatzung).
+- **Duo-Pflicht (2026-12-09):** Die Idee braucht zwei Leute (siehe Duo-Format oben).
+- **Serie „Nachgerechnet“ (2026-12-09):** Bekannte, zweifelhafte Ideen aus dem Netz ehrlich nachrechnen („Gold aus alten Handys: 700 €?“). Absurde Ideen bringen Kommentare; wir zeigen die Idee, wie sie versprochen wird, und rechnen sie dann ehrlich nach. Nie zu Strafbarem oder Gefährlichem anleiten; der Stempel ist dann meist „FINGER WEG“.
 Rein abstrakte Finanz-Themen (Investieren, Aktien, Immobilien allgemein) nur mit einem sehr konkreten Bild im ersten Satz.
 
 ## 9. Ablauf für ein neues Video

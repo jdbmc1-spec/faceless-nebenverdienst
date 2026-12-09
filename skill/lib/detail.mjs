@@ -36,6 +36,12 @@ export const FIGUREN2 = {
     shirt: '#5f8a52', shirtS: '#4b7140', shirtL: '#86ad78',
     hose: '#6f6a64', hoseS: '#59554f', hoseL: '#8a857e', schuh: '#5a3a26', schuhAkzent: '#3e2818', tasche: true,
   },
+  // Duo-Format (2026-12-09): neutraler Kumpel ohne Namen und ohne Extras, damit jeder seinen eigenen Freund einsetzt.
+  kumpel: {
+    haut: '#e9b994', hautS: '#d09d78', haar: '#4a3426', haarL: '#6a4c38', frisur: 'kurz',
+    shirt: '#f4f4f6', shirtS: '#d8d9de', shirtL: '#ffffff',
+    hose: '#5c6170', hoseS: '#4a4e5b', hoseL: '#757b8c', schuh: '#2d2a3e', schuhAkzent: '#55586a',
+  },
   kundin: {
     haut: '#f3cfb3', hautS: '#dcb092', haar: '#e2b04a', haarL: '#f2cd78', frisur: 'bob', ohrring: '#ffffff',
     shirt: '#2bb3a3', shirtS: '#1f9486', shirtL: '#6fd6c9',
@@ -1092,4 +1098,20 @@ export function beutelD(x, y, { s = 1, farbe = '#e23d4d', rot = 0, id, versteckt
   return `<g${gid(id, versteckt)}><g transform="translate(${x} ${y}) rotate(${rot}) scale(${s})">
 ${st}<path d="M-130 -250 L130 -250 L140 0 Q0 20 -140 0 Z" fill="#dff1ff" fill-opacity=".45" stroke="${K}" stroke-width="5" stroke-linejoin="round"/>
 <rect x="-134" y="-262" width="268" height="20" rx="4" fill="#5fb84a" stroke="${K}" stroke-width="4"/></g></g>`;
+}
+
+// ---------- Duo-Format (2026-12-09) ----------
+// Große Mengenangabe („×12“) mit dicker Kontur, z. B. auf einem Stapel.
+export function mengeD(x, y, text, { s = 1, farbe = '#ffd23f', rot = -6, id, versteckt } = {}) {
+  return `<g${gid(id, versteckt)}><g transform="translate(${x} ${y}) rotate(${rot}) scale(${s})">
+<text x="0" y="0" text-anchor="middle" font-family="Inter" font-weight="900" font-size="150" fill="${farbe}" stroke="${K}" stroke-width="22" stroke-linejoin="round" paint-order="stroke">${text}</text></g></g>`;
+}
+
+// Markier-Moment: Kim hält dem Kumpel das Handy mit „@“ hin. Vollbild-Koordinaten, Motive zwischen y 600 und 1650.
+export function markierD({ x = 540, y = 1720, s = 1, id, versteckt, mundK = 'oh' } = {}) {
+  const handy = handyD(0, 0, `<rect x="-186" y="-374" width="372" height="760" fill="#fff"/><circle cx="0" cy="0" r="120" fill="#2d2a3e"/><text x="0" y="62" text-anchor="middle" font-family="Inter" font-weight="900" font-size="190" fill="#fff">@</text>`, { s: 0.42 });
+  return `<g${gid(id, versteckt)}><g transform="translate(${x} ${y}) scale(${s})">
+<g transform="translate(80 -720) rotate(6)">${handy}</g>
+${figurD('kumpel', { x: 260, y: 0, s: 1.05, pose: 'unten', mund: mundK, brauen: 'hoch', blick: -1 })}
+${figurD('macherin', { x: -240, y: 0, s: 1.05, pose: [[10, 8], [95, -10]], mund: 'lachen', blick: 1 })}</g></g></g>`;
 }
