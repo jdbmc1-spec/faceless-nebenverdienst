@@ -72,7 +72,6 @@ ${[-120, -40, 40, 120].map((cx) => `<line x1="${cx}" y1="${-Math.sqrt(190 * 190 
   return {
     layout: 'vollbild',
     tempo: 1.15,
-    sounds: false,
     titelbild: {
       zeile1: 'E-Scooter verlosen',
       zeile2: '3.000 € im Monat?',
@@ -90,6 +89,7 @@ ${Z.deutschlandband(540, 1650, 'DEUTSCHLAND-CHECK', { w: 860 })}</g>`,
         kapitel: 'DER SCOOTER', hook: true, preis: '−250 €', preisBei: '250',
         text: 'Du und dein *Kumpel* kaufen einen *E-Scooter*. *250 Euro*.',
         zoomPunkt: [540, 1200],
+        toene: [{ name: 'scooter', bei: 0 }],
         bild: () => `${strasse()}
 ${scooter(330, 1560, 0.95)}${Z.figurD('kumpel', { x: 330, y: 1560, s: 0.95, pose: 'zeigt', mund: 'lachen', brauen: 'hoch' })}
 ${Z.figurD('macherin', { x: 850, y: 1700, s: 1.0, pose: 'hueften', mund: 'lachen', blick: -1 })}
@@ -108,7 +108,7 @@ ${z('a2', text(-150, 180, '250 € VB', { gross: 60, anker: 'start', farbe: '#1f
         bild: () => `${voll('#ffe9d6')}<rect x="0" y="1580" width="1080" height="340" fill="#c9c4bb"/><line x1="0" y1="1580" x2="1080" y2="1580" stroke="${K}" stroke-width="6"/>
 ${speed(260, 1000)}${scooter(380, 1580, 1.1)}${Z.figurD('kumpel', { x: 380, y: 1580, s: 1.1, pose: 'zeigt', mund: 'lachen', brauen: 'hoch', blick: 1 })}
 ${Z.knall(820, 700, 'BRUMM!', { w: 320, h: 180, gross: 58, id: 'b3', versteckt: true })}`,
-        anim: [{ id: 'b3', typ: 'pop', bei: 'losfahren' }],
+        anim: [{ id: 'b3', typ: 'pop', bei: 'losfahren', ton: 'scooter' }],
       },
       {
         text: 'Nein. Ihr wollt ihn *verlosen*.',
@@ -253,7 +253,7 @@ ${z('g21', `<rect x="-150" y="250" width="300" height="70" rx="35" fill="#fff" s
       {
         text: '*Teilnehmer*: *einer*.',
         bild: () => screen('TEILNEHMER', '#2d2a3e', `${z('t22', text(0, 80, '1', { gross: 300, farbe: ROT }))}${text(0, -160, 'Teilnehmer', { gross: 44, farbe: '#9a938a' })}`, '#fff', '#dfe3ea'),
-        anim: [{ id: 't22', typ: 'pop', bei: 'einer', ton: 'fehler' }],
+        anim: [{ id: 't22', typ: 'pop', bei: 'einer', ton: 'zirpen' }],
       },
       {
         text: 'Dein *Kumpel*.',
@@ -267,7 +267,7 @@ ${z('h23', `${glitzer(250, 760, 1.4)}${glitzer(840, 700, 1.1)}${glitzer(880, 980
         bild: () => `${strasse()}
 ${Z.figurD('macherin', { x: 850, y: 1700, s: 1.0, pose: 'halten', mund: 'oh', brauen: 'besorgt', blick: -1 })}${losbox(890, 1390, 0.6)}
 <g id="f24">${scooter(330, 1560, 0.95, { schleife: true })}${Z.figurD('kumpel', { x: 330, y: 1560, s: 0.95, pose: 'zeigt', mund: 'lachen', brauen: 'hoch', blick: 1 })}</g>`,
-        anim: [{ id: 'f24', typ: 'schieb', bei: 'davon', x: 1000, dauer: 1.2, ease: 'power2.in' }],
+        anim: [{ id: 'f24', typ: 'schieb', bei: 'davon', x: 1000, dauer: 1.2, ease: 'power2.in', ton: 'scooter' }],
       },
     ],
   };

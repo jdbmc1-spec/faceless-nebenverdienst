@@ -124,5 +124,15 @@
     "prompt": "someone flops into an old spring armchair, loud creaky springs boing and squeak, short, no voice, no music",
     "dauer": 1.2,
     "lautstaerke": 0.55
+  },
+  "scooter": {
+    "prompt": "electric kick scooter accelerating past, high-pitched electric motor whirr rising, short, no voice, no music",
+    "dauer": 1.5,
+    "lautstaerke": 0.55
+  },
+  "zirpen": {
+    "prompt": "awkward silence, a few crickets chirping, short, no voice, no music",
+    "dauer": 1.5,
+    "lautstaerke": 0.5
   }
 }
