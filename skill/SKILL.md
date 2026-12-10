@@ -30,6 +30,7 @@ Das Vorbild liefert nur Tempo und Dramaturgie. Jedes Video braucht das eigene Ka
 - **Urteil-Stempel** („GOLDGRUBE“, „GEHT SO“, „FINGER WEG“) landet direkt auf diesem Bild, ohne eigenen Erklär-Satz. Danach kommt sofort die Pointe (Abschnitt 3, Punkt 8). Das Video endet nie auf Urteil und Erklärung.
 
 **Duo-Format (Feedback 2026-12-09, Testphase für die nächsten 3 Videos, Analyse in `references/referenz-duo.md`):** Jede Idee wird zu zweit umgesetzt: Kim und „dein Kumpel“.
+- **Duo ab Sekunde 0 (Feedback 2026-12-10, Analyse Entrümpeln):** Satz 1 beginnt mit „Du und dein Kumpel …“, Kim und der Kumpel sind ab Frame 0 beide im Bild. Fremde Auftraggeber (Tante, Nachbarin) erst ab Satz 2. Beim Entrümpeln-Video fiel „Kumpel“ erst bei Sekunde 14, da war schon über die Hälfte weg: 0 Shares, 0 Kommentare.
 - **Die Idee braucht wirklich zwei Leute** (einer trägt, einer sichert; einer im Kostüm, einer fotografiert). Wenn es allein genauso geht, ist es keine Duo-Idee.
 - **Der Kumpel bleibt leer:** `figurD('kumpel', …)`, weißes Shirt, kein Name, kein Charakter, höchstens 3–4 Auftritte. Jeder Zuschauer soll seinen eigenen Freund einsetzen.
 - **Erzählform:** „Du und dein Kumpel …“, spätestens ab Satz 2.

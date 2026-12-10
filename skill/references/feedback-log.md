@@ -13,6 +13,12 @@ Format je Eintrag:
 
 ---
 
+## 2026-12-10: Analyse Entrümpeln – Duo kam zu spät
+- Feedback (sinngemäß): Der Duo-Aufruf bzw. dass es zu zweit ist, kam viel zu spät; deshalb wieder keine Shares und Kommentare. Daten: 737 Aufrufe, 52 Likes (7,1 %, bester Wert bisher), 0 Kommentare, 0 Shares, 4 Saves, Ø 20,2 s (33 %), 13,97 % ganz angesehen, 1 Follower. Details in `videos/entruempeln/analyse.md`.
+- Regel: Immer „Du und dein Kumpel …“ in Satz 1 und beide Figuren ab Frame 0 im Bild; fremde Auftraggeber erst ab Satz 2.
+- Offen (vorgeschlagen, noch nicht freigegeben): Markier-Satz als Rolle („Markier den, der …“) in Sekunde 4–10; Kumpel-Abenteuer statt Familien-Anlässe; Streitfrage aus den ersten 15 s; Länge 45–55 s; Titelbild mit „zu zweit“.
+- Geändert in SKILL.md: Duo-Format (neuer erster Punkt)
+
 ## 2026-12-09: Duo-Format (Testphase) und Serie „Nachgerechnet“
 - Feedback (sinngemäß): Auf Duo-Business-Ideen umsteigen (mehr Shares, mehr Kommentare, weiter weg vom Vorbild). Dazu 3 Referenzvideos von @orangekappe analysiert; alle Vorschläge mit „Ja“ freigegeben.
 - Regel: Immer Duo-Ideen, die wirklich zwei Leute brauchen; „Du und dein Kumpel …“; neutraler Kumpel ohne Namen; ein begründeter Markier-Moment bei 25–35 %; Zahlen zu zweit, Deutschland-Check pro Kopf mit GbR-Hinweis; Mengen als „×12“-Bild; Beschreibung beginnt mit „Markier die Person, mit der du das machen würdest“. Neue Serie „Nachgerechnet“ für zweifelhafte virale Ideen. Nach 3 Videos auswerten.
