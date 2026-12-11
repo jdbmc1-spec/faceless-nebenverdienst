@@ -43,7 +43,8 @@ ${Z.figurD('macherin', { x: 860, y: 1700, s: 1.0, pose: 'hueften', mund: mundM, 
   return {
     layout: 'vollbild',
     tempo: 1.15,
-    sounds: false,
+    teppich: 'spannung',
+    stimme: { stability: 0.38, style: 0.45 },
     titelbild: {
       zeile1: 'Mystery-Boxen verkaufen',
       zeile2: '4.000 € im Monat?',
@@ -61,6 +62,7 @@ ${Z.deutschlandband(540, 1650, 'DEUTSCHLAND-CHECK', { w: 860 })}</g>`,
         kapitel: 'DIE BOXEN', hook: true, preis: '20 €', preisBei: '20',
         text: 'Du und dein *Kumpel* packen *100 Mystery-Boxen*. *20 Euro* das Stück.',
         zoomPunkt: [540, 1200],
+        toene: [{ name: 'boom', bei: 0 }],
         bild: () => `${zimmer()}${duo()}${stapel(540, 1620, 0.62, 4)}
 ${Z.etikett(540, 760, '20 € / BOX', { gross: 54, farbe: GOLD, id: 'e1', rot: -5 })}`,
         anim: [{ id: 'e1', typ: 'wackel', bei: 0, dauer: 2.8, grad: 5 }],
@@ -68,7 +70,7 @@ ${Z.etikett(540, 760, '20 € / BOX', { gross: 54, farbe: GOLD, id: 'e1', rot: -
       {
         text: 'In *einer*: ein *iPhone*.',
         bild: () => `${voll('#2d2a3e')}${box(540, 1600, 1.8, { offen: true, inhalt: z('i2', iphone(0, -290, 1.0)) })}`,
-        anim: [{ id: 'i2', typ: 'pop', bei: 'iPhone', ton: 'glitzer' }],
+        anim: [{ id: 'i2', typ: 'pop', bei: 'iPhone', ton: 'boom' }],
       },
       {
         text: 'In den anderen: *Socken*, *Ladekabel*, *Gummienten*.',
@@ -160,7 +162,7 @@ ${z('r14c', `${text(0, 70, '= 1.000 €', { gross: 70, farbe: '#1f9d55' })}${tex
 ${z('r15', `${text(0, -10, '= 4.000 €', { gross: 70, farbe: '#1f9d55' })}${text(0, 50, 'im Monat, zu zweit', { gross: 28, gewicht: 700, farbe: '#5b544c' })}`)}
 ${[0, 1, 2, 3].map((i) => box(-135 + i * 90, 320, 0.28)).join('')}`)}
 ${z('geld15', [[150, 700, -20], [930, 680, 15], [140, 1450, 10], [920, 1420, -12]].map(([x, y, r]) => Z.geldscheinD(x, y, '100 €', { rot: r, s: 0.8 })).join(''))}`,
-        anim: [{ id: 'r15', typ: 'pop', bei: '4.000', ton: 'kasse' }, { id: 'geld15', typ: 'pop', bei: 'Monat' }],
+        anim: [{ id: 'r15', typ: 'pop', bei: '4.000', ton: 'kasse' }, { id: 'r15', typ: 'zeige', bei: 'Monat', ton: 'riser' }, { id: 'geld15', typ: 'pop', bei: 'Monat' }],
       },
       // ---------- 05 DER HAKEN ----------
       {
@@ -168,10 +170,10 @@ ${z('geld15', [[150, 700, -20], [930, 680, 15], [140, 1450, 10], [920, 1420, -12
         text: '*Deutschland-Check*: Bezahlen für eine *Gewinnchance*? *Glücksspiel*. Ohne *Erlaubnis*: *Straftat*.',
         bild: () => checkHandy(checkZeilen(false)),
         anim: [
-          { id: 'c1', typ: 'pop', bei: 'Gewinnchance', ton: 'kritzel' },
-          { id: 'c2', typ: 'pop', bei: 'Glücksspiel', ton: 'kritzel' },
+          { id: 'c1', typ: 'pop', bei: 'Gewinnchance', ton: 'schluessel' },
+          { id: 'c2', typ: 'pop', bei: 'Glücksspiel', ton: 'boom' },
           { id: 'c3', typ: 'pop', bei: 'Erlaubnis', ton: 'kritzel' },
-          { id: 'c4', typ: 'pop', bei: 'Straftat', ton: 'fehler' },
+          { id: 'c4', typ: 'pop', bei: 'Straftat', ton: 'handschellen' },
         ],
       },
       {
@@ -179,7 +181,8 @@ ${z('geld15', [[150, 700, -20], [930, 680, 15], [140, 1450, 10], [920, 1420, -12
         bild: () => `${checkHandy(`${checkZeilen(true)}<line x1="-150" y1="150" x2="150" y2="150" stroke="${K}" stroke-width="5"/>
 ${z('r17', `${text(0, 236, '= 0 €', { gross: 80, farbe: ROT })}${text(0, 290, 'bis 2 Jahre Haft', { gross: 28, gewicht: 800, farbe: '#5b544c' })}`)}`)}
 ${Z.stempel(560, 1680, 'FINGER WEG', { gross: 84, farbe: ROT, rot: -10, id: 'st17', versteckt: true })}`,
-        anim: [{ id: 'r17', typ: 'pop', bei: '0' }, { id: 'st17', typ: 'pop', bei: 'Haft', von: 2, ton: 'stempel' }],
+        toene: [{ name: 'zelle', bei: 'Haft' }],
+        anim: [{ id: 'r17', typ: 'pop', bei: '0' }, { id: 'st17', typ: 'pop', bei: 'Wieder', von: 2, ton: 'stempel' }],
       },
       // ---------- 06 DIE SOCKEN ----------
       {

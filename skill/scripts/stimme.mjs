@@ -41,7 +41,7 @@ if (process.argv.includes('--probe')) { console.log(text); process.exit(0); } //
 const antwort = await fetch(`https://api.elevenlabs.io/v1/text-to-speech/${STIMME}?output_format=mp3_44100_128`, {
   method: 'POST',
   headers: { 'xi-api-key': key, 'Content-Type': 'application/json' },
-  body: JSON.stringify({ text, model_id: MODELL, voice_settings: { stability: 0.45, similarity_boost: 0.75, style: 0.3, speed: video.tempo ?? 1.08 } }),
+  body: JSON.stringify({ text, model_id: MODELL, voice_settings: { stability: 0.45, similarity_boost: 0.75, style: 0.3, ...(video.stimme || {}), speed: video.tempo ?? 1.08 } }),
 });
 if (!antwort.ok) throw new Error(`ElevenLabs ${antwort.status}: ${(await antwort.text()).replaceAll(key, '[KEY]')}`);
 fs.mkdirSync(ziel, { recursive: true });

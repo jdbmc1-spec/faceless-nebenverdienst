@@ -1,0 +1,1766 @@
+{
+ "language_code": "deu",
+ "language_probability": 1,
+ "text": "Du und dein Kumpel packen 100 Mystery Boxen, 20 Euro das Stück. In einer ein iPhone, in den anderen Socken, Ladekabel, Gummienten. Wert: 3 Euro pro Box. Einer packt, einer filmt. Markier den, der jede Überraschungseifigur aufhebt. Euer Video: Wer kriegt das iPhone? Alle 100 Boxen weg in einem Tag. Dein Nachbar kauft sieben. Alle filmen ihr Auspacken 99 Mal. Socken. Ein Mädchen aus Kiel kriegt das iPhone. 100 mal 20, 2.000 Euro minus Kram und iPhone. 1.000 Euro Gewinn. Jede Woche eine Runde, 4.000 Euro im Monat. Deutschland-Check: Bezahlen für eine Gewinnchance? Glücksspiel ohne Erlaubnis. Straftat. Bleiben 0 Euro. Wieder bis zu zwei Jahre Haft. Also Geld zurück an 100 Leute. Übrig bleiben 99 Paar Socken. Dein Kumpel weiß jetzt, was er zu Weihnachten verschenkt.",
+ "words": [
+  {
+   "text": "Du",
+   "start": 0.08,
+   "end": 0.18,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 0.18,
+   "end": 0.24,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "und",
+   "start": 0.24,
+   "end": 0.34,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 0.34,
+   "end": 0.38,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "dein",
+   "start": 0.38,
+   "end": 0.52,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 0.52,
+   "end": 0.56,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Kumpel",
+   "start": 0.56,
+   "end": 0.76,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 0.76,
+   "end": 0.82,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "packen",
+   "start": 0.82,
+   "end": 1.06,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 1.06,
+   "end": 1.12,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "100",
+   "start": 1.12,
+   "end": 1.46,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 1.46,
+   "end": 1.5,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Mystery",
+   "start": 1.5,
+   "end": 1.78,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 1.78,
+   "end": 1.84,
+   "type": "spacing",
+   "logprob": -0.91
+  },
+  {
+   "text": "Boxen,",
+   "start": 1.84,
+   "end": 2.14,
+   "type": "word",
+   "logprob": -0.47
+  },
+  {
+   "text": " ",
+   "start": 2.14,
+   "end": 2.42,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "20",
+   "start": 2.42,
+   "end": 2.76,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 2.76,
+   "end": 2.82,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Euro",
+   "start": 2.82,
+   "end": 2.96,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 2.96,
+   "end": 3,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "das",
+   "start": 3,
+   "end": 3.08,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 3.08,
+   "end": 3.16,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Stück.",
+   "start": 3.16,
+   "end": 3.36,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 3.36,
+   "end": 3.74,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "In",
+   "start": 3.74,
+   "end": 3.84,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 3.84,
+   "end": 3.9,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "einer",
+   "start": 3.9,
+   "end": 4.14,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 4.14,
+   "end": 4.42,
+   "type": "spacing",
+   "logprob": -0.23
+  },
+  {
+   "text": "ein",
+   "start": 4.42,
+   "end": 4.56,
+   "type": "word",
+   "logprob": -0.23
+  },
+  {
+   "text": " ",
+   "start": 4.56,
+   "end": 4.64,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "iPhone,",
+   "start": 4.64,
+   "end": 5,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 5,
+   "end": 5.46,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "in",
+   "start": 5.46,
+   "end": 5.54,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 5.54,
+   "end": 5.58,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "den",
+   "start": 5.58,
+   "end": 5.7,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 5.7,
+   "end": 5.76,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "anderen",
+   "start": 5.76,
+   "end": 6.08,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 6.08,
+   "end": 6.46,
+   "type": "spacing",
+   "logprob": -0.02
+  },
+  {
+   "text": "Socken,",
+   "start": 6.46,
+   "end": 6.76,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 6.76,
+   "end": 7.02,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Ladekabel,",
+   "start": 7.02,
+   "end": 7.6,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 7.6,
+   "end": 7.88,
+   "type": "spacing",
+   "logprob": -0.31
+  },
+  {
+   "text": "Gummienten.",
+   "start": 7.88,
+   "end": 8.48,
+   "type": "word",
+   "logprob": -0.04
+  },
+  {
+   "text": " ",
+   "start": 8.48,
+   "end": 8.86,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Wert:",
+   "start": 8.86,
+   "end": 9.1,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 9.1,
+   "end": 9.38,
+   "type": "spacing",
+   "logprob": -0.06
+  },
+  {
+   "text": "3",
+   "start": 9.38,
+   "end": 9.62,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 9.62,
+   "end": 9.68,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Euro",
+   "start": 9.68,
+   "end": 9.86,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 9.86,
+   "end": 9.92,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "pro",
+   "start": 9.92,
+   "end": 10.04,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 10.04,
+   "end": 10.06,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Box.",
+   "start": 10.06,
+   "end": 10.36,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 10.36,
+   "end": 10.7,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Einer",
+   "start": 10.7,
+   "end": 10.9,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 10.9,
+   "end": 10.96,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "packt,",
+   "start": 10.96,
+   "end": 11.2,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 11.2,
+   "end": 11.5,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "einer",
+   "start": 11.5,
+   "end": 11.7,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 11.7,
+   "end": 11.74,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "filmt.",
+   "start": 11.74,
+   "end": 11.98,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 11.98,
+   "end": 12.36,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Markier",
+   "start": 12.36,
+   "end": 12.64,
+   "type": "word",
+   "logprob": -0.01
+  },
+  {
+   "text": " ",
+   "start": 12.64,
+   "end": 12.7,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "den,",
+   "start": 12.7,
+   "end": 12.86,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 12.86,
+   "end": 13.12,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "der",
+   "start": 13.12,
+   "end": 13.28,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 13.28,
+   "end": 13.36,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "jede",
+   "start": 13.36,
+   "end": 13.58,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 13.58,
+   "end": 13.6,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Überraschungseifigur",
+   "start": 13.62,
+   "end": 14.54,
+   "type": "word",
+   "logprob": -0.08
+  },
+  {
+   "text": " ",
+   "start": 14.54,
+   "end": 14.6,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "aufhebt.",
+   "start": 14.6,
+   "end": 14.98,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 14.98,
+   "end": 15.34,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Euer",
+   "start": 15.34,
+   "end": 15.52,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 15.52,
+   "end": 15.58,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Video:",
+   "start": 15.58,
+   "end": 15.9,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 15.9,
+   "end": 16.36,
+   "type": "spacing",
+   "logprob": -0.03
+  },
+  {
+   "text": "Wer",
+   "start": 16.36,
+   "end": 16.5,
+   "type": "word",
+   "logprob": -0.03
+  },
+  {
+   "text": " ",
+   "start": 16.5,
+   "end": 16.56,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "kriegt",
+   "start": 16.56,
+   "end": 16.74,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 16.74,
+   "end": 16.78,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "das",
+   "start": 16.78,
+   "end": 16.9,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 16.9,
+   "end": 16.98,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "iPhone?",
+   "start": 16.98,
+   "end": 17.3,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 17.3,
+   "end": 17.66,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Alle",
+   "start": 17.66,
+   "end": 17.92,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 17.92,
+   "end": 17.98,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "100",
+   "start": 17.98,
+   "end": 18.24,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 18.24,
+   "end": 18.28,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Boxen",
+   "start": 18.28,
+   "end": 18.58,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 18.58,
+   "end": 18.84,
+   "type": "spacing",
+   "logprob": -0.01
+  },
+  {
+   "text": "weg",
+   "start": 18.84,
+   "end": 19,
+   "type": "word",
+   "logprob": -0.01
+  },
+  {
+   "text": " ",
+   "start": 19,
+   "end": 19.04,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "in",
+   "start": 19.04,
+   "end": 19.12,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 19.12,
+   "end": 19.16,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "einem",
+   "start": 19.16,
+   "end": 19.36,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 19.36,
+   "end": 19.4,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Tag.",
+   "start": 19.4,
+   "end": 19.62,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 19.62,
+   "end": 19.9,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Dein",
+   "start": 19.9,
+   "end": 20.04,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 20.04,
+   "end": 20.08,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Nachbar",
+   "start": 20.1,
+   "end": 20.36,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 20.36,
+   "end": 20.42,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "kauft",
+   "start": 20.42,
+   "end": 20.6,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 20.6,
+   "end": 20.64,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "sieben.",
+   "start": 20.64,
+   "end": 20.86,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 20.86,
+   "end": 21.26,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Alle",
+   "start": 21.26,
+   "end": 21.42,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 21.42,
+   "end": 21.5,
+   "type": "spacing",
+   "logprob": -0.01
+  },
+  {
+   "text": "filmen",
+   "start": 21.5,
+   "end": 21.74,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 21.74,
+   "end": 21.78,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "ihr",
+   "start": 21.78,
+   "end": 21.88,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 21.88,
+   "end": 21.9,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Auspacken",
+   "start": 21.9,
+   "end": 22.32,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 22.32,
+   "end": 22.62,
+   "type": "spacing",
+   "logprob": -0.31
+  },
+  {
+   "text": "99",
+   "start": 22.62,
+   "end": 23.04,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 23.04,
+   "end": 23.1,
+   "type": "spacing",
+   "logprob": -0.28
+  },
+  {
+   "text": "Mal.",
+   "start": 23.1,
+   "end": 23.32,
+   "type": "word",
+   "logprob": -0.21
+  },
+  {
+   "text": " ",
+   "start": 23.32,
+   "end": 23.62,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Socken.",
+   "start": 23.62,
+   "end": 23.9,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 23.9,
+   "end": 24.2,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Ein",
+   "start": 24.2,
+   "end": 24.32,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 24.32,
+   "end": 24.36,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Mädchen",
+   "start": 24.36,
+   "end": 24.64,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 24.64,
+   "end": 24.68,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "aus",
+   "start": 24.68,
+   "end": 24.8,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 24.8,
+   "end": 24.84,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Kiel",
+   "start": 24.84,
+   "end": 25.04,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 25.04,
+   "end": 25.08,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "kriegt",
+   "start": 25.08,
+   "end": 25.26,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 25.26,
+   "end": 25.3,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "das",
+   "start": 25.3,
+   "end": 25.42,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 25.42,
+   "end": 25.48,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "iPhone.",
+   "start": 25.48,
+   "end": 25.8,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 25.8,
+   "end": 26.2,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "100",
+   "start": 26.2,
+   "end": 26.52,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 26.52,
+   "end": 26.56,
+   "type": "spacing",
+   "logprob": -0.04
+  },
+  {
+   "text": "mal",
+   "start": 26.56,
+   "end": 26.72,
+   "type": "word",
+   "logprob": -0.04
+  },
+  {
+   "text": " ",
+   "start": 26.72,
+   "end": 26.78,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "20,",
+   "start": 26.78,
+   "end": 27.16,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 27.16,
+   "end": 27.34,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "2.000",
+   "start": 27.34,
+   "end": 27.78,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 27.78,
+   "end": 27.86,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Euro",
+   "start": 27.86,
+   "end": 28.06,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 28.06,
+   "end": 28.54,
+   "type": "spacing",
+   "logprob": -0.54
+  },
+  {
+   "text": "minus",
+   "start": 28.54,
+   "end": 28.78,
+   "type": "word",
+   "logprob": -0.54
+  },
+  {
+   "text": " ",
+   "start": 28.78,
+   "end": 28.86,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Kram",
+   "start": 28.86,
+   "end": 29.16,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 29.16,
+   "end": 29.4,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "und",
+   "start": 29.4,
+   "end": 29.52,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 29.52,
+   "end": 29.62,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "iPhone.",
+   "start": 29.62,
+   "end": 29.98,
+   "type": "word",
+   "logprob": -0.03
+  },
+  {
+   "text": " ",
+   "start": 29.98,
+   "end": 30.22,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "1.000",
+   "start": 30.32,
+   "end": 30.64,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 30.64,
+   "end": 30.72,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Euro",
+   "start": 30.72,
+   "end": 30.88,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 30.88,
+   "end": 30.92,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Gewinn.",
+   "start": 30.92,
+   "end": 31.18,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 31.18,
+   "end": 31.54,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Jede",
+   "start": 31.54,
+   "end": 31.72,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 31.72,
+   "end": 31.76,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Woche",
+   "start": 31.76,
+   "end": 31.92,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 31.92,
+   "end": 31.96,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "eine",
+   "start": 31.96,
+   "end": 32.1,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 32.1,
+   "end": 32.14,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Runde,",
+   "start": 32.14,
+   "end": 32.38,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 32.38,
+   "end": 32.58,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "4.000",
+   "start": 32.58,
+   "end": 32.96,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 32.96,
+   "end": 33.02,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Euro",
+   "start": 33.02,
+   "end": 33.18,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 33.18,
+   "end": 33.24,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "im",
+   "start": 33.24,
+   "end": 33.3,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 33.3,
+   "end": 33.32,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Monat.",
+   "start": 33.34,
+   "end": 33.6,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 33.6,
+   "end": 33.82,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Deutschland-Check:",
+   "start": 33.82,
+   "end": 34.42,
+   "type": "word",
+   "logprob": -0.04
+  },
+  {
+   "text": " ",
+   "start": 34.42,
+   "end": 34.6,
+   "type": "spacing",
+   "logprob": -0.08
+  },
+  {
+   "text": "Bezahlen",
+   "start": 34.6,
+   "end": 35.02,
+   "type": "word",
+   "logprob": -0.03
+  },
+  {
+   "text": " ",
+   "start": 35.02,
+   "end": 35.06,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "für",
+   "start": 35.06,
+   "end": 35.16,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 35.16,
+   "end": 35.2,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "eine",
+   "start": 35.2,
+   "end": 35.34,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 35.34,
+   "end": 35.38,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Gewinnchance?",
+   "start": 35.38,
+   "end": 35.88,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 35.88,
+   "end": 36.16,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Glücksspiel",
+   "start": 36.16,
+   "end": 36.64,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 36.64,
+   "end": 36.94,
+   "type": "spacing",
+   "logprob": -0.04
+  },
+  {
+   "text": "ohne",
+   "start": 36.94,
+   "end": 37.08,
+   "type": "word",
+   "logprob": -0.04
+  },
+  {
+   "text": " ",
+   "start": 37.08,
+   "end": 37.12,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Erlaubnis.",
+   "start": 37.12,
+   "end": 37.52,
+   "type": "word",
+   "logprob": -0.06
+  },
+  {
+   "text": " ",
+   "start": 37.52,
+   "end": 37.72,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Straftat.",
+   "start": 37.72,
+   "end": 38.24,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 38.24,
+   "end": 38.6,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Bleiben",
+   "start": 38.6,
+   "end": 38.86,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 38.86,
+   "end": 39.02,
+   "type": "spacing",
+   "logprob": -0.05
+  },
+  {
+   "text": "0",
+   "start": 39.02,
+   "end": 39.18,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 39.18,
+   "end": 39.26,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Euro.",
+   "start": 39.26,
+   "end": 39.5,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 39.5,
+   "end": 39.78,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Wieder",
+   "start": 39.78,
+   "end": 39.98,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 39.98,
+   "end": 40.02,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "bis",
+   "start": 40.02,
+   "end": 40.16,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 40.16,
+   "end": 40.2,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "zu",
+   "start": 40.2,
+   "end": 40.3,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 40.3,
+   "end": 40.38,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "zwei",
+   "start": 40.38,
+   "end": 40.58,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 40.58,
+   "end": 40.62,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Jahre",
+   "start": 40.62,
+   "end": 40.82,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 40.82,
+   "end": 40.86,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Haft.",
+   "start": 40.86,
+   "end": 41.08,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 41.08,
+   "end": 41.28,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Also",
+   "start": 41.28,
+   "end": 41.5,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 41.5,
+   "end": 41.8,
+   "type": "spacing",
+   "logprob": -0.01
+  },
+  {
+   "text": "Geld",
+   "start": 41.8,
+   "end": 41.96,
+   "type": "word",
+   "logprob": -0.01
+  },
+  {
+   "text": " ",
+   "start": 41.96,
+   "end": 42,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "zurück",
+   "start": 42,
+   "end": 42.28,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 42.28,
+   "end": 42.6,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "an",
+   "start": 42.6,
+   "end": 42.7,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 42.7,
+   "end": 42.72,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "100",
+   "start": 42.72,
+   "end": 43,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 43,
+   "end": 43.04,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Leute.",
+   "start": 43.04,
+   "end": 43.28,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 43.28,
+   "end": 43.68,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Übrig",
+   "start": 43.68,
+   "end": 43.9,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 43.9,
+   "end": 43.94,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "bleiben",
+   "start": 43.94,
+   "end": 44.16,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 44.16,
+   "end": 44.2,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "99",
+   "start": 44.2,
+   "end": 44.82,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 44.82,
+   "end": 44.88,
+   "type": "spacing",
+   "logprob": -0.02
+  },
+  {
+   "text": "Paar",
+   "start": 44.88,
+   "end": 45,
+   "type": "word",
+   "logprob": -0.02
+  },
+  {
+   "text": " ",
+   "start": 45,
+   "end": 45.04,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Socken.",
+   "start": 45.04,
+   "end": 45.3,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 45.3,
+   "end": 45.7,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Dein",
+   "start": 45.7,
+   "end": 45.84,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 45.84,
+   "end": 45.88,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Kumpel",
+   "start": 45.88,
+   "end": 46.1,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 46.1,
+   "end": 46.14,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "weiß",
+   "start": 46.14,
+   "end": 46.32,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 46.32,
+   "end": 46.36,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "jetzt,",
+   "start": 46.36,
+   "end": 46.52,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 46.52,
+   "end": 46.58,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "was",
+   "start": 46.58,
+   "end": 46.66,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 46.66,
+   "end": 46.7,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "er",
+   "start": 46.7,
+   "end": 46.76,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 46.76,
+   "end": 46.8,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "zu",
+   "start": 46.8,
+   "end": 46.88,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 46.88,
+   "end": 46.92,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Weihnachten",
+   "start": 46.92,
+   "end": 47.28,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 47.28,
+   "end": 47.3,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "verschenkt.",
+   "start": 47.3,
+   "end": 47.66,
+   "type": "word",
+   "logprob": 0
+  }
+ ],
+ "transcription_id": "KwXWxvao84TF9xqbaRRk",
+ "audio_duration_secs": 47.833125
+}

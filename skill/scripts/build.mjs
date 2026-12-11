@@ -178,9 +178,10 @@ if (video.sounds !== false && fs.existsSync(path.join(tonOrdner, 'katalog.json')
     fs.copyFileSync(path.join(tonOrdner, `${name}.mp3`), path.join(projekt, 'ton', `${name}.mp3`));
     return katalog[name];
   };
-  if (video.teppich !== false && katalog.teppich) {
-    const k = kopiere('teppich');
-    for (let t = 0, n = 0; t < gesamt; t += k.dauer, n++) audioHtml += `\n<audio id="teppich${n}" src="ton/teppich.mp3" data-start="${fmt(t)}" data-duration="${fmt(Math.min(k.dauer, gesamt - t))}" data-track-index="2" data-volume="${video.teppichLautstaerke ?? k.lautstaerke}"></audio>`;
+  const bett = typeof video.teppich === 'string' ? video.teppich : 'teppich'; // eigener Musik-Teppich je Video
+  if (video.teppich !== false && katalog[bett]) {
+    const k = kopiere(bett);
+    for (let t = 0, n = 0; t < gesamt; t += k.dauer, n++) audioHtml += `\n<audio id="teppich${n}" src="ton/${bett}.mp3" data-start="${fmt(t)}" data-duration="${fmt(Math.min(k.dauer, gesamt - t))}" data-track-index="2" data-volume="${video.teppichLautstaerke ?? k.lautstaerke}"></audio>`;
   }
   toene.sort((a, b) => a.t - b.t);
   const zuletzt = {};

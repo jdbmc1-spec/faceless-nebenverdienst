@@ -134,5 +134,36 @@
     "prompt": "awkward silence, a few crickets chirping, short, no voice, no music",
     "dauer": 1.5,
     "lautstaerke": 0.5
+  },
+  "spannung": {
+    "prompt": "dark suspenseful true crime documentary music bed, low pulsing synth drone, subtle ticking clock, tense, loopable, no voice",
+    "dauer": 22,
+    "lautstaerke": 0.03,
+    "loop": true
+  },
+  "boom": {
+    "prompt": "deep cinematic bass hit, dramatic trailer boom impact, short, no voice, no music",
+    "dauer": 1.5,
+    "lautstaerke": 0.45
+  },
+  "zelle": {
+    "prompt": "heavy metal prison cell door slams shut with a loud echoing clang in a concrete corridor, no voice, no music",
+    "dauer": 2.0,
+    "lautstaerke": 0.65
+  },
+  "handschellen": {
+    "prompt": "handcuffs ratcheting and clicking shut, close up, short, no voice, no music",
+    "dauer": 1.0,
+    "lautstaerke": 0.6
+  },
+  "schluessel": {
+    "prompt": "prison guard key ring jangling, keys rattling, short, no voice, no music",
+    "dauer": 1.2,
+    "lautstaerke": 0.5
+  },
+  "riser": {
+    "prompt": "short tense cinematic riser building suspense, whoosh rising, no voice, no music",
+    "dauer": 1.8,
+    "lautstaerke": 0.35
   }
 }

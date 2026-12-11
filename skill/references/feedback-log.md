@@ -13,6 +13,12 @@ Format je Eintrag:
 
 ---
 
+## 2026-12-11: Stimme und Sounds wie die „Gefängnisserie“
+- Feedback (sinngemäß): Bei Stimme und Soundeffekten an der Gefängnisserie orientieren, die macht das sehr gut.
+- Regel: Für „Nachgerechnet“-Folgen Spannungs-Sound statt fröhlichem Teppich (Details SKILL.md 10, Punkt 4c). Deutung ohne Referenz-Link: dunkler True-Crime-Stil mit Bass-Schlägen, Handschellen, Zellentür. Bestätigung bzw. Link zur Serie steht noch aus.
+- Außerdem gefunden: Stempel lag beim Scooter auf dem letzten Wort und war nur ca. 0,1 s sichtbar; neue Regel 4d.
+- Geändert in SKILL.md: Abschnitt 10 (4c, 4d)
+
 ## 2026-12-11: Analyse Scooter – Nachgerechnet mit Rechts-Haken ist das stärkste Format
 - Feedback (sinngemäß): Hat ziemlich gut geklappt, vor allem die Idee und die Shares, auch die Watchtime und das Zu-Ende-Schauen. Lehren mitnehmen. Daten: 4.108 Aufrufe, 142 Likes, 3 Kommentare, 37 Shares, 21 Saves, Ø 23,4 s (43 %), 24,24 % ganz angesehen, 2 Follower, 98,6 % „Für dich“. Details in `videos/scooter/analyse.md`.
 - Regel: Beibehalten und bevorzugen: „Nachgerechnet“ mit bekannter Netz-Idee, steigenden Zahlen und überraschendem Rechts-Haken im Deutschland-Check. Bestätigt und übernommen: Duo ab Sekunde 0, Markier-Satz als Rolle bei ca. 25 %, Pin-Frage zu etwas aus den ersten 15 s, Länge 50–55 s. Nach einem starken Video innerhalb von 2–3 Tagen nachlegen.
