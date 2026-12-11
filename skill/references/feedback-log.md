@@ -13,6 +13,11 @@ Format je Eintrag:
 
 ---
 
+## 2026-12-11: Analyse Scooter – Nachgerechnet mit Rechts-Haken ist das stärkste Format
+- Feedback (sinngemäß): Hat ziemlich gut geklappt, vor allem die Idee und die Shares, auch die Watchtime und das Zu-Ende-Schauen. Lehren mitnehmen. Daten: 4.108 Aufrufe, 142 Likes, 3 Kommentare, 37 Shares, 21 Saves, Ø 23,4 s (43 %), 24,24 % ganz angesehen, 2 Follower, 98,6 % „Für dich“. Details in `videos/scooter/analyse.md`.
+- Regel: Beibehalten und bevorzugen: „Nachgerechnet“ mit bekannter Netz-Idee, steigenden Zahlen und überraschendem Rechts-Haken im Deutschland-Check. Bestätigt und übernommen: Duo ab Sekunde 0, Markier-Satz als Rolle bei ca. 25 %, Pin-Frage zu etwas aus den ersten 15 s, Länge 50–55 s. Nach einem starken Video innerhalb von 2–3 Tagen nachlegen.
+- Geändert in SKILL.md: Duo-Format (drei neue Punkte), Abschnitt 8 (neuer Punkt vor „Nachgerechnet“)
+
 ## 2026-12-10: Analyse Entrümpeln – Duo kam zu spät
 - Feedback (sinngemäß): Der Duo-Aufruf bzw. dass es zu zweit ist, kam viel zu spät; deshalb wieder keine Shares und Kommentare. Daten: 737 Aufrufe, 52 Likes (7,1 %, bester Wert bisher), 0 Kommentare, 0 Shares, 4 Saves, Ø 20,2 s (33 %), 13,97 % ganz angesehen, 1 Follower. Details in `videos/entruempeln/analyse.md`.
 - Regel: Immer „Du und dein Kumpel …“ in Satz 1 und beide Figuren ab Frame 0 im Bild; fremde Auftraggeber erst ab Satz 2.

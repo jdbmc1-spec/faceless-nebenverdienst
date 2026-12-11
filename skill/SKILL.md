@@ -37,7 +37,10 @@ Das Vorbild liefert nur Tempo und Dramaturgie. Jedes Video braucht das eigene Ka
 - **Markier-Moment bei 25–35 % des Videos:** ein Satz, aus der Geschichte begründet („Allein schaffst du das nicht. Markier jetzt deinen Kumpel.“). Bild: `markierD()` (Kim hält dem Kumpel das Handy mit „@“ hin). Das ist die einzige Aufforderung im Video.
 - **Zahlen zu zweit:** Umsatz und Endzahl gelten für beide zusammen. Im Deutschland-Check wird ehrlich pro Kopf gerechnet. Fester Fakt dazu: Wer zu zweit Geld verdient, ist automatisch eine GbR (auch ohne Vertrag).
 - **Schluss:** Die Pointe trifft beide oder entsteht zwischen beiden.
-- Nach 3 Videos Shares und Kommentare pro View mit Eiskratzen, Weihnachtsmann und Lego vergleichen und dann entscheiden.
+- **Markier-Satz als Rolle (bestätigt 2026-12-11):** „Markier den, der immer Nieten zieht.“ statt „Markier deinen Kumpel“, bei ca. 25 % des Videos.
+- **Pin-Frage zu etwas aus den ersten 15 Sekunden (bestätigt 2026-12-11)**, nicht zur Pointe. Für mehr Kommentare lieber nach eigenen Erlebnissen fragen („Hast du schon mal bei so einer Verlosung mitgemacht?“).
+- **Länge 50–55 s (bestätigt 2026-12-11).**
+- Zwischenstand Duo-Test: Entrümpeln (Duo zu spät) 0 Shares, Scooter (Duo ab Sekunde 0) 37 Shares. Duo-Format bleibt.
 
 ## 1. Länge und Tempo
 
@@ -139,6 +142,7 @@ Gute Themen haben alle vier Merkmale:
 4. **Ein sichtbares Bild** für den Hook, das man in 1 Sekunde versteht.
 - **Beibehalten (2026-12-03):** Saisonale Themen mit typisch deutscher Regel bevorzugen (Räumpflicht, Pfand, Friedhofssatzung).
 - **Duo-Pflicht (2026-12-09):** Die Idee braucht zwei Leute (siehe Duo-Format oben).
+- **Nachgerechnet mit Rechts-Haken = stärkstes Format (Feedback 2026-12-11, Analyse Scooter: 4.108 Aufrufe, 37 Shares, 24 % ganz angesehen, jeweils Bestwert):** Bauplan: bekannte Netz-Idee, die nach leichtem Geld klingt, mit Alltagsgegenstand → Zahlen steigen sichtbar (z. B. 250 € → 1.000 € → 3.000 €) → Deutschland-Check kippt alles mit einem überraschenden, wahren Haken (Verbot, Strafe, Genehmigung) → ehrliche Zahl → Pointe zwischen beiden. Der Haken ist der Teil-Grund („Das muss mein Kumpel wissen“). Bevorzugt solche Ideen auswählen.
 - **Serie „Nachgerechnet“ (2026-12-09):** Bekannte, zweifelhafte Ideen aus dem Netz ehrlich nachrechnen („Gold aus alten Handys: 700 €?“). Absurde Ideen bringen Kommentare; wir zeigen die Idee, wie sie versprochen wird, und rechnen sie dann ehrlich nach. Nie zu Strafbarem oder Gefährlichem anleiten; der Stempel ist dann meist „FINGER WEG“.
 Rein abstrakte Finanz-Themen (Investieren, Aktien, Immobilien allgemein) nur mit einem sehr konkreten Bild im ersten Satz.
 
