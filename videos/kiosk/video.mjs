@@ -55,6 +55,15 @@ ${snackmix(0, -250, 1)}
 <path d="M-150 -280 C-150 -310 150 -310 150 -280" fill="#2f59b0" stroke="${K}" stroke-width="5"/>
 <rect x="-110" y="-150" width="220" height="130" rx="30" fill="#2f59b0" stroke="${K}" stroke-width="5"/><path d="M-90 -110 H90" stroke="${GOLD}" stroke-width="6"/>
 <path d="M120 -260 C110 -170 120 -80 140 -20" stroke="#2f59b0" stroke-width="16" fill="none"/></g>`;
+  // Snackautomat, leer. Ursprung = Mitte unten.
+  const automat = (x, y, s = 1) => `<g transform="translate(${x} ${y}) scale(${s})">
+<ellipse cx="0" cy="8" rx="230" ry="20" fill="#000" opacity=".15"/>
+<rect x="-210" y="-900" width="420" height="900" rx="20" fill="${ROT}" stroke="${K}" stroke-width="6"/>
+<rect x="-180" y="-860" width="270" height="620" rx="10" fill="#cfe6f6" stroke="${K}" stroke-width="5"/>
+${[0, 1, 2, 3].map((r) => [0, 1, 2].map((c) => `<path d="M${-160 + c * 85} ${-760 + r * 140} q10 -20 20 0 t20 0 t20 0" fill="none" stroke="#8a8f9e" stroke-width="5"/>`).join('')).join('')}
+<rect x="110" y="-860" width="80" height="300" rx="8" fill="#2d2a3e"/>${[0, 1, 2, 3].map((r) => [0, 1].map((c) => `<rect x="${120 + c * 34}" y="${-840 + r * 44}" width="26" height="30" rx="4" fill="#d9dce4"/>`).join('')).join('')}
+<rect x="130" y="-520" width="40" height="70" rx="6" fill="#2d2a3e"/><rect x="146" y="-510" width="8" height="50" fill="${GOLD}"/>
+<rect x="-180" y="-200" width="270" height="110" rx="8" fill="#2d2a3e"/>${text(-45, -40, 'SNACKS', { gross: 46, farbe: '#fff' })}</g>`;
   // Kiosk-Theke der Schülerfirma
   const theke = (x, y, { schild = 'SCHÜLERFIRMA' } = {}) => `<g transform="translate(${x} ${y})">
 <rect x="-420" y="-700" width="840" height="90" fill="#fff" stroke="${K}" stroke-width="6"/>${[0, 1, 2, 3, 4, 5, 6].map((i) => `<rect x="${-420 + i * 120}" y="-700" width="60" height="90" fill="${ROT}"/>`).join('')}
@@ -103,12 +112,30 @@ ${rucksack(540, 1640, 1.0)}
 ${Z.deutschlandband(540, 1650, 'DEUTSCHLAND-CHECK', { w: 860 })}</g>`,
     },
     szenen: [
-      // ---------- 01 DER RUCKSACK ----------
+      // ---------- 01 DER AUTOMAT (szenischer Einstieg, Feedback 2026-12-12) ----------
       {
-        kapitel: 'DER RUCKSACK', hook: true, preis: '2 €', preisBei: '2',
-        text: 'Du und dein *Kumpel* verkaufen *Snacks* aus dem *Rucksack*. *2 Euro* das Stück.',
-        zoomPunkt: [540, 1300],
-        toene: [{ name: 'boom', bei: 0 }],
+        kapitel: 'DER AUTOMAT', hook: true,
+        text: '*Klack.* Der *Automat* frisst deine letzte *Münze*. Dein *Kumpel* tritt dagegen.',
+        zoomPunkt: [540, 1200],
+        toene: [{ name: 'boom', bei: 0 }, { name: 'deckel', bei: 0.05 }],
+        bild: () => `${flur()}<g id="a1">${automat(560, 1640, 1.0)}</g>
+${Z.figurD('macherin', { x: 900, y: 1720, s: 0.95, pose: 'ratlos', mund: 'oh', brauen: 'hoch', blick: -1 })}
+${Z.figurD('kumpel', { x: 200, y: 1720, s: 0.95, pose: 'zeigt', mund: 'skeptisch', blick: 1 })}
+${Z.knall(560, 700, 'KLACK!', { w: 380, h: 200, gross: 70, id: 'k1x' })}
+${z('m1', `<circle cx="710" cy="1000" r="30" fill="${GOLD}" stroke="${K}" stroke-width="5"/>${text(710, 1012, '€', { gross: 34 })}`)}`,
+        anim: [{ id: 'k1x', typ: 'wackel', bei: 0, dauer: 0.8, grad: 6 }, { id: 'm1', typ: 'pop', bei: 'Münze', ton: 'fehler' }, { id: 'a1', typ: 'wackel', bei: 'tritt', dauer: 0.7, grad: 3, ton: 'boom' }],
+      },
+      {
+        text: 'Die *halbe Schule* steht davor. *Leer*.',
+        bild: () => `${flur()}${automat(540, 1500, 0.9)}
+${[[120, '#5fa86a', '#6b3e26'], [330, '#e23d4d', '#e2b04a'], [750, '#7b4fd6', '#2a1e18'], [960, '#2bb3a3', '#8a5a3a']].map(([x, sh, h], i) => Z.kindD(x, 1840, { s: 0.85, shirt: sh, haar: h, mund: i % 2 ? 'oh' : 'flach', brauen: 'hoch', pose: 'ratlos', blick: x > 540 ? -1 : 1, zopf: i % 2 === 1 })).join('')}
+${Z.stempel(540, 1000, 'LEER', { gross: 120, rot: -10, id: 'l2', versteckt: true })}`,
+        anim: [{ id: 'l2', typ: 'pop', bei: 'Schule', ton: 'stempel' }],
+      },
+      // ---------- 02 DER RUCKSACK ----------
+      {
+        kapitel: 'DER RUCKSACK', preis: '2 €', preisBei: '2',
+        text: 'Am nächsten Tag: euer *Rucksack*. *2 Euro* das Stück.',
         bild: () => `${schulhof()}
 ${Z.figurD('kumpel', { x: 230, y: 1700, s: 1.0, pose: 'hueften', mund: 'lachen', brauen: 'hoch', blick: 1 })}
 ${Z.figurD('macherin', { x: 860, y: 1700, s: 1.0, pose: 'hueften', mund: 'lachen', blick: -1 })}

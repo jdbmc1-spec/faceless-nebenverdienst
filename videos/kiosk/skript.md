@@ -6,13 +6,15 @@ Bauplan „Nachgerechnet mit Rechts-Haken“ (2026-12-11) plus die Ben-Analyse v
 - Cleverer Geschäftszug: Vorbestellen im Klassenchat, damit nichts übrig bleibt.
 - Kostenkarte mit Posten.
 
-Duo ab Sekunde 0, Markier-Satz bei ca. 25 %. Stumm-Schätzung 52,6 s, 140 Wörter.
+Szenischer Einstieg (Feedback 2026-12-12, nachträglich eingebaut): Die Stimme der ersten 8,6 s ist neu, ab „Im Großmarkt“ ist es die alte Aufnahme. Duo ab Sekunde 0, Markier-Satz bei ca. 25 %. Mit Ton 55,6 s. Stumm-Schätzung 52,6 s, 140 Wörter.
 
 ## Skript
 
 | Kapitel | Text | Bild | Preis |
 |---|---|---|---|
-| 01 DER RUCKSACK | Du und dein Kumpel verkaufen Snacks aus dem Rucksack. 2 Euro das Stück. | Bild 0: beide auf dem Schulhof, dazwischen ein Rucksack voller Chips und Eistee, Schild „2 € / STÜCK“ | 2 € |
+| 01 DER AUTOMAT | Klack. Der Automat frisst deine letzte Münze. Dein Kumpel tritt dagegen. | Bild 0: beide am leeren Snackautomaten im Schulflur, „KLACK!“, Münze, Automat wackelt | |
+| | Die halbe Schule steht davor. Leer. | Ratlose Kinder, Stempel „LEER“ | |
+| 02 DER RUCKSACK | Am nächsten Tag: euer Rucksack. 2 Euro das Stück. | Beide auf dem Schulhof, Rucksack voller Chips und Eistee, Schild „2 € / STÜCK“ | 2 € |
 | | Im Großmarkt kostet einer 80 Cent. | Karton mit Chips, Knall „0,80 €“ | |
 | | Große Pause: 40 Stück weg. | Kinder jubeln um Kim, „×40“ (Pausenklingel) | |
 | 02 DER SCHULHOF | Einer verkauft. Einer passt auf, ob ein Lehrer kommt. | Kim verkauft, Kumpel guckt, hinten in der Tür eine Lehrerin, „LEHRER?“ | |
