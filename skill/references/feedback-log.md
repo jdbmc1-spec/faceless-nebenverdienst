@@ -13,6 +13,11 @@ Format je Eintrag:
 
 ---
 
+## 2026-12-12: Szenischer Einstieg wie in den Referenzvideos
+- Feedback (sinngemäß): Die Referenzvideos starten alle mit einem szenischen Einstieg. Das haben wir wieder nicht beachtet. Beim Kiosk-Video bleibt es so, ab dem nächsten Video wird es umgesetzt.
+- Regel: Satz 1 ist immer eine Szene, in der gerade etwas passiert (Ereignis, Geräusch, Person mit Problem), nie eine Geschäftsbeschreibung („Du und dein Kumpel verkaufen …“). Das Geschäft folgt erst in Satz 2–3. Das Duo ist trotzdem ab Sekunde 0 im Bild und Teil der Szene.
+- Geändert in SKILL.md: Abschnitt 2 (neuer erster Punkt, ersetzt „nie mit einem fremden Namen“)
+
 ## 2026-12-11: Stimme und Sounds wie die „Gefängnisserie“
 - Feedback (sinngemäß): Bei Stimme und Soundeffekten an der Gefängnisserie orientieren, die macht das sehr gut.
 - Regel: Für „Nachgerechnet“-Folgen Spannungs-Sound statt fröhlichem Teppich (Details SKILL.md 10, Punkt 4c). Deutung ohne Referenz-Link: dunkler True-Crime-Stil mit Bass-Schlägen, Handschellen, Zellentür. Bestätigung bzw. Link zur Serie steht noch aus.
