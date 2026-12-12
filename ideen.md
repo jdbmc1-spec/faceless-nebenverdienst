@@ -120,6 +120,6 @@ Bauplan wie beim Scooter (Analyse `videos/scooter/analyse.md`): bekannte Netz-Id
 | 9 | **Festival-Shuttle im eigenen Auto** | ab Frühjahr | „Du und dein Kumpel fahren Leute zum Festival. 30 Euro pro Kopf.“ | 4 Leute × 2 Fahrten × 30 € = 240 € pro Wochenende | Mitnehmen gegen Geld nur bis zu den Fahrtkosten; mehr ist genehmigungspflichtige Personenbeförderung (Bußgeld, Versicherung kann bei Unfall zurückfordern) | FINGER WEG | „Markier den, der auf jeder Fahrt die Musik aussucht.“ | Am Festival: Ihr habt selbst keine Tickets | „Würdest du bei Fremden zum Festival mitfahren?“ | 7 |
 | 10 | **5-Sterne-Bewertungen schreiben** | ganzjährig | „Du und dein Kumpel schreiben Bewertungen. 5 Euro pro Stern-Text.“ | 20 am Tag = 100 €, 2.000 € im Monat | Gekaufte Bewertungen sind irreführende Werbung (UWG), Plattformen sperren Konten, Abmahnung möglich; seit 2022 müssen Shops prüfen, ob Bewertungen echt sind | FINGER WEG | „Markier den, der jedem Döner 5 Sterne gibt.“ | Die erste echte Bewertung: 1 Stern, von deinem Kumpel | „Liest du Bewertungen, bevor du etwas kaufst?“ | 7 |
 
-**Vom Nutzer vorgemerkt (11.12.):** 7 (Kiosk in der Schule) kommt nach den Mystery-Boxen dran.
+**Vom Nutzer vorgemerkt (11.12.):** 7 (Kiosk in der Schule) kommt nach den Mystery-Boxen dran. Umgesetzt als Folge 11 (12.12.).
 
 **Empfehlung:** 1 (Mystery-Boxen) sofort als Nächstes, weil sie dem Scooter am nächsten ist und die gleichen Leute erreicht (Teil 2). Danach 2 (Böller) um den 20.–27.12., solange es aktuell ist. 3 (Schenkkreis) als nächstes Thema ohne Datum.
