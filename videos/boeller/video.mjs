@@ -104,7 +104,7 @@ ${Z.knall(540, 720, 'RUMMS!', { w: 480, h: 240, gross: 76, id: 'r4' })}`,
         anim: [{ id: 'r4', typ: 'wackel', bei: 'Rumms', dauer: 1.0, grad: 6 }],
       },
       {
-        text: '*Markier* den, der an Silvester immer zu früh *zündet*.',
+        text: '*Markier* den, mit dem du an *Silvester* übertreiben willst.',
         bild: () => `${voll('#e3eef6')}${Z.markierD({ y: 1700 })}
 ${z('u5', `${rakete(860, 760, 0.7, 20)}${funken(900, 620, 70, GOLD)}`)}`,
         anim: [{ id: 'u5', typ: 'pop', bei: 'Silvester', ton: 'zirpen' }],

@@ -49,7 +49,7 @@ Danach: Einkauf auf dem Polenmarkt → Verkauf in der Straße → Rechnung → C
 | | „Bringt ihr mir welche mit? Ich zahl das Dreifache.“ | Krause nah mit Geldschein, Sprechblase | |
 | 02 DIE FAHRT | Du und dein Kumpel fahren nach Polen. 300 Euro für die starken. | Auto auf der Landstraße, Schild „POLSKA“ | 300 € |
 | | Rumms. Der Kofferraum geht nicht mehr zu. | Kumpel drückt den Kofferraum mit dem Knie zu, Kartons quellen raus | |
-| | Markier den, der an Silvester immer zu früh zündet. | `markierD` mit Rakete | |
+| | Markier den, mit dem du an Silvester übertreiben willst. | `markierD` mit Rakete | |
 | 03 DER VERKAUF | Herr Krause nimmt zehn. Und bestellt für seinen Kegelverein mit. | Krause, Liste „KEGELVEREIN ×20“ | |
 | | Euer Trick: eine Sammelliste für den ganzen Verein. | Liste „SAMMELLISTE Kegelverein“ am Vereinsbrett, „+20“ | |
 | | Weg an einem Abend. Der Verein will Nachschub. | Leerer Kofferraum, Balken 30 / 30, Stempel WEG, „NOCHMAL 30?“ | |
