@@ -13,6 +13,11 @@ Format je Eintrag:
 
 ---
 
+## 2026-12-12: vidIQ – Hook in drei Stücken
+- Feedback (vidIQ, vom Nutzer weitergegeben): „Der Automat frisst deine letzte Münze“ erschien in den ersten 3 Sekunden in drei einzelnen Untertitel-Stücken. Besser: den ganzen Hook auf einmal zeigen oder kürzer fassen.
+- Regel: Der Hook steht ab Frame 0 komplett als ein Untertitel. Ein Geräusch-Wort davor gehört dazu. Hook höchstens ca. 8 Wörter.
+- Geändert in SKILL.md: Abschnitt 2; `build.mjs` (Hook-Gruppe endet erst ab 3 Wörtern)
+
 ## 2026-12-12: Szenischer Einstieg wie in den Referenzvideos
 - Feedback (sinngemäß): Die Referenzvideos starten alle mit einem szenischen Einstieg. Das haben wir wieder nicht beachtet. Beim Kiosk-Video bleibt es so, ab dem nächsten Video wird es umgesetzt.
 - Regel: Satz 1 ist immer eine Szene, in der gerade etwas passiert (Ereignis, Geräusch, Person mit Problem), nie eine Geschäftsbeschreibung („Du und dein Kumpel verkaufen …“). Das Geschäft folgt erst in Satz 2–3. Das Duo ist trotzdem ab Sekunde 0 im Bild und Teil der Szene.

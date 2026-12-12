@@ -1,7 +1,7 @@
 {
   "version": 1,
   "historyId": "d44b40f1-6480-4361-bf5a-62b7ff67956e",
-  "currentRevision": "72abe1b7-7d01-47e3-8e6a-82649c9f3b33",
+  "currentRevision": "a62f9352-bb8e-4fab-b77b-1f44d2e06ea0",
   "pendingChanges": false,
   "files": {
     "gsap.min.js": {
@@ -13,8 +13,8 @@
       "content": "/root/.cache/hyperframes/history/d44b40f1-6480-4361-bf5a-62b7ff67956e/blobs/ca/ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
     },
     "index.html": {
-      "hash": "876727aaf9b594a1b734bb4f79c24285e84eb50d8e30a819742215eacc9027e8",
-      "content": "/root/.cache/hyperframes/history/d44b40f1-6480-4361-bf5a-62b7ff67956e/blobs/87/876727aaf9b594a1b734bb4f79c24285e84eb50d8e30a819742215eacc9027e8"
+      "hash": "a34daf2c6f8adf46a1704054aa58a64fafddb1d9ef74d562e725241930e750c0",
+      "content": "/root/.cache/hyperframes/history/d44b40f1-6480-4361-bf5a-62b7ff67956e/blobs/a3/a34daf2c6f8adf46a1704054aa58a64fafddb1d9ef74d562e725241930e750c0"
     },
     "ton/boom.mp3": {
       "hash": "9f5f115cb1cdf3e2e7c890b26f35419990e5365aa3f1ca3f7a8c38755650760b",
@@ -147,6 +147,21 @@
         "ton/voice.mp3": {
           "before": "/root/.cache/hyperframes/history/d44b40f1-6480-4361-bf5a-62b7ff67956e/blobs/3a/3a7888e2c3c52eecccb798a07534b3beb01dab4bc30122fc03b0e253ee7a565b",
           "after": "/root/.cache/hyperframes/history/d44b40f1-6480-4361-bf5a-62b7ff67956e/blobs/21/2112d1ad3170d64fb0b718786824f9678e3ffd7a773afb1294a5430c74fd5ed2"
+        }
+      }
+    },
+    "a62f9352-bb8e-4fab-b77b-1f44d2e06ea0": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797110347626,
+      "endedAt": 1797110347630,
+      "files": {
+        "index.html": {
+          "before": "/root/.cache/hyperframes/history/d44b40f1-6480-4361-bf5a-62b7ff67956e/blobs/87/876727aaf9b594a1b734bb4f79c24285e84eb50d8e30a819742215eacc9027e8",
+          "after": "/root/.cache/hyperframes/history/d44b40f1-6480-4361-bf5a-62b7ff67956e/blobs/a3/a34daf2c6f8adf46a1704054aa58a64fafddb1d9ef74d562e725241930e750c0"
         }
       }
     }
@@ -630,15 +645,15 @@
   },
   "renders": {
     "latest": {
-      "id": "6efe08ac-17a3-4a4a-9033-862b490792e2",
-      "completedAt": 1797087741608,
+      "id": "efba2c35-6e76-405f-9353-10c667cfd585",
+      "completedAt": 1797110548315,
       "output": "/home/user/faceless-nebenverdienst/videos/kiosk/kiosk-ton.mp4",
       "status": "completed",
-      "revision": "72abe1b7-7d01-47e3-8e6a-82649c9f3b33"
+      "revision": "a62f9352-bb8e-4fab-b77b-1f44d2e06ea0"
     },
     "retainedRevisions": [
-      "72abe1b7-7d01-47e3-8e6a-82649c9f3b33",
-      "435e79ca-c830-4ba4-a110-3a5d4ba33f59"
+      "a62f9352-bb8e-4fab-b77b-1f44d2e06ea0",
+      "72abe1b7-7d01-47e3-8e6a-82649c9f3b33"
     ]
   },
   "pendingArtifactCleanup": []
