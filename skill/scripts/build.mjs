@@ -200,9 +200,15 @@ if (video.sounds !== false && fs.existsSync(path.join(tonOrdner, 'katalog.json')
 let dreiKopf = '', dreiCanvas = '', dreiSkript = '';
 if (video.drei) {
   for (const f of ['three.js', 'RoundedBoxGeometry.js']) fs.copyFileSync(path.join(hier, '../lib/three', f), path.join(projekt, f));
+  fs.cpSync(path.join(hier, '../lib/three/addons'), path.join(projekt, 'addons'), { recursive: true });
   fs.copyFileSync(video.drei, path.join(projekt, 'drei.mjs'));
-  dreiKopf = `<script type="importmap">{"imports":{"three":"./three.js"}}</script><style>.szene{background:transparent}#drei{position:absolute;inset:0}</style>`;
+  dreiKopf = `<script type="importmap">{"imports":{"three":"./three.js","three/addons/":"./addons/"}}</script><style>.szene{background:transparent}#drei{position:absolute;inset:0}</style>`;
   dreiCanvas = '<canvas id="drei" width="1080" height="1920"></canvas>';
+  // Figuren-Ausschnitte (SVG aus den Kanal-Figuren) als <img>, damit sie vor dem ersten Bild geladen sind
+  for (const [n, svg] of Object.entries(video.sprites || {})) {
+    fs.writeFileSync(path.join(projekt, `spr_${n}.svg`), svg);
+    dreiCanvas += `<img id="spr_${n}" src="spr_${n}.svg" style="display:none">`;
+  }
   const sz = szenen.map((s) => ({ start: fmt(s.start), ende: fmt(s.ende), w: s.woerter.map((w) => [w.text, fmt(w.t0)]) }));
   dreiSkript = `<script type="module">import { start } from './drei.mjs'; start(window.__timelines.main, ${JSON.stringify(sz)}, ${gesamt});</script>`;
 }
