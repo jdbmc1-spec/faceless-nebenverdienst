@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="de"><head><meta charset="UTF-8"><meta name="viewport" content="width=1080, height=1920">
+<script src="gsap.min.js"></script>
+<style>@import url('https://fonts.googleapis.com/css2?family=Inter:wght@800;900&family=JetBrains+Mono:wght@700&display=swap');
+
+:root { --papier: #fbf4ea; --linie: #2a2622; --akzent: #e0531a; --grau: #cfc6ba; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1080px; height: 1920px; overflow: hidden; background: var(--papier); }
+#root { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: var(--papier); font-family: 'Inter', Arial, sans-serif; }
+.szene { position: absolute; inset: 0; visibility: hidden; background: var(--papier); }
+
+/* Kopfzeile: Kapitel links, Preis rechts */
+.kopf { position: absolute; left: 64px; top: 112px; right: 64px; height: 40px; }
+.kapitel { font-family: 'JetBrains Mono', monospace; font-weight: 700; font-size: 27px; letter-spacing: 3px; color: #5b544c; display: flex; align-items: center; gap: 14px; }
+.kapitel i { display: inline-block; width: 16px; height: 16px; background: var(--akzent); }
+.preis { position: absolute; right: 64px; top: 112px; z-index: 50; font-family: 'JetBrains Mono', monospace; font-weight: 700; font-size: 27px; letter-spacing: 3px; color: #5b544c; }
+.preis b { color: var(--akzent); font-size: 30px; display: inline-block; transform-origin: 50% 50%; }
+
+/* Untertitel: Wort für Wort, kommende Wörter blass */
+.ut { position: absolute; left: 64px; right: 64px; top: 186px; height: 250px; visibility: hidden; font-weight: 900; font-size: 82px; line-height: 1.1; letter-spacing: -1px; color: var(--grau); }
+.ut.hook { font-size: 68px; line-height: 1.08; top: 176px; color: var(--linie); }
+.ut span { display: inline; }
+.ut span.an { color: var(--linie); }
+.ut span.jetzt { color: #7b4fd6; }
+.ut span.wichtig { color: var(--akzent); text-decoration: underline; text-decoration-thickness: 8px; text-underline-offset: 10px; }
+
+/* Bildfläche */
+.bild { position: absolute; left: 0; top: 470px; width: 1080px; height: 1450px; overflow: hidden; border-top: 6px solid var(--linie); }
+.kamera { position: absolute; inset: 0; }
+.kamera svg { display: block; }
+
+/* Vollbild (Feedback 2026-12-06, Analyse Eiskratzen): Bild über den ganzen Schirm, Untertitel im Bild */
+.vollbild .bild { top: 0; height: 1920px; border-top: none; }
+.vollbild .kopf { top: 150px; left: 40px; right: auto; height: auto; z-index: 20; }
+.vollbild .kapitel { background: rgba(255, 255, 255, .92); border: 3px solid var(--linie); border-radius: 30px; padding: 8px 20px; font-size: 24px; color: var(--linie); }
+.vollbild .preis { top: 150px; right: 40px; background: rgba(255, 255, 255, .92); border: 3px solid var(--linie); border-radius: 30px; padding: 8px 20px; font-size: 24px; color: var(--linie); }
+.vollbild .ut { top: 250px; left: 40px; right: 40px; height: auto; z-index: 20; text-align: center; font-size: 86px; line-height: 1.12; color: rgba(255, 255, 255, .55);
+  text-shadow: 0 0 2px #2a2622, 5px 0 0 #2a2622, -5px 0 0 #2a2622, 0 5px 0 #2a2622, 0 -5px 0 #2a2622, 4px 4px 0 #2a2622, -4px 4px 0 #2a2622, 4px -4px 0 #2a2622, -4px -4px 0 #2a2622, 0 10px 14px rgba(0, 0, 0, .35); }
+.vollbild .ut.hook { font-size: 80px; top: 250px; color: #fff; }
+.vollbild .ut span.an { color: #fff; }
+.vollbild .ut span.jetzt { color: #ffd23f; }
+.vollbild .ut span.wichtig { color: #ffb347; text-decoration: none; }
+</style><script type="importmap">{"imports":{"three":"./three.js"}}</script><style>.szene{background:transparent}#drei{position:absolute;inset:0}</style></head>
+<body><div id="root" class="vollbild" data-composition-id="main" data-start="0" data-duration="15.65" data-width="1080" data-height="1920" data-fps="30">
+<canvas id="drei" width="1080" height="1920"></canvas><section class="szene" id="sz1" style="visibility:visible"><div class="bild"><div class="kamera" id="k1"><svg viewBox="0 0 1080 1920" width="1080" height="1920"></svg></div></div><div class="kopf"><span class="kapitel"><i></i>01 / DER GUTSCHEIN</span></div><div class="ut hook" id="ut1_0" style="visibility:visible"><span id="ut1_0_0">Ratsch.</span> <span id="ut1_0_1">Frau</span> <span id="ut1_0_2">Schmitz</span> <span id="ut1_0_3">zerreißt</span> <span id="ut1_0_4">einen</span> <span id="ut1_0_5">100-Euro-Gutschein.</span></div></section>
+<section class="szene" id="sz2" style=""><div class="bild"><div class="kamera" id="k2"><svg viewBox="0 0 1080 1920" width="1080" height="1920"></svg></div></div><div class="kopf"><span class="kapitel"><i></i>01 / DER GUTSCHEIN</span></div><div class="ut" id="ut2_0"><span id="ut2_0_0">„Abgelaufen.</span></div><div class="ut" id="ut2_1"><span id="ut2_1_0">Der</span> <span id="ut2_1_1">ist</span> <span id="ut2_1_2">von</span> <span id="ut2_1_3">2023.“</span></div><div class="ut" id="ut2_2"><span id="ut2_2_0">Dein</span> <span id="ut2_2_1">Kumpel</span> <span id="ut2_2_2">schreit:</span></div><div class="ut" id="ut2_3"><span id="ut2_3_0">Stopp!</span></div></section>
+<section class="szene" id="sz3" style=""><div class="bild"><div class="kamera" id="k3"><svg viewBox="0 0 1080 1920" width="1080" height="1920"></svg></div></div><div class="kopf"><span class="kapitel"><i></i>02 / DIE IDEE</span></div><div class="ut" id="ut3_0"><span id="ut3_0_0">Du</span> <span id="ut3_0_1">und</span> <span id="ut3_0_2">dein</span> <span id="ut3_0_3">Kumpel</span></div><div class="ut" id="ut3_1"><span id="ut3_1_0">kaufen</span> <span id="ut3_1_1">alte</span> <span id="ut3_1_2">Gutscheine</span></div><div class="ut" id="ut3_2"><span id="ut3_2_0">auf.</span></div><div class="ut" id="ut3_3"><span id="ut3_3_0">20</span> <span id="ut3_3_1">Euro</span> <span id="ut3_3_2">für</span> <span id="ut3_3_3">einen</span></div><div class="ut" id="ut3_4"><span id="ut3_4_0">Hunderter.</span></div></section>
+<section class="szene" id="sz4" style=""><div class="bild"><div class="kamera" id="k4"><svg viewBox="0 0 1080 1920" width="1080" height="1920"></svg></div></div><div class="kopf"><span class="kapitel"><i></i>02 / DIE IDEE</span></div><div class="ut" id="ut4_0"><span id="ut4_0_0">Markier</span> <span id="ut4_0_1">den,</span> <span id="ut4_0_2">bei</span> <span id="ut4_0_3">dem</span></div><div class="ut" id="ut4_1"><span id="ut4_1_0">Gutscheine</span> <span id="ut4_1_1">immer</span> <span id="ut4_1_2">in</span> <span id="ut4_1_3">der</span></div><div class="ut" id="ut4_2"><span id="ut4_2_0">Schublade</span> <span id="ut4_2_1">sterben.</span></div></section>
+<div class="preis">PREIS <b id="preis0" style="display:none">20 €</b></div>
+
+<audio id="teppich0" src="ton/spannung.mp3" data-start="0" data-duration="15.65" data-track-index="2" data-volume="0.03"></audio>
+<audio id="sfx0" src="ton/whoosh.mp3" data-start="6.513" data-duration="0.6" data-track-index="3" data-volume="0.35"></audio>
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+tl.set('#preis0',{display:'inline'},6.513);
+tl.fromTo('#sz1 .leben',{y:0},{y:-8,duration:.4,repeat:8,yoyo:true,ease:'sine.inOut'},0);
+tl.fromTo('#k1',{scale:1.03},{scale:1.09,transformOrigin:'540px 960px',duration:3.018,ease:'none'},0);
+tl.set('#sz1',{visibility:'hidden'},3.018);
+tl.set('#ut1_0',{visibility:'visible'},0);tl.set('#ut1_0',{visibility:'hidden'},3.018);
+tl.set('#ut1_0_0',{attr:{class:'an jetzt'}},0.04);tl.set('#ut1_0_0',{attr:{class:'an wichtig'}},0.558);
+tl.set('#ut1_0_1',{attr:{class:'an jetzt'}},0.558);tl.set('#ut1_0_1',{attr:{class:'an'}},0.83);
+tl.set('#ut1_0_2',{attr:{class:'an jetzt'}},0.83);tl.set('#ut1_0_2',{attr:{class:'an wichtig'}},1.231);
+tl.set('#ut1_0_3',{attr:{class:'an jetzt'}},1.231);tl.set('#ut1_0_3',{attr:{class:'an'}},1.675);
+tl.set('#ut1_0_4',{attr:{class:'an jetzt'}},1.675);tl.set('#ut1_0_4',{attr:{class:'an'}},1.99);
+tl.set('#ut1_0_5',{attr:{class:'an jetzt'}},1.99);tl.set('#ut1_0_5',{attr:{class:'an wichtig'}},3.018);
+tl.fromTo('#sz2 .leben',{y:0},{y:-8,duration:.4,repeat:9,yoyo:true,ease:'sine.inOut'},3.018);
+tl.fromTo('#k2',{scale:1.03},{scale:1.09,transformOrigin:'540px 960px',duration:3.495,ease:'none'},3.018);
+tl.set('#sz2',{visibility:'visible'},3.018);
+tl.set('#sz2',{visibility:'hidden'},6.513);
+tl.set('#ut2_0',{visibility:'visible'},3.058);tl.set('#ut2_0',{visibility:'hidden'},3.748);
+tl.set('#ut2_0_0',{attr:{class:'an jetzt'}},3.058);tl.set('#ut2_0_0',{attr:{class:'an wichtig'}},3.748);
+tl.set('#ut2_1',{visibility:'visible'},3.748);tl.set('#ut2_1',{visibility:'hidden'},4.867);
+tl.set('#ut2_1_0',{attr:{class:'an jetzt'}},3.748);tl.set('#ut2_1_0',{attr:{class:'an'}},3.977);
+tl.set('#ut2_1_1',{attr:{class:'an jetzt'}},3.977);tl.set('#ut2_1_1',{attr:{class:'an'}},4.206);
+tl.set('#ut2_1_2',{attr:{class:'an jetzt'}},4.206);tl.set('#ut2_1_2',{attr:{class:'an'}},4.435);
+tl.set('#ut2_1_3',{attr:{class:'an jetzt'}},4.435);tl.set('#ut2_1_3',{attr:{class:'an wichtig'}},4.867);
+tl.set('#ut2_2',{visibility:'visible'},4.867);tl.set('#ut2_2',{visibility:'hidden'},5.958);
+tl.set('#ut2_2_0',{attr:{class:'an jetzt'}},4.867);tl.set('#ut2_2_0',{attr:{class:'an'}},5.139);
+tl.set('#ut2_2_1',{attr:{class:'an jetzt'}},5.139);tl.set('#ut2_2_1',{attr:{class:'an wichtig'}},5.497);
+tl.set('#ut2_2_2',{attr:{class:'an jetzt'}},5.497);tl.set('#ut2_2_2',{attr:{class:'an'}},5.958);
+tl.set('#ut2_3',{visibility:'visible'},5.958);tl.set('#ut2_3',{visibility:'hidden'},6.513);
+tl.set('#ut2_3_0',{attr:{class:'an jetzt'}},5.958);tl.set('#ut2_3_0',{attr:{class:'an wichtig'}},6.513);
+tl.fromTo('#sz3 .leben',{y:0},{y:-8,duration:.4,repeat:11,yoyo:true,ease:'sine.inOut'},6.513);
+tl.fromTo('#k3',{scale:1.03},{scale:1.09,transformOrigin:'540px 960px',duration:4.363,ease:'none'},6.513);
+tl.set('#sz3',{visibility:'visible'},6.513);
+tl.set('#sz3',{visibility:'hidden'},10.876);
+tl.set('#ut3_0',{visibility:'visible'},6.553);tl.set('#ut3_0',{visibility:'hidden'},7.598);
+tl.set('#ut3_0_0',{attr:{class:'an jetzt'}},6.553);tl.set('#ut3_0_0',{attr:{class:'an'}},6.739);
+tl.set('#ut3_0_1',{attr:{class:'an jetzt'}},6.739);tl.set('#ut3_0_1',{attr:{class:'an'}},6.968);
+tl.set('#ut3_0_2',{attr:{class:'an jetzt'}},6.968);tl.set('#ut3_0_2',{attr:{class:'an'}},7.24);
+tl.set('#ut3_0_3',{attr:{class:'an jetzt'}},7.24);tl.set('#ut3_0_3',{attr:{class:'an wichtig'}},7.598);
+tl.set('#ut3_1',{visibility:'visible'},7.598);tl.set('#ut3_1',{visibility:'hidden'},8.758);
+tl.set('#ut3_1_0',{attr:{class:'an jetzt'}},7.598);tl.set('#ut3_1_0',{attr:{class:'an'}},7.956);
+tl.set('#ut3_1_1',{attr:{class:'an jetzt'}},7.956);tl.set('#ut3_1_1',{attr:{class:'an wichtig'}},8.228);
+tl.set('#ut3_1_2',{attr:{class:'an jetzt'}},8.228);tl.set('#ut3_1_2',{attr:{class:'an wichtig'}},8.758);
+tl.set('#ut3_2',{visibility:'visible'},8.758);tl.set('#ut3_2',{visibility:'hidden'},9.147);
+tl.set('#ut3_2_0',{attr:{class:'an jetzt'}},8.758);tl.set('#ut3_2_0',{attr:{class:'an'}},9.147);
+tl.set('#ut3_3',{visibility:'visible'},9.147);tl.set('#ut3_3',{visibility:'hidden'},10.149);
+tl.set('#ut3_3_0',{attr:{class:'an jetzt'}},9.147);tl.set('#ut3_3_0',{attr:{class:'an wichtig'}},9.333);
+tl.set('#ut3_3_1',{attr:{class:'an jetzt'}},9.333);tl.set('#ut3_3_1',{attr:{class:'an wichtig'}},9.605);
+tl.set('#ut3_3_2',{attr:{class:'an jetzt'}},9.605);tl.set('#ut3_3_2',{attr:{class:'an'}},9.834);
+tl.set('#ut3_3_3',{attr:{class:'an jetzt'}},9.834);tl.set('#ut3_3_3',{attr:{class:'an'}},10.149);
+tl.set('#ut3_4',{visibility:'visible'},10.149);tl.set('#ut3_4',{visibility:'hidden'},10.876);
+tl.set('#ut3_4_0',{attr:{class:'an jetzt'}},10.149);tl.set('#ut3_4_0',{attr:{class:'an wichtig'}},10.876);
+tl.fromTo('#sz4 .leben',{y:0},{y:-8,duration:.4,repeat:12,yoyo:true,ease:'sine.inOut'},10.876);
+tl.fromTo('#k4',{scale:1.03},{scale:1.09,transformOrigin:'540px 960px',duration:4.774,ease:'none'},10.876);
+tl.set('#sz4',{visibility:'visible'},10.876);
+tl.set('#ut4_0',{visibility:'visible'},10.916);tl.set('#ut4_0',{visibility:'hidden'},12.064);
+tl.set('#ut4_0_0',{attr:{class:'an jetzt'}},10.916);tl.set('#ut4_0_0',{attr:{class:'an wichtig'}},11.317);
+tl.set('#ut4_0_1',{attr:{class:'an jetzt'}},11.317);tl.set('#ut4_0_1',{attr:{class:'an'}},11.606);
+tl.set('#ut4_0_2',{attr:{class:'an jetzt'}},11.606);tl.set('#ut4_0_2',{attr:{class:'an'}},11.835);
+tl.set('#ut4_0_3',{attr:{class:'an jetzt'}},11.835);tl.set('#ut4_0_3',{attr:{class:'an'}},12.064);
+tl.set('#ut4_1',{visibility:'visible'},12.064);tl.set('#ut4_1',{visibility:'hidden'},13.324);
+tl.set('#ut4_1_0',{attr:{class:'an jetzt'}},12.064);tl.set('#ut4_1_0',{attr:{class:'an'}},12.594);
+tl.set('#ut4_1_1',{attr:{class:'an jetzt'}},12.594);tl.set('#ut4_1_1',{attr:{class:'an'}},12.909);
+tl.set('#ut4_1_2',{attr:{class:'an jetzt'}},12.909);tl.set('#ut4_1_2',{attr:{class:'an'}},13.095);
+tl.set('#ut4_1_3',{attr:{class:'an jetzt'}},13.095);tl.set('#ut4_1_3',{attr:{class:'an'}},13.324);
+tl.set('#ut4_2',{visibility:'visible'},13.324);tl.set('#ut4_2',{visibility:'hidden'},15.65);
+tl.set('#ut4_2_0',{attr:{class:'an jetzt'}},13.324);tl.set('#ut4_2_0',{attr:{class:'an wichtig'}},13.811);
+tl.set('#ut4_2_1',{attr:{class:'an jetzt'}},13.811);tl.set('#ut4_2_1',{attr:{class:'an'}},14.622);
+tl.set('#root',{opacity:1},15.65);
+window.__timelines = window.__timelines || {};
+window.__timelines["main"] = tl;
+tl.seek(0);
+</script><script type="module">import { start } from './drei.mjs'; start(window.__timelines.main, [{"start":0,"ende":3.018,"w":[["Ratsch.",0.04],["Frau",0.558],["Schmitz",0.83],["zerreißt",1.231],["einen",1.675],["100-Euro-Gutschein.",1.99]]},{"start":3.018,"ende":6.513,"w":[["„Abgelaufen.",3.058],["Der",3.748],["ist",3.977],["von",4.206],["2023.“",4.435],["Dein",4.867],["Kumpel",5.139],["schreit:",5.497],["Stopp!",5.958]]},{"start":6.513,"ende":10.876,"w":[["Du",6.553],["und",6.739],["dein",6.968],["Kumpel",7.24],["kaufen",7.598],["alte",7.956],["Gutscheine",8.228],["auf.",8.758],["20",9.147],["Euro",9.333],["für",9.605],["einen",9.834],["Hunderter.",10.149]]},{"start":10.876,"ende":15.65,"w":[["Markier",10.916],["den,",11.317],["bei",11.606],["dem",11.835],["Gutscheine",12.064],["immer",12.594],["in",12.909],["der",13.095],["Schublade",13.324],["sterben.",13.811]]}], 15.65);</script></body></html>

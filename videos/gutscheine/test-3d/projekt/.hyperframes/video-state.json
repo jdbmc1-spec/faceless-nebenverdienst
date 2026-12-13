@@ -1,0 +1,193 @@
+{
+  "version": 1,
+  "historyId": "e0d2381f-95a7-42cc-9a57-0f93d50f2a9b",
+  "currentRevision": "9aa40e72-6ea1-4481-b9a9-20a0e05b8885",
+  "pendingChanges": false,
+  "files": {
+    "RoundedBoxGeometry.js": {
+      "hash": "d20aeaf7077c459a8d952d215738d7b44fba028440bb862d84b622a34f0c80bb",
+      "content": "/root/.cache/hyperframes/history/e0d2381f-95a7-42cc-9a57-0f93d50f2a9b/blobs/d2/d20aeaf7077c459a8d952d215738d7b44fba028440bb862d84b622a34f0c80bb"
+    },
+    "drei.mjs": {
+      "hash": "37cc15be321450df2eca3fe4350b515f3c5b2416aeeee8793080fe20ad223843",
+      "content": "/root/.cache/hyperframes/history/e0d2381f-95a7-42cc-9a57-0f93d50f2a9b/blobs/37/37cc15be321450df2eca3fe4350b515f3c5b2416aeeee8793080fe20ad223843"
+    },
+    "gsap.min.js": {
+      "hash": "92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb",
+      "content": "/root/.cache/hyperframes/history/e0d2381f-95a7-42cc-9a57-0f93d50f2a9b/blobs/92/92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb"
+    },
+    "hyperframes.json": {
+      "hash": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+      "content": "/root/.cache/hyperframes/history/e0d2381f-95a7-42cc-9a57-0f93d50f2a9b/blobs/ca/ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    },
+    "index.html": {
+      "hash": "cbccc96fabfa9af19bbb1eaa6db262ad2991915d0bef40861adda3cb86e601ed",
+      "content": "/root/.cache/hyperframes/history/e0d2381f-95a7-42cc-9a57-0f93d50f2a9b/blobs/cb/cbccc96fabfa9af19bbb1eaa6db262ad2991915d0bef40861adda3cb86e601ed"
+    },
+    "three.js": {
+      "hash": "08fd7545d13d2c7fb65ab691530a802dafefd638596501854f267d0fb13c39e7",
+      "content": "/root/.cache/hyperframes/history/e0d2381f-95a7-42cc-9a57-0f93d50f2a9b/blobs/08/08fd7545d13d2c7fb65ab691530a802dafefd638596501854f267d0fb13c39e7"
+    },
+    "ton/spannung.mp3": {
+      "hash": "dea322e0f027c487583424ff689d39d5119c7e8420d491ad10e6ed4b73f2009c",
+      "content": "/root/.cache/hyperframes/history/e0d2381f-95a7-42cc-9a57-0f93d50f2a9b/blobs/de/dea322e0f027c487583424ff689d39d5119c7e8420d491ad10e6ed4b73f2009c"
+    },
+    "ton/whoosh.mp3": {
+      "hash": "118a2e010848df7031571cf5c514f8ef5392602522669f85fe89e91427e37967",
+      "content": "/root/.cache/hyperframes/history/e0d2381f-95a7-42cc-9a57-0f93d50f2a9b/blobs/11/118a2e010848df7031571cf5c514f8ef5392602522669f85fe89e91427e37967"
+    }
+  },
+  "revisions": {
+    "b5430a9c-16b4-4b5c-8c09-65650351af7b": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797190784193,
+      "endedAt": 1797190784204,
+      "files": {
+        "drei.mjs": {
+          "before": "/root/.cache/hyperframes/history/e0d2381f-95a7-42cc-9a57-0f93d50f2a9b/blobs/db/db01f800d8161f55ed953664de09eb3fda7681643dce6311d2c59937698051e5",
+          "after": "/root/.cache/hyperframes/history/e0d2381f-95a7-42cc-9a57-0f93d50f2a9b/blobs/03/03589e1464256ba8278849dd916b10895b3308ffceceaa044ed65005709e8a21"
+        }
+      }
+    },
+    "1d85f559-ee25-48ef-9308-106e7f81bac1": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797190809682,
+      "endedAt": 1797190809696,
+      "files": {
+        "drei.mjs": {
+          "before": "/root/.cache/hyperframes/history/e0d2381f-95a7-42cc-9a57-0f93d50f2a9b/blobs/03/03589e1464256ba8278849dd916b10895b3308ffceceaa044ed65005709e8a21",
+          "after": "/root/.cache/hyperframes/history/e0d2381f-95a7-42cc-9a57-0f93d50f2a9b/blobs/aa/aacd755f07c72389429a162a258c2c494fad8b0ec0d07838012cb314173ab634"
+        }
+      }
+    },
+    "7162c2b2-7729-49f0-876e-ed4b1ad13b76": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797190835169,
+      "endedAt": 1797190835176,
+      "files": {
+        "drei.mjs": {
+          "before": "/root/.cache/hyperframes/history/e0d2381f-95a7-42cc-9a57-0f93d50f2a9b/blobs/aa/aacd755f07c72389429a162a258c2c494fad8b0ec0d07838012cb314173ab634",
+          "after": "/root/.cache/hyperframes/history/e0d2381f-95a7-42cc-9a57-0f93d50f2a9b/blobs/bc/bc96abdf1b61d9092d4d6f62426c481df65941cd7ae73446f6a9f3753f9ce4d4"
+        }
+      }
+    },
+    "9aa40e72-6ea1-4481-b9a9-20a0e05b8885": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797190854184,
+      "endedAt": 1797190854189,
+      "files": {
+        "drei.mjs": {
+          "before": "/root/.cache/hyperframes/history/e0d2381f-95a7-42cc-9a57-0f93d50f2a9b/blobs/bc/bc96abdf1b61d9092d4d6f62426c481df65941cd7ae73446f6a9f3753f9ce4d4",
+          "after": "/root/.cache/hyperframes/history/e0d2381f-95a7-42cc-9a57-0f93d50f2a9b/blobs/37/37cc15be321450df2eca3fe4350b515f3c5b2416aeeee8793080fe20ad223843"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": {
+      "revision": "7162c2b2-7729-49f0-876e-ed4b1ad13b76",
+      "id": "8f545e71-eeae-4f69-acb9-f757cbdfba2b-2"
+    },
+    "revisions": {
+      "b5430a9c-16b4-4b5c-8c09-65650351af7b": [],
+      "1d85f559-ee25-48ef-9308-106e7f81bac1": [],
+      "7162c2b2-7729-49f0-876e-ed4b1ad13b76": [
+        {
+          "scope": "full",
+          "id": "8f545e71-eeae-4f69-acb9-f757cbdfba2b-0",
+          "image": "/home/user/faceless-nebenverdienst/videos/gutscheine/test-3d/snap/frame-00-at-5.2s.png",
+          "time": 5.2,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797190843950,
+          "contentHash": "b0c3f9a50091e46b96f62cb2c52ec17714d92a7bb5e66994294201b50b383bf1",
+          "revision": "7162c2b2-7729-49f0-876e-ed4b1ad13b76",
+          "inputFingerprint": "61d20f739093dfe2b711541be54a137e76d93afa803b81f8e7f51651747f9c19",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "8f545e71-eeae-4f69-acb9-f757cbdfba2b-1",
+          "image": "/home/user/faceless-nebenverdienst/videos/gutscheine/test-3d/snap/frame-01-at-6.2s.png",
+          "time": 6.2,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797190843950,
+          "contentHash": "12097a81759ef420dc64f86ec946db0b2fcd34495b0279ec66139004ca8d1b81",
+          "revision": "7162c2b2-7729-49f0-876e-ed4b1ad13b76",
+          "inputFingerprint": "61d20f739093dfe2b711541be54a137e76d93afa803b81f8e7f51651747f9c19",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "8f545e71-eeae-4f69-acb9-f757cbdfba2b-2",
+          "image": "/home/user/faceless-nebenverdienst/videos/gutscheine/test-3d/snap/frame-02-at-15.4s.png",
+          "time": 15.4,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797190843950,
+          "contentHash": "945fbe811f677c918b231d66840c8dc160de26056c4f72e7cf15e59ff0a6daa9",
+          "revision": "7162c2b2-7729-49f0-876e-ed4b1ad13b76",
+          "inputFingerprint": "61d20f739093dfe2b711541be54a137e76d93afa803b81f8e7f51651747f9c19",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ]
+    },
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "16d52c85-e612-451c-ae76-e652aff63399",
+      "completedAt": 1797191266265,
+      "output": "/home/user/faceless-nebenverdienst/videos/gutscheine/stil-test-3d.mp4",
+      "status": "completed",
+      "revision": "9aa40e72-6ea1-4481-b9a9-20a0e05b8885"
+    },
+    "retainedRevisions": [
+      "9aa40e72-6ea1-4481-b9a9-20a0e05b8885"
+    ]
+  },
+  "pendingArtifactCleanup": []
+}
