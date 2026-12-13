@@ -195,12 +195,23 @@ if (video.sounds !== false && fs.existsSync(path.join(tonOrdner, 'katalog.json')
     audioHtml += `\n<audio id="sfx${i}" src="ton/${tn.name}.mp3" data-start="${fmt(t)}" data-duration="${fmt(Math.min(k.dauer, gesamt - t))}" data-track-index="${3 + (spurNr++ % 8)}" data-volume="${tn.lautstaerke ?? k.lautstaerke}"></audio>`;
   });
 }
+// 3D-Ebene (Test 2026-12-13): video.drei = Pfad zu einem Modul mit export start(tl, szenen, gesamt).
+// Das Modul zeichnet per Three.js auf ein Canvas hinter Untertiteln und Pillen; die SVG-Bilder bleiben leer.
+let dreiKopf = '', dreiCanvas = '', dreiSkript = '';
+if (video.drei) {
+  for (const f of ['three.js', 'RoundedBoxGeometry.js']) fs.copyFileSync(path.join(hier, '../lib/three', f), path.join(projekt, f));
+  fs.copyFileSync(video.drei, path.join(projekt, 'drei.mjs'));
+  dreiKopf = `<script type="importmap">{"imports":{"three":"./three.js"}}</script><style>.szene{background:transparent}#drei{position:absolute;inset:0}</style>`;
+  dreiCanvas = '<canvas id="drei" width="1080" height="1920"></canvas>';
+  const sz = szenen.map((s) => ({ start: fmt(s.start), ende: fmt(s.ende), w: s.woerter.map((w) => [w.text, fmt(w.t0)]) }));
+  dreiSkript = `<script type="module">import { start } from './drei.mjs'; start(window.__timelines.main, ${JSON.stringify(sz)}, ${gesamt});</script>`;
+}
 const html = `<!doctype html>
 <html lang="de"><head><meta charset="UTF-8"><meta name="viewport" content="width=1080, height=1920">
 <script src="gsap.min.js"></script>
-<style>${stil}</style></head>
+<style>${stil}</style>${dreiKopf}</head>
 <body><div id="root"${VOLL ? ' class="vollbild"' : ''} data-composition-id="main" data-start="0" data-duration="${gesamt}" data-width="1080" data-height="1920" data-fps="30">
-${szenenHtml}
+${dreiCanvas}${szenenHtml}
 <div class="preis">PREIS ${preisHtml}</div>
 ${audioHtml}
 </div>
@@ -211,7 +222,7 @@ tl.set('#root',{opacity:1},${gesamt});
 window.__timelines = window.__timelines || {};
 window.__timelines["main"] = tl;
 tl.seek(0);
-</script></body></html>`;
+</script>${dreiSkript}</body></html>`;
 fs.writeFileSync(path.join(projekt, 'index.html'), html);
 fs.copyFileSync(path.join(hier, '../lib/gsap.min.js'), path.join(projekt, 'gsap.min.js')); // lokal, CDN ist im Render-Browser evtl. gesperrt
 if (!fs.existsSync(path.join(projekt, 'hyperframes.json'))) fs.writeFileSync(path.join(projekt, 'hyperframes.json'), '{}\n');
