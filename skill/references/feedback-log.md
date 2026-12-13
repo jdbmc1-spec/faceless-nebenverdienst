@@ -13,6 +13,12 @@ Format je Eintrag:
 
 ---
 
+## 2026-12-13: Böller aus Polen – Hook und Mitte schwach
+- Feedback (sinngemäß): Hat fast gar nicht geklappt. Ø 15,6 s Wiedergabe (ca. 32 % von 48,9 s), 18,31 % ganz angesehen, Engagement okay. Laut Kurve war der Hook schwach und die Mitte sehr schlecht.
+- Vermutete Ursachen: (1) Der Haken war erratbar: Dass „Polen-Böller“ verboten sind, weiß fast jeder. Damit fehlt die offene Frage, für die man bis zum Ende bleibt. (2) Der Hook („Peng! Herr Krause zeigt euch seinen Polen-Böller“) zeigt keinen Konflikt und keinen Verlust. (3) In der Mitte (Kegelverein, Sammelliste) kam nichts Neues, die Zahlen stiegen kaum.
+- Regel: Neue Ideen werden mit zwei Noten (1–10) bewertet: Hook und Halten. Nur Ideen mit beiden Noten ab 8 werden gebaut. Ein Haken, den die Zuschauer vorher erraten, bekommt beim Halten höchstens 5.
+- Geändert in SKILL.md: nein (erst Vorschlag)
+
 ## 2026-12-12: vidIQ – Hook in drei Stücken
 - Feedback (vidIQ, vom Nutzer weitergegeben): „Der Automat frisst deine letzte Münze“ erschien in den ersten 3 Sekunden in drei einzelnen Untertitel-Stücken. Besser: den ganzen Hook auf einmal zeigen oder kürzer fassen.
 - Regel: Der Hook steht ab Frame 0 komplett als ein Untertitel. Ein Geräusch-Wort davor gehört dazu. Hook höchstens ca. 8 Wörter.
