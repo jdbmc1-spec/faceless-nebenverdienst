@@ -523,15 +523,15 @@
   },
   "renders": {
     "latest": {
-      "id": "060bf22e-52c3-45fa-a1a6-ac1b5972ddc2",
-      "completedAt": 1797194388384,
-      "output": "/home/user/faceless-nebenverdienst/videos/gutscheine/stil-test-3d-v2.mp4",
+      "id": "05d1a962-9173-451a-9ba9-862bb6014245",
+      "completedAt": 1797196748863,
+      "output": "/home/user/faceless-nebenverdienst/videos/gutscheine/stil-test-3d-v3.mp4",
       "status": "completed",
-      "revision": "1e545ae1-f2ac-4f10-b670-b30ebe2e415d"
+      "revision": "fa8c7173-8146-4a6d-ae98-f70641b46e58"
     },
     "retainedRevisions": [
-      "1e545ae1-f2ac-4f10-b670-b30ebe2e415d",
-      "9aa40e72-6ea1-4481-b9a9-20a0e05b8885"
+      "fa8c7173-8146-4a6d-ae98-f70641b46e58",
+      "1e545ae1-f2ac-4f10-b670-b30ebe2e415d"
     ]
   },
   "pendingArtifactCleanup": []
