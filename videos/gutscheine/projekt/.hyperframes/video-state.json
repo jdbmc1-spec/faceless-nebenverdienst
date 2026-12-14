@@ -361,5 +361,18 @@
       ]
     },
     "unversioned": []
-  }
+  },
+  "renders": {
+    "latest": {
+      "id": "22c098ef-5b3f-4549-9052-289c1623da45",
+      "completedAt": 1797235388232,
+      "output": "/home/user/faceless-nebenverdienst/videos/gutscheine/gutscheine-roh.mp4",
+      "status": "completed",
+      "revision": "80fd6c5b-eebd-4bee-b01a-fe7b1cb7d111"
+    },
+    "retainedRevisions": [
+      "80fd6c5b-eebd-4bee-b01a-fe7b1cb7d111"
+    ]
+  },
+  "pendingArtifactCleanup": []
 }
