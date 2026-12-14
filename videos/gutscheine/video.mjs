@@ -43,7 +43,14 @@ export default (Z) => ({
   tempo: 1.15,
   teppich: 'spannung',
   stimme: { stability: 0.38, style: 0.45 },
-  szenen: [
+  titelbild: {
+      zeile1: 'Abgelaufene Gutscheine',
+      zeile2: '400 € im Müll?',
+      strich: '400 €',
+      gross1: 84, gross2: 100,
+      bild: () => `<image href="szene.png" x="0" y="0" width="1080" height="1320"/>`,
+    },
+    szenen: [
     { kapitel: 'DER MÜLL', hook: true, text: 'Frau *Schmitz* wirft *400 Euro* in den *Müll*.', bild: leer, toene: [{ name: 'deckel', bei: 'Müll', versatz: -0.05 }] },
     { text: 'Lauter *Gutscheine*. „Alle *abgelaufen*. Von *2023*.“ Dein *Kumpel* taucht *hinterher*.', bild: leer, toene: [{ name: 'platsch', bei: 'taucht' }] },
     { kapitel: 'DIE IDEE', text: 'Du und dein *Kumpel* kaufen *alte Gutscheine* auf. *20 Euro* für einen *Hunderter*.', preis: '20 €', bild: leer, toene: [{ name: 'pop', bei: '20' }] },
