@@ -1,0 +1,2032 @@
+{
+ "language_code": "deu",
+ "language_probability": 1,
+ "text": "Frau Schmitz wirft 400 Euro in den Müll. Lauter Gutscheine. Alle abgelaufen von 2023. Dein Kumpel taucht hinterher. Du und dein Kumpel kaufen alte Gutscheine auf. 20 Euro für einen Hunderter. Markier den, bei dem im Nachtkästchen noch ein alter Amazon-Gutschein liegt. Frau Schmitz erzählt es ihrem Bridgeclub. Jede bringt ihre Schublade mit. Nach einer Woche: 30 Gutscheine, 3.000 Euro wert. Bezahlt: 600. Deutschland-Check: Gekaufte Gutscheine gelten meist drei Jahre bis Jahresende. Egal, was draufsteht. Die von 2023 gelten also bis Silvester. Ältere sind wirklich weg. Der Haken: Wer verschweigt, dass er noch gilt, riskiert Betrug. Sagt ihr es, verkauft keiner für 20 Euro und Bargeld gibt es nicht. Nur Ware. Ehrlich geht nur: Ihr löst für andere ein gegen 20 Prozent. 20 Gutscheine, 400 Euro. Geht so. Viel Lauferei, aber ehrlich. Frau Schmitz fischt ihre Gutscheine aus dem Müll und löst sie selbst ein.",
+ "words": [
+  {
+   "text": "Frau",
+   "start": 0.08,
+   "end": 0.2,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 0.2,
+   "end": 0.24,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Schmitz",
+   "start": 0.24,
+   "end": 0.5,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 0.5,
+   "end": 0.56,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "wirft",
+   "start": 0.56,
+   "end": 0.78,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 0.78,
+   "end": 0.82,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "400",
+   "start": 0.82,
+   "end": 1.16,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 1.16,
+   "end": 1.22,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Euro",
+   "start": 1.22,
+   "end": 1.4,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 1.4,
+   "end": 1.44,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "in",
+   "start": 1.44,
+   "end": 1.5,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 1.5,
+   "end": 1.52,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "den",
+   "start": 1.52,
+   "end": 1.62,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 1.62,
+   "end": 1.66,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Müll.",
+   "start": 1.66,
+   "end": 1.84,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 1.84,
+   "end": 2.12,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Lauter",
+   "start": 2.12,
+   "end": 2.34,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 2.34,
+   "end": 2.38,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Gutscheine.",
+   "start": 2.38,
+   "end": 2.8,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 2.8,
+   "end": 3.32,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Alle",
+   "start": 3.32,
+   "end": 3.46,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 3.46,
+   "end": 3.5,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "abgelaufen",
+   "start": 3.52,
+   "end": 3.96,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 3.96,
+   "end": 4.1,
+   "type": "spacing",
+   "logprob": -0.3
+  },
+  {
+   "text": "von",
+   "start": 4.1,
+   "end": 4.22,
+   "type": "word",
+   "logprob": -0.3
+  },
+  {
+   "text": " ",
+   "start": 4.22,
+   "end": 4.28,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "2023.",
+   "start": 4.28,
+   "end": 5.3,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 5.3,
+   "end": 5.68,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Dein",
+   "start": 5.68,
+   "end": 5.82,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 5.82,
+   "end": 5.88,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Kumpel",
+   "start": 5.88,
+   "end": 6.08,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 6.08,
+   "end": 6.14,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "taucht",
+   "start": 6.14,
+   "end": 6.34,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 6.34,
+   "end": 6.36,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "hinterher.",
+   "start": 6.36,
+   "end": 6.76,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 6.76,
+   "end": 7.22,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Du",
+   "start": 7.22,
+   "end": 7.32,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 7.32,
+   "end": 7.36,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "und",
+   "start": 7.36,
+   "end": 7.44,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 7.44,
+   "end": 7.48,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "dein",
+   "start": 7.48,
+   "end": 7.62,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 7.62,
+   "end": 7.66,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Kumpel",
+   "start": 7.66,
+   "end": 7.88,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 7.88,
+   "end": 7.96,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "kaufen",
+   "start": 7.96,
+   "end": 8.2,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 8.2,
+   "end": 8.28,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "alte",
+   "start": 8.28,
+   "end": 8.44,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 8.44,
+   "end": 8.48,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Gutscheine",
+   "start": 8.48,
+   "end": 8.86,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 8.86,
+   "end": 8.94,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "auf.",
+   "start": 8.94,
+   "end": 9.1,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 9.1,
+   "end": 9.54,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "20",
+   "start": 9.54,
+   "end": 9.92,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 9.92,
+   "end": 9.98,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Euro",
+   "start": 9.98,
+   "end": 10.14,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 10.14,
+   "end": 10.2,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "für",
+   "start": 10.2,
+   "end": 10.3,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 10.3,
+   "end": 10.34,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "einen",
+   "start": 10.34,
+   "end": 10.5,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 10.5,
+   "end": 10.54,
+   "type": "spacing",
+   "logprob": -0.02
+  },
+  {
+   "text": "Hunderter.",
+   "start": 10.54,
+   "end": 10.92,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 10.92,
+   "end": 11.32,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Markier",
+   "start": 11.32,
+   "end": 11.62,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 11.62,
+   "end": 11.68,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "den,",
+   "start": 11.68,
+   "end": 11.82,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 11.82,
+   "end": 11.9,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "bei",
+   "start": 11.9,
+   "end": 12,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 12,
+   "end": 12.04,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "dem",
+   "start": 12.04,
+   "end": 12.16,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 12.16,
+   "end": 12.2,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "im",
+   "start": 12.2,
+   "end": 12.28,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 12.28,
+   "end": 12.32,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Nachtkästchen",
+   "start": 12.32,
+   "end": 12.9,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 12.9,
+   "end": 12.94,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "noch",
+   "start": 12.94,
+   "end": 13.06,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 13.06,
+   "end": 13.1,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "ein",
+   "start": 13.1,
+   "end": 13.24,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 13.24,
+   "end": 13.3,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "alter",
+   "start": 13.3,
+   "end": 13.5,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 13.5,
+   "end": 13.54,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Amazon-Gutschein",
+   "start": 13.56,
+   "end": 14.2,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 14.2,
+   "end": 14.24,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "liegt.",
+   "start": 14.24,
+   "end": 14.44,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 14.44,
+   "end": 14.82,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Frau",
+   "start": 14.82,
+   "end": 14.94,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 14.94,
+   "end": 14.98,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Schmitz",
+   "start": 14.98,
+   "end": 15.18,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 15.18,
+   "end": 15.22,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "erzählt",
+   "start": 15.22,
+   "end": 15.52,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 15.52,
+   "end": 15.54,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "es",
+   "start": 15.54,
+   "end": 15.62,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 15.62,
+   "end": 15.66,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "ihrem",
+   "start": 15.66,
+   "end": 15.82,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 15.82,
+   "end": 15.86,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Bridgeclub.",
+   "start": 15.86,
+   "end": 16.32,
+   "type": "word",
+   "logprob": -0.14
+  },
+  {
+   "text": " ",
+   "start": 16.32,
+   "end": 16.64,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Jede",
+   "start": 16.64,
+   "end": 16.82,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 16.82,
+   "end": 16.86,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "bringt",
+   "start": 16.86,
+   "end": 17.06,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 17.06,
+   "end": 17.08,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "ihre",
+   "start": 17.08,
+   "end": 17.22,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 17.22,
+   "end": 17.26,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Schublade",
+   "start": 17.26,
+   "end": 17.6,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 17.6,
+   "end": 17.66,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "mit.",
+   "start": 17.66,
+   "end": 17.8,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 17.8,
+   "end": 18.06,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Nach",
+   "start": 18.06,
+   "end": 18.16,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 18.16,
+   "end": 18.2,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "einer",
+   "start": 18.2,
+   "end": 18.36,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 18.36,
+   "end": 18.4,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Woche:",
+   "start": 18.4,
+   "end": 18.6,
+   "type": "word",
+   "logprob": -0.04
+  },
+  {
+   "text": " ",
+   "start": 18.6,
+   "end": 18.82,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "30",
+   "start": 18.82,
+   "end": 19.14,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 19.14,
+   "end": 19.18,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Gutscheine,",
+   "start": 19.18,
+   "end": 19.6,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 19.6,
+   "end": 19.8,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "3.000",
+   "start": 19.8,
+   "end": 20.24,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 20.24,
+   "end": 20.3,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Euro",
+   "start": 20.3,
+   "end": 20.46,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 20.46,
+   "end": 20.52,
+   "type": "spacing",
+   "logprob": -0.06
+  },
+  {
+   "text": "wert.",
+   "start": 20.52,
+   "end": 20.72,
+   "type": "word",
+   "logprob": -0.05
+  },
+  {
+   "text": " ",
+   "start": 20.72,
+   "end": 20.98,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Bezahlt:",
+   "start": 20.98,
+   "end": 21.36,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 21.36,
+   "end": 21.66,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "600.",
+   "start": 21.66,
+   "end": 22.22,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 22.22,
+   "end": 22.52,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Deutschland-Check:",
+   "start": 22.52,
+   "end": 23.12,
+   "type": "word",
+   "logprob": -0.06
+  },
+  {
+   "text": " ",
+   "start": 23.12,
+   "end": 23.62,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Gekaufte",
+   "start": 23.62,
+   "end": 23.98,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 23.98,
+   "end": 24.02,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Gutscheine",
+   "start": 24.02,
+   "end": 24.38,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 24.38,
+   "end": 24.44,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "gelten",
+   "start": 24.44,
+   "end": 24.64,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 24.64,
+   "end": 24.68,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "meist",
+   "start": 24.68,
+   "end": 24.9,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 24.9,
+   "end": 24.96,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "drei",
+   "start": 24.96,
+   "end": 25.14,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 25.14,
+   "end": 25.2,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Jahre",
+   "start": 25.2,
+   "end": 25.46,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 25.46,
+   "end": 25.5,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "bis",
+   "start": 25.5,
+   "end": 25.6,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 25.6,
+   "end": 25.66,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Jahresende.",
+   "start": 25.66,
+   "end": 26.12,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 26.12,
+   "end": 26.52,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Egal,",
+   "start": 26.52,
+   "end": 26.74,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 26.74,
+   "end": 26.8,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "was",
+   "start": 26.8,
+   "end": 26.88,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 26.88,
+   "end": 26.92,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "draufsteht.",
+   "start": 26.92,
+   "end": 27.34,
+   "type": "word",
+   "logprob": -0.02
+  },
+  {
+   "text": " ",
+   "start": 27.34,
+   "end": 27.52,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Die",
+   "start": 27.52,
+   "end": 27.6,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 27.6,
+   "end": 27.64,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "von",
+   "start": 27.64,
+   "end": 27.78,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 27.78,
+   "end": 27.82,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "2023",
+   "start": 27.98,
+   "end": 28.88,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 28.88,
+   "end": 28.94,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "gelten",
+   "start": 28.96,
+   "end": 29.2,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 29.2,
+   "end": 29.24,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "also",
+   "start": 29.24,
+   "end": 29.4,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 29.4,
+   "end": 29.42,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "bis",
+   "start": 29.42,
+   "end": 29.52,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 29.52,
+   "end": 29.54,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Silvester.",
+   "start": 29.54,
+   "end": 29.94,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 29.94,
+   "end": 30.28,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Ältere",
+   "start": 30.28,
+   "end": 30.54,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 30.54,
+   "end": 30.58,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "sind",
+   "start": 30.6,
+   "end": 30.72,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 30.72,
+   "end": 30.76,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "wirklich",
+   "start": 30.76,
+   "end": 31,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 31,
+   "end": 31.04,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "weg.",
+   "start": 31.04,
+   "end": 31.24,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 31.24,
+   "end": 31.5,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Der",
+   "start": 31.5,
+   "end": 31.58,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 31.58,
+   "end": 31.62,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Haken:",
+   "start": 31.62,
+   "end": 31.9,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 31.9,
+   "end": 32.24,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Wer",
+   "start": 32.24,
+   "end": 32.32,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 32.32,
+   "end": 32.36,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "verschweigt,",
+   "start": 32.36,
+   "end": 32.72,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 32.72,
+   "end": 32.78,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "dass",
+   "start": 32.78,
+   "end": 32.88,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 32.88,
+   "end": 32.92,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "er",
+   "start": 32.92,
+   "end": 33,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 33,
+   "end": 33.02,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "noch",
+   "start": 33.02,
+   "end": 33.16,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 33.16,
+   "end": 33.2,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "gilt,",
+   "start": 33.2,
+   "end": 33.42,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 33.42,
+   "end": 33.52,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "riskiert",
+   "start": 33.52,
+   "end": 33.84,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 33.84,
+   "end": 33.86,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Betrug.",
+   "start": 33.86,
+   "end": 34.22,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 34.22,
+   "end": 34.54,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Sagt",
+   "start": 34.54,
+   "end": 34.74,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 34.74,
+   "end": 34.76,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "ihr",
+   "start": 34.78,
+   "end": 34.86,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 34.86,
+   "end": 34.92,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "es,",
+   "start": 34.92,
+   "end": 35.02,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 35.02,
+   "end": 35.28,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "verkauft",
+   "start": 35.28,
+   "end": 35.58,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 35.58,
+   "end": 35.62,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "keiner",
+   "start": 35.62,
+   "end": 35.82,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 35.82,
+   "end": 35.84,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "für",
+   "start": 35.84,
+   "end": 35.94,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 35.94,
+   "end": 35.96,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "20",
+   "start": 35.96,
+   "end": 36.3,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 36.3,
+   "end": 36.36,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Euro",
+   "start": 36.36,
+   "end": 36.56,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 36.56,
+   "end": 36.84,
+   "type": "spacing",
+   "logprob": -0.03
+  },
+  {
+   "text": "und",
+   "start": 36.84,
+   "end": 36.94,
+   "type": "word",
+   "logprob": -0.03
+  },
+  {
+   "text": " ",
+   "start": 36.94,
+   "end": 36.98,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Bargeld",
+   "start": 36.98,
+   "end": 37.24,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 37.24,
+   "end": 37.28,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "gibt",
+   "start": 37.28,
+   "end": 37.42,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 37.42,
+   "end": 37.44,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "es",
+   "start": 37.44,
+   "end": 37.52,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 37.52,
+   "end": 37.56,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "nicht.",
+   "start": 37.56,
+   "end": 37.74,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 37.74,
+   "end": 38.04,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Nur",
+   "start": 38.04,
+   "end": 38.14,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 38.14,
+   "end": 38.2,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Ware.",
+   "start": 38.2,
+   "end": 38.48,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 38.48,
+   "end": 38.72,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Ehrlich",
+   "start": 38.72,
+   "end": 39,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 39,
+   "end": 39.04,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "geht",
+   "start": 39.04,
+   "end": 39.2,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 39.2,
+   "end": 39.22,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "nur:",
+   "start": 39.22,
+   "end": 39.36,
+   "type": "word",
+   "logprob": -0.05
+  },
+  {
+   "text": " ",
+   "start": 39.36,
+   "end": 39.66,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Ihr",
+   "start": 39.66,
+   "end": 39.74,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 39.74,
+   "end": 39.78,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "löst",
+   "start": 39.78,
+   "end": 39.96,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 39.96,
+   "end": 39.98,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "für",
+   "start": 39.98,
+   "end": 40.08,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 40.08,
+   "end": 40.12,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "andere",
+   "start": 40.12,
+   "end": 40.36,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 40.36,
+   "end": 40.44,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "ein",
+   "start": 40.44,
+   "end": 40.62,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 40.62,
+   "end": 40.84,
+   "type": "spacing",
+   "logprob": -0.01
+  },
+  {
+   "text": "gegen",
+   "start": 40.84,
+   "end": 41.04,
+   "type": "word",
+   "logprob": -0.01
+  },
+  {
+   "text": " ",
+   "start": 41.04,
+   "end": 41.08,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "20",
+   "start": 41.08,
+   "end": 41.4,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 41.4,
+   "end": 41.46,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Prozent.",
+   "start": 41.46,
+   "end": 41.84,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 41.84,
+   "end": 42.16,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "20",
+   "start": 42.16,
+   "end": 42.5,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 42.5,
+   "end": 42.54,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Gutscheine,",
+   "start": 42.54,
+   "end": 42.98,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 42.98,
+   "end": 43.3,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "400",
+   "start": 43.3,
+   "end": 43.76,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 43.76,
+   "end": 43.82,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Euro.",
+   "start": 43.82,
+   "end": 44.06,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 44.06,
+   "end": 44.64,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Geht",
+   "start": 44.64,
+   "end": 44.76,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 44.76,
+   "end": 44.82,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "so.",
+   "start": 44.82,
+   "end": 44.96,
+   "type": "word",
+   "logprob": -0.01
+  },
+  {
+   "text": " ",
+   "start": 44.96,
+   "end": 45.28,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Viel",
+   "start": 45.28,
+   "end": 45.42,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 45.42,
+   "end": 45.44,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Lauferei,",
+   "start": 45.44,
+   "end": 45.9,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 45.9,
+   "end": 46.24,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "aber",
+   "start": 46.24,
+   "end": 46.4,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 46.4,
+   "end": 46.46,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "ehrlich.",
+   "start": 46.46,
+   "end": 46.76,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 46.76,
+   "end": 47.24,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Frau",
+   "start": 47.24,
+   "end": 47.38,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 47.38,
+   "end": 47.42,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Schmitz",
+   "start": 47.42,
+   "end": 47.7,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 47.7,
+   "end": 47.74,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "fischt",
+   "start": 47.74,
+   "end": 47.94,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 47.94,
+   "end": 47.98,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "ihre",
+   "start": 47.98,
+   "end": 48.12,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 48.12,
+   "end": 48.18,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Gutscheine",
+   "start": 48.18,
+   "end": 48.54,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 48.54,
+   "end": 48.58,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "aus",
+   "start": 48.58,
+   "end": 48.7,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 48.7,
+   "end": 48.72,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "dem",
+   "start": 48.72,
+   "end": 48.82,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 48.82,
+   "end": 48.84,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "Müll",
+   "start": 48.84,
+   "end": 49.04,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 49.04,
+   "end": 49.42,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "und",
+   "start": 49.42,
+   "end": 49.54,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 49.54,
+   "end": 49.58,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "löst",
+   "start": 49.58,
+   "end": 49.76,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 49.76,
+   "end": 49.78,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "sie",
+   "start": 49.78,
+   "end": 49.88,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 49.88,
+   "end": 49.92,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "selbst",
+   "start": 49.92,
+   "end": 50.16,
+   "type": "word",
+   "logprob": 0
+  },
+  {
+   "text": " ",
+   "start": 50.16,
+   "end": 50.24,
+   "type": "spacing",
+   "logprob": 0
+  },
+  {
+   "text": "ein.",
+   "start": 50.24,
+   "end": 50.4,
+   "type": "word",
+   "logprob": 0
+  }
+ ],
+ "transcription_id": "JpKQwNxhmXb1IhccxWM4",
+ "audio_duration_secs": 50.6659375
+}
