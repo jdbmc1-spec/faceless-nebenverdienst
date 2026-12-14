@@ -373,5 +373,18 @@
       ]
     },
     "unversioned": []
-  }
+  },
+  "renders": {
+    "latest": {
+      "id": "98ed12ab-afe9-489a-a6d9-5f76cb876db0",
+      "completedAt": 1797272799550,
+      "output": "/home/user/faceless-nebenverdienst/videos/brunnen/brunnen-stumm-roh.mp4",
+      "status": "completed",
+      "revision": "2c4f84b6-9928-4cc5-b600-e8e43704b440"
+    },
+    "retainedRevisions": [
+      "2c4f84b6-9928-4cc5-b600-e8e43704b440"
+    ]
+  },
+  "pendingArtifactCleanup": []
 }
