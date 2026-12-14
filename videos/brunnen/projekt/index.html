@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="de"><head><meta charset="UTF-8"><meta name="viewport" content="width=1080, height=1920">
+<script src="gsap.min.js"></script>
+<style>@import url('https://fonts.googleapis.com/css2?family=Inter:wght@800;900&family=JetBrains+Mono:wght@700&display=swap');
+
+:root { --papier: #fbf4ea; --linie: #2a2622; --akzent: #e0531a; --grau: #cfc6ba; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1080px; height: 1920px; overflow: hidden; background: var(--papier); }
+#root { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: var(--papier); font-family: 'Inter', Arial, sans-serif; }
+.szene { position: absolute; inset: 0; visibility: hidden; background: var(--papier); }
+
+/* Kopfzeile: Kapitel links, Preis rechts */
+.kopf { position: absolute; left: 64px; top: 112px; right: 64px; height: 40px; }
+.kapitel { font-family: 'JetBrains Mono', monospace; font-weight: 700; font-size: 27px; letter-spacing: 3px; color: #5b544c; display: flex; align-items: center; gap: 14px; }
+.kapitel i { display: inline-block; width: 16px; height: 16px; background: var(--akzent); }
+.preis { position: absolute; right: 64px; top: 112px; z-index: 50; font-family: 'JetBrains Mono', monospace; font-weight: 700; font-size: 27px; letter-spacing: 3px; color: #5b544c; }
+.preis b { color: var(--akzent); font-size: 30px; display: inline-block; transform-origin: 50% 50%; }
+
+/* Untertitel: Wort für Wort, kommende Wörter blass */
+.ut { position: absolute; left: 64px; right: 64px; top: 186px; height: 250px; visibility: hidden; font-weight: 900; font-size: 82px; line-height: 1.1; letter-spacing: -1px; color: var(--grau); }
+.ut.hook { font-size: 68px; line-height: 1.08; top: 176px; color: var(--linie); }
+.ut span { display: inline; }
+.ut span.an { color: var(--linie); }
+.ut span.jetzt { color: #7b4fd6; }
+.ut span.wichtig { color: var(--akzent); text-decoration: underline; text-decoration-thickness: 8px; text-underline-offset: 10px; }
+
+/* Bildfläche */
+.bild { position: absolute; left: 0; top: 470px; width: 1080px; height: 1450px; overflow: hidden; border-top: 6px solid var(--linie); }
+.kamera { position: absolute; inset: 0; }
+.kamera svg { display: block; }
+
+/* Vollbild (Feedback 2026-12-06, Analyse Eiskratzen): Bild über den ganzen Schirm, Untertitel im Bild */
+.vollbild .bild { top: 0; height: 1920px; border-top: none; }
+.vollbild .kopf { top: 150px; left: 40px; right: auto; height: auto; z-index: 20; }
+.vollbild .kapitel { background: rgba(255, 255, 255, .92); border: 3px solid var(--linie); border-radius: 30px; padding: 8px 20px; font-size: 24px; color: var(--linie); }
+.vollbild .preis { top: 150px; right: 40px; background: rgba(255, 255, 255, .92); border: 3px solid var(--linie); border-radius: 30px; padding: 8px 20px; font-size: 24px; color: var(--linie); }
+.vollbild .ut { top: 250px; left: 40px; right: 40px; height: auto; z-index: 20; text-align: center; font-size: 86px; line-height: 1.12; color: rgba(255, 255, 255, .55);
+  text-shadow: 0 0 2px #2a2622, 5px 0 0 #2a2622, -5px 0 0 #2a2622, 0 5px 0 #2a2622, 0 -5px 0 #2a2622, 4px 4px 0 #2a2622, -4px 4px 0 #2a2622, 4px -4px 0 #2a2622, -4px -4px 0 #2a2622, 0 10px 14px rgba(0, 0, 0, .35); }
+.vollbild .ut.hook { font-size: 80px; top: 250px; color: #fff; }
+.vollbild .ut span.an { color: #fff; }
+.vollbild .ut span.jetzt { color: #ffd23f; }
+.vollbild .ut span.wichtig { color: #ffb347; text-decoration: none; }
+</style><script type="importmap">{"imports":{"three":"./three.js","three/addons/":"./addons/"}}</script><style>.szene{background:transparent}#drei{position:absolute;inset:0}</style></head>
+<body><div id="root" class="vollbild" data-composition-id="main" data-start="0" data-duration="42.47" data-width="1080" data-height="1920" data-fps="30">
+<canvas id="drei" width="1080" height="1920"></canvas><img id="spr_kumpel_starrt" src="spr_kumpel_starrt.svg" style="display:none"><img id="spr_kumpel_grins" src="spr_kumpel_grins.svg" style="display:none"><img id="spr_kumpel_kescher" src="spr_kumpel_kescher.svg" style="display:none"><img id="spr_kumpel_fischt" src="spr_kumpel_fischt.svg" style="display:none"><img id="spr_kumpel_winkt" src="spr_kumpel_winkt.svg" style="display:none"><img id="spr_kumpel_jubelt" src="spr_kumpel_jubelt.svg" style="display:none"><img id="spr_kumpel_erwischt" src="spr_kumpel_erwischt.svg" style="display:none"><img id="spr_kumpel_sorge" src="spr_kumpel_sorge.svg" style="display:none"><img id="spr_kumpel_wunsch" src="spr_kumpel_wunsch.svg" style="display:none"><img id="spr_anwohner" src="spr_anwohner.svg" style="display:none"><img id="spr_anwohner_grins" src="spr_anwohner_grins.svg" style="display:none"><img id="spr_arm_kim" src="spr_arm_kim.svg" style="display:none"><section class="szene" id="sz1" style="visibility:visible"><div class="bild"><div class="kamera" id="k1"><svg viewBox="0 0 1080 1920" width="1080" height="1920"></svg></div></div><div class="kopf"><span class="kapitel"><i></i>01 / DER BRUNNEN</span></div><div class="ut hook" id="ut1_0" style="visibility:visible"><span id="ut1_0_0">In</span> <span id="ut1_0_1">den</span> <span id="ut1_0_2">Trevi-Brunnen</span> <span id="ut1_0_3">in</span> <span id="ut1_0_4">Rom</span> <span id="ut1_0_5">fliegen</span> <span id="ut1_0_6">jeden</span> <span id="ut1_0_7">Tag</span> <span id="ut1_0_8">4.000</span> <span id="ut1_0_9">Euro.</span></div></section>
+<section class="szene" id="sz2" style=""><div class="bild"><div class="kamera" id="k2"><svg viewBox="0 0 1080 1920" width="1080" height="1920"></svg></div></div><div class="kopf"><span class="kapitel"><i></i>01 / DER BRUNNEN</span></div><div class="ut" id="ut2_0"><span id="ut2_0_0">Dein</span> <span id="ut2_0_1">Kumpel</span> <span id="ut2_0_2">starrt</span> <span id="ut2_0_3">auf</span></div><div class="ut" id="ut2_1"><span id="ut2_1_0">euren</span> <span id="ut2_1_1">Stadtbrunnen.</span></div><div class="ut" id="ut2_2"><span id="ut2_2_0">Und</span> <span id="ut2_2_1">holt</span> <span id="ut2_2_2">einen</span> <span id="ut2_2_3">Kescher.</span></div></section>
+<section class="szene" id="sz3" style=""><div class="bild"><div class="kamera" id="k3"><svg viewBox="0 0 1080 1920" width="1080" height="1920"></svg></div></div><div class="kopf"><span class="kapitel"><i></i>02 / DIE IDEE</span></div><div class="ut" id="ut3_0"><span id="ut3_0_0">Zwei</span> <span id="ut3_0_1">Uhr</span> <span id="ut3_0_2">nachts.</span></div><div class="ut" id="ut3_1"><span id="ut3_1_0">Hosen</span> <span id="ut3_1_1">hoch,</span> <span id="ut3_1_2">rein</span> <span id="ut3_1_3">ins</span></div><div class="ut" id="ut3_2"><span id="ut3_2_0">Wasser.</span></div></section>
+<section class="szene" id="sz4" style=""><div class="bild"><div class="kamera" id="k4"><svg viewBox="0 0 1080 1920" width="1080" height="1920"></svg></div></div><div class="kopf"><span class="kapitel"><i></i>02 / DIE IDEE</span></div><div class="ut" id="ut4_0"><span id="ut4_0_0">Markier</span> <span id="ut4_0_1">den,</span> <span id="ut4_0_2">der</span> <span id="ut4_0_3">sofort</span></div><div class="ut" id="ut4_1"><span id="ut4_1_0">mitkommen</span> <span id="ut4_1_1">würde.</span></div></section>
+<section class="szene" id="sz5" style=""><div class="bild"><div class="kamera" id="k5"><svg viewBox="0 0 1080 1920" width="1080" height="1920"></svg></div></div><div class="kopf"><span class="kapitel"><i></i>03 / DER FANG</span></div><div class="ut" id="ut5_0"><span id="ut5_0_0">Kescher</span> <span id="ut5_0_1">rein,</span> <span id="ut5_0_2">Kescher</span></div><div class="ut" id="ut5_1"><span id="ut5_1_0">raus.</span></div><div class="ut" id="ut5_2"><span id="ut5_2_0">Cent,</span> <span id="ut5_2_1">Cent,</span> <span id="ut5_2_2">ein</span> <span id="ut5_2_3">Euro.</span></div></section>
+<section class="szene" id="sz6" style=""><div class="bild"><div class="kamera" id="k6"><svg viewBox="0 0 1080 1920" width="1080" height="1920"></svg></div></div><div class="kopf"><span class="kapitel"><i></i>03 / DER FANG</span></div><div class="ut" id="ut6_0"><span id="ut6_0_0">Nach</span> <span id="ut6_0_1">einer</span> <span id="ut6_0_2">Stunde:</span></div><div class="ut" id="ut6_1"><span id="ut6_1_0">63</span> <span id="ut6_1_1">Euro.</span></div><div class="ut" id="ut6_2"><span id="ut6_2_0">Und</span> <span id="ut6_2_1">ein</span> <span id="ut6_2_2">Ehering.</span></div></section>
+<section class="szene" id="sz7" style=""><div class="bild"><div class="kamera" id="k7"><svg viewBox="0 0 1080 1920" width="1080" height="1920"></svg></div></div><div class="kopf"><span class="kapitel"><i></i>04 / DER CHECK</span></div><div class="ut" id="ut7_0"><span id="ut7_0_0">Deutschland-Check:</span></div><div class="ut" id="ut7_1"><span id="ut7_1_0">Wer</span> <span id="ut7_1_1">eine</span> <span id="ut7_1_2">Münze</span> <span id="ut7_1_3">wirft,</span></div><div class="ut" id="ut7_2"><span id="ut7_2_0">gibt</span> <span id="ut7_2_1">sie</span> <span id="ut7_2_2">her.</span></div><div class="ut" id="ut7_3"><span id="ut7_3_0">Sie</span> <span id="ut7_3_1">gehört</span> <span id="ut7_3_2">dann</span> <span id="ut7_3_3">dem</span></div><div class="ut" id="ut7_4"><span id="ut7_4_0">Brunnen-Besitzer.</span></div><div class="ut" id="ut7_5"><span id="ut7_5_0">Meistens</span> <span id="ut7_5_1">der</span> <span id="ut7_5_2">Stadt.</span></div></section>
+<section class="szene" id="sz8" style=""><div class="bild"><div class="kamera" id="k8"><svg viewBox="0 0 1080 1920" width="1080" height="1920"></svg></div></div><div class="kopf"><span class="kapitel"><i></i>04 / DER CHECK</span></div><div class="ut" id="ut8_0"><span id="ut8_0_0">Rausfischen</span> <span id="ut8_0_1">kann</span> <span id="ut8_0_2">also</span></div><div class="ut" id="ut8_1"><span id="ut8_1_0">Diebstahl</span> <span id="ut8_1_1">sein.</span></div><div class="ut" id="ut8_2"><span id="ut8_2_0">Der</span> <span id="ut8_2_1">Ring</span> <span id="ut8_2_2">ist</span> <span id="ut8_2_3">eine</span></div><div class="ut" id="ut8_3"><span id="ut8_3_0">Fundsache.</span></div><div class="ut" id="ut8_4"><span id="ut8_4_0">Ab</span> <span id="ut8_4_1">ins</span> <span id="ut8_4_2">Fundbüro.</span></div></section>
+<section class="szene" id="sz9" style=""><div class="bild"><div class="kamera" id="k9"><svg viewBox="0 0 1080 1920" width="1080" height="1920"></svg></div></div><div class="kopf"><span class="kapitel"><i></i>05 / DER HAKEN</span></div><div class="ut" id="ut9_0"><span id="ut9_0_0">Dann:</span></div><div class="ut" id="ut9_1"><span id="ut9_1_0">Blaulicht.</span></div><div class="ut" id="ut9_2"><span id="ut9_2_0">Ein</span> <span id="ut9_2_1">Anwohner</span> <span id="ut9_2_2">hat</span> <span id="ut9_2_3">euch</span></div><div class="ut" id="ut9_3"><span id="ut9_3_0">gefilmt.</span></div></section>
+<section class="szene" id="sz10" style=""><div class="bild"><div class="kamera" id="k10"><svg viewBox="0 0 1080 1920" width="1080" height="1920"></svg></div></div><div class="kopf"><span class="kapitel"><i></i>05 / DER HAKEN</span></div><div class="ut" id="ut10_0"><span id="ut10_0_0">Die</span> <span id="ut10_0_1">63</span> <span id="ut10_0_2">Euro</span> <span id="ut10_0_3">kippt</span></div><div class="ut" id="ut10_1"><span id="ut10_1_0">ihr</span> <span id="ut10_1_1">zurück.</span></div><div class="ut" id="ut10_2"><span id="ut10_2_0">Dazu</span> <span id="ut10_2_1">eine</span> <span id="ut10_2_2">Anzeige.</span></div></section>
+<section class="szene" id="sz11" style=""><div class="bild"><div class="kamera" id="k11"><svg viewBox="0 0 1080 1920" width="1080" height="1920"><g transform="translate(540 1480) rotate(-8)"><g id="st11" style="visibility:hidden"><rect x="-213.96" y="-121.6" width="427.92" height="243.2" rx="22" fill="#ffffffdd" stroke="#d0202a" stroke-width="16"/><rect x="-195.96" y="-103.6" width="391.92" height="207.2" rx="12" fill="none" stroke="#d0202a" stroke-width="5"/>
+<text x="0" y="46.08" text-anchor="middle" font-family="Inter" font-weight="900" font-size="128" letter-spacing="4" fill="#d0202a">FLOP</text></g></g></svg></div></div><div class="kopf"><span class="kapitel"><i></i>05 / DER HAKEN</span></div><div class="ut" id="ut11_0"><span id="ut11_0_0">Flop.</span></div><div class="ut" id="ut11_1"><span id="ut11_1_0">Für</span> <span id="ut11_1_1">63</span> <span id="ut11_1_2">Euro</span> <span id="ut11_1_3">eine</span></div><div class="ut" id="ut11_2"><span id="ut11_2_0">Anzeige.</span></div></section>
+<section class="szene" id="sz12" style=""><div class="bild"><div class="kamera" id="k12"><svg viewBox="0 0 1080 1920" width="1080" height="1920"></svg></div></div><div class="kopf"><span class="kapitel"><i></i>06 / DIE POINTE</span></div><div class="ut" id="ut12_0"><span id="ut12_0_0">Dein</span> <span id="ut12_0_1">Kumpel</span> <span id="ut12_0_2">wirft</span> <span id="ut12_0_3">einen</span></div><div class="ut" id="ut12_1"><span id="ut12_1_0">Euro</span> <span id="ut12_1_1">zurück.</span></div><div class="ut" id="ut12_2"><span id="ut12_2_0">Und</span> <span id="ut12_2_1">wünscht</span> <span id="ut12_2_2">sich,</span> <span id="ut12_2_3">dass</span></div><div class="ut" id="ut12_3"><span id="ut12_3_0">es</span> <span id="ut12_3_1">keiner</span> <span id="ut12_3_2">sieht.</span></div></section>
+<div class="preis">PREIS <b id="preis0" style="display:none">4.000 €</b><b id="preis1" style="display:none">63 €</b><b id="preis2" style="display:none">0 €</b></div>
+
+<audio id="teppich0" src="ton/spannung.mp3" data-start="0" data-duration="22" data-track-index="2" data-volume="0.03"></audio>
+<audio id="teppich1" src="ton/spannung.mp3" data-start="22" data-duration="20.47" data-track-index="2" data-volume="0.03"></audio>
+<audio id="sfx0" src="ton/platsch.mp3" data-start="1.486" data-duration="0.9" data-track-index="3" data-volume="0.4"></audio>
+<audio id="sfx1" src="ton/glitzer.mp3" data-start="2.431" data-duration="0.9" data-track-index="4" data-volume="0.35"></audio>
+<audio id="sfx2" src="ton/pop.mp3" data-start="6.379" data-duration="0.5" data-track-index="5" data-volume="0.4"></audio>
+<audio id="sfx3" src="ton/whoosh.mp3" data-start="7.02" data-duration="0.6" data-track-index="6" data-volume="0.35"></audio>
+<audio id="sfx4" src="ton/gloeckchen.mp3" data-start="7.06" data-duration="1.2" data-track-index="7" data-volume="0.45"></audio>
+<audio id="sfx5" src="ton/platsch.mp3" data-start="9.227" data-duration="0.9" data-track-index="8" data-volume="0.4"></audio>
+<audio id="sfx6" src="ton/quietsch.mp3" data-start="9.865" data-duration="0.5" data-track-index="9" data-volume="0.4"></audio>
+<audio id="sfx7" src="ton/whoosh.mp3" data-start="12.184" data-duration="0.6" data-track-index="10" data-volume="0.35"></audio>
+<audio id="sfx8" src="ton/platsch.mp3" data-start="12.625" data-duration="0.9" data-track-index="3" data-volume="0.4"></audio>
+<audio id="sfx9" src="ton/ding.mp3" data-start="13.79" data-duration="1" data-track-index="4" data-volume="0.4"></audio>
+<audio id="sfx10" src="ton/ding.mp3" data-start="14.14" data-duration="1" data-track-index="5" data-volume="0.4"></audio>
+<audio id="sfx11" src="ton/kasse.mp3" data-start="14.683" data-duration="1.2" data-track-index="6" data-volume="0.5"></audio>
+<audio id="sfx12" src="ton/kasse.mp3" data-start="16.24" data-duration="1.2" data-track-index="7" data-volume="0.5"></audio>
+<audio id="sfx13" src="ton/glitzer.mp3" data-start="17.316" data-duration="0.9" data-track-index="8" data-volume="0.35"></audio>
+<audio id="sfx14" src="ton/whoosh.mp3" data-start="17.957" data-duration="0.6" data-track-index="9" data-volume="0.35"></audio>
+<audio id="sfx15" src="ton/handy.mp3" data-start="19.661" data-duration="0.5" data-track-index="10" data-volume="0.45"></audio>
+<audio id="sfx16" src="ton/ding.mp3" data-start="22.014" data-duration="1" data-track-index="3" data-volume="0.4"></audio>
+<audio id="sfx17" src="ton/ding.mp3" data-start="23.592" data-duration="1" data-track-index="4" data-volume="0.4"></audio>
+<audio id="sfx18" src="ton/fehler.mp3" data-start="25.304" data-duration="1" data-track-index="5" data-volume="0.4"></audio>
+<audio id="sfx19" src="ton/pop.mp3" data-start="28.287" data-duration="0.5" data-track-index="6" data-volume="0.4"></audio>
+<audio id="sfx20" src="ton/whoosh.mp3" data-start="28.971" data-duration="0.6" data-track-index="7" data-volume="0.35"></audio>
+<audio id="sfx21" src="ton/handschellen.mp3" data-start="29.343" data-duration="1" data-track-index="8" data-volume="0.6"></audio>
+<audio id="sfx22" src="ton/handy.mp3" data-start="31.164" data-duration="0.5" data-track-index="9" data-volume="0.45"></audio>
+<audio id="sfx23" src="ton/platsch.mp3" data-start="33.076" data-duration="0.9" data-track-index="10" data-volume="0.4"></audio>
+<audio id="sfx24" src="ton/stempel.mp3" data-start="34.138" data-duration="0.7" data-track-index="3" data-volume="0.6"></audio>
+<audio id="sfx25" src="ton/stempel.mp3" data-start="34.819" data-duration="0.7" data-track-index="4" data-volume="0.6"></audio>
+<audio id="sfx26" src="ton/whoosh.mp3" data-start="36.851" data-duration="0.6" data-track-index="5" data-volume="0.35"></audio>
+<audio id="sfx27" src="ton/platsch.mp3" data-start="38.623" data-duration="0.9" data-track-index="6" data-volume="0.4"></audio>
+<audio id="sfx28" src="ton/handy.mp3" data-start="40.661" data-duration="0.5" data-track-index="7" data-volume="0.45"></audio>
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+tl.set('#preis0',{display:'inline'},2.431);
+tl.set('#preis0',{display:'none'},16.24);
+tl.set('#preis1',{display:'inline'},16.24);
+tl.fromTo('#preis1',{scale:1.6},{scale:1,duration:.3,ease:'back.out(2)'},16.24);
+tl.set('#preis1',{display:'none'},29.343);
+tl.set('#preis2',{display:'inline'},29.343);
+tl.fromTo('#preis2',{scale:1.6},{scale:1,duration:.3,ease:'back.out(2)'},29.343);
+tl.fromTo('#sz1 .leben',{y:0},{y:-8,duration:.4,repeat:9,yoyo:true,ease:'sine.inOut'},0);
+tl.fromTo('#k1',{scale:1.03},{scale:1.09,transformOrigin:'540px 960px',duration:3.215,ease:'none'},0);
+tl.set('#sz1',{visibility:'hidden'},3.215);
+tl.set('#ut1_0',{visibility:'visible'},0);tl.set('#ut1_0',{visibility:'hidden'},3.215);
+tl.set('#ut1_0_0',{attr:{class:'an jetzt'}},0.04);tl.set('#ut1_0_0',{attr:{class:'an'}},0.226);
+tl.set('#ut1_0_1',{attr:{class:'an jetzt'}},0.226);tl.set('#ut1_0_1',{attr:{class:'an'}},0.455);
+tl.set('#ut1_0_2',{attr:{class:'an jetzt'}},0.455);tl.set('#ut1_0_2',{attr:{class:'an wichtig'}},1.071);
+tl.set('#ut1_0_3',{attr:{class:'an jetzt'}},1.071);tl.set('#ut1_0_3',{attr:{class:'an'}},1.257);
+tl.set('#ut1_0_4',{attr:{class:'an jetzt'}},1.257);tl.set('#ut1_0_4',{attr:{class:'an'}},1.486);
+tl.set('#ut1_0_5',{attr:{class:'an jetzt'}},1.486);tl.set('#ut1_0_5',{attr:{class:'an'}},1.887);
+tl.set('#ut1_0_6',{attr:{class:'an jetzt'}},1.887);tl.set('#ut1_0_6',{attr:{class:'an'}},2.202);
+tl.set('#ut1_0_7',{attr:{class:'an jetzt'}},2.202);tl.set('#ut1_0_7',{attr:{class:'an'}},2.431);
+tl.set('#ut1_0_8',{attr:{class:'an jetzt'}},2.431);tl.set('#ut1_0_8',{attr:{class:'an wichtig'}},2.703);
+tl.set('#ut1_0_9',{attr:{class:'an jetzt'}},2.703);tl.set('#ut1_0_9',{attr:{class:'an wichtig'}},3.215);
+tl.fromTo('#sz2 .leben',{y:0},{y:-8,duration:.4,repeat:10,yoyo:true,ease:'sine.inOut'},3.215);
+tl.fromTo('#k2',{scale:1.03},{scale:1.09,transformOrigin:'540px 960px',duration:3.805,ease:'none'},3.215);
+tl.set('#sz2',{visibility:'visible'},3.215);
+tl.set('#sz2',{visibility:'hidden'},7.02);
+tl.set('#ut2_0',{visibility:'visible'},3.255);tl.set('#ut2_0',{visibility:'hidden'},4.472);
+tl.set('#ut2_0_0',{attr:{class:'an jetzt'}},3.255);tl.set('#ut2_0_0',{attr:{class:'an'}},3.527);
+tl.set('#ut2_0_1',{attr:{class:'an jetzt'}},3.527);tl.set('#ut2_0_1',{attr:{class:'an wichtig'}},3.885);
+tl.set('#ut2_0_2',{attr:{class:'an jetzt'}},3.885);tl.set('#ut2_0_2',{attr:{class:'an'}},4.243);
+tl.set('#ut2_0_3',{attr:{class:'an jetzt'}},4.243);tl.set('#ut2_0_3',{attr:{class:'an'}},4.472);
+tl.set('#ut2_1',{visibility:'visible'},4.472);tl.set('#ut2_1',{visibility:'hidden'},5.563);
+tl.set('#ut2_1_0',{attr:{class:'an jetzt'}},4.472);tl.set('#ut2_1_0',{attr:{class:'an'}},4.787);
+tl.set('#ut2_1_1',{attr:{class:'an jetzt'}},4.787);tl.set('#ut2_1_1',{attr:{class:'an wichtig'}},5.563);
+tl.set('#ut2_2',{visibility:'visible'},5.563);tl.set('#ut2_2',{visibility:'hidden'},7.02);
+tl.set('#ut2_2_0',{attr:{class:'an jetzt'}},5.563);tl.set('#ut2_2_0',{attr:{class:'an'}},5.792);
+tl.set('#ut2_2_1',{attr:{class:'an jetzt'}},5.792);tl.set('#ut2_2_1',{attr:{class:'an'}},6.064);
+tl.set('#ut2_2_2',{attr:{class:'an jetzt'}},6.064);tl.set('#ut2_2_2',{attr:{class:'an'}},6.379);
+tl.set('#ut2_2_3',{attr:{class:'an jetzt'}},6.379);tl.set('#ut2_2_3',{attr:{class:'an wichtig'}},7.02);
+tl.fromTo('#sz3 .leben',{y:0},{y:-8,duration:.4,repeat:8,yoyo:true,ease:'sine.inOut'},7.02);
+tl.fromTo('#k3',{scale:1.03},{scale:1.09,transformOrigin:'540px 960px',duration:2.805,ease:'none'},7.02);
+tl.set('#sz3',{visibility:'visible'},7.02);
+tl.set('#sz3',{visibility:'hidden'},9.825);
+tl.set('#ut3_0',{visibility:'visible'},7.06);tl.set('#ut3_0',{visibility:'hidden'},8.079);
+tl.set('#ut3_0_0',{attr:{class:'an jetzt'}},7.06);tl.set('#ut3_0_0',{attr:{class:'an wichtig'}},7.332);
+tl.set('#ut3_0_1',{attr:{class:'an jetzt'}},7.332);tl.set('#ut3_0_1',{attr:{class:'an wichtig'}},7.561);
+tl.set('#ut3_0_2',{attr:{class:'an jetzt'}},7.561);tl.set('#ut3_0_2',{attr:{class:'an'}},8.079);
+tl.set('#ut3_1',{visibility:'visible'},8.079);tl.set('#ut3_1',{visibility:'hidden'},9.227);
+tl.set('#ut3_1_0',{attr:{class:'an jetzt'}},8.079);tl.set('#ut3_1_0',{attr:{class:'an'}},8.394);
+tl.set('#ut3_1_1',{attr:{class:'an jetzt'}},8.394);tl.set('#ut3_1_1',{attr:{class:'an wichtig'}},8.726);
+tl.set('#ut3_1_2',{attr:{class:'an jetzt'}},8.726);tl.set('#ut3_1_2',{attr:{class:'an'}},8.998);
+tl.set('#ut3_1_3',{attr:{class:'an jetzt'}},8.998);tl.set('#ut3_1_3',{attr:{class:'an'}},9.227);
+tl.set('#ut3_2',{visibility:'visible'},9.227);tl.set('#ut3_2',{visibility:'hidden'},9.825);
+tl.set('#ut3_2_0',{attr:{class:'an jetzt'}},9.227);tl.set('#ut3_2_0',{attr:{class:'an wichtig'}},9.825);
+tl.fromTo('#sz4 .leben',{y:0},{y:-8,duration:.4,repeat:6,yoyo:true,ease:'sine.inOut'},9.825);
+tl.fromTo('#k4',{scale:1.03},{scale:1.09,transformOrigin:'540px 960px',duration:2.359,ease:'none'},9.825);
+tl.set('#sz4',{visibility:'visible'},9.825);
+tl.set('#sz4',{visibility:'hidden'},12.184);
+tl.set('#ut4_0',{visibility:'visible'},9.865);tl.set('#ut4_0',{visibility:'hidden'},11.142);
+tl.set('#ut4_0_0',{attr:{class:'an jetzt'}},9.865);tl.set('#ut4_0_0',{attr:{class:'an wichtig'}},10.266);
+tl.set('#ut4_0_1',{attr:{class:'an jetzt'}},10.266);tl.set('#ut4_0_1',{attr:{class:'an'}},10.555);
+tl.set('#ut4_0_2',{attr:{class:'an jetzt'}},10.555);tl.set('#ut4_0_2',{attr:{class:'an'}},10.784);
+tl.set('#ut4_0_3',{attr:{class:'an jetzt'}},10.784);tl.set('#ut4_0_3',{attr:{class:'an wichtig'}},11.142);
+tl.set('#ut4_1',{visibility:'visible'},11.142);tl.set('#ut4_1',{visibility:'hidden'},12.184);
+tl.set('#ut4_1_0',{attr:{class:'an jetzt'}},11.142);tl.set('#ut4_1_0',{attr:{class:'an'}},11.629);
+tl.set('#ut4_1_1',{attr:{class:'an jetzt'}},11.629);tl.set('#ut4_1_1',{attr:{class:'an'}},12.184);
+tl.fromTo('#sz5 .leben',{y:0},{y:-8,duration:.4,repeat:8,yoyo:true,ease:'sine.inOut'},12.184);
+tl.fromTo('#k5',{scale:1.03},{scale:1.09,transformOrigin:'540px 960px',duration:3.011,ease:'none'},12.184);
+tl.set('#sz5',{visibility:'visible'},12.184);
+tl.set('#sz5',{visibility:'hidden'},15.195);
+tl.set('#ut5_0',{visibility:'visible'},12.224);tl.set('#ut5_0',{visibility:'hidden'},13.358);
+tl.set('#ut5_0_0',{attr:{class:'an jetzt'}},12.224);tl.set('#ut5_0_0',{attr:{class:'an'}},12.625);
+tl.set('#ut5_0_1',{attr:{class:'an jetzt'}},12.625);tl.set('#ut5_0_1',{attr:{class:'an wichtig'}},12.957);
+tl.set('#ut5_0_2',{attr:{class:'an jetzt'}},12.957);tl.set('#ut5_0_2',{attr:{class:'an'}},13.358);
+tl.set('#ut5_1',{visibility:'visible'},13.358);tl.set('#ut5_1',{visibility:'hidden'},13.79);
+tl.set('#ut5_1_0',{attr:{class:'an jetzt'}},13.358);tl.set('#ut5_1_0',{attr:{class:'an wichtig'}},13.79);
+tl.set('#ut5_2',{visibility:'visible'},13.79);tl.set('#ut5_2',{visibility:'hidden'},15.195);
+tl.set('#ut5_2_0',{attr:{class:'an jetzt'}},13.79);tl.set('#ut5_2_0',{attr:{class:'an wichtig'}},14.122);
+tl.set('#ut5_2_1',{attr:{class:'an jetzt'}},14.122);tl.set('#ut5_2_1',{attr:{class:'an wichtig'}},14.454);
+tl.set('#ut5_2_2',{attr:{class:'an jetzt'}},14.454);tl.set('#ut5_2_2',{attr:{class:'an'}},14.683);
+tl.set('#ut5_2_3',{attr:{class:'an jetzt'}},14.683);tl.set('#ut5_2_3',{attr:{class:'an wichtig'}},15.195);
+tl.fromTo('#sz6 .leben',{y:0},{y:-8,duration:.4,repeat:7,yoyo:true,ease:'sine.inOut'},15.195);
+tl.fromTo('#k6',{scale:1.03},{scale:1.09,transformOrigin:'540px 960px',duration:2.762,ease:'none'},15.195);
+tl.set('#sz6',{visibility:'visible'},15.195);
+tl.set('#sz6',{visibility:'hidden'},17.957);
+tl.set('#ut6_0',{visibility:'visible'},15.235);tl.set('#ut6_0',{visibility:'hidden'},16.24);
+tl.set('#ut6_0_0',{attr:{class:'an jetzt'}},15.235);tl.set('#ut6_0_0',{attr:{class:'an'}},15.507);
+tl.set('#ut6_0_1',{attr:{class:'an jetzt'}},15.507);tl.set('#ut6_0_1',{attr:{class:'an'}},15.822);
+tl.set('#ut6_0_2',{attr:{class:'an jetzt'}},15.822);tl.set('#ut6_0_2',{attr:{class:'an'}},16.24);
+tl.set('#ut6_1',{visibility:'visible'},16.24);tl.set('#ut6_1',{visibility:'hidden'},16.858);
+tl.set('#ut6_1_0',{attr:{class:'an jetzt'}},16.24);tl.set('#ut6_1_0',{attr:{class:'an wichtig'}},16.426);
+tl.set('#ut6_1_1',{attr:{class:'an jetzt'}},16.426);tl.set('#ut6_1_1',{attr:{class:'an wichtig'}},16.858);
+tl.set('#ut6_2',{visibility:'visible'},16.858);tl.set('#ut6_2',{visibility:'hidden'},17.957);
+tl.set('#ut6_2_0',{attr:{class:'an jetzt'}},16.858);tl.set('#ut6_2_0',{attr:{class:'an'}},17.087);
+tl.set('#ut6_2_1',{attr:{class:'an jetzt'}},17.087);tl.set('#ut6_2_1',{attr:{class:'an'}},17.316);
+tl.set('#ut6_2_2',{attr:{class:'an jetzt'}},17.316);tl.set('#ut6_2_2',{attr:{class:'an wichtig'}},17.957);
+tl.fromTo('#sz7 .leben',{y:0},{y:-8,duration:.4,repeat:16,yoyo:true,ease:'sine.inOut'},17.957);
+tl.fromTo('#k7',{scale:1.03},{scale:1.09,transformOrigin:'540px 960px',duration:6.19,ease:'none'},17.957);
+tl.set('#sz7',{visibility:'visible'},17.957);
+tl.set('#sz7',{visibility:'hidden'},24.147);
+tl.set('#ut7_0',{visibility:'visible'},17.997);tl.set('#ut7_0',{visibility:'hidden'},18.845);
+tl.set('#ut7_0_0',{attr:{class:'an jetzt'}},17.997);tl.set('#ut7_0_0',{attr:{class:'an wichtig'}},18.845);
+tl.set('#ut7_1',{visibility:'visible'},18.845);tl.set('#ut7_1',{visibility:'hidden'},20.036);
+tl.set('#ut7_1_0',{attr:{class:'an jetzt'}},18.845);tl.set('#ut7_1_0',{attr:{class:'an'}},19.074);
+tl.set('#ut7_1_1',{attr:{class:'an jetzt'}},19.074);tl.set('#ut7_1_1',{attr:{class:'an'}},19.346);
+tl.set('#ut7_1_2',{attr:{class:'an jetzt'}},19.346);tl.set('#ut7_1_2',{attr:{class:'an'}},19.661);
+tl.set('#ut7_1_3',{attr:{class:'an jetzt'}},19.661);tl.set('#ut7_1_3',{attr:{class:'an wichtig'}},20.036);
+tl.set('#ut7_2',{visibility:'visible'},20.036);tl.set('#ut7_2',{visibility:'hidden'},20.926);
+tl.set('#ut7_2_0',{attr:{class:'an jetzt'}},20.036);tl.set('#ut7_2_0',{attr:{class:'an'}},20.308);
+tl.set('#ut7_2_1',{attr:{class:'an jetzt'}},20.308);tl.set('#ut7_2_1',{attr:{class:'an'}},20.537);
+tl.set('#ut7_2_2',{attr:{class:'an jetzt'}},20.537);tl.set('#ut7_2_2',{attr:{class:'an wichtig'}},20.926);
+tl.set('#ut7_3',{visibility:'visible'},20.926);tl.set('#ut7_3',{visibility:'hidden'},22.014);
+tl.set('#ut7_3_0',{attr:{class:'an jetzt'}},20.926);tl.set('#ut7_3_0',{attr:{class:'an'}},21.155);
+tl.set('#ut7_3_1',{attr:{class:'an jetzt'}},21.155);tl.set('#ut7_3_1',{attr:{class:'an'}},21.513);
+tl.set('#ut7_3_2',{attr:{class:'an jetzt'}},21.513);tl.set('#ut7_3_2',{attr:{class:'an'}},21.785);
+tl.set('#ut7_3_3',{attr:{class:'an jetzt'}},21.785);tl.set('#ut7_3_3',{attr:{class:'an'}},22.014);
+tl.set('#ut7_4',{visibility:'visible'},22.014);tl.set('#ut7_4',{visibility:'hidden'},22.919);
+tl.set('#ut7_4_0',{attr:{class:'an jetzt'}},22.014);tl.set('#ut7_4_0',{attr:{class:'an wichtig'}},22.919);
+tl.set('#ut7_5',{visibility:'visible'},22.919);tl.set('#ut7_5',{visibility:'hidden'},24.147);
+tl.set('#ut7_5_0',{attr:{class:'an jetzt'}},22.919);tl.set('#ut7_5_0',{attr:{class:'an'}},23.363);
+tl.set('#ut7_5_1',{attr:{class:'an jetzt'}},23.363);tl.set('#ut7_5_1',{attr:{class:'an'}},23.592);
+tl.set('#ut7_5_2',{attr:{class:'an jetzt'}},23.592);tl.set('#ut7_5_2',{attr:{class:'an wichtig'}},24.147);
+tl.fromTo('#sz8 .leben',{y:0},{y:-8,duration:.4,repeat:13,yoyo:true,ease:'sine.inOut'},24.147);
+tl.fromTo('#k8',{scale:1.03},{scale:1.09,transformOrigin:'540px 960px',duration:4.824,ease:'none'},24.147);
+tl.set('#sz8',{visibility:'visible'},24.147);
+tl.set('#sz8',{visibility:'hidden'},28.971);
+tl.set('#ut8_0',{visibility:'visible'},24.187);tl.set('#ut8_0',{visibility:'hidden'},25.304);
+tl.set('#ut8_0_0',{attr:{class:'an jetzt'}},24.187);tl.set('#ut8_0_0',{attr:{class:'an'}},24.76);
+tl.set('#ut8_0_1',{attr:{class:'an jetzt'}},24.76);tl.set('#ut8_0_1',{attr:{class:'an'}},25.032);
+tl.set('#ut8_0_2',{attr:{class:'an jetzt'}},25.032);tl.set('#ut8_0_2',{attr:{class:'an'}},25.304);
+tl.set('#ut8_1',{visibility:'visible'},25.304);tl.set('#ut8_1',{visibility:'hidden'},26.223);
+tl.set('#ut8_1_0',{attr:{class:'an jetzt'}},25.304);tl.set('#ut8_1_0',{attr:{class:'an wichtig'}},25.791);
+tl.set('#ut8_1_1',{attr:{class:'an jetzt'}},25.791);tl.set('#ut8_1_1',{attr:{class:'an'}},26.223);
+tl.set('#ut8_2',{visibility:'visible'},26.223);tl.set('#ut8_2',{visibility:'hidden'},27.225);
+tl.set('#ut8_2_0',{attr:{class:'an jetzt'}},26.223);tl.set('#ut8_2_0',{attr:{class:'an'}},26.452);
+tl.set('#ut8_2_1',{attr:{class:'an jetzt'}},26.452);tl.set('#ut8_2_1',{attr:{class:'an wichtig'}},26.724);
+tl.set('#ut8_2_2',{attr:{class:'an jetzt'}},26.724);tl.set('#ut8_2_2',{attr:{class:'an'}},26.953);
+tl.set('#ut8_2_3',{attr:{class:'an jetzt'}},26.953);tl.set('#ut8_2_3',{attr:{class:'an'}},27.225);
+tl.set('#ut8_3',{visibility:'visible'},27.225);tl.set('#ut8_3',{visibility:'hidden'},27.872);
+tl.set('#ut8_3_0',{attr:{class:'an jetzt'}},27.225);tl.set('#ut8_3_0',{attr:{class:'an wichtig'}},27.872);
+tl.set('#ut8_4',{visibility:'visible'},27.872);tl.set('#ut8_4',{visibility:'hidden'},28.971);
+tl.set('#ut8_4_0',{attr:{class:'an jetzt'}},27.872);tl.set('#ut8_4_0',{attr:{class:'an'}},28.058);
+tl.set('#ut8_4_1',{attr:{class:'an jetzt'}},28.058);tl.set('#ut8_4_1',{attr:{class:'an'}},28.287);
+tl.set('#ut8_4_2',{attr:{class:'an jetzt'}},28.287);tl.set('#ut8_4_2',{attr:{class:'an wichtig'}},28.971);
+tl.fromTo('#sz9 .leben',{y:0},{y:-8,duration:.4,repeat:8,yoyo:true,ease:'sine.inOut'},28.971);
+tl.fromTo('#k9',{scale:1.03},{scale:1.09,transformOrigin:'540px 960px',duration:2.834,ease:'none'},28.971);
+tl.set('#sz9',{visibility:'visible'},28.971);
+tl.set('#sz9',{visibility:'hidden'},31.805);
+tl.set('#ut9_0',{visibility:'visible'},29.011);tl.set('#ut9_0',{visibility:'hidden'},29.343);
+tl.set('#ut9_0_0',{attr:{class:'an jetzt'}},29.011);tl.set('#ut9_0_0',{attr:{class:'an'}},29.343);
+tl.set('#ut9_1',{visibility:'visible'},29.343);tl.set('#ut9_1',{visibility:'hidden'},29.99);
+tl.set('#ut9_1_0',{attr:{class:'an jetzt'}},29.343);tl.set('#ut9_1_0',{attr:{class:'an wichtig'}},29.99);
+tl.set('#ut9_2',{visibility:'visible'},29.99);tl.set('#ut9_2',{visibility:'hidden'},31.164);
+tl.set('#ut9_2_0',{attr:{class:'an jetzt'}},29.99);tl.set('#ut9_2_0',{attr:{class:'an'}},30.219);
+tl.set('#ut9_2_1',{attr:{class:'an jetzt'}},30.219);tl.set('#ut9_2_1',{attr:{class:'an wichtig'}},30.663);
+tl.set('#ut9_2_2',{attr:{class:'an jetzt'}},30.663);tl.set('#ut9_2_2',{attr:{class:'an'}},30.892);
+tl.set('#ut9_2_3',{attr:{class:'an jetzt'}},30.892);tl.set('#ut9_2_3',{attr:{class:'an'}},31.164);
+tl.set('#ut9_3',{visibility:'visible'},31.164);tl.set('#ut9_3',{visibility:'hidden'},31.805);
+tl.set('#ut9_3_0',{attr:{class:'an jetzt'}},31.164);tl.set('#ut9_3_0',{attr:{class:'an wichtig'}},31.805);
+tl.fromTo('#sz10 .leben',{y:0},{y:-8,duration:.4,repeat:8,yoyo:true,ease:'sine.inOut'},31.805);
+tl.fromTo('#k10',{scale:1.03},{scale:1.09,transformOrigin:'540px 960px',duration:2.974,ease:'none'},31.805);
+tl.set('#sz10',{visibility:'visible'},31.805);
+tl.set('#sz10',{visibility:'hidden'},34.779);
+tl.set('#ut10_0',{visibility:'visible'},31.845);tl.set('#ut10_0',{visibility:'hidden'},32.847);
+tl.set('#ut10_0_0',{attr:{class:'an jetzt'}},31.845);tl.set('#ut10_0_0',{attr:{class:'an'}},32.074);
+tl.set('#ut10_0_1',{attr:{class:'an jetzt'}},32.074);tl.set('#ut10_0_1',{attr:{class:'an wichtig'}},32.26);
+tl.set('#ut10_0_2',{attr:{class:'an jetzt'}},32.26);tl.set('#ut10_0_2',{attr:{class:'an wichtig'}},32.532);
+tl.set('#ut10_0_3',{attr:{class:'an jetzt'}},32.532);tl.set('#ut10_0_3',{attr:{class:'an'}},32.847);
+tl.set('#ut10_1',{visibility:'visible'},32.847);tl.set('#ut10_1',{visibility:'hidden'},33.594);
+tl.set('#ut10_1_0',{attr:{class:'an jetzt'}},32.847);tl.set('#ut10_1_0',{attr:{class:'an'}},33.076);
+tl.set('#ut10_1_1',{attr:{class:'an jetzt'}},33.076);tl.set('#ut10_1_1',{attr:{class:'an wichtig'}},33.594);
+tl.set('#ut10_2',{visibility:'visible'},33.594);tl.set('#ut10_2',{visibility:'hidden'},34.779);
+tl.set('#ut10_2_0',{attr:{class:'an jetzt'}},33.594);tl.set('#ut10_2_0',{attr:{class:'an'}},33.866);
+tl.set('#ut10_2_1',{attr:{class:'an jetzt'}},33.866);tl.set('#ut10_2_1',{attr:{class:'an'}},34.138);
+tl.set('#ut10_2_2',{attr:{class:'an jetzt'}},34.138);tl.set('#ut10_2_2',{attr:{class:'an wichtig'}},34.779);
+tl.set('#st11',{visibility:'visible'},34.819);
+tl.fromTo('#st11',{scale:2,transformOrigin:'50% 50%'},{scale:1,duration:.28,ease:'back.out(2.4)'},34.819);
+tl.set('#st11',{visibility:'hidden'},36.979);
+tl.fromTo('#sz11 .leben',{y:0},{y:-8,duration:.4,repeat:6,yoyo:true,ease:'sine.inOut'},34.779);
+tl.fromTo('#k11',{scale:1.03},{scale:1.09,transformOrigin:'540px 960px',duration:2.072,ease:'none'},34.779);
+tl.set('#sz11',{visibility:'visible'},34.779);
+tl.set('#sz11',{visibility:'hidden'},36.851);
+tl.set('#ut11_0',{visibility:'visible'},34.819);tl.set('#ut11_0',{visibility:'hidden'},35.251);
+tl.set('#ut11_0_0',{attr:{class:'an jetzt'}},34.819);tl.set('#ut11_0_0',{attr:{class:'an wichtig'}},35.251);
+tl.set('#ut11_1',{visibility:'visible'},35.251);tl.set('#ut11_1',{visibility:'hidden'},36.21);
+tl.set('#ut11_1_0',{attr:{class:'an jetzt'}},35.251);tl.set('#ut11_1_0',{attr:{class:'an'}},35.48);
+tl.set('#ut11_1_1',{attr:{class:'an jetzt'}},35.48);tl.set('#ut11_1_1',{attr:{class:'an'}},35.666);
+tl.set('#ut11_1_2',{attr:{class:'an jetzt'}},35.666);tl.set('#ut11_1_2',{attr:{class:'an'}},35.938);
+tl.set('#ut11_1_3',{attr:{class:'an jetzt'}},35.938);tl.set('#ut11_1_3',{attr:{class:'an'}},36.21);
+tl.set('#ut11_2',{visibility:'visible'},36.21);tl.set('#ut11_2',{visibility:'hidden'},36.851);
+tl.set('#ut11_2_0',{attr:{class:'an jetzt'}},36.21);tl.set('#ut11_2_0',{attr:{class:'an wichtig'}},36.851);
+tl.fromTo('#sz12 .leben',{y:0},{y:-8,duration:.4,repeat:15,yoyo:true,ease:'sine.inOut'},36.851);
+tl.fromTo('#k12',{scale:1.03},{scale:1.09,transformOrigin:'540px 960px',duration:5.619,ease:'none'},36.851);
+tl.set('#sz12',{visibility:'visible'},36.851);
+tl.set('#ut12_0',{visibility:'visible'},36.891);tl.set('#ut12_0',{visibility:'hidden'},38.151);
+tl.set('#ut12_0_0',{attr:{class:'an jetzt'}},36.891);tl.set('#ut12_0_0',{attr:{class:'an'}},37.163);
+tl.set('#ut12_0_1',{attr:{class:'an jetzt'}},37.163);tl.set('#ut12_0_1',{attr:{class:'an'}},37.521);
+tl.set('#ut12_0_2',{attr:{class:'an jetzt'}},37.521);tl.set('#ut12_0_2',{attr:{class:'an'}},37.836);
+tl.set('#ut12_0_3',{attr:{class:'an jetzt'}},37.836);tl.set('#ut12_0_3',{attr:{class:'an'}},38.151);
+tl.set('#ut12_1',{visibility:'visible'},38.151);tl.set('#ut12_1',{visibility:'hidden'},38.941);
+tl.set('#ut12_1_0',{attr:{class:'an jetzt'}},38.151);tl.set('#ut12_1_0',{attr:{class:'an wichtig'}},38.423);
+tl.set('#ut12_1_1',{attr:{class:'an jetzt'}},38.423);tl.set('#ut12_1_1',{attr:{class:'an'}},38.941);
+tl.set('#ut12_2',{visibility:'visible'},38.941);tl.set('#ut12_2',{visibility:'hidden'},40.175);
+tl.set('#ut12_2_0',{attr:{class:'an jetzt'}},38.941);tl.set('#ut12_2_0',{attr:{class:'an'}},39.17);
+tl.set('#ut12_2_1',{attr:{class:'an jetzt'}},39.17);tl.set('#ut12_2_1',{attr:{class:'an wichtig'}},39.571);
+tl.set('#ut12_2_2',{attr:{class:'an jetzt'}},39.571);tl.set('#ut12_2_2',{attr:{class:'an'}},39.903);
+tl.set('#ut12_2_3',{attr:{class:'an jetzt'}},39.903);tl.set('#ut12_2_3',{attr:{class:'an'}},40.175);
+tl.set('#ut12_3',{visibility:'visible'},40.175);tl.set('#ut12_3',{visibility:'hidden'},42.47);
+tl.set('#ut12_3_0',{attr:{class:'an jetzt'}},40.175);tl.set('#ut12_3_0',{attr:{class:'an'}},40.361);
+tl.set('#ut12_3_1',{attr:{class:'an jetzt'}},40.361);tl.set('#ut12_3_1',{attr:{class:'an wichtig'}},40.719);
+tl.set('#ut12_3_2',{attr:{class:'an jetzt'}},40.719);tl.set('#ut12_3_2',{attr:{class:'an'}},41.444);
+tl.set('#root',{opacity:1},42.47);
+window.__timelines = window.__timelines || {};
+window.__timelines["main"] = tl;
+tl.seek(0);
+</script><script type="module">import { start } from './drei.mjs'; start(window.__timelines.main, [{"start":0,"ende":3.215,"w":[["In",0.04],["den",0.226],["Trevi-Brunnen",0.455],["in",1.071],["Rom",1.257],["fliegen",1.486],["jeden",1.887],["Tag",2.202],["4.000",2.431],["Euro.",2.703]]},{"start":3.215,"ende":7.02,"w":[["Dein",3.255],["Kumpel",3.527],["starrt",3.885],["auf",4.243],["euren",4.472],["Stadtbrunnen.",4.787],["Und",5.563],["holt",5.792],["einen",6.064],["Kescher.",6.379]]},{"start":7.02,"ende":9.825,"w":[["Zwei",7.06],["Uhr",7.332],["nachts.",7.561],["Hosen",8.079],["hoch,",8.394],["rein",8.726],["ins",8.998],["Wasser.",9.227]]},{"start":9.825,"ende":12.184,"w":[["Markier",9.865],["den,",10.266],["der",10.555],["sofort",10.784],["mitkommen",11.142],["würde.",11.629]]},{"start":12.184,"ende":15.195,"w":[["Kescher",12.224],["rein,",12.625],["Kescher",12.957],["raus.",13.358],["Cent,",13.79],["Cent,",14.122],["ein",14.454],["Euro.",14.683]]},{"start":15.195,"ende":17.957,"w":[["Nach",15.235],["einer",15.507],["Stunde:",15.822],["63",16.24],["Euro.",16.426],["Und",16.858],["ein",17.087],["Ehering.",17.316]]},{"start":17.957,"ende":24.147,"w":[["Deutschland-Check:",17.997],["Wer",18.845],["eine",19.074],["Münze",19.346],["wirft,",19.661],["gibt",20.036],["sie",20.308],["her.",20.537],["Sie",20.926],["gehört",21.155],["dann",21.513],["dem",21.785],["Brunnen-Besitzer.",22.014],["Meistens",22.919],["der",23.363],["Stadt.",23.592]]},{"start":24.147,"ende":28.971,"w":[["Rausfischen",24.187],["kann",24.76],["also",25.032],["Diebstahl",25.304],["sein.",25.791],["Der",26.223],["Ring",26.452],["ist",26.724],["eine",26.953],["Fundsache.",27.225],["Ab",27.872],["ins",28.058],["Fundbüro.",28.287]]},{"start":28.971,"ende":31.805,"w":[["Dann:",29.011],["Blaulicht.",29.343],["Ein",29.99],["Anwohner",30.219],["hat",30.663],["euch",30.892],["gefilmt.",31.164]]},{"start":31.805,"ende":34.779,"w":[["Die",31.845],["63",32.074],["Euro",32.26],["kippt",32.532],["ihr",32.847],["zurück.",33.076],["Dazu",33.594],["eine",33.866],["Anzeige.",34.138]]},{"start":34.779,"ende":36.851,"w":[["Flop.",34.819],["Für",35.251],["63",35.48],["Euro",35.666],["eine",35.938],["Anzeige.",36.21]]},{"start":36.851,"ende":42.47,"w":[["Dein",36.891],["Kumpel",37.163],["wirft",37.521],["einen",37.836],["Euro",38.151],["zurück.",38.423],["Und",38.941],["wünscht",39.17],["sich,",39.571],["dass",39.903],["es",40.175],["keiner",40.361],["sieht.",40.719]]}], 42.47);</script></body></html>
