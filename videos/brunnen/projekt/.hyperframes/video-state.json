@@ -440,13 +440,14 @@
   },
   "renders": {
     "latest": {
-      "id": "98ed12ab-afe9-489a-a6d9-5f76cb876db0",
-      "completedAt": 1797272799550,
-      "output": "/home/user/faceless-nebenverdienst/videos/brunnen/brunnen-stumm-roh.mp4",
+      "id": "5ff2f853-0e30-4c58-a4bc-cba12f00033e",
+      "completedAt": 1797350017515,
+      "output": "/home/user/faceless-nebenverdienst/videos/brunnen/brunnen-roh.mp4",
       "status": "completed",
-      "revision": "2c4f84b6-9928-4cc5-b600-e8e43704b440"
+      "revision": "64f8ecb1-5062-45cc-9708-9093675610ab"
     },
     "retainedRevisions": [
+      "64f8ecb1-5062-45cc-9708-9093675610ab",
       "2c4f84b6-9928-4cc5-b600-e8e43704b440"
     ]
   },
