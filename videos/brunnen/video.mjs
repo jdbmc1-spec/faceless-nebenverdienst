@@ -24,6 +24,13 @@ export default (Z) => ({
   tempo: 1.15,
   teppich: 'spannung',
   stimme: { stability: 0.38, style: 0.45 },
+  titelbild: {
+    zeile1: 'Geld aus dem Stadtbrunnen',
+    zeile2: '63 € – oder Anzeige?',
+    strich: '63 €',
+    gross1: 72, gross2: 100,
+    bild: () => `<image href="szene.png" x="0" y="0" width="1080" height="1320"/>`,
+  },
   szenen: [
     { kapitel: 'DER BRUNNEN', hook: true, text: 'In den *Trevi-Brunnen* in Rom fliegen jeden Tag *4.000 Euro*.', preis: '4.000 €', preisBei: '4.000', bild: leer, toene: [{ name: 'platsch', bei: 'fliegen' }, { name: 'glitzer', bei: '4.000' }] },
     { text: 'Dein *Kumpel* starrt auf euren *Stadtbrunnen*. Und holt einen *Kescher*.', bild: leer, toene: [{ name: 'pop', bei: 'Kescher' }] },
