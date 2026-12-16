@@ -2,3 +2,6 @@
 *.env
 node_modules/
 graphify-out/
+videos/*/render.log
+videos/*/work-*/
+videos/*/*-roh.mp4
