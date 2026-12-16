@@ -71,7 +71,8 @@ const gesamt = +(uhr + NACHLAUF).toFixed(2);
 szenen.forEach((s, i) => { s.ende = i < szenen.length - 1 ? szenen[i + 1].start : gesamt; });
 
 const tl = [];
-const zeige = (sel, t) => tl.push(`tl.set('${sel}',{visibility:'visible'},${fmt(t)});`);
+// inherit statt visible: sonst bleibt ein eingeblendetes Element sichtbar, wenn seine Szene ausgeblendet wird
+const zeige = (sel, t) => tl.push(`tl.set('${sel}',{visibility:'inherit'},${fmt(t)});`);
 const pop = (sel, t, von = 0.4) => {
   zeige(sel, t);
   tl.push(`tl.fromTo('${sel}',{scale:${von},transformOrigin:'50% 50%'},{scale:1,duration:.28,ease:'back.out(2.4)'},${fmt(t)});`);
@@ -215,10 +216,10 @@ if (video.drei) {
 const html = `<!doctype html>
 <html lang="de"><head><meta charset="UTF-8"><meta name="viewport" content="width=1080, height=1920">
 <script src="gsap.min.js"></script>
-<style>${stil}</style>${dreiKopf}</head>
+<style>${stil}</style>${video.css ? `<style>${video.css}</style>` : ''}${dreiKopf}</head>
 <body><div id="root"${VOLL ? ' class="vollbild"' : ''} data-composition-id="main" data-start="0" data-duration="${gesamt}" data-width="1080" data-height="1920" data-fps="30">
 ${dreiCanvas}${szenenHtml}
-<div class="preis">PREIS ${preisHtml}</div>
+${video.preis === false ? '' : `<div class="preis">PREIS ${preisHtml}</div>`}
 ${audioHtml}
 </div>
 <script>
