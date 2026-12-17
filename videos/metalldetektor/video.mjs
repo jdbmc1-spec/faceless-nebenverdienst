@@ -20,15 +20,16 @@ function led(text, farbe = '#ff4a3d') {
     b.forEach((reihe, y) => { for (let c = 0; c < breit; c++) { const lit = (reihe >> (4 - c - ab)) & 1; const k = `<circle cx="${x + c * P}" cy="${y * P}" r="4.3"/>`; if (lit) an += k; else aus += k; } });
     x += (breit + 1) * P;
   }
-  return `<g fill="#ffffff" opacity="0.07">${aus}</g><g fill="${farbe}" filter="url(#glimm)">${an}</g>`;
+  return { breite: x - P, svg: `<g fill="#ff4a3d" opacity="0.13">${aus}</g><g fill="${farbe}" filter="url(#glimm)">${an}</g>` };
 }
-const DEFS = '<defs><filter id="glimm" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><linearGradient id="hudfond" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity="0.55"/><stop offset="1" stop-color="#000" stop-opacity="0"/></linearGradient></defs>';
+const DEFS = '<defs><filter id="glimm" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><filter id="schatten" x="-10%" y="-40%" width="120%" height="180%"><feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#000" flood-opacity="0.85"/></filter></defs>';
 // HUD links unten: kleines Label, große LED-Zahl, kursive Zeile
-const hud = (label, zahl, zeile, { id, versteckt, farbe } = {}) => `<g${id ? ` id="${id}"` : ''}${versteckt ? ' style="visibility:hidden"' : ''}>
-<rect x="0" y="1300" width="700" height="250" fill="url(#hudfond)"/>
-<text x="60" y="1352" font-family="'JetBrains Mono', monospace" font-weight="700" font-size="27" letter-spacing="7" fill="#ffffffd9">${label}</text>
-<g transform="translate(66 1390)">${led(zahl, farbe)}</g>
-<text x="60" y="1515" font-family="${SERIF}" font-style="italic" font-size="42" fill="#fff">${zeile}</text></g>`;
+// LED sitzt in einem schwarzen Panel wie eine echte Anzeigetafel; Label und Zeile mit weichem Schatten statt grauem Kasten
+const hud = (label, zahl, zeile, { id, versteckt, farbe } = {}) => { const l = led(zahl, farbe); return `<g${id ? ` id="${id}"` : ''}${versteckt ? ' style="visibility:hidden"' : ''}>
+<g filter="url(#schatten)"><text x="60" y="1356" font-family="'JetBrains Mono', monospace" font-weight="700" font-size="27" letter-spacing="7" fill="#fff">${label}</text>
+<rect x="50" y="1374" width="${l.breite + 52}" height="${6 * P + 52}" rx="12" fill="#0a0a0c" fill-opacity="0.88" stroke="#ffffff" stroke-opacity="0.16" stroke-width="2"/>
+<text x="60" y="1528" font-family="${SERIF}" font-style="italic" font-size="44" fill="#fff">${zeile}</text></g>
+<g transform="translate(76 1400)">${l.svg}</g></g>`; };
 // Schwarzbild mit Serifen-Titel
 const karte = (text, id) => `<g id="${id}"><rect x="0" y="0" width="1080" height="1920" fill="#000"/><text x="540" y="990" text-anchor="middle" font-family="${SERIF}" font-size="96" letter-spacing="6" fill="#f4efe6">${text}</text></g>`;
 // Glas-Sprung + Blitz
@@ -45,7 +46,8 @@ const sprung = () => {
 export default (Z) => ({
   sprites: {
     kumpel_graebt: svg(Z.figurD('kumpel', { x: 0, y: 0, pose: [[35, -40], [35, -40]], mund: 'oh', brauen: 'hoch', blick: 1 })),
-    kumpel_staunt: svg(Z.figurD('kumpel', { x: 0, y: 0, pose: 'halten', mund: 'oh', brauen: 'hoch' })),
+    kumpel_graebt2: svg(Z.figurD('kumpel', { x: 0, y: 0, pose: [[35, -40], [35, -40]], mund: 'flach', brauen: 'besorgt', schweiss: true })),
+    kumpel_staunt: svg(Z.figurD('kumpel', { x: 0, y: 0, pose: [[35, -40], [35, -40]], mund: 'oh', brauen: 'hoch' })),
     kumpel_grins: svg(Z.figurD('kumpel', { x: 0, y: 0, pose: 'halten', mund: 'lachen', brauen: 'hoch', blick: -1 })),
     kumpel_detektor: svg(Z.figurD('kumpel', { x: 0, y: 0, pose: DETEKTOR, mund: 'laecheln', brauen: 'normal', blick: 1 })),
     kumpel_winkt: svg(Z.figurD('kumpel', { x: 0, y: 0, pose: 'winken', mund: 'lachen', brauen: 'hoch' })),
