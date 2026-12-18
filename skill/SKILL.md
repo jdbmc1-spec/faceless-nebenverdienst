@@ -10,6 +10,7 @@ Format: Ein animiertes Comic-Video im Hochformat erzählt in der Du-Form, wie au
 Lies vor jeder Arbeit:
 - `references/feedback-log.md`: Regeln aus dem Feedback des Nutzers. **Diese schlagen alle anderen Regeln**, wenn sie sich widersprechen.
 - `references/analyse-2026-12-06.md`: Vergleich Vorbild vs. unsere Videos mit Zahlen (Bildwechsel, Wörter pro Sekunde, Hook). Grundlage der Regeln vom 2026-12-06.
+- `references/analyse-top10-ballfieber.md`: die 10 meistgesehenen Vorbild-Videos Satz für Satz mit Sekunden (Hook, Wendungen, Auflösung, CTA). Grundlage der Prüfliste in Abschnitt 3.
 - `references/analyse.md`: die Auswertung der 5 Referenzvideos mit Transkripten, Zahlen und Zeitstempeln. Nur bei Bedarf (neue Analyse, Begründung einer Regel, ein Video schwächelt).
 
 ## Feedback einarbeiten (Pflicht)
@@ -78,6 +79,21 @@ Das Vorbild liefert nur Tempo und Dramaturgie. Jedes Video braucht das eigene Ka
 6. **Wachstums-Mechanik zeigen, dann rechnen (Feedback 2026-12-06):** Erst sichtbar machen, *warum* es skaliert („8 Bäume, 1 Haus, eine Fahrt.“ / „7 Möbel, 1 Besuch, keine Fahrt dazwischen.“), dann die Umsatz-Rechnung in 2–3 Zeilen auf einem Handy-Bildschirm, höchstens ca. 8 s, mit dem Wort „Umsatz“.
 7. **Deutschland-Check + Stempel** in einem Bild, höchstens 6 s (siehe Twist oben).
 8. **Schluss = Pointe mit Rückbezug (Feedback 2026-12-06, Pflicht, ersetzt Kommentar-Frage und Interaktions-Paket im Video):** Die Pointe wird **gezeigt, nicht angedeutet** (Analyse Eiskratzen: „Du holst den Wasserkocher“ war zu leise, keine Wiederholungen): Das Missgeschick passiert sichtbar im letzten Bild, mit Ton. Das Video **endet auf demselben Ton/Bild, mit dem es beginnt** (z. B. Knack am Ende → Knack am Anfang), damit die Schleife nahtlos läuft und zum zweiten Anschauen einlädt. Die Anfangsszene kommt mit einer Wendung zurück, als Witz: „Im Dezember steht deine Nachbarin wieder unten … Diesmal soll er hoch.“ / „Die Tür hängt immer noch verkehrt herum.“ Das letzte Bild sieht aus wie das erste. Keine Kommentar-Frage, kein „Schick das …“ (Ausnahme: der eine Markier-Moment im Duo-Format), kein Spickzettel, kein Abspann und kein „Folgt mir“ im Video. Kommentar-Frage und Teil-Satz stehen im Pin-Kommentar und in der Beschreibung (Abschnitt 7).
+
+### Skript-Prüfliste aus den Top 10 des Vorbilds (Feedback 2026-12-18)
+Grundlage: `references/analyse-top10-ballfieber.md`. Die Länge bleibt bei uns 50–55 s; das Vorbild liegt nur wegen der Monetarisierung über 60 s. Alle anderen Punkte gelten. Jedes Skript wird vor der Abgabe Satz für Satz dagegen geprüft, und die Szenenliste bekommt eine Spalte „Sekunde / % des Videos“.
+1. **Satz 1 hat 2–4 Wörter und ist ein Ereignis** („Der Gurt reißt.“, „4. Stock. Kein Aufzug.“). Der erste Betrag fällt spätestens bei 10 s, besser bis 5 s.
+2. **Eine Nebenfigur mit Name oder Rolle spricht wörtlich**, höchstens 6 Wörter („Ich kümmere mich nächste Woche.“). Mindestens zweimal im Video, einmal davon im Hook oder direkt danach.
+3. **Ein bequemer Gegenpol im ersten Drittel:** der teure Fachbetrieb, die langsame Stadt, der faule Vermieter. Dagegen steht der billige Weg des Duos, mit Preisvergleich.
+4. **Drei-Stufen-Wendung mit festen Zeitpunkten:** Erfolg erzeugt ein neues Problem bei 25–45 %, ein klügeres System löst es um 50 %, dann Wachstum in drei Stufen („Erst ein paar Adressen. Dann die ganze Straße. Dann eine zweite Verwaltung.“). Am besten zeigt sich der Gegenpol aus Punkt 3 dabei als Kunde („Den Fachbetrieb hat er abgesagt.“).
+5. **Etwas Neues alle 8–12 s:** eine Wendung, ein neuer Betrag oder ein Gag. Keine Strecke ohne Neuigkeit.
+6. **Mindestens 3 Dreierreihungen pro Skript, eine mit der Pointe im dritten Glied** („Ein Schuh. Ein Frosch. Und Golfbälle.“).
+7. **Ein Humor-Detail, das man zeichnen kann** (Neopren zwei Nummern zu groß, das Paar redet nicht mehr).
+8. **Ein Vorzeichen pflanzen:** ein beiläufiger Satz vor 30 % („Auf jeder Etage geht eine Tür auf.“), der beim klugen System zurückkommt („Dann denkst du an die Türen.“).
+9. **Ein sichtbarer Verbreitungs-Moment:** Ein Foto oder ein Beweis wandert weiter (Nachbarschaftsgruppe, Foto an den Vermieter). Der Auftrag kommt *weil* jemand etwas gesehen hat.
+10. **Zwei Rechnungen:** eine kleine im ersten Drittel (20 €, 45 €) und die große bei 75–90 %, laut gerechnet mit Mal und Minus, Kosten abgezogen. Die Zahl im Titel wird hier eingelöst. Direkt danach Deutschland-Check und Stempel; der Check ist die Stelle, an der das Vorbild in seinen Rechtstipp-Videos „Warte.“ sagt.
+11. **Schluss = Rückbezug mit Umkehr** (Abschnitt 3, Punkt 8). Ironie, Wärme oder ein neues Geschäft („Diesmal soll er hoch.“). Danach kein Satz mehr. Beim Vorbild ist das einzige Geschichten-Video ohne Rückbezug das schwächste der Top 10.
+12. **Markier-Satz mit genauer Zielgruppe**, die jeder im Kopf hat. Beim Vorbild bringt „Schick das an jeden, der gerade den Job wechselt“ 2–3 % Shares statt 0,1–0,6 %. Bei uns heißt das: „Markier den, der …“ mit einer Eigenschaft, die zur Geschichte passt.
 
 ## 4. Spannung bis zum Ende halten
 
