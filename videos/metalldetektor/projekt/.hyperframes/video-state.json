@@ -512,15 +512,15 @@
   },
   "renders": {
     "latest": {
-      "id": "91965ce9-561e-4c96-ae2a-e0cf49496ce1",
-      "completedAt": 1797521205408,
+      "id": "fe92e8b3-e185-42c3-82c1-d781b7e1016b",
+      "completedAt": 1797608234128,
       "output": "/home/user/faceless-nebenverdienst/videos/metalldetektor/metalldetektor-roh.mp4",
       "status": "completed",
-      "revision": "b6da11b2-dbce-44df-a85a-b95ce3935e5b"
+      "revision": "acb7c73a-134c-4cf0-937b-02b661410596"
     },
     "retainedRevisions": [
-      "b6da11b2-dbce-44df-a85a-b95ce3935e5b",
-      "aab088cc-3bd1-4e05-914f-6dc71d4313d8"
+      "acb7c73a-134c-4cf0-937b-02b661410596",
+      "b6da11b2-dbce-44df-a85a-b95ce3935e5b"
     ]
   },
   "pendingArtifactCleanup": []
