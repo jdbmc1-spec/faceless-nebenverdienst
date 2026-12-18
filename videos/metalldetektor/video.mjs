@@ -6,30 +6,12 @@ const svg = (inhalt, vb = FIG_VB) => { const [, , w, h] = vb.split(' ').map(Numb
 const DETEKTOR = [[10, 8], [60, -60]]; // rechte Hand vorn: hält den Detektorgriff
 const SERIF = "'Instrument Serif', Georgia, serif";
 
-// LED-Punktmatrix 5×7: je Zeichen 7 Zeilen als 5-Bit-Zahlen
-const LED = {
-  0: [14, 17, 19, 21, 25, 17, 14], 1: [4, 12, 4, 4, 4, 4, 14], 2: [14, 17, 1, 2, 4, 8, 31], 3: [31, 2, 4, 2, 1, 17, 14], 4: [2, 6, 10, 18, 31, 2, 2],
-  5: [31, 16, 30, 1, 1, 17, 14], 6: [6, 8, 16, 30, 17, 17, 14], 7: [31, 1, 2, 4, 8, 8, 8], 8: [14, 17, 17, 14, 17, 17, 14], 9: [14, 17, 17, 15, 1, 2, 12],
-  '€': [7, 8, 30, 8, 30, 8, 7], '.': [0, 0, 0, 0, 0, 12, 12], ':': [0, 12, 12, 0, 12, 12, 0], '-': [0, 0, 0, 31, 0, 0, 0], '+': [0, 4, 4, 31, 4, 4, 0], ' ': [0, 0, 0, 0, 0, 0, 0],
-};
-const P = 11; // Punktabstand
-function led(text, farbe = '#ff4a3d') {
-  let an = '', aus = '', x = 0;
-  for (const z of text) {
-    const b = LED[z] ?? LED[' '], breit = z === '.' || z === ':' ? 3 : z === ' ' ? 2 : 5, ab = z === '.' || z === ':' ? 1 : 0;
-    b.forEach((reihe, y) => { for (let c = 0; c < breit; c++) { const lit = (reihe >> (4 - c - ab)) & 1; const k = `<circle cx="${x + c * P}" cy="${y * P}" r="4.3"/>`; if (lit) an += k; else aus += k; } });
-    x += (breit + 1) * P;
-  }
-  return { breite: x - P, svg: `<g fill="#ff4a3d" opacity="0.13">${aus}</g><g fill="${farbe}" filter="url(#glimm)">${an}</g>` };
-}
-const DEFS = '<defs><filter id="glimm" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><filter id="schatten" x="-10%" y="-40%" width="120%" height="180%"><feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#000" flood-opacity="0.85"/></filter></defs>';
-// HUD links unten: kleines Label, große LED-Zahl, kursive Zeile
-// LED sitzt in einem schwarzen Panel wie eine echte Anzeigetafel; Label und Zeile mit weichem Schatten statt grauem Kasten
-const hud = (label, zahl, zeile, { id, versteckt, farbe } = {}) => { const l = led(zahl, farbe); return `<g${id ? ` id="${id}"` : ''}${versteckt ? ' style="visibility:hidden"' : ''}>
-<g filter="url(#schatten)"><text x="60" y="1356" font-family="'JetBrains Mono', monospace" font-weight="700" font-size="27" letter-spacing="7" fill="#fff">${label}</text>
-<rect x="50" y="1374" width="${l.breite + 52}" height="${6 * P + 52}" rx="12" fill="#0a0a0c" fill-opacity="0.88" stroke="#ffffff" stroke-opacity="0.16" stroke-width="2"/>
-<text x="60" y="1528" font-family="${SERIF}" font-style="italic" font-size="44" fill="#fff">${zeile}</text></g>
-<g transform="translate(76 1400)">${l.svg}</g></g>`; };
+const DEFS = '<defs><filter id="schatten" x="-10%" y="-40%" width="120%" height="180%"><feDropShadow dx="0" dy="2" stdDeviation="5" flood-color="#000" flood-opacity="0.9"/></filter></defs>';
+// HUD links unten wie in der Stil-Referenz: kleines Label, große schlanke Zahl, kursive Zeile, kein Kasten
+const hud = (label, zahl, zeile, { id, versteckt } = {}) => `<g${id ? ` id="${id}"` : ''}${versteckt ? ' style="visibility:hidden"' : ''} filter="url(#schatten)">
+<text x="64" y="1362" font-family="'JetBrains Mono', monospace" font-weight="700" font-size="25" letter-spacing="6" fill="#fff" fill-opacity="0.9">${label}</text>
+<text x="58" y="1478" font-family="${SERIF}" font-size="128" fill="#fff">${zahl}</text>
+<text x="64" y="1532" font-family="${SERIF}" font-style="italic" font-size="42" fill="#fff" fill-opacity="0.92">${zeile}</text></g>`;
 // Schwarzbild mit Serifen-Titel
 const karte = (text, id) => `<g id="${id}"><rect x="0" y="0" width="1080" height="1920" fill="#000"/><text x="540" y="990" text-anchor="middle" font-family="${SERIF}" font-size="96" letter-spacing="6" fill="#f4efe6">${text}</text></g>`;
 // Glas-Sprung + Blitz
@@ -50,14 +32,18 @@ export default (Z) => ({
     kumpel_staunt: svg(Z.figurD('kumpel', { x: 0, y: 0, pose: [[35, -40], [35, -40]], mund: 'oh', brauen: 'hoch' })),
     kumpel_grins: svg(Z.figurD('kumpel', { x: 0, y: 0, pose: 'halten', mund: 'lachen', brauen: 'hoch', blick: -1 })),
     kumpel_detektor: svg(Z.figurD('kumpel', { x: 0, y: 0, pose: DETEKTOR, mund: 'laecheln', brauen: 'normal', blick: 1 })),
+    kumpel_verlegen: svg(Z.figurD('kumpel', { x: 0, y: 0, pose: DETEKTOR, mund: 'flach', brauen: 'besorgt', blick: -1, schweiss: true })),
     kumpel_winkt: svg(Z.figurD('kumpel', { x: 0, y: 0, pose: 'winken', mund: 'lachen', brauen: 'hoch' })),
-    kumpel_genervt: svg(Z.figurD('kumpel', { x: 0, y: 0, pose: 'halten', mund: 'skeptisch', brauen: 'boese' })),
     kumpel_idee: svg(Z.figurD('kumpel', { x: 0, y: 0, pose: 'zeigt', mund: 'lachen', brauen: 'hoch', blick: -1 })),
     kumpel_jubelt: svg(Z.figurD('kumpel', { x: 0, y: 0, pose: 'hoch', mund: 'lachen', brauen: 'hoch' })),
     kumpel_sorge: svg(Z.figurD('kumpel', { x: 0, y: 0, pose: 'unten', mund: 'flach', brauen: 'besorgt' })),
     kumpel_sucht: svg(Z.figurD('kumpel', { x: 0, y: 0, pose: 'ratlos', mund: 'oh', brauen: 'besorgt', schweiss: true })),
-    beamter: svg(Z.figurD('nachbar', { x: 0, y: 0, pose: 'hueften', mund: 'flach', brauen: 'normal' })),
-    beamter_tel: svg(Z.figurD('nachbar', { x: 0, y: 0, pose: 'zeigt', mund: 'laecheln', brauen: 'hoch' })),
+    wirt: svg(Z.figurD('becker', { x: 0, y: 0, pose: 'hueften', mund: 'skeptisch', brauen: 'hoch', blick: -1 })),
+    beamter: svg(Z.figurD('beamter', { x: 0, y: 0, pose: 'halten', mund: 'flach', brauen: 'normal' })),
+    beamter_zeigt: svg(Z.figurD('beamter', { x: 0, y: 0, pose: 'zeigt', mund: 'laecheln', brauen: 'hoch' })),
+    gast_a: svg(Z.figurD('kundin', { x: 0, y: 0, pose: 'winken', mund: 'lachen', brauen: 'hoch' })),
+    gast_b: svg(Z.figurD('nachbar', { x: 0, y: 0, pose: 'hueften', mund: 'laecheln', brauen: 'normal' })),
+    gast_c: svg(Z.figurD('becker', { x: 0, y: 0, pose: 'unten', mund: 'laecheln', brauen: 'normal', blick: 1 })),
     arm_kim: svg(Z.armD(0, 0, { o: 'macherin', lang: 420 }), ARM_VB),
   },
   layout: 'vollbild',
@@ -68,18 +54,20 @@ export default (Z) => ({
   teppich: 'spannung',
   stimme: { stability: 0.38, style: 0.45 },
   szenen: [
-    { kapitel: 'DER FUND', hook: true, text: 'Piep. Dein *Kumpel* gräbt eine *goldene Uhr* aus.', bild: () => DEFS + hud('BADESEE', '00:12', 'Nacht 2'), toene: [{ name: 'ding', bei: 'Piep' }, { name: 'matsch', bei: 'gräbt' }, { name: 'glitzer', bei: 'Uhr' }] },
-    { text: 'Ihr starrt euch an. Wie viel ist die *wert*?', bild: () => DEFS + hud('BADESEE', '00:12', 'Nacht 2'), toene: [{ name: 'glitzer', bei: 'wert' }] },
-    { kapitel: 'DIE IDEE', text: 'Drei Tage vorher: Dein Kumpel kauft einen *Metalldetektor*. *150 Euro*.', bild: () => DEFS + hud('DREI TAGE VORHER', '-150 €', 'Detektor gekauft', { id: 'h2', versteckt: true }) + karte('DREI TAGE VORHER', 'k2'), anim: [{ id: 'k2', typ: 'weg', bei: 'Dein' }, { id: 'h2', typ: 'zeige', bei: '150' }], toene: [{ name: 'pop', bei: 'Metalldetektor' }, { name: 'kasse', bei: '150' }] },
-    { text: '*Markier* den, der nachts mit zum *Badesee* kommt.', bild: () => '', toene: [{ name: 'quietsch', bei: 'Markier' }] },
-    { kapitel: 'DIE SUCHE', text: '*Badeschluss*. Der Strand ist leer. Piep: *Kronkorken*. Piep: *Alufolie*. Piep: ein *Zelthering*.', bild: () => DEFS + hud('NACHT 1', '0 €', 'nur Schrott'), toene: [{ name: 'zirpen', bei: 'Strand' }, { name: 'ding', bei: 'Piep' }, { name: 'fehler', bei: 'Kronkorken', versatz: 0.3 }, { name: 'ding', bei: 'Piep#2' }, { name: 'fehler', bei: 'Alufolie', versatz: 0.3 }, { name: 'ding', bei: 'Piep#3' }, { name: 'fehler', bei: 'Zelthering', versatz: 0.3 }] },
-    { text: 'Dann der *Trick*: Sucht da, wo tagsüber die *Handtücher* lagen. Da rutscht der *Schmuck* runter.', bild: () => DEFS + hud('DER TRICK', '14:30', 'Liegewiese, tagsüber', { id: 'h5', versteckt: true }), anim: [{ id: 'h5', typ: 'zeige', bei: 'tagsüber' }, { id: 'h5', typ: 'weg', bei: 'rutscht' }], toene: [{ name: 'gloeckchen', bei: 'Trick' }, { name: 'whoosh', bei: 'tagsüber' }, { name: 'glitzer', bei: 'Schmuck' }] },
-    { text: 'Nacht zwei. *Kleingeld*, ein *Ohrring*. Und die *goldene Uhr*.', bild: () => DEFS + hud('NACHT 2', '9 €', 'Funde', { id: 'h6a', versteckt: true }) + hud('NACHT 2', '14 €', 'Funde', { id: 'h6b', versteckt: true }) + karte('NACHT 2', 'k6'), anim: [{ id: 'k6', typ: 'weg', bei: 'Kleingeld' }, { id: 'h6a', typ: 'zeige', bei: 'Kleingeld' }, { id: 'h6a', typ: 'weg', bei: 'Ohrring' }, { id: 'h6b', typ: 'zeige', bei: 'Ohrring' }], toene: [{ name: 'kasse', bei: 'Kleingeld' }, { name: 'ding', bei: 'Ohrring' }, { name: 'glitzer', bei: 'Uhr' }] },
-    { kapitel: 'DER CHECK', text: '*Deutschland-Check*: Alles über *10 Euro* ist eine *Fundsache*. Ab ins *Fundbüro*. Behalten ist *Unterschlagung*.', bild: () => '', toene: [{ name: 'handy', bei: 'Deutschland' }, { name: 'ding', bei: 'Fundsache' }, { name: 'ding', bei: 'Fundbüro' }, { name: 'fehler', bei: 'Unterschlagung' }] },
-    { text: 'Die Uhr ist *6.000 Euro* wert. Der *Besitzer* meldet sich.', bild: () => DEFS + hud('FUNDBÜRO', '6.000 €', 'Wert der Uhr'), toene: [{ name: 'kasse', bei: '6.000' }, { name: 'klingel', bei: 'Besitzer' }] },
-    { kapitel: 'DER HAKEN', text: '*Finderlohn*: fünf Prozent. Aber nur auf die ersten *500 Euro*. Danach *drei*.', bild: () => sprung(), anim: [{ id: 'blitz', typ: 'zeige', bei: 0, ton: 'boom' }, { id: 'blitz', typ: 'weg', bei: 0.1 }, { id: 'sprung', typ: 'zeige', bei: 0 }, { id: 'sprung', typ: 'weg', bei: 0.75 }], toene: [{ name: 'handy', bei: 'fünf' }, { name: 'ding', bei: '500' }, { name: 'fehler', bei: 'drei' }] },
-    { text: 'Macht *190 Euro*. Minus *Detektor*.', bild: () => '', toene: [{ name: 'kasse', bei: '190' }, { name: 'fehler', bei: 'Detektor' }] },
-    { text: '*Geht so*. *54 Euro* für drei Nächte.', bild: () => Z.stempel(540, 1730, 'GEHT SO', { gross: 118, farbe: '#e0901a', rot: -8, id: 'st12', versteckt: true }), anim: [{ id: 'st12', typ: 'pop', bei: 'Geht', von: 2, ton: 'stempel' }] },
-    { kapitel: 'DIE POINTE', text: 'Piep. Dein Kumpel gräbt *wieder*. Diesmal nach seinem *Autoschlüssel*.', bild: () => DEFS + hud('BADESEE', '01:30', 'Nacht 3'), toene: [{ name: 'ding', bei: 'Piep' }, { name: 'matsch', bei: 'gräbt' }, { name: 'schluessel', bei: 'Autoschlüssel' }] },
+    { kapitel: 'DER FUND', hook: true, text: 'Piep. *Gold* im Sand.', bild: () => DEFS + hud('BADESEE', '00:12', 'Nacht 2'), toene: [{ name: 'ding', bei: 'Piep' }, { name: 'glitzer', bei: 'Gold' }] },
+    { text: 'Dein *Kumpel* hält eine *Uhr*. Locker *6.000 Euro*.', bild: () => DEFS + hud('GESCHÄTZT', '6.000 €', 'goldene Uhr', { id: 'h1', versteckt: true }), anim: [{ id: 'h1', typ: 'zeige', bei: '6.000' }], toene: [{ name: 'glitzer', bei: 'Uhr' }, { name: 'kasse', bei: '6.000' }] },
+    { kapitel: 'DIE IDEE', text: 'Drei Tage vorher: Dein Kumpel kauft einen *Metalldetektor*. *150 Euro*. Profis zahlen *1.000*.', bild: () => DEFS + hud('DREI TAGE VORHER', '−150 €', 'Detektor gekauft', { id: 'h2', versteckt: true }) + karte('DREI TAGE VORHER', 'k2'), anim: [{ id: 'k2', typ: 'weg', bei: 'Dein' }, { id: 'h2', typ: 'zeige', bei: '150' }], toene: [{ name: 'pop', bei: 'Metalldetektor' }, { name: 'kasse', bei: '150' }, { name: 'fehler', bei: '1.000' }] },
+    { text: 'Der *Kioskwirt*: „Hier findet ihr nur *Kronkorken*.“ Auf seinem Tresen: drei vergessene *Sonnenbrillen*.', bild: () => '', toene: [{ name: 'zirpen', bei: 'Kioskwirt' }, { name: 'scratch', bei: 'Kronkorken' }, { name: 'glitzer', bei: 'Sonnenbrillen' }] },
+    { text: '*Markier* den, der im Urlaub alles *verliert*.', bild: () => '', toene: [{ name: 'quietsch', bei: 'Markier' }] },
+    { kapitel: 'DIE SUCHE', text: 'Nacht eins. Piep: *Kronkorken*. Piep: *Alufolie*. Piep: sein eigener *Gürtel*.', bild: () => DEFS + hud('NACHT 1', '0 €', 'nur Schrott'), toene: [{ name: 'zirpen', bei: 'Nacht' }, { name: 'ding', bei: 'Piep' }, { name: 'fehler', bei: 'Kronkorken', versatz: 0.3 }, { name: 'ding', bei: 'Piep#2' }, { name: 'fehler', bei: 'Alufolie', versatz: 0.3 }, { name: 'ding', bei: 'Piep#3' }, { name: 'boing', bei: 'Gürtel' }] },
+    { text: 'Dann denkst du an die *Sonnenbrillen*. Ihr sucht, wo tagsüber die *Handtücher* lagen.', bild: () => DEFS + hud('DER TRICK', '14:30', 'Liegewiese, tagsüber', { id: 'h6', versteckt: true }), anim: [{ id: 'h6', typ: 'zeige', bei: 'tagsüber' }], toene: [{ name: 'gloeckchen', bei: 'Sonnenbrillen' }, { name: 'whoosh', bei: 'tagsüber' }, { name: 'glitzer', bei: 'Handtücher', versatz: 0.6 }] },
+    { text: 'Nacht zwei. Erst *Kleingeld*. Dann ein *Ohrring*. Dann die *Uhr*.', bild: () => DEFS + hud('NACHT 2', '9 €', 'Funde', { id: 'h7a', versteckt: true }) + hud('NACHT 2', '14 €', 'Funde', { id: 'h7b', versteckt: true }) + karte('NACHT 2', 'k7'), anim: [{ id: 'k7', typ: 'weg', bei: 'Erst' }, { id: 'h7a', typ: 'zeige', bei: 'Kleingeld' }, { id: 'h7a', typ: 'weg', bei: 'Ohrring' }, { id: 'h7b', typ: 'zeige', bei: 'Ohrring' }, { id: 'h7b', typ: 'weg', bei: 'Uhr' }], toene: [{ name: 'kasse', bei: 'Kleingeld' }, { name: 'ding', bei: 'Ohrring' }, { name: 'glitzer', bei: 'Uhr' }] },
+    { kapitel: 'DER CHECK', text: 'Dein Kumpel postet sie in seine *Story*. Zehn Minuten später: „Das ist *meine*!“', bild: () => '', toene: [{ name: 'handy', bei: 'Story' }, { name: 'klingel', bei: 'meine' }] },
+    { text: '*Deutschland-Check*: Behalten ist *Unterschlagung*. Ab ins *Fundbüro*.', bild: () => '', toene: [{ name: 'handy', bei: 'Deutschland' }, { name: 'fehler', bei: 'Unterschlagung' }, { name: 'ding', bei: 'Fundbüro' }] },
+    { text: 'Der Beamte: „*Formular*. *Unterschrift*. *Warten*.“', bild: () => DEFS + hud('FUNDBÜRO', '6.000 €', 'Wert der Uhr'), toene: [{ name: 'deckel', bei: 'Formular' }, { name: 'kritzel', bei: 'Unterschrift' }, { name: 'zirpen', bei: 'Warten' }] },
+    { kapitel: 'DER HAKEN', text: '„*Finderlohn*: fünf Prozent bis *500*. Danach *drei*.“', bild: () => sprung() + DEFS + hud('FINDERLOHN', '5 % · 3 %', '§ 971 BGB', { id: 'h11', versteckt: true }), anim: [{ id: 'blitz', typ: 'zeige', bei: 0, ton: 'boom' }, { id: 'blitz', typ: 'weg', bei: 0.1 }, { id: 'sprung', typ: 'zeige', bei: 0 }, { id: 'sprung', typ: 'weg', bei: 0.75 }, { id: 'h11', typ: 'zeige', bei: 'fünf' }], toene: [{ name: 'ding', bei: '500' }, { name: 'fehler', bei: 'drei' }] },
+    { text: '25 plus 165. Macht *190*. Minus *Detektor*, plus *Kleingeld*.', bild: () => '', toene: [{ name: 'kasse', bei: '190' }, { name: 'fehler', bei: 'Detektor' }, { name: 'ding', bei: 'Kleingeld' }] },
+    { text: '*54 Euro* für zwei Nächte. *Geht so*.', bild: () => Z.stempel(540, 1730, 'GEHT SO', { gross: 118, farbe: '#e0901a', rot: -8, id: 'st13', versteckt: true }), anim: [{ id: 'st13', typ: 'pop', bei: 'Geht', von: 2, ton: 'stempel' }] },
+    { kapitel: 'DIE POINTE', text: 'Nacht drei. Piep. Dein Kumpel gräbt wie *verrückt*. Nach seinem *Autoschlüssel*.', bild: () => DEFS + hud('BADESEE', '01:30', 'Nacht 3'), toene: [{ name: 'ding', bei: 'Piep' }, { name: 'matsch', bei: 'gräbt' }, { name: 'schluessel', bei: 'Autoschlüssel' }, { name: 'ding', bei: 'Autoschlüssel', versatz: 1.2 }] },
   ],
 });
