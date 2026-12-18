@@ -6,7 +6,7 @@
 - Das Transkript hat Hörfehler, zum Beispiel „Drohnen“ statt „drohen“ und „Magen-“ statt „Mahngebühren“. Unten zitiere ich den gemeinten Wortlaut.
 
 **Wichtig vorab:**
-- Der Account macht **zwei Formate**:
+- Der Account macht **zwei Formate**. In den Top 10 sind 4 Videos Format A und 6 Videos Format B:
   - **A, Rechtstipp:** du wirst abgezockt, hier ist der Satz dagegen.
   - **B, Geschäftsgeschichte:** du startest einen Nebenverdienst.
 - Format B ist genau unser Format. A ist trotzdem lehrreich, weil es viel mehr geteilt wird.
@@ -330,15 +330,15 @@ Bei jedem Video geht die Analyse in dieser Reihenfolge: Hook, nach dem Hook, Wen
   - „Der Gurt reißt.“ „4. Stock. Kein Aufzug.“ „Frau Häberle hat Kehrwoche. Und Rücken.“
 - **Du-Form** in allen 10 Videos.
 - **Ein konkretes Ding**, das man sehen kann: Golfball, Gurt, Schranktür, Baum, Einfahrt, Uniform, Brief.
-- **Ein Preis oder Betrag in den ersten 6 s** bei 8 von 10 (20 €, 4 $, 340 €, 15 €).
+- **Ein Betrag in den ersten 10 s** bei allen 6 B-Videos (20 €, 4 $, 15 €, 40–80 €) und bei Inkasso. 4 davon schon in den ersten 5 s.
 - **Ein Mensch mit Namen oder Rolle**, der etwas *hinhält* oder *sagt*: Nachbar, Herr Krüger, Frau Häberle, Typ von gegenüber, Chef.
 - **Keine Ankündigung, keine Frage an den Zuschauer, kein „Heute zeige ich“.**
 - Die Szene läuft schon, wenn das Video anfängt.
 
 ### Nach dem Hook, Sekunde 6–20
 - **B:** Die erste kleine Lösung, schnell und billig (4,99-€-Gurt, Laken-Trick, Tür umhängen).
-  - Gleich danach der erste Geldbetrag und das **Foto in die Nachbarschaftsgruppe**. Das kommt in 4 von 5 Videos vor.
-- **A:** Bei 8–18 s der Kipppunkt mit „**Warte.**“ oder „Aber warte“ (3 von 5).
+  - Gleich danach der erste Geldbetrag und ein **Foto, das sich verbreitet** (Nachbarschaftsgruppe oder an den Vermieter). Das kommt in 4 von 6 Videos vor.
+- **A:** Bei 8–18 s der Kipppunkt mit „**Warte.**“ oder „Aber warte“ (3 von 4).
   - Davor ein Satz, der die Lage umdreht: „Es ist eine Katastrophe.“ „Genau darauf ist das Geschäft gebaut.“
 
 ### Wendungen: Rhythmus
@@ -373,7 +373,7 @@ Bei jedem Video geht die Analyse in dieser Reihenfolge: Hook, nach dem Hook, Wen
 - Die große Zahl steht auch im Titel. Das Video löst den Titel ein.
 
 ### Auflösung, die letzten 6–10 Sekunden
-- **4 von 5 B-Videos enden mit einem Rückbezug auf den Hook**, und der dreht etwas um:
+- **5 von 6 B-Videos enden mit einem Rückbezug auf den Hook**, und der dreht etwas um:
   - Ironie: Golfer kauft den Ball bei dir; dein eigener Gurt reißt; deine eigene Schranktür hängt verkehrt.
   - Wärme: die 15 € von damals zurück an Frau Häberle.
   - Neues Geschäft: „Diesmal soll er hoch.“
