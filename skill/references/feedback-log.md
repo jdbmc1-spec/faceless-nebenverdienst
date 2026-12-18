@@ -166,3 +166,7 @@ Format je Eintrag:
 - Feedback (sinngemäß): Die 10 besten Vorbild-Videos Satz für Satz analysieren (CTA, Spannung, Wendungen mit Sekunde, Hook, was danach kommt, Auflösung). Unsere Videolänge passt; das Vorbild ist nur wegen der Monetarisierung über 60 s. Den Rest in die Regeln übernehmen.
 - Regel: Jedes Skript wird vor der Abgabe gegen die 12-Punkte-Prüfliste aus der Top-10-Analyse geprüft. Die Länge bleibt 50–55 s.
 - Geändert in SKILL.md: neuer Unterabschnitt „Skript-Prüfliste aus den Top 10“ in Abschnitt 3, Verweis in „Lies vor jeder Arbeit“.
+
+## 2026-12-18: Grafik viel besser, Grafikreferenz anschauen
+- Feedback (sinngemäß): Stumm bauen und die Grafik deutlich verbessern; dafür die Grafik-Referenzvideos anschauen.
+- Regel: Jeder Schauplatz bekommt viele warme Lichtquellen (Lichterketten, beleuchtete Fenster, Bojen) und Dinge im Hintergrund statt leerer Flächen. Das HUD bleibt minimal wie in der Referenz: kleines Label, große schlanke Zahl, kursive Zeile, kein Kasten. Jede gesprochene Requisite (Formular, Uhr, Story, Brillen) ist als eigenes 3D-Objekt im Bild, wenn sie fällt.

@@ -56,7 +56,7 @@ Wörter: ca. 130. Geschätzt 50 s.
 
 **Fällt weg:**
 - Badeschluss-Schild.
-- Gesprochener „Drei Tage vorher“-Satz; die Karte bleibt, aber stumm.
+- „Drei Tage vorher:“ wird gesprochen, dazu eine Karte (die Karte verschwindet bei „Dein“).
 - Der ganze Gesetzes-Satz „Alles über 10 Euro …“; er ist jetzt kürzer.
 
 **Bleibt:** Strand, Kiosk, Paket, Tag-Rückblende, Funde, Fundbüro, Handy-Rechnung, Stempel, Schluss.
