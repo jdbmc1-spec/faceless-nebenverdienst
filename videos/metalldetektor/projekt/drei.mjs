@@ -344,7 +344,7 @@ function fundstuecke(szene, envMap) {
   return { uhr, kron, alu, kleingeld, ohrring, ring };
 }
 
-export function start(tl, SZ, gesamt) {
+export function start(tl, SZ, gesamt, opt = {}) {
   const canvas = document.getElementById('drei');
   const r = new THREE.WebGLRenderer({ canvas, antialias: true, preserveDrawingBuffer: true });
   r.setPixelRatio(1); r.setSize(1080, 1920, false);
@@ -496,7 +496,6 @@ export function start(tl, SZ, gesamt) {
   const wt = (i, wort, n = 0) => { const w = SZ[i].w.filter(([x]) => norm(x).startsWith(norm(wort)))[n]; if (!w) throw new Error(`Wort ${wort} fehlt in Szene ${i + 1}`); return w[1]; };
   const S = (i) => SZ[i].start;
   const T = {
-    gold: wt(0, 'Gold'), locker: wt(1, 'Locker'),
     kauft: wt(2, 'kauft'), detektor: wt(2, 'Metalldetektor'), n150: wt(2, '150'),
     hier: wt(3, 'Hier'), tresen: wt(3, 'Tresen'),
     p1: wt(5, 'Piep'), kron: wt(5, 'Kronkorken'), p2: wt(5, 'Piep', 1), alu: wt(5, 'Alufolie'), p3: wt(5, 'Piep', 2),
@@ -524,12 +523,40 @@ export function start(tl, SZ, gesamt) {
   const brillenBild = (ab, wisch) => [ab, plus(BRILLE, -0.4, 0.6, 1.05), plus(BRILLE, -0.34, 0.52, 0.92), plus(BRILLE, 0, 0, 0), plus(BRILLE, 0, 0, -0.03), 40, plus(BRILLE, 0, 0.02, 0), wisch, 'brillen'];
   const FORM_B = V(FB.x - 0.2, 1.067, FB.z - 0.33);
 
+  // Hook (Szene 1–2): Standard oder eine der Test-Varianten aus hooks/ (opt.hook)
+  const w0 = (wort, n) => wt(0, wort, n), w1 = (wort, n) => wt(1, wort, n);
+  const graebt = (uhr) => (t) => [t < uhr ? 'kumpel_graebt' : 'kumpel_staunt', KD, 'spaten'];
+  const HOOKS = {
+    standard: () => ({ uhr: w0('Gold'), graben: [0, w0('Gold') + 0.2], kumpel: graebt(w0('Gold')),
+      ein: [total(0, KD, -0.7, 'graben'), nahDing(w0('Gold'), FP, 'uhrnah', 0.5, 0.22, 0.18), nah(S(1), KD, 0.2, 'starrt', 1), nahDing(w1('Locker'), FP, 'uhrsand', 0.36, 0.28, -0.18, 34)] }),
+    // Flashforward: die Story mit der Antwort, Handy füllt das Bild
+    h1: () => ({ uhr: w1('Uhr'), graben: [S(1), w1('Uhr') + 0.2], kumpel: (t) => t < S(1) ? ['kumpel_sorge', KD, null] : graebt(w1('Uhr'))(t),
+      ein: [[0, plus(KD, 0.1, 1.45, 2.3), plus(KD, 0.1, 1.45, 2.2), plus(KD, 0, 1.2, 0), plus(KD, 0, 1.2, 0), 34, 'handy', 0, 'handys1'],
+        total(S(1), KD, -0.7, 'graben', 1), nahDing(w1('Uhr'), FP, 'uhrnah', 0.5, 0.22, 0.18), nah(w1('6000'), KD, 0.2, 'starrt', 1)] }),
+    // Schnellschnitt im Piep-Takt aus der Detektor-Sicht
+    h2: () => ({ uhr: w0('Gold'), kumpel: () => ['kumpel_staunt', KD, 'spaten'],
+      junk: [[fund.kron, F1, w0('Kronkorken') - 0.06, w0('Piep', 1), 0.25], [fund.alu, F2, w0('Alufolie') - 0.06, w0('Piep', 2), 0]],
+      ein: [pov(0, F1), nahDing(w0('Kronkorken'), F1, 'fund', 0.3, 0.16), pov(w0('Piep', 1), F2), nahDing(w0('Alufolie'), F2, 'fund', 0.3, 0.16), pov(w0('Piep', 2), FP),
+        nahDing(w0('Gold'), FP, 'uhrnah', 0.5, 0.22, 0.18), nah(S(1), KD, 0.2, 'starrt', 1), nahDing(w1('Locker'), FP, 'uhrsand', 0.36, 0.28, -0.18, 34)] }),
+    // Gegenpol-Zitat: Kioskwirt groß, dann harter Schnitt auf die Uhr
+    h3: () => ({ uhr: S(1) + 0.05, kumpel: (t) => t < S(1) ? ['kumpel_detektor', KW, 'detektor'] : ['kumpel_staunt', KD, 'spaten'],
+      ein: [[0, V(4.55, 1.62, 2.15), V(4.75, 1.6, 2.0), plus(WIRT, 0, 1.45, 0), plus(WIRT, 0, 1.47, 0), 38, plus(WIRT, 0, 1.5, 0), 0, 'wirt'],
+        nahDing(S(1), FP, 'uhrnah', 0.5, 0.22, 0.18), nah(w1('6000'), KD, 0.2, 'starrt', 1)] }),
+    // Kino: Kranfahrt vom See herunter auf den grabenden Kumpel
+    h4: () => ({ uhr: w1('Uhr'), graben: [0, w1('Uhr') + 0.2], kumpel: graebt(w1('Uhr')),
+      ein: [[0, V(-1.6, 5.2, 8.5), plus(KD, -0.6, 1.2, 3.3), plus(KD, 0, 0, -1.5), plus(KD, -0.2, 1.0, 0), 40, plus(KD, 0, 1.0, 0), 0, 'kran'],
+        nahDing(w1('Uhr'), FP, 'uhrnah', 0.5, 0.22, 0.18), nah(w1('6000'), KD, 0.2, 'starrt', 1)] }),
+    // Zahl zuerst: Schwarzkarte (SVG), dann Nacht eins Schrott, Nacht zwei Gold
+    h5: () => ({ uhr: w1('Gold'), kumpel: () => ['kumpel_detektor', KS, 'detektor'],
+      junk: [[fund.kron, F1, w1('Kronkorken') - 0.06, w1('Nacht', 1), 0.25]],
+      ein: [halb(0, KS, -0.6, 'such'), halb(w0('Was'), KS, -0.9, 'such'), pov(S(1), F1), nahDing(w1('Kronkorken'), F1, 'fund', 0.3, 0.16), pov(w1('Nacht', 1), FP),
+        nahDing(w1('Gold'), FP, 'uhrnah', 0.5, 0.22, 0.18)] }),
+  };
+  const H = HOOKS[opt.hook ?? 'standard']();
+
   // Einstellung: [ab, Kamera von, bis, Blick von, bis, fov, Fokus, Reißschwenk, Name]
   const EIN = [
-    total(0, KD, -0.7, 'graben'),
-    nahDing(T.gold, FP, 'uhrnah', 0.5, 0.22, 0.18),
-    nah(S(1), KD, 0.2, 'starrt', 1),
-    nahDing(T.locker, FP, 'uhrsand', 0.36, 0.28, -0.18, 34),
+    ...H.ein,
     [S(2), V(3.2, 1.45, 3.75), V(3.4, 1.4, 3.55), V(5.3, 0.9, 2.3), V(5.3, 0.9, 2.3), 42, plus(PK, 0, 1, 0), 1, 'kiosk'],
     [T.kauft, plus(BOX, -0.3, 0.8, 1.15), plus(BOX, -0.25, 0.72, 1.0), plus(BOX, 0, 0.25, 0), plus(BOX, 0, 0.25, 0), 42, plus(BOX, 0, 0.3, 0), 0, 'paket'],
     halb(T.detektor, PK, -0.9, 'grins'),
@@ -567,14 +594,14 @@ export function start(tl, SZ, gesamt) {
   ].sort((a, b) => a[0] - b[0]);
 
   // Graben: Spaten sticht im Takt, jeder Stich wirft Sand
-  const GRABEN = [[0, T.gold + 0.2], [T.graebtE, T.schluessel], [gesamt - 0.9, gesamt + 1]];
+  const GRABEN = [...(H.graben ? [H.graben] : []), [T.graebtE, T.schluessel], [gesamt - 0.9, gesamt + 1]];
   const TAKT = Math.PI / 7.1;
   const grabZeit = (t) => GRABEN.find(([a, b]) => t >= a && t < b);
   // Fundstücke: [Objekt, Stelle, ab, weg, Neigung]
-  const junk = [[fund.kron, F1, T.kron - 0.06, T.p2, 0.25], [fund.alu, F2, T.alu - 0.06, S(6), 0]];
+  const junk = [...(H.junk ?? []), [fund.kron, F1, T.kron - 0.06, T.p2, 0.25], [fund.alu, F2, T.alu - 0.06, S(6), 0]];
   const wolken = [];
   for (const [, p, t0] of junk) wolken.push({ t: t0, p, k: 1 });
-  wolken.push({ t: T.gold, p: FP, k: 1.3 }, { t: T.uhr2 + 0.1, p: FP, k: 1.3 }, { t: T.kleingeld - 0.05, p: F4, k: 1.5 }, { t: T.ohrring - 0.05, p: F5, k: 0.7 });
+  wolken.push({ t: H.uhr, p: FP, k: 1.3 }, { t: T.uhr2 + 0.1, p: FP, k: 1.3 }, { t: T.kleingeld - 0.05, p: F4, k: 1.5 }, { t: T.ohrring - 0.05, p: F5, k: 0.7 });
   for (const [a, b] of GRABEN) for (let t0 = a + TAKT * 0.15; t0 < Math.min(b, gesamt); t0 += TAKT) wolken.push({ t: t0, p: SP.clone(), k: 0.8, wurf: true });
   const SPN = 18, spGeo = new THREE.BufferGeometry(), spPos = new Float32Array(wolken.length * SPN * 3);
   spGeo.setAttribute('position', new THREE.BufferAttribute(spPos, 3));
@@ -584,7 +611,7 @@ export function start(tl, SZ, gesamt) {
   // Uhr: Position je nach Zeit (null = unsichtbar); im Sand liegt sie schräg mit dem Blatt nach oben
   const uhrAus = (t0, t) => plus(FP, 0, lerp(-0.045, 0.012, backOut((t - t0) / 0.55)), 0);
   const uhrPos = (t) => {
-    if (t >= T.gold - 0.05 && t < S(2)) return uhrAus(T.gold, t);
+    if (t >= H.uhr - 0.05 && t < S(2)) return uhrAus(H.uhr, t);
     if (t >= T.uhr2 && t < S(10)) return uhrAus(T.uhr2 + 0.1, t);
     if (t >= S(10) && t < S(14)) return UB;
     return null;
@@ -603,7 +630,7 @@ export function start(tl, SZ, gesamt) {
     if (naechste && naechste[7]) { const q = clamp((a1 - t) / 0.12); if (q < 1) { blick.add(V(naechste[7] * (1 - q) * 0.8, 0, 0)); w = Math.max(w, (1 - q) * 0.06); } }
     const n = (f, o = 0) => Math.sin(t * f + o) * Math.sin(t * f * 0.37 + 1.3 + o);
     const puls = (t0, d, s) => Math.max(0, 1 - Math.abs(t - t0) / d) * s;
-    const stoss = puls(T.gold, 0.3, 0.01) + puls(T.uhr2 + 0.1, 0.3, 0.01) + puls(T.meine, 0.35, 0.03);
+    const stoss = puls(H.uhr, 0.3, 0.01) + puls(T.uhr2 + 0.1, 0.3, 0.01) + puls(T.meine, 0.35, 0.03);
     cam.position.add(V(n(1.3) * 0.007 + n(31) * stoss, n(1.7, 2) * 0.007 + n(27) * stoss, 0));
     cam.fov = fov; cam.updateProjectionMatrix(); cam.lookAt(blick); cam.updateMatrixWorld(true);
     finish.uniforms.wisch.value = w; finish.uniforms.zeit.value = t;
@@ -631,7 +658,7 @@ export function start(tl, SZ, gesamt) {
     nebel.forEach((m, i) => { m.visible = !istTag; m.position.x = m.userData.x0 + Math.sin(t * 0.15 + i) * 0.8; });
     W.kLicht.intensity = istTag ? 0 : 2.5; W.kioskM.emissiveIntensity = istTag ? 0 : 1.0;
     // Kims Stirnlampe: nachts draußen, bei Nahaufnahmen stark gedimmt (sonst brennt alles weiß aus)
-    const amKiosk = (t >= S(2) && t < S(5) && !istPov) || nm === 'brillen';
+    const amKiosk = (t >= S(2) && t < S(5) && !istPov) || ['brillen', 'wirt', 'tresen'].includes(nm);
     kimLampe.intensity = istTag || imAmt || handyAn || amKiosk ? 0 : 3.2 * clamp((fokAbstand / 1.8) ** 2, 0.08, 1);
     bloom.strength = istTag ? 0.2 : fokAbstand < 0.8 ? 0.25 : 0.5;
     r.toneMappingExposure = istTag ? 1.0 : imAmt ? 0.95 : 1.15;
@@ -640,7 +667,7 @@ export function start(tl, SZ, gesamt) {
     // Kumpel: nicht in der Detektor-Sicht
     let kName = null, kPos = KD.clone(), hand = null; // hand: 'spaten' | 'detektor' | 'winken' | 'guertel'
     if (istPov || istTag || imAmt || nm === 'brillen') kName = null;
-    else if (t < S(2)) { kName = t < T.gold ? 'kumpel_graebt' : 'kumpel_staunt'; hand = 'spaten'; }
+    else if (t < S(2)) { [kName, kPos, hand] = H.kumpel(t); kPos = kPos.clone(); }
     else if (t < S(3)) { kPos = PK.clone(); kName = t < T.detektor ? 'kumpel_grins' : 'kumpel_detektor'; hand = t < T.detektor ? null : 'detektor'; }
     else if (t < S(4)) { kPos = KW.clone(); kName = 'kumpel_detektor'; hand = 'detektor'; }
     else if (t < S(5)) { kPos = PK.clone(); kName = 'kumpel_winkt'; hand = 'winken'; }
@@ -726,9 +753,10 @@ export function start(tl, SZ, gesamt) {
     fund.uhr.visible = !!up;
     if (up) { fund.uhr.position.copy(up); fund.uhr.rotation.set(-Math.PI / 2 + 0.45, 0, 0.5); }
     // Schrott: taucht auf und bleibt schräg im Sand liegen
+    junk.forEach(([o]) => { o.visible = false; }); // ein Objekt kann mehrere Auftritte haben
     junk.forEach(([o, p, t0, t1, neig]) => {
-      o.visible = t >= t0 && t < t1;
-      if (!o.visible) return;
+      if (t < t0 || t >= t1) return;
+      o.visible = true;
       const q = backOut((t - t0) / 0.4);
       o.rotation.set(neig + (1 - clamp((t - t0) / 0.4)) * 1.5, 0.6, 0.15);
       o.position.copy(plus(p, 0, lerp(-0.03, 0.008, q), 0));
@@ -769,11 +797,11 @@ export function start(tl, SZ, gesamt) {
     // Kims Hand mit Handy
     handy.visible = handyAn; arm.visible = handyAn;
     if (handyAn) {
-      const modus = nm === 'handys' ? 'story' : nm === 'handya' ? 'a' : 'c';
-      const zeiten = { story: [T.meine], a: [S(9) + 0.15, S(9) + 0.9, T.unter, T.fundbuero], c: [T.n25, T.n165, T.n190, T.detC, T.klg, T.n54] }[modus];
+      const modus = nm.startsWith('handys') ? 'story' : nm === 'handya' ? 'a' : 'c';
+      const zeiten = { story: [nm === 'handys1' ? 0 : T.meine], a: [S(9) + 0.15, S(9) + 0.9, T.unter, T.fundbuero], c: [T.n25, T.n165, T.n190, T.detC, T.klg, T.n54] }[modus];
       const anz = zeiten.filter((x) => t >= x).length;
       if (hZ.modus !== modus || hZ.n !== anz) { hZ.modus = modus; hZ.n = anz; hTex.userData.neu(); }
-      handy.position.y = -0.03 + Math.sin(t * 2.1) * 0.002;
+      handy.position.y = (nm === 'handys1' ? -0.002 : -0.03) + Math.sin(t * 2.1) * 0.002;
       zeigeFigur(arm, 'arm_kim', V(0.03, -0.43, -0.5), { position: V(0, 0, 1) }); arm.rotation.set(-0.45, 0, -0.05); arm.material.color.set(imAmt ? '#ece6e0' : '#d8d4e4');
     }
 
