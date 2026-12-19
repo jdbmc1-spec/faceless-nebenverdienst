@@ -1237,5 +1237,18 @@
         "attribution": "unversioned"
       }
     ]
-  }
+  },
+  "renders": {
+    "latest": {
+      "id": "131bd723-3a8c-448b-b9b9-536f77e42bb2",
+      "completedAt": 1797721606559,
+      "output": "/home/user/faceless-nebenverdienst/videos/falschparker/falschparker-roh.mp4",
+      "status": "completed",
+      "revision": "a787e625-a520-4343-b6ae-5e57a4ab3ac7"
+    },
+    "retainedRevisions": [
+      "a787e625-a520-4343-b6ae-5e57a4ab3ac7"
+    ]
+  },
+  "pendingArtifactCleanup": []
 }
