@@ -130,7 +130,7 @@ const szenenHtml = szenen.map((s, i) => {
   if (i > 0 && (s.whoosh ?? s.neuesKapitel)) toene.push({ name: 'whoosh', t: s.start });
   for (const tn of s.toene || []) toene.push({ name: tn.name, t: s.zeit(tn.bei) + (tn.versatz ?? 0), wo: `Kap ${s.nr} „${tn.bei}“` });
   for (const a of s.anim || []) {
-    const t = s.zeit(a.bei);
+    const t = s.zeit(a.bei) + (a.versatz ?? 0);
     const tonName = a.ton === false ? null : (a.ton ?? (a.typ === 'pop' ? 'pop' : null));
     if (tonName) toene.push({ name: tonName, t, lautstaerke: a.lautstaerke, wo: `Kap ${s.nr} ${a.id} „${a.bei}“` });
     animListe.push(`${fmt(t).toFixed(2)}s  Kap ${s.nr}  ${a.id} (${a.typ}) auf „${a.bei}“`);
