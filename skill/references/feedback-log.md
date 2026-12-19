@@ -170,3 +170,8 @@ Format je Eintrag:
 ## 2026-12-18: Grafik viel besser, Grafikreferenz anschauen
 - Feedback (sinngemäß): Stumm bauen und die Grafik deutlich verbessern; dafür die Grafik-Referenzvideos anschauen.
 - Regel: Jeder Schauplatz bekommt viele warme Lichtquellen (Lichterketten, beleuchtete Fenster, Bojen) und Dinge im Hintergrund statt leerer Flächen. Das HUD bleibt minimal wie in der Referenz: kleines Label, große schlanke Zahl, kursive Zeile, kein Kasten. Jede gesprochene Requisite (Formular, Uhr, Story, Brillen) ist als eigenes 3D-Objekt im Bild, wenn sie fällt.
+
+## 2026-12-19: Video gut, Anfang schlecht → Hook-Varianten testen
+- Feedback (sinngemäß): Das Video ist ziemlich gut, der Anfang extrem schlecht. Fünf einzelne 7-Sekunden-Videos mit fünf neuen Hooks, jedes in einem anderen Stil.
+- Regel: Bei jeder Folge werden die ersten 7 s als mehrere Hook-Varianten in verschiedenen Stilen gebaut (z. B. Flashforward, Schnellschnitt, Gegenpol-Zitat, Kino-Kranfahrt, Zahl zuerst), bevor die ganze Folge gerendert wird. Der Nutzer wählt.
+- Technik: Varianten liegen in videos/<folge>/hooks/hN/video.mjs (importieren die Basis, ersetzen Szene 1–2, `bis: 7`, `dreiOpt: { hook }`); drei.mjs hat dafür das Objekt HOOKS.
