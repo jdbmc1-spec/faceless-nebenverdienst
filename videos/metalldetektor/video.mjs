@@ -55,6 +55,13 @@ export default (Z) => ({
   tempo: 1.15,
   teppich: 'spannung',
   stimme: { stability: 0.38, style: 0.45 },
+  titelbild: {
+    zeile1: 'Goldene Uhr am Badesee',
+    zeile2: '6.000 € – was bleibt?',
+    strich: '6.000 €',
+    gross1: 84, gross2: 100,
+    bild: () => `<image href="szene.png" x="0" y="0" width="1080" height="1320"/>`,
+  },
   szenen: [
     { kapitel: 'DER FUND', hook: true, text: 'Piep. *Gold* im Sand.', bild: () => DEFS + hud('BADESEE', '00:12', 'Nacht 2'), toene: [{ name: 'ding', bei: 'Piep' }, { name: 'glitzer', bei: 'Gold' }] },
     { text: 'Dein *Kumpel* hält eine *Uhr*. Locker *6.000 Euro*.', bild: () => DEFS + hud('GESCHÄTZT', '6.000 €', 'goldene Uhr', { id: 'h1', versteckt: true }), anim: [{ id: 'h1', typ: 'zeige', bei: '6.000' }], toene: [{ name: 'glitzer', bei: 'Uhr' }, { name: 'kasse', bei: '6.000' }] },
