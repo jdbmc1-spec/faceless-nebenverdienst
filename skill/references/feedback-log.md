@@ -11,6 +11,11 @@ Format je Eintrag:
 - Geändert in SKILL.md: Abschnitt N (oder „nein“)
 ```
 
+## 2026-12-19: Ideen wie Böller und Scooter
+- Feedback (sinngemäß): Bei der Ideensuche eher Ideen wie Böller oder Scooter-Verlosung nehmen, also wie in den Ideen-Referenzvideos.
+- Regel: Bei „verrückten Ideen“ immer bekannte oder glaubhafte Geld-Ideen nehmen (Weiterverkauf, Trick, Lücke), die nachgerechnet werden und einen Haken haben, den man nicht errät und den man weiterschicken will. Keine normalen Dienstleistungen.
+- Geändert in SKILL.md: nein
+
 ---
 
 ## 2026-12-13: Böller aus Polen – Hook und Mitte schwach
