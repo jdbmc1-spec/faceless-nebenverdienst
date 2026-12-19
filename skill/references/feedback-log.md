@@ -14,6 +14,7 @@ Format je Eintrag:
 ## 2026-12-19: Ideen wie Böller und Scooter
 - Feedback (sinngemäß): Bei der Ideensuche eher Ideen wie Böller oder Scooter-Verlosung nehmen, also wie in den Ideen-Referenzvideos.
 - Regel: Bei „verrückten Ideen“ immer bekannte oder glaubhafte Geld-Ideen nehmen (Weiterverkauf, Trick, Lücke), die nachgerechnet werden und einen Haken haben, den man nicht errät und den man weiterschicken will. Keine normalen Dienstleistungen.
+- Ergänzung (gleicher Tag): Noch stärker in Richtung Typ-A-Referenzen (Inkasso, Krankenkasse): Ideen, die eine Rechtslücke oder Regel ausnutzen, gern gegen einen Gegner (Firma, System), bewusst „gegen den Strich“. Langweilige Dienstleistungen raus. Favorit Runde 10: Nr. 10 (für andere Schlange stehen).
 - Geändert in SKILL.md: nein
 
 ---
