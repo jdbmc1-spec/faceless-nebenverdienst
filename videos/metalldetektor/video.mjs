@@ -25,6 +25,8 @@ const sprung = () => {
   return `<g id="sprung" style="visibility:hidden"><path d="${d}" fill="none" stroke="#000a" stroke-width="7"/><path d="${d}" fill="none" stroke="#fff" stroke-width="3"/>${ringe}</g><rect id="blitz" x="0" y="0" width="1080" height="1920" fill="#fff" style="visibility:hidden"/>`;
 };
 
+export { DEFS, hud, karte, SERIF };
+
 export default (Z) => ({
   sprites: {
     kumpel_graebt: svg(Z.figurD('kumpel', { x: 0, y: 0, pose: [[35, -40], [35, -40]], mund: 'oh', brauen: 'hoch', blick: 1 })),

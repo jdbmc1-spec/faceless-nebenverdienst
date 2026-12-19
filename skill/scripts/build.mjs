@@ -211,13 +211,13 @@ if (video.drei) {
     dreiCanvas += `<img id="spr_${n}" src="spr_${n}.svg" style="display:none">`;
   }
   const sz = szenen.map((s) => ({ start: fmt(s.start), ende: fmt(s.ende), w: s.woerter.map((w) => [w.text, fmt(w.t0)]) }));
-  dreiSkript = `<script type="module">import { start } from './drei.mjs'; start(window.__timelines.main, ${JSON.stringify(sz)}, ${gesamt});</script>`;
+  dreiSkript = `<script type="module">import { start } from './drei.mjs'; start(window.__timelines.main, ${JSON.stringify(sz)}, ${gesamt}, ${JSON.stringify(video.dreiOpt ?? {})});</script>`;
 }
 const html = `<!doctype html>
 <html lang="de"><head><meta charset="UTF-8"><meta name="viewport" content="width=1080, height=1920">
 <script src="gsap.min.js"></script>
 <style>${stil}</style>${video.css ? `<style>${video.css}</style>` : ''}${dreiKopf}</head>
-<body><div id="root"${VOLL ? ' class="vollbild"' : ''} data-composition-id="main" data-start="0" data-duration="${gesamt}" data-width="1080" data-height="1920" data-fps="30">
+<body><div id="root"${VOLL ? ' class="vollbild"' : ''} data-composition-id="main" data-start="0" data-duration="${Math.min(gesamt, video.bis ?? gesamt)}" data-width="1080" data-height="1920" data-fps="30">
 ${dreiCanvas}${szenenHtml}
 ${video.preis === false ? '' : `<div class="preis">PREIS ${preisHtml}</div>`}
 ${audioHtml}
