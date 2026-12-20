@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "historyId": "f779ee85-0cd2-4595-a485-41ae48c2c678",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "gsap.min.js": {
+      "hash": "92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb",
+      "content": "/root/.cache/hyperframes/history/f779ee85-0cd2-4595-a485-41ae48c2c678/blobs/92/92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb"
+    },
+    "hyperframes.json": {
+      "hash": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+      "content": "/root/.cache/hyperframes/history/f779ee85-0cd2-4595-a485-41ae48c2c678/blobs/ca/ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    },
+    "index.html": {
+      "hash": "4f64391687e4bd868095ad71bcff10b968cc4872fd798af82acd97706b9d2c8a",
+      "content": "/root/.cache/hyperframes/history/f779ee85-0cd2-4595-a485-41ae48c2c678/blobs/4f/4f64391687e4bd868095ad71bcff10b968cc4872fd798af82acd97706b9d2c8a"
+    },
+    "szene.png": {
+      "hash": "df3b771101706c4820c48b60708cc41173b25b6c041a557139ffa6b8c13cf171",
+      "content": "/root/.cache/hyperframes/history/f779ee85-0cd2-4595-a485-41ae48c2c678/blobs/df/df3b771101706c4820c48b60708cc41173b25b6c041a557139ffa6b8c13cf171"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": {
+      "revision": null,
+      "id": "c0efa973-d1a4-44ca-8d22-249a05d9a1da-1"
+    },
+    "revisions": {},
+    "unversioned": [
+      {
+        "scope": "full",
+        "id": "c0efa973-d1a4-44ca-8d22-249a05d9a1da-0",
+        "image": "/home/user/faceless-nebenverdienst/videos/falschparker/titelbild/snap/frame-00-at-0.5s.png",
+        "time": 0.5,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797775878628,
+        "contentHash": "b6eb7b37db1324c8c99c14a682cd519c14290a6d8ad4e4d99c52753dea222549",
+        "revision": null,
+        "inputFingerprint": "b3c5de1dbb307bc7ab4905ccd36f4536515ae786fd1f5e5ec052ed21caa641f4",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "c0efa973-d1a4-44ca-8d22-249a05d9a1da-1",
+        "image": "/home/user/faceless-nebenverdienst/videos/falschparker/titelbild/snap/frame-01-at-0.95s.png",
+        "time": 0.95,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797775878628,
+        "contentHash": "b6eb7b37db1324c8c99c14a682cd519c14290a6d8ad4e4d99c52753dea222549",
+        "revision": null,
+        "inputFingerprint": "b3c5de1dbb307bc7ab4905ccd36f4536515ae786fd1f5e5ec052ed21caa641f4",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      }
+    ]
+  }
+}

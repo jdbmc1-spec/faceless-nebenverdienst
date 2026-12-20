@@ -41,6 +41,13 @@ export default (Z) => ({
   drei: new URL('./drei.mjs', import.meta.url).pathname,
   tempo: 1.15,
   teppich: 'spannung',
+  titelbild: {
+    zeile1: 'Kopfgeld für Falschparker',
+    zeile2: '1.650 € – was bleibt?',
+    strich: '1.650 €',
+    gross1: 84, gross2: 100,
+    bild: () => `<image href="szene.png" x="0" y="0" width="1080" height="1320"/>`,
+  },
   szenen: [
     { kapitel: 'DER KLICK', hook: true, text: 'Dein Kumpel will *Kopfgeld* für *Falschparker*. Klick. *55 Euro*?', bild: () => DEFS + hud('KOPFGELD?', '55 €', 'pro Falschparker') + blitz('b0'), anim: klick('b0', 'Klick'), toene: [{ name: 'kasse', bei: '55' }] },
     { text: 'Er zeigt sie per *App* an. Dreißig Sekunden pro Auto.', bild: () => DEFS + hud('PRO ANZEIGE', '0:30', 'Sekunden', { id: 'h1', versteckt: true }), anim: [{ id: 'h1', typ: 'zeige', bei: 'Dreißig' }], toene: [{ name: 'handy', bei: 'App' }, { name: 'ding', bei: 'Sekunden' }] },
