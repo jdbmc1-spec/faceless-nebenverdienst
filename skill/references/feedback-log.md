@@ -186,3 +186,8 @@ Format je Eintrag:
 - Feedback Folge 16: „Man checkt in den ersten 3 Sekunden gar nicht, um was es geht.“
 - Regel: Der erste Satz nennt Kumpel + Idee + Geld-Versprechen (z. B. „Dein Kumpel will Kopfgeld für Falschparker. 55 Euro?“). Kein reiner Stimmungs-Einstieg („Klick. Das dreißigste Auto …“).
 - Das HUD ab Frame 0 zeigt die Geld-Frage (z. B. „KOPFGELD? 55 € pro Falschparker“), und die Handlung (Handy, Foto) ist im ersten Bild ganz sichtbar.
+
+## 2026-12-20: Markier-Szene zu langsam (Folge 16)
+- Feedback: „Das Video lief eigentlich gut, außer die Szene mit dem Markieren, weil es zu langsam war, da sind viele weggegangen. Änder das das nächste Mal auf ‚Markier deinen Freund, mit dem du das machen willst‘ oder so.“
+- Regel: Markier-Satz zielt auf den Mitmacher („Markier deinen Kumpel, mit dem du das machen willst.“), nicht auf eine Rolle („Markier den, der …“). Höchstens ca. 1,5 s, an eine laufende Szene angehängt, keine eigene Szene, kein stehender „@“-Vollbild-Screen; das Bild bewegt sich weiter.
+- Geändert in SKILL.md: Punkt „Markier-Satz als Rolle“ ersetzt.

@@ -38,7 +38,7 @@ Das Vorbild liefert nur Tempo und Dramaturgie. Jedes Video braucht das eigene Ka
 - **Markier-Moment bei 25–35 % des Videos:** ein Satz, aus der Geschichte begründet („Allein schaffst du das nicht. Markier jetzt deinen Kumpel.“). Bild: `markierD()` (Kim hält dem Kumpel das Handy mit „@“ hin). Das ist die einzige Aufforderung im Video.
 - **Zahlen zu zweit:** Umsatz und Endzahl gelten für beide zusammen. Im Deutschland-Check wird ehrlich pro Kopf gerechnet. Fester Fakt dazu: Wer zu zweit Geld verdient, ist automatisch eine GbR (auch ohne Vertrag).
 - **Schluss:** Die Pointe trifft beide oder entsteht zwischen beiden.
-- **Markier-Satz als Rolle (bestätigt 2026-12-11):** „Markier den, der immer Nieten zieht.“ statt „Markier deinen Kumpel“, bei ca. 25 % des Videos.
+- **Markier-Moment kurz und mitten in der Handlung (Feedback 2026-12-20, ersetzt „Markier-Satz als Rolle“):** Bei Folge 16 („Markier den, der immer in zweiter Reihe parkt.“, eigene Szene mit stehendem „@“-Bildschirm) sind dort viele weggegangen. Jetzt: „Markier deinen Kumpel, mit dem du das machen willst.“ (oder ähnlich: Wen brauchst du dafür?), höchstens ca. 1,5 s, angehängt an eine laufende Szene statt eigener Szene, Bild läuft weiter (Kamera bewegt sich, Kumpel handelt), „@“ nur klein eingeblendet, kein ganzer Standbild-Screen.
 - **Pin-Frage zu etwas aus den ersten 15 Sekunden (bestätigt 2026-12-11)**, nicht zur Pointe. Für mehr Kommentare lieber nach eigenen Erlebnissen fragen („Hast du schon mal bei so einer Verlosung mitgemacht?“).
 - **Länge 50–55 s (bestätigt 2026-12-11).**
 - Zwischenstand Duo-Test: Entrümpeln (Duo zu spät) 0 Shares, Scooter (Duo ab Sekunde 0) 37 Shares. Duo-Format bleibt.
