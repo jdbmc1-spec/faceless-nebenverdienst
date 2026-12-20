@@ -181,3 +181,8 @@ Format je Eintrag:
 - Feedback (sinngemäß): Das Video ist ziemlich gut, der Anfang extrem schlecht. Fünf einzelne 7-Sekunden-Videos mit fünf neuen Hooks, jedes in einem anderen Stil.
 - Regel: Bei jeder Folge werden die ersten 7 s als mehrere Hook-Varianten in verschiedenen Stilen gebaut (z. B. Flashforward, Schnellschnitt, Gegenpol-Zitat, Kino-Kranfahrt, Zahl zuerst), bevor die ganze Folge gerendert wird. Der Nutzer wählt.
 - Technik: Varianten liegen in videos/<folge>/hooks/hN/video.mjs (importieren die Basis, ersetzen Szene 1–2, `bis: 7`, `dreiOpt: { hook }`); drei.mjs hat dafür das Objekt HOOKS.
+
+## 2026-12-20: Hook muss in 3 Sekunden sagen, worum es geht
+- Feedback Folge 16: „Man checkt in den ersten 3 Sekunden gar nicht, um was es geht.“
+- Regel: Der erste Satz nennt Kumpel + Idee + Geld-Versprechen (z. B. „Dein Kumpel will Kopfgeld für Falschparker. 55 Euro?“). Kein reiner Stimmungs-Einstieg („Klick. Das dreißigste Auto …“).
+- Das HUD ab Frame 0 zeigt die Geld-Frage (z. B. „KOPFGELD? 55 € pro Falschparker“), und die Handlung (Handy, Foto) ist im ersten Bild ganz sichtbar.

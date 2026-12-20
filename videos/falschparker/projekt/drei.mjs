@@ -369,7 +369,7 @@ export function start(tl, SZ, gesamt) {
   const wt = (i, wort, n = 0) => { const w = SZ[i].w.filter(([x]) => norm(x).startsWith(norm(wort)))[n]; if (!w) throw new Error(`Wort ${wort} fehlt in Szene ${i + 1}`); return w[1]; };
   const S = (i) => SZ[i].start;
   const T = {
-    radweg0: wt(0, 'Radweg'), app: wt(1, 'App'), sek: wt(1, 'Sekunden'),
+    radweg0: wt(0, '55'), app: wt(1, 'App'), sek: wt(1, 'Sekunden'),
     r30: wt(3, 'dreißig'), r55: wt(3, '55'), r1650: wt(3, '1650'),
     kopfgeld: wt(4, 'Kopfgeld'),
     grundschule: wt(7, 'Grundschule'), taxis: wt(7, 'Elterntaxis'),
@@ -392,7 +392,7 @@ export function start(tl, SZ, gesamt) {
 
   // Einstellung: [ab, Kamera von, bis, Blick von, bis, fov, Fokus, Reißschwenk, Name]
   const EIN = [
-    [0, V(4.9, 1.45, 3.1), V(4.6, 1.42, 2.8), V(1.6, 1.0, -1.6), V(1.75, 1.0, -1.6), 50, plus(K0, 0, 1.2, 0), 0, 'klick'],
+    [0, V(5.2, 1.45, 3.3), V(4.9, 1.42, 3.0), V(2.2, 1.0, -1.4), V(2.35, 1.0, -1.4), 52, plus(K0, 0, 1.2, 0), 0, 'klick'],
     [T.radweg0, V(4.6, 0.75, -0.55), V(4.45, 0.7, -0.65), plus(PIKT, -0.6, 0.15, 0), plus(PIKT, -0.75, 0.2, 0), 44, PIKT, 0, 'piktogramm'],
     halb(S(1), K0, -0.7, 'foto', 1),
     handyBild(T.app, K0, 'handyapp'),

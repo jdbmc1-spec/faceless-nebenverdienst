@@ -42,9 +42,9 @@ export default (Z) => ({
   tempo: 1.15,
   teppich: 'spannung',
   szenen: [
-    { kapitel: 'DER KLICK', hook: true, text: 'Klick. Das dreißigste *Auto* auf dem *Radweg*.', bild: () => DEFS + hud('ANZEIGEN', '30', 'heute Morgen') + blitz('b0'), anim: klick('b0', 'Klick'), toene: [{ name: 'fehler', bei: 'Radweg' }] },
-    { text: 'Dein *Kumpel* zeigt *Falschparker* an. Per *App*. Dreißig Sekunden pro Auto.', bild: () => DEFS + hud('PRO ANZEIGE', '0:30', 'Sekunden', { id: 'h1', versteckt: true }), anim: [{ id: 'h1', typ: 'zeige', bei: 'Dreißig' }], toene: [{ name: 'handy', bei: 'App' }, { name: 'ding', bei: 'Sekunden' }] },
-    { text: '*Radweg* zugeparkt: *55 Euro*.', bild: () => DEFS + hud('BUSSGELD', '55 €', 'pro Auto', { id: 'h2', versteckt: true }), anim: [{ id: 'h2', typ: 'zeige', bei: '55' }], toene: [{ name: 'kasse', bei: '55' }] },
+    { kapitel: 'DER KLICK', hook: true, text: 'Dein Kumpel will *Kopfgeld* für *Falschparker*. Klick. *55 Euro*?', bild: () => DEFS + hud('KOPFGELD?', '55 €', 'pro Falschparker') + blitz('b0'), anim: klick('b0', 'Klick'), toene: [{ name: 'kasse', bei: '55' }] },
+    { text: 'Er zeigt sie per *App* an. Dreißig Sekunden pro Auto.', bild: () => DEFS + hud('PRO ANZEIGE', '0:30', 'Sekunden', { id: 'h1', versteckt: true }), anim: [{ id: 'h1', typ: 'zeige', bei: 'Dreißig' }], toene: [{ name: 'handy', bei: 'App' }, { name: 'ding', bei: 'Sekunden' }] },
+    { text: 'Heute schon das *dreißigste* auf dem *Radweg*.', bild: () => DEFS + hud('ANZEIGEN', '30', 'heute Morgen', { id: 'h2', versteckt: true }), anim: [{ id: 'h2', typ: 'zeige', bei: 'dreißigste' }], toene: [{ name: 'ding', bei: 'dreißigste' }, { name: 'fehler', bei: 'Radweg' }] },
     { kapitel: 'DIE IDEE', text: 'Er rechnet: dreißig mal *55*. Macht *1.650 Euro*.', bild: () => '', toene: [{ name: 'ding', bei: 'dreißig' }, { name: 'ding', bei: '55' }, { name: 'kasse', bei: '1.650' }] },
     { text: 'Nachbar *Krause* lacht: „*Kopfgeld*? Gibt\'s nur im *Western*.“', bild: () => '', toene: [{ name: 'zirpen', bei: 'Krause' }, { name: 'scratch', bei: 'Western' }] },
     { text: '*Markier* den, der immer in *zweiter Reihe* parkt.', bild: () => '', toene: [{ name: 'quietsch', bei: 'Markier' }] },
