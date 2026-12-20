@@ -2,7 +2,7 @@
 # shortcut: Wortzeiten geschätzt (Silben-Gewicht je Satzstück), keine echte Transkription; bei ElevenLabs-Guthaben transkript.mjs nutzen.
 import json, re, subprocess, sys
 vq, ziel, tempo = sys.argv[1], sys.argv[2], float(sys.argv[3])
-zeilen = json.loads(subprocess.check_output(['node', '--input-type=module', '-e', "import * as Z from './skill/lib/zeichnung.mjs'; const v=(await import('./videos/metalldetektor/video.mjs')).default(Z); console.log(JSON.stringify(v.szenen.map(s=>s.text.replace(/\\*/g,''))))"]))
+zeilen = json.loads(subprocess.check_output(['node', '--input-type=module', '-e', "import * as Z from './skill/lib/zeichnung.mjs'; const v=(await import('./' + process.argv[1] + '/video.mjs')).default(Z); console.log(JSON.stringify(v.szenen.map(s=>s.text.replace(/\\*/g,''))))", ziel.rsplit('/stimme', 1)[0]]))
 PAUSE_IN, PAUSE_ZW = 0.2, 0.16
 def dauer(f): return float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',f]))
 def sprechen(f):
