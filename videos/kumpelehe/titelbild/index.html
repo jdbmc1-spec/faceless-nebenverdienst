@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="de"><head><meta charset="UTF-8"><meta name="viewport" content="width=1080, height=1920">
+<script src="gsap.min.js"></script>
+<style>@import url('https://fonts.googleapis.com/css2?family=Inter:wght@800;900&display=swap');
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body, #root { width: 1080px; height: 1920px; overflow: hidden; background: #fbf4ea; }
+#root { position: relative; font-family: 'Inter', Arial, sans-serif; }
+.band { position: absolute; left: 0; top: 0; width: 1080px; height: 600px; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; padding-bottom: 52px; gap: 10px; text-align: center; }
+.z1 { font-weight: 900; font-size: 84px; line-height: 1.05; letter-spacing: -2px; color: #1d1b26; }
+.z2 { font-weight: 900; font-size: 100px; line-height: 1.05; letter-spacing: -2px; color: #e0531a; }
+.strich { position: relative; display: inline-block; }
+.strich svg { position: absolute; left: -2%; width: 104%; bottom: -26px; height: 34px; color: #e0531a; }
+.bild { position: absolute; left: 0; top: 600px; width: 1080px; height: 1320px; border-top: 6px solid #2d2a3e; overflow: hidden; }
+</style></head>
+<body><div id="root" data-composition-id="main" data-start="0" data-duration="1" data-width="1080" data-height="1920" data-fps="30">
+<div class="band"><div class="z1">Ich heirate meinen Kumpel</div><div class="z2"><span class="strich">5.800 €<svg viewBox="0 0 400 40" preserveAspectRatio="none"><path d="M6 26 C90 10 220 8 394 18" stroke="currentColor" stroke-width="11" fill="none" stroke-linecap="round"/></svg></span> – was bleibt?</div></div>
+<div class="bild"><svg viewBox="0 0 1080 1320" width="1080" height="1320"><image href="szene.png" x="0" y="0" width="1080" height="1320"/></svg></div>
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+tl.set('#root', { opacity: 1 }, 1);
+window.__timelines = window.__timelines || {};
+window.__timelines["main"] = tl;
+</script></body></html>

@@ -34,6 +34,13 @@ export default (Z) => {
     drei: new URL('./drei.mjs', import.meta.url).pathname,
     teppich: 'spannung',
     nachlauf: 2.0, // knapp über 60 s (Monetarisierung)
+    titelbild: {
+      zeile1: 'Ich heirate meinen Kumpel',
+      zeile2: '5.800 € – was bleibt?',
+      strich: '5.800 €',
+      gross1: 84, gross2: 100,
+      bild: () => `<image href="szene.png" x="0" y="0" width="1080" height="1320"/>`,
+    },
     szenen: [
       { kapitel: 'DIE HOCHZEIT', hook: true, text: 'Du und dein Kumpel *heiraten*. Für *5.800 Euro*.', bild: () => DEFS + hud('HOCHZEIT', '5.800 €', 'Steuern gespart?'), toene: [{ name: 'gloeckchen', bei: 'heiraten' }, { name: 'kasse', bei: '5.800' }] },
       { text: 'Er trägt *Schleier*. Du trägst *Sneaker*.', bild: () => '', toene: [{ name: 'glitzer', bei: 'Schleier' }, { name: 'quietsch', bei: 'Sneaker' }] },

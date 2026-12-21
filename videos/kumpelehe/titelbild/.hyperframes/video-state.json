@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "historyId": "cdfd486e-166e-4337-9476-ecb03b1becf7",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "gsap.min.js": {
+      "hash": "92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb",
+      "content": "/root/.cache/hyperframes/history/cdfd486e-166e-4337-9476-ecb03b1becf7/blobs/92/92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb"
+    },
+    "hyperframes.json": {
+      "hash": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+      "content": "/root/.cache/hyperframes/history/cdfd486e-166e-4337-9476-ecb03b1becf7/blobs/ca/ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    },
+    "index.html": {
+      "hash": "bb31c810f5c4bdb7afceb1e790018ee33c147ccd26a39739055fe3688472c2b9",
+      "content": "/root/.cache/hyperframes/history/cdfd486e-166e-4337-9476-ecb03b1becf7/blobs/bb/bb31c810f5c4bdb7afceb1e790018ee33c147ccd26a39739055fe3688472c2b9"
+    },
+    "szene.png": {
+      "hash": "add007a5b5a8cb605b1edccfe2f3da3afc756e1e98f02b6d015bf0fa7a5d24f9",
+      "content": "/root/.cache/hyperframes/history/cdfd486e-166e-4337-9476-ecb03b1becf7/blobs/ad/add007a5b5a8cb605b1edccfe2f3da3afc756e1e98f02b6d015bf0fa7a5d24f9"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": {
+      "revision": null,
+      "id": "df85c922-b50e-41d4-9f3d-2a43e1fc1e3e-1"
+    },
+    "revisions": {},
+    "unversioned": [
+      {
+        "scope": "full",
+        "id": "df85c922-b50e-41d4-9f3d-2a43e1fc1e3e-0",
+        "image": "/home/user/faceless-nebenverdienst/videos/kumpelehe/titelbild/snap/frame-00-at-0.5s.png",
+        "time": 0.5,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797866439998,
+        "contentHash": "64f56010c9fa5d0761da17feffec2f0b5c1b4d87080f45695c3823bacd843469",
+        "revision": null,
+        "inputFingerprint": "9c89c65c76b7c18f88872ef954b3ccc6167f3ddcf11a0b0bc20ecd3bdff46292",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "df85c922-b50e-41d4-9f3d-2a43e1fc1e3e-1",
+        "image": "/home/user/faceless-nebenverdienst/videos/kumpelehe/titelbild/snap/frame-01-at-0.95s.png",
+        "time": 0.95,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797866439998,
+        "contentHash": "64f56010c9fa5d0761da17feffec2f0b5c1b4d87080f45695c3823bacd843469",
+        "revision": null,
+        "inputFingerprint": "9c89c65c76b7c18f88872ef954b3ccc6167f3ddcf11a0b0bc20ecd3bdff46292",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      }
+    ]
+  }
+}
