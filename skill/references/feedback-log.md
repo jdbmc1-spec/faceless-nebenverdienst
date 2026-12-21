@@ -191,3 +191,8 @@ Format je Eintrag:
 - Feedback: „Das Video lief eigentlich gut, außer die Szene mit dem Markieren, weil es zu langsam war, da sind viele weggegangen. Änder das das nächste Mal auf ‚Markier deinen Freund, mit dem du das machen willst‘ oder so.“
 - Regel: Markier-Satz zielt auf den Mitmacher („Markier deinen Kumpel, mit dem du das machen willst.“), nicht auf eine Rolle („Markier den, der …“). Höchstens ca. 1,5 s, an eine laufende Szene angehängt, keine eigene Szene, kein stehender „@“-Vollbild-Screen; das Bild bewegt sich weiter.
 - Geändert in SKILL.md: Punkt „Markier-Satz als Rolle“ ersetzt.
+
+## 2026-12-21: Open Loop als Hook (ab Folge 18)
+- Feedback: „Beim nächsten Video starten wir mit einem Open Loop. Eine Frage oder ein Versprechen, das du früh in den Raum stellst und bewusst nicht sofort auflöst … Du kannst einen Open Loop auch als Hook nutzen.“ Beispiel True Crime: „Diese Frau ist 2019 verschwunden, aber was die Polizei drei Jahre später in ihrem Keller gefunden hat, war unglaublich.“
+- Regel: Hook = Open Loop mit konkretem Ereignis/Ort/Zeit aus der Geschichte, Auflösung erst in der Pointe. Meta-Ankündigungen („verrate ich am Ende“) bleiben verboten. Weitere Loops im Body erlaubt.
+- Geändert in SKILL.md: „Keine angekündigte offene Frage“ durch „Open Loop als Hook“ ersetzt.
