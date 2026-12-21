@@ -3178,13 +3178,14 @@
   },
   "renders": {
     "latest": {
-      "id": "72ca32c4-f595-473e-9cbe-c448e33bd281",
-      "completedAt": 1797880400166,
+      "id": "bd9c196c-33af-4a9d-9720-966020072b5a",
+      "completedAt": 1797891651075,
       "output": "/home/user/faceless-nebenverdienst/videos/goldwaschen/goldwaschen-roh.mp4",
       "status": "completed",
-      "revision": "e4a9509b-a038-4cf9-87d2-feddbf6f9987"
+      "revision": "9ead14b7-3589-4d9b-a9d0-505ac922f9cd"
     },
     "retainedRevisions": [
+      "9ead14b7-3589-4d9b-a9d0-505ac922f9cd",
       "e4a9509b-a038-4cf9-87d2-feddbf6f9987"
     ]
   },
