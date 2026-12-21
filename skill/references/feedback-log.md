@@ -196,3 +196,8 @@ Format je Eintrag:
 - Feedback: „Beim nächsten Video starten wir mit einem Open Loop. Eine Frage oder ein Versprechen, das du früh in den Raum stellst und bewusst nicht sofort auflöst … Du kannst einen Open Loop auch als Hook nutzen.“ Beispiel True Crime: „Diese Frau ist 2019 verschwunden, aber was die Polizei drei Jahre später in ihrem Keller gefunden hat, war unglaublich.“
 - Regel: Hook = Open Loop mit konkretem Ereignis/Ort/Zeit aus der Geschichte, Auflösung erst in der Pointe. Meta-Ankündigungen („verrate ich am Ende“) bleiben verboten. Weitere Loops im Body erlaubt.
 - Geändert in SKILL.md: „Keine angekündigte offene Frage“ durch „Open Loop als Hook“ ersetzt.
+
+## 2026-12-21: Markier-CTA erst am Ende
+- Feedback: „Merke auch, dass ab jetzt die CTA mit dem Markieren erst am Ende kommt, weil dadurch eigentlich ziemlich schnell viele weg sind.“
+- Regel: Markier-Satz nur noch als letzter Satz nach der Pointe, kurz (ca. 1,5 s) über dem Schlussbild. Kein Markier-Moment mehr bei 25–35 %.
+- Geändert in SKILL.md: „Markier-Moment bei 25–35 %“ ersetzt; Punkte 8, 12 und die Regel vom 2026-12-20 angepasst.
