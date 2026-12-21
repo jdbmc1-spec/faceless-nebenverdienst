@@ -189,3 +189,8 @@ Bisheriger Favorit aus Runde 10: Nr. 10 (Für andere Schlange stehen). Muster di
 | 10 | **Gratis-testen-Aktionen im Doppelpack** | „30 Kassenbons auf dem Tisch. Alles gekauft, alles umsonst.“ | Hersteller erstatten den Kaufpreis gegen Kassenbon | 30 Produkte × 4 € = 120 € Ware umsonst, weiterverkauft | „Einmal pro Haushalt“: Als WG zählt ihr als ein Haushalt. Das Geld kommt erst nach Wochen, manche Aktionen sind schon nach Stunden voll. | GEHT SO | 7 | 6 |
 
 **Empfehlung:** 1 (Verspätungsjäger). Kurioser Einstieg (Kumpel jubelt über Verspätung), die 19 € gegen 250 € sind ein starker Kontrast, und es geht gegen einen Gegner (Airline), wie bei Inkasso. Danach 5 (Falschparker), wegen der Diskussion in den Kommentaren.
+
+## Idee vom Nutzer (2026-12-21): Goldwaschen im Fluss
+- Frage: Lohnt es sich, Gold aus Flüssen zu waschen (z. B. Rheingold)? Ins Duo-Format einbinden: du und dein Kumpel mit Waschpfanne am Fluss.
+- Für Folge 18 vormerken: Hook als Open Loop, Markier-CTA erst am Ende.
+- Noch prüfen: Ertrag pro Tag, aktueller Goldpreis, Rechtslage (Bergrecht / Gemeingebrauch, Naturschutz), Ausrüstungskosten.
