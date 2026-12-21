@@ -930,5 +930,18 @@
         "attribution": "unversioned"
       }
     ]
-  }
+  },
+  "renders": {
+    "latest": {
+      "id": "8d75faf5-d673-4a05-9f92-e5318323e5a6",
+      "completedAt": 1797866125890,
+      "output": "/home/user/faceless-nebenverdienst/videos/kumpelehe/kumpelehe-roh.mp4",
+      "status": "completed",
+      "revision": "64f945a4-f8c3-41d9-84b7-0c95a8f4e4d1"
+    },
+    "retainedRevisions": [
+      "64f945a4-f8c3-41d9-84b7-0c95a8f4e4d1"
+    ]
+  },
+  "pendingArtifactCleanup": []
 }
