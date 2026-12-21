@@ -1635,5 +1635,18 @@
         "attribution": "unversioned"
       }
     ]
-  }
+  },
+  "renders": {
+    "latest": {
+      "id": "72ca32c4-f595-473e-9cbe-c448e33bd281",
+      "completedAt": 1797880400166,
+      "output": "/home/user/faceless-nebenverdienst/videos/goldwaschen/goldwaschen-roh.mp4",
+      "status": "completed",
+      "revision": "e4a9509b-a038-4cf9-87d2-feddbf6f9987"
+    },
+    "retainedRevisions": [
+      "e4a9509b-a038-4cf9-87d2-feddbf6f9987"
+    ]
+  },
+  "pendingArtifactCleanup": []
 }
