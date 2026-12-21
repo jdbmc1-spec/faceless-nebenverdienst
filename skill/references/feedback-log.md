@@ -206,3 +206,7 @@ Format je Eintrag:
 - Feedback: „Ich würde gerne genau die Open Loop benutzen, die ich dir geschrieben habe … Dann gehst du erstmal die Kosten durch … alles sehr visuell gut gestalten. Viel Input da. … wenn da gerade irgendwas eingeblendet wird, quasi wirklich Gold gewaschen wird.“ Dazu Notizen: alle 1–3 s ein Reiz, offene Loops, klare Steps, Eskalation, Payoff bei ca. ¾, passt zum Hook, öffnet den CTA.
 - Regel: Open Loop des Nutzers wörtlich als Hook. Einblendungen (Kosten, Rechnung, Check) über laufender Handlung statt Handy-Vollbild. Reiz alle 1–3 s. Payoff bei ca. 75 %.
 - Geändert in SKILL.md: neuer Punkt „Watchtime-Motor, Body und Payoff“ unter „Open Loop als Hook“.
+
+## 2026-12-21: Erstes Bild = Thema in Aktion (Folge 18 Goldwaschen)
+- Feedback: „Der Blick am Anfang in den Eimer ist absolut scheiße, wenn du das liest, scrollst du weiter.“ Vorschlag: direkt zeigen, wie gefischt/gewaschen wird, oder etwas ausgezoomt eine Pfanne mit Gold, die geschüttelt wird.
+- Regel: Das erste Bild zeigt das Thema sofort erkennbar in Aktion, mit Figur und Ort (halbnah, nicht Detail-Makro). Bei Folge 18: Kumpel im Rhein rüttelt die Pfanne, große glitzernde Nuggets mittig zwischen Untertitel und Onscreen-Hook.

@@ -222,6 +222,10 @@ export function start(tl, SZ, gesamt) {
   const schaufel = spaten(); szene.add(schaufel);
   const siebG = eimer(); szene.add(siebG);
   const handPfanne = pfanne(); szene.add(handPfanne); handPfanne.scale.setScalar(1.1);
+  // Hook: sichtbare Goldnuggets in der geschüttelten Pfanne
+  G = handPfanne;
+  const nuggets = Array.from({ length: 7 }, (_, i) => { const r = 0.007 + (i % 3) * 0.003, a = i * 2.3, d = 0.015 + (i % 4) * 0.014; const m = netz(new THREE.DodecahedronGeometry(r * 1.4, 0), new THREE.MeshStandardMaterial({ color: '#ffd23f', emissive: '#ffb400', emissiveIntensity: 0.7, metalness: 1, roughness: 0.18 }), Math.cos(a) * d, 0.016, Math.sin(a) * d, i, i * 2, 0, false); m.scale.y = 0.55; return m; });
+  G = szene;
   // Sand und Flitter in der Nahaufnahme-Pfanne
   const pfNah = pfanne(); pfNah.position.copy(PF); pfNah.scale.setScalar(1.6); szene.add(pfNah); G = pfNah;
   const flitter = Array.from({ length: 9 }, (_, i) => netz(new THREE.CircleGeometry(0.002 + (i % 3) * 0.0011, 5), new THREE.MeshStandardMaterial({ color: '#ffd23f', emissive: '#ffb400', emissiveIntensity: 0.6, metalness: 1, roughness: 0.2 }), Math.sin(i * 2.4) * 0.05 + 0.01, 0.014, Math.cos(i * 1.7) * 0.045, -Math.PI / 2, 0, 0, false));
@@ -249,8 +253,8 @@ export function start(tl, SZ, gesamt) {
   // Figuren
   const kumpel = figur(1.72), angler = figur(1.7);
   // Laufende Handlung: Spritzer an der Pfanne, Kies und Wasser in der Rinne, Wellenringe an den Beinen
-  const spritzMat = new THREE.MeshStandardMaterial({ color: '#eaf6fb', roughness: 0.15, transparent: true, opacity: 0.85 });
-  const spritzer = Array.from({ length: 26 }, () => { const m = netz(new THREE.SphereGeometry(0.012, 8, 6), spritzMat, 0, -5, 0); m.castShadow = false; return m; });
+  const spritzMat = new THREE.MeshStandardMaterial({ color: '#eaf6fb', roughness: 0.15, transparent: true, opacity: 0.55 });
+  const spritzer = Array.from({ length: 26 }, () => { const m = netz(new THREE.SphereGeometry(0.007, 8, 6), spritzMat, 0, -5, 0); m.castShadow = false; return m; });
   G = rinneW;
   const kies = Array.from({ length: 34 }, (_, i) => netz(new THREE.DodecahedronGeometry(0.012 + (i % 3) * 0.006, 0), std(['#8f887a', '#a89c86', '#6f6a55'][i % 3]), 0, 0.03, 0));
   flaeche(1.0, 0.2, new THREE.MeshStandardMaterial({ map: wasserTex, color: '#cfe8f2', transparent: true, opacity: 0.55, roughness: 0.1 }), 0.05, 0.04, 0, -Math.PI / 2);
@@ -303,7 +307,7 @@ export function start(tl, SZ, gesamt) {
 
   // Einstellung: [ab, Kamera von, bis, Blick von, bis, fov, Fokus, Reißschwenk, Name]; im Hintergrund wird immer gewaschen
   const EIN = [
-    flit(0, 0.62, 'flitter0', 0),
+    [0, plus(KU, 0.4, 1.5, 2.1), plus(KU, 0.28, 1.45, 1.85), plus(KU, 0, 0.84, 0.1), plus(KU, 0, 0.84, 0.1), 42, plus(KU, 0, 0.86, 0.2), 0, 'hookpfanne'],
     [T.gold0 - 0.05, ...TOTALE, 1, 'totale'],
     schwenk(S(1), 1, 'schwenk1'),
     [T.rhein - 0.05, V(-3.4, 1.3, 2.4), V(-3.0, 1.35, 2.0), plus(KU, 0, 0.7, 0), plus(KU, 0.3, 0.7, 0), 46, plus(KU, 0, 1, 0), 1, 'seite'],
@@ -367,6 +371,9 @@ export function start(tl, SZ, gesamt) {
     if (schaufel.visible) { schaufel.position.copy(vorn(0.25, 0.35)); schaufel.rotation.set(0.5 + Math.sin(t * 7) * 0.25, Math.atan2(zurCam.x, zurCam.z), 0.3); }
     if (siebG.visible) { siebG.position.copy(vorn(0.22, 0.62)).add(V(Math.sin(t * 22) * 0.02, 0, 0)); }
     if (handPfanne.visible) { handPfanne.position.copy(vorn(0.22, nm.startsWith('schwenk') ? 0.42 : 0.86)); handPfanne.rotation.set(0.15 + Math.sin(t * 6) * 0.12, t * 3, Math.cos(t * 6) * 0.12); }
+    // Hook: kräftiges Rütteln, Nuggets glitzern
+    if (nm === 'hookpfanne') handPfanne.position.add(V(Math.sin(t * 11) * 0.035, Math.abs(Math.sin(t * 11)) * 0.015, 0));
+    nuggets.forEach((m, i) => { m.visible = t < S(3); m.material.emissiveIntensity = 0.5 + Math.max(0, Math.sin(t * 6 + i * 1.7)) * 1.5; });
     spritzer.forEach((m, i) => {
       m.visible = handPfanne.visible;
       if (!m.visible) return;
