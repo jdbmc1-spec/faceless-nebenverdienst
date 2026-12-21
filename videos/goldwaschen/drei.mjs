@@ -96,40 +96,97 @@ function rhein(szene) {
   for (let i = 0; i < 14; i++) { const s = netz(new THREE.DodecahedronGeometry(0.15 + zufall() * 0.25, 0), std('#8f887a', { roughness: 0.9 }), (zufall() < 0.5 ? -9 + zufall() * 5 : 4.5 + zufall() * 4.5), 0.05, 0.6 + zufall() * 5, zufall(), zufall(), 0); s.scale.y = 0.6; }
   // Stein für die Pfanne, Klapptisch mit Feinwaage
   const st = netz(new THREE.DodecahedronGeometry(0.45, 1), std('#8f887a', { roughness: 0.9 }), PF.x, 0.05, PF.z); st.scale.set(1.3, 0.75, 1.2);
-  kiste(0.9, 0.04, 0.6, std('#4a6a8a', { roughness: 0.6 }), WA.x, 0.6, WA.z, 0.1, 0.01);
-  for (const dx of [-0.38, 0.38]) for (const dz of [-0.24, 0.24]) zyl(0.015, 0.015, 0.6, std('#c8c8c8', { metalness: 0.6, roughness: 0.4 }), WA.x + dx, 0.3, WA.z + dz, 6);
+  kiste(0.9, 0.03, 0.6, ALU, WA.x, 0.6, WA.z, 0.1, 0.01);
+  for (const dx of [-0.38, 0.38]) for (const dz of [-0.24, 0.24]) zyl(0.012, 0.012, 0.6, STAHL, WA.x + dx, 0.3, WA.z + dz, 10);
 }
 
 // Ausrüstung auf der Kiesbank (ploppt beim Preis auf); x von −3 bis 0,6, z≈1,4
-const AUS = { pfanne: V(-1.2, 0, 2.7), rinne: V(-1.2, 0, 2.05), eimer: V(-1.55, 0, 1.4), hose: V(-0.9, 0, 1.05) };
-function pfanne(farbe = '#2f6b3a') {
+const AUS = { pfanne: V(-1.2, 0, 2.7), rinne: V(-1.2, 0, 2.05), eimer: V(-1.55, 0, 1.4), hose: V(-1.7, 0, 0.7) };
+// ---------- Ausrüstung (detailliert) ----------
+const phys = (o) => new THREE.MeshPhysicalMaterial({ roughness: 0.4, ...o });
+const gebuerstet = tex(256, 256, (g, w, h) => { g.fillStyle = '#d4d8dc'; g.fillRect(0, 0, w, h); for (let i = 0; i < 900; i++) { const v = 190 + zufall() * 50; g.fillStyle = `rgba(${v},${v + 3},${v + 6},0.5)`; g.fillRect(zufall() * w, zufall() * h, 30 + zufall() * 120, 1); } });
+const ALU = phys({ map: gebuerstet, color: '#e6eaee', metalness: 0.85, roughness: 0.3 });
+const STAHL = phys({ map: gebuerstet, color: '#f2f4f6', metalness: 1, roughness: 0.22 });
+const mossTex = tex(256, 256, (g, w, h) => { g.fillStyle = '#1d3f6b'; g.fillRect(0, 0, w, h); g.lineWidth = 2; for (let i = 0; i < 1400; i++) { const x = zufall() * w, y = zufall() * h, r = 2 + zufall() * 5; g.strokeStyle = zufall() < 0.5 ? 'rgba(60,110,170,0.8)' : 'rgba(15,35,60,0.8)'; g.beginPath(); g.arc(x, y, r, 0, 6.28); g.stroke(); } }, [4, 1]);
+const gitterTex = tex(256, 128, (g, w, h) => { g.fillStyle = '#000'; g.fillRect(0, 0, w, h); g.strokeStyle = '#fff'; g.lineWidth = 7; for (let x = -128; x < w + 128; x += 32) { g.beginPath(); g.moveTo(x, 0); g.lineTo(x + 64, h); g.moveTo(x + 64, 0); g.lineTo(x, h); g.stroke(); } }, [6, 1]);
+const siebTex = tex(256, 256, (g, w, h) => { g.fillStyle = '#000'; g.fillRect(0, 0, w, h); g.strokeStyle = '#fff'; g.lineWidth = 3; for (let x = 0; x <= w; x += 12) { g.beginPath(); g.moveTo(x, 0); g.lineTo(x, h); g.moveTo(0, x); g.lineTo(w, x); g.stroke(); } });
+const sandTex = tex(512, 512, (g, w, h) => { g.fillStyle = '#2e2a25'; g.fillRect(0, 0, w, h); rausch(g, w, h, 9000, () => (zufall() < 0.6 ? 'rgba(12,11,10,0.9)' : `rgba(${120 + zufall() * 60},${105 + zufall() * 50},${80 + zufall() * 40},0.8)`), 2); });
+
+// Goldwaschpfanne: gedrechseltes Profil, Rollrand, drei Riffel auf einer Seite, glänzender Kunststoff
+const PF_PROFIL = [[0, 0], [0.085, 0], [0.092, 0.004], [0.17, 0.062], [0.178, 0.064], [0.184, 0.07], [0.18, 0.077], [0.171, 0.074]].map(([x, y]) => new THREE.Vector2(x, y));
+function pfanne(farbe = '#1e6a35', inhalt = true) {
   const grp = new THREE.Group(); G = grp;
-  const mat = std(farbe, { roughness: 0.45, side: THREE.DoubleSide });
-  netz(new THREE.CylinderGeometry(0.19, 0.08, 0.07, 32, 1, true), mat, 0, 0.035, 0);
-  netz(new THREE.CircleGeometry(0.08, 24), mat, 0, 0.001, 0, -Math.PI / 2);
-  for (let i = 0; i < 3; i++) netz(new THREE.TorusGeometry(0.12 + i * 0.022, 0.004, 6, 32), mat, 0, 0.018 + i * 0.012, 0, Math.PI / 2);
+  const mat = phys({ color: farbe, roughness: 0.28, clearcoat: 0.8, clearcoatRoughness: 0.2, side: THREE.DoubleSide });
+  netz(new THREE.LatheGeometry(PF_PROFIL, 72), mat);
+  for (let i = 0; i < 3; i++) { const r = 0.112 + i * 0.019, y = (r - 0.092) / 0.078 * 0.058 + 0.004; netz(new THREE.TorusGeometry(r, 0.0038, 8, 48, Math.PI * 0.85), mat, 0, y, 0, Math.PI / 2, 0, Math.PI * 0.08); }
+  if (inhalt) { netz(new THREE.CircleGeometry(0.084, 40), new THREE.MeshStandardMaterial({ map: sandTex, roughness: 0.95 }), 0, 0.003, 0, -Math.PI / 2); netz(new THREE.CircleGeometry(0.1, 40), phys({ color: '#bfe0ea', transparent: true, opacity: 0.16, roughness: 0.05, transmission: 0.3 }), 0, 0.012, 0, -Math.PI / 2, 0, 0, false); }
   return grp;
 }
+// Waschrinne aus Aluminium: Boden, gekantete Seitenwände mit Nieten, Einlauftrichter, Moosmatte, Streckgitter, Querriffel
 function rinne() {
   const grp = new THREE.Group(); G = grp;
-  const m = std('#3b3f46', { roughness: 0.5, metalness: 0.3 });
-  kiste(1.2, 0.02, 0.24, m, 0, 0, 0); for (const s of [-1, 1]) kiste(1.2, 0.1, 0.02, m, 0, 0.05, s * 0.12);
-  kiste(1.0, 0.01, 0.2, std('#2e5a8a', { roughness: 1 }), 0.05, 0.012, 0); // Matte
-  for (let i = 0; i < 6; i++) kiste(0.02, 0.04, 0.22, m, -0.4 + i * 0.16, 0.03, 0);
+  const L = 1.2, B = 0.26;
+  kiste(L, 0.008, B, ALU, 0, 0, 0, 0, 0.003);
+  for (const s of [-1, 1]) {
+    kiste(L, 0.11, 0.006, ALU, 0, 0.055, s * B / 2, 0, 0.002);
+    kiste(L, 0.006, 0.03, ALU, 0, 0.11, s * (B / 2 + 0.012), 0, 0.002); // Kante
+    for (let i = 0; i < 9; i++) kugel(0.0045, STAHL, -L / 2 + 0.07 + i * 0.13, 0.09, s * (B / 2 + 0.004));
+    const fl = kiste(0.22, 0.11, 0.006, ALU, L / 2 + 0.1, 0.06, s * (B / 2 + 0.05), s * 0.45, 0.002); // Trichterflügel
+  }
+  kiste(0.2, 0.008, B + 0.12, ALU, L / 2 + 0.1, 0.004, 0, 0, 0.003);
+  netz(new THREE.PlaneGeometry(L - 0.1, B - 0.02), new THREE.MeshStandardMaterial({ map: mossTex, roughness: 1 }), -0.03, 0.006, 0, -Math.PI / 2);
+  const gm = phys({ map: gebuerstet, color: '#d0d4d8', metalness: 0.9, roughness: 0.35, alphaMap: gitterTex, alphaTest: 0.5, side: THREE.DoubleSide });
+  netz(new THREE.PlaneGeometry(L - 0.12, B - 0.03), gm, -0.03, 0.03, 0, -Math.PI / 2);
+  for (let i = 0; i < 7; i++) { const q = kiste(0.012, 0.03, B - 0.02, ALU, -L / 2 + 0.12 + i * 0.15, 0.022, 0, 0.35, 0.002); }
   return grp;
 }
+// 20-Liter-Eimer mit Rillen und Bügel, darauf ein Edelstahl-Klassiersieb
+const EI_PROFIL = [[0, 0], [0.12, 0], [0.123, 0.005], [0.145, 0.27], [0.15, 0.272], [0.15, 0.285], [0.155, 0.288], [0.155, 0.3], [0.147, 0.3], [0.141, 0.01]].map(([x, y]) => new THREE.Vector2(x, y));
 function eimer() {
   const grp = new THREE.Group(); G = grp;
-  zyl(0.15, 0.12, 0.3, std('#e86a2b', { roughness: 0.6 }), 0, 0.15, 0, 20);
-  zyl(0.17, 0.17, 0.05, std('#3b3f46', { roughness: 0.5 }), 0, 0.33, 0, 20);
-  netz(new THREE.CircleGeometry(0.15, 20), new THREE.MeshStandardMaterial({ color: '#9a9a9a', wireframe: true }), 0, 0.356, 0, -Math.PI / 2);
+  const pl = phys({ color: '#ef6a1f', roughness: 0.38, clearcoat: 0.4, side: THREE.DoubleSide });
+  netz(new THREE.LatheGeometry(EI_PROFIL, 56), pl);
+  for (const y of [0.22, 0.245]) netz(new THREE.TorusGeometry(0.143 + (y - 0.22) * 0.12, 0.004, 6, 56), pl, 0, y, 0, Math.PI / 2);
+  const etikett = tex(512, 128, (g, w, h) => { g.fillStyle = '#2d2a3e'; g.fillRect(0, 0, w, h); g.fillStyle = '#ffd23f'; g.font = `900 64px ${SCHRIFT}`; g.textAlign = 'center'; g.fillText('PAYDIRT', w / 2, 86); });
+  const et = netz(new THREE.CylinderGeometry(0.1395, 0.1335, 0.09, 40, 1, true, -0.9, 1.8), new THREE.MeshStandardMaterial({ map: etikett, roughness: 0.6 }), 0, 0.14, 0); et.castShadow = false;
+  const draht = STAHL;
+  netz(new THREE.TorusGeometry(0.155, 0.003, 6, 40, Math.PI), draht, 0, 0.285, 0, 0, 0, 0).rotation.set(0, Math.PI / 2, 0);
+  zyl(0.012, 0.012, 0.09, std('#2d2a3e', { roughness: 0.5 }), 0, 0.44, 0, 12).rotation.z = Math.PI / 2;
+  // Sieb
+  netz(new THREE.CylinderGeometry(0.17, 0.165, 0.05, 48, 1, true), STAHL, 0, 0.325, 0).material.side = THREE.DoubleSide;
+  netz(new THREE.TorusGeometry(0.17, 0.006, 8, 48), STAHL, 0, 0.35, 0, Math.PI / 2);
+  netz(new THREE.CircleGeometry(0.165, 48), phys({ color: '#c8ccd0', metalness: 1, roughness: 0.3, alphaMap: siebTex, alphaTest: 0.5, side: THREE.DoubleSide }), 0, 0.305, 0, -Math.PI / 2);
+  for (let i = 0; i < 12; i++) { const a = i * 2.1; kugel(0.008 + (i % 3) * 0.004, std(['#8f887a', '#a89c86', '#6f6a55'][i % 3]), Math.cos(a) * 0.1 * ((i % 4) / 4 + 0.2), 0.315, Math.sin(a) * 0.1 * ((i % 4) / 4 + 0.2)); }
   return grp;
 }
+// Wathose hängt an Trägern an einem Holzständer (Umriss extrudiert, Stiefel, Schnallen, Brusttasche)
 function wathose() {
   const grp = new THREE.Group(); G = grp;
-  const m = std('#4f6b3a', { roughness: 0.7 });
-  kiste(0.36, 0.45, 0.06, m, 0, 0.05, -0.3, 0, 0.04).rotation.x = -Math.PI / 2;
-  for (const s of [-1, 1]) { const b = kiste(0.15, 0.6, 0.06, m, s * 0.1, 0.05, 0.22, 0, 0.04); b.rotation.x = -Math.PI / 2; kiste(0.13, 0.09, 0.24, std('#2d2a3e'), s * 0.1, 0.05, 0.62, 0, 0.03); }
+  const holz = phys({ color: '#8a5a32', roughness: 0.7 });
+  for (const s of [-1, 1]) zyl(0.025, 0.03, 1.65, holz, s * 0.34, 0.825, 0, 10);
+  zyl(0.02, 0.02, 0.76, holz, 0, 1.6, 0, 10).rotation.z = Math.PI / 2;
+  const u = new THREE.Shape();
+  u.moveTo(-0.2, 0.5); u.lineTo(0.2, 0.5); u.lineTo(0.22, 0.0); u.quadraticCurveTo(0.24, -0.08, 0.2, -0.12); u.lineTo(0.17, -0.72); u.lineTo(0.03, -0.72); u.lineTo(0.0, -0.18); u.lineTo(-0.03, -0.72); u.lineTo(-0.17, -0.72); u.lineTo(-0.2, -0.12); u.quadraticCurveTo(-0.24, -0.08, -0.22, 0.0); u.closePath();
+  const neopren = phys({ color: '#56683a', roughness: 0.55, clearcoat: 0.3 });
+  netz(new THREE.ExtrudeGeometry(u, { depth: 0.05, bevelEnabled: true, bevelThickness: 0.02, bevelSize: 0.015, bevelSegments: 4, curveSegments: 16 }), neopren, 0, 0.99, -0.025);
+  const st = phys({ color: '#26282c', roughness: 0.45, clearcoat: 0.5 });
+  for (const s of [-1, 1]) { const b = new THREE.Shape(); b.moveTo(-0.075, 0); b.lineTo(0.075, 0); b.lineTo(0.08, -0.16); b.quadraticCurveTo(0.085, -0.26, 0.0, -0.27); b.lineTo(-0.075, -0.27); b.closePath();
+    netz(new THREE.ExtrudeGeometry(b, { depth: 0.1, bevelEnabled: true, bevelThickness: 0.015, bevelSize: 0.012, bevelSegments: 3 }), st, s * 0.1, 0.27, -0.05); }
+  const gurt = std('#1f2326', { roughness: 0.8 });
+  for (const s of [-1, 1]) { kiste(0.035, 0.13, 0.012, gurt, s * 0.13, 1.55, 0.03); kiste(0.05, 0.035, 0.016, STAHL, s * 0.13, 1.5, 0.035, 0, 0.004); }
+  kiste(0.17, 0.12, 0.016, phys({ color: '#4a5a30', roughness: 0.6 }), 0, 1.33, 0.04, 0, 0.01); // Brusttasche
+  return grp;
+}
+// Spaten: D-Griff, Holzstiel, Stahlblatt
+function spaten() {
+  const grp = new THREE.Group(); G = grp;
+  const holz = phys({ color: '#a8743f', roughness: 0.55, clearcoat: 0.4 });
+  zyl(0.015, 0.017, 0.8, holz, 0, 0.45, 0, 12);
+  netz(new THREE.TorusGeometry(0.05, 0.011, 8, 20, Math.PI), std('#2d2a3e', { roughness: 0.5 }), 0, 0.85, 0);
+  kiste(0.1, 0.022, 0.022, std('#2d2a3e', { roughness: 0.5 }), 0, 0.85, 0, 0, 0.008);
+  const b = new THREE.Shape(); b.moveTo(-0.1, 0); b.lineTo(0.1, 0); b.lineTo(0.1, -0.2); b.quadraticCurveTo(0.06, -0.29, 0, -0.31); b.quadraticCurveTo(-0.06, -0.29, -0.1, -0.2); b.closePath();
+  netz(new THREE.ExtrudeGeometry(b, { depth: 0.006, bevelEnabled: true, bevelThickness: 0.003, bevelSize: 0.003, bevelSegments: 2 }), STAHL, 0, 0.06, -0.003);
+  zyl(0.022, 0.017, 0.08, STAHL, 0, 0.09, 0, 12);
   return grp;
 }
 
@@ -147,37 +204,39 @@ export function start(tl, SZ, gesamt) {
   szene.add(sonne, sonne.target);
   rhein(szene);
   G = szene;
-  const pmrem = new THREE.PMREMGenerator(r), env = new THREE.Scene();
-  env.add(new THREE.Mesh(new THREE.SphereGeometry(10, 32, 16), new THREE.MeshBasicMaterial({ color: '#dfeaf2', side: THREE.BackSide })));
-  szene.environment = pmrem.fromScene(env, 0.03).texture;
+  const pmrem = new THREE.PMREMGenerator(r);
+  const envTex = tex(512, 256, (g, w, h) => { const gr = g.createLinearGradient(0, 0, 0, h); gr.addColorStop(0, '#6fa8d8'); gr.addColorStop(0.48, '#eef4f6'); gr.addColorStop(0.52, '#b8ab94'); gr.addColorStop(1, '#7a705e'); g.fillStyle = gr; g.fillRect(0, 0, w, h); const sn = g.createRadialGradient(150, 60, 0, 150, 60, 40); sn.addColorStop(0, '#ffffff'); sn.addColorStop(1, 'rgba(255,255,255,0)'); g.fillStyle = sn; g.fillRect(0, 0, w, h); g.fillStyle = 'rgba(90,130,70,0.6)'; g.fillRect(0, h * 0.44, w, h * 0.05); });
+  envTex.mapping = THREE.EquirectangularReflectionMapping;
+  szene.environment = pmrem.fromEquirectangular(envTex).texture;
   // Wasser (halbdurchsichtig, Wellen wandern)
   const wasser = flaeche(60, 40, new THREE.MeshStandardMaterial({ map: wasserTex, color: '#b8d8e4', roughness: 0.12, metalness: 0.15, transparent: true, opacity: 0.82, depthWrite: false }), 0, 0.12, -20, -Math.PI / 2);
   wasser.renderOrder = 2;
 
   // Ausrüstung
-  const aus = { pfanne: pfanne(), rinne: rinne(), eimer: eimer(), hose: wathose() };
+  const aus = { pfanne: pfanne('#1e6a35', false), rinne: rinne(), eimer: eimer(), hose: wathose() };
   for (const [n, g] of Object.entries(aus)) { g.position.copy(AUS[n]); szene.add(g); }
-  aus.hose.rotation.y = 0.5;
+  aus.hose.rotation.y = -0.3;
   // Arbeitsgeräte am Kumpel: Rinne im Wasser, Schaufel, Sieb, Pfanne in der Hand
   G = szene;
-  const rinneW = rinne(); rinneW.position.set(-0.9, 0.06, -0.8); rinneW.rotation.set(0, 0.2, -0.06); szene.add(rinneW);
-  const schaufel = new THREE.Group(); szene.add(schaufel); G = schaufel;
-  zyl(0.016, 0.016, 1.1, std('#8a5a32', { roughness: 0.7 }), 0, 0.55, 0, 8); kiste(0.2, 0.26, 0.02, std('#7f8a90', { metalness: 0.6, roughness: 0.4 }), 0, -0.05, 0.02, 0, 0.02);
+  const rinneW = rinne(); rinneW.position.set(-0.9, 0.095, -0.8); rinneW.rotation.set(0, 0.2, -0.06); szene.add(rinneW);
+  const schaufel = spaten(); szene.add(schaufel);
   const siebG = eimer(); szene.add(siebG);
-  const handPfanne = pfanne(); szene.add(handPfanne);
+  const handPfanne = pfanne(); szene.add(handPfanne); handPfanne.scale.setScalar(1.1);
   // Sand und Flitter in der Nahaufnahme-Pfanne
   const pfNah = pfanne(); pfNah.position.copy(PF); pfNah.scale.setScalar(1.6); szene.add(pfNah); G = pfNah;
-  netz(new THREE.CircleGeometry(0.07, 20), std('#3a3428', { roughness: 1 }), 0.02, 0.004, 0.01, -Math.PI / 2);
-  const flitter = Array.from({ length: 9 }, (_, i) => netz(new THREE.CircleGeometry(0.0035 + (i % 3) * 0.0015, 6), new THREE.MeshStandardMaterial({ color: '#ffd23f', emissive: '#ffb400', emissiveIntensity: 0.6, metalness: 1, roughness: 0.2 }), Math.sin(i * 2.4) * 0.05 + 0.02, 0.006, Math.cos(i * 1.7) * 0.045, -Math.PI / 2, 0, 0, false));
+  const flitter = Array.from({ length: 9 }, (_, i) => netz(new THREE.CircleGeometry(0.002 + (i % 3) * 0.0011, 5), new THREE.MeshStandardMaterial({ color: '#ffd23f', emissive: '#ffb400', emissiveIntensity: 0.6, metalness: 1, roughness: 0.2 }), Math.sin(i * 2.4) * 0.05 + 0.01, 0.014, Math.cos(i * 1.7) * 0.045, -Math.PI / 2, 0, 0, false));
   G = szene;
   // Feinwaage mit Anzeige
   const wZ = { text: '0,00 g' };
-  const wTex = tex(256, 96, (g, w, h) => { g.fillStyle = '#b8d4a0'; g.fillRect(0, 0, w, h); g.fillStyle = '#1b2a14'; g.font = `700 64px 'DejaVu Sans Mono', monospace`; g.textAlign = 'right'; g.fillText(wZ.text, w - 16, 72); });
-  kiste(0.26, 0.05, 0.3, std('#2d2a3e', { roughness: 0.4 }), WA.x, WA.y + 0.045, WA.z, 0, 0.01);
-  zyl(0.09, 0.09, 0.01, std('#d8d8d8', { metalness: 0.8, roughness: 0.25 }), WA.x, WA.y + 0.075, WA.z - 0.04, 28);
-  flaeche(0.16, 0.06, new THREE.MeshBasicMaterial({ map: wTex, toneMapped: false }), WA.x, WA.y + 0.09, WA.z + 0.11, -1.0);
-  const wGold = netz(new THREE.SphereGeometry(0.008, 8, 6), new THREE.MeshStandardMaterial({ color: '#ffd23f', emissive: '#ffb400', emissiveIntensity: 0.5, metalness: 1, roughness: 0.2 }), WA.x, WA.y + 0.083, WA.z - 0.04);
-  wGold.scale.y = 0.4;
+  const wTex = tex(256, 96, (g, w, h) => { const gr = g.createLinearGradient(0, 0, 0, h); gr.addColorStop(0, '#a8e8d8'); gr.addColorStop(1, '#6cc4b0'); g.fillStyle = gr; g.fillRect(0, 0, w, h); g.fillStyle = '#0d2a24'; g.font = `700 64px 'DejaVu Sans Mono', monospace`; g.textAlign = 'right'; g.fillText(wZ.text, w - 16, 72); });
+  const gehaeuse = phys({ color: '#3a3f4a', metalness: 0.5, roughness: 0.32, clearcoat: 0.6 });
+  kiste(0.26, 0.045, 0.32, gehaeuse, WA.x, WA.y + 0.043, WA.z, 0, 0.018);
+  kiste(0.2, 0.006, 0.17, STAHL, WA.x, WA.y + 0.068, WA.z - 0.05, 0, 0.004); // Wiegefläche
+  kiste(0.16, 0.006, 0.065, std('#111418', { roughness: 0.3 }), WA.x, WA.y + 0.066, WA.z + 0.1, 0, 0.004);
+  for (const dx of [-0.08, 0.08]) kiste(0.04, 0.008, 0.025, phys({ color: '#d8dade', roughness: 0.4 }), WA.x + dx, WA.y + 0.068, WA.z + 0.145, 0, 0.006);
+  flaeche(0.15, 0.054, new THREE.MeshBasicMaterial({ map: wTex, toneMapped: false }), WA.x, WA.y + 0.0705, WA.z + 0.1, -Math.PI / 2);
+  const wGold = netz(new THREE.SphereGeometry(0.008, 8, 6), new THREE.MeshStandardMaterial({ color: '#ffd23f', emissive: '#ffb400', emissiveIntensity: 0.5, metalness: 1, roughness: 0.2 }), WA.x, WA.y + 0.076, WA.z - 0.05);
+  wGold.scale.set(1.3, 0.3, 1);
   // Angelrute und Schnur mit Goldkette
   const rute = netz(new THREE.CylinderGeometry(0.008, 0.02, 1, 8), std('#2d2a3e', { roughness: 0.5 }), 0, 0, 0);
   const schnurGeo = new THREE.BufferGeometry().setFromPoints([V(0, 0, 0), V(0, 1, 0)]);
@@ -244,7 +303,7 @@ export function start(tl, SZ, gesamt) {
 
   // Einstellung: [ab, Kamera von, bis, Blick von, bis, fov, Fokus, Reißschwenk, Name]; im Hintergrund wird immer gewaschen
   const EIN = [
-    flit(0, 0.32, 'flitter0', 0),
+    flit(0, 0.62, 'flitter0', 0),
     [T.gold0 - 0.05, ...TOTALE, 1, 'totale'],
     schwenk(S(1), 1, 'schwenk1'),
     [T.rhein - 0.05, V(-3.4, 1.3, 2.4), V(-3.0, 1.35, 2.0), plus(KU, 0, 0.7, 0), plus(KU, 0.3, 0.7, 0), 46, plus(KU, 0, 1, 0), 1, 'seite'],
@@ -253,7 +312,7 @@ export function start(tl, SZ, gesamt) {
     [S(4), plus(RI, 0.5, 0.55, 1.0), plus(RI, 0.3, 0.45, 0.8), RI, RI, 42, RI, 1, 'rinne1'],
     sieb(S(5), 'sieb1'),
     [S(6), V(-1.7, 0.75, 1.1), V(-1.45, 0.7, 0.85), plus(KU, 0, 0.45, 0), plus(KU, 0, 0.5, 0), 44, plus(KU, 0, 0.5, 0), 1, 'beine'],
-    [S(7), V(-2.6, 2.4, 3.9), V(-2.4, 2.3, 3.7), V(-1.2, 0, 1.8), V(-1.2, 0, 1.8), 50, plus(AUS.rinne, 0, 0, 0), 1, 'aus2'],
+    [S(7), V(-2.6, 2.4, 3.9), V(-2.4, 2.3, 3.7), V(-1.4, 0.4, 1.6), V(-1.4, 0.4, 1.6), 50, plus(AUS.rinne, 0, 0, 0), 1, 'aus2'],
     schwenk(S(8), -1, 'schwenk3'),
     flit(S(9), 0.62, 'flitter1'),
     [S(10), V(-3.2, 1.6, 4.6), V(-1.2, 1.6, 4.6), V(1.0, 0.6, -0.2), V(1.6, 0.6, -0.2), 54, plus(KU, 0, 1, 0), 1, 'fahrt'],
@@ -262,7 +321,7 @@ export function start(tl, SZ, gesamt) {
     sieb(T.sieben - 0.05, 'sieb2'),
     schwenk(T.schwenken - 0.05, 1, 'schwenk4'),
     nah(S(13), KU, -0.3, 'ruecken', 1, 1.42),
-    flit(S(14), 0.3, 'flitter2'),
+    flit(S(14), 0.48, 'flitter2'),
     [S(15), plus(KU, -0.2, 1.3, 2.8), plus(KU, 0.2, 1.3, 2.6), plus(KU, 0, 1.1, 0), plus(KU, 0.5, 0.8, -0.5), 46, plus(KU, 0, 1.1, 0), 1, 'jubel'],
     schwenk(S(16), -1, 'schwenk5'),
     [S(17), plus(RI, -0.6, 0.6, 0.9), plus(RI, -0.4, 0.5, 0.75), RI, RI, 42, RI, 1, 'rinne2'],
