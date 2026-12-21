@@ -163,7 +163,7 @@ export function start(tl, SZ, gesamt) {
   const rinneW = rinne(); rinneW.position.set(-0.9, 0.06, -0.8); rinneW.rotation.set(0, 0.2, -0.06); szene.add(rinneW);
   const schaufel = new THREE.Group(); szene.add(schaufel); G = schaufel;
   zyl(0.016, 0.016, 1.1, std('#8a5a32', { roughness: 0.7 }), 0, 0.55, 0, 8); kiste(0.2, 0.26, 0.02, std('#7f8a90', { metalness: 0.6, roughness: 0.4 }), 0, -0.05, 0.02, 0, 0.02);
-  const sieb = eimer(); szene.add(sieb);
+  const siebG = eimer(); szene.add(siebG);
   const handPfanne = pfanne(); szene.add(handPfanne);
   // Sand und Flitter in der Nahaufnahme-Pfanne
   const pfNah = pfanne(); pfNah.position.copy(PF); pfNah.scale.setScalar(1.6); szene.add(pfNah); G = pfNah;
@@ -189,31 +189,14 @@ export function start(tl, SZ, gesamt) {
 
   // Figuren
   const kumpel = figur(1.72), angler = figur(1.7);
-  const arm = figur(0.5, { x: -90, y: -140, w: 180, h: 580 }); arm.removeFromParent(); cam.add(arm); arm.castShadow = false;
-
-  // Kims Handy
-  const handy = new THREE.Group(); cam.add(handy); G = handy;
-  kiste(0.078, 0.158, 0.009, std('#1b1b1f', { roughness: 0.3, metalness: 0.4 }), 0, 0, 0, 0, 0.01);
-  const hZ = { modus: 'netz', n: 0 };
-  const KOPF_H = { netz: ['GOLDWASCHEN', 'IM NETZ', 'das Versprechen'], rechnung: ['NACH-', 'GERECHNET', 'zwei Leute, acht Tage'], check: ['DEUTSCHLAND-', 'CHECK', 'Goldwaschen'] };
-  const zeilen = {
-    netz: [['bis zu 1 g pro Tag', '#1f9d55'], ['1 g Gold = 110 €', '#1f9d55']],
-    rechnung: [['2 × 8 × 1 g = 16 g', '#2a2622'], ['= 1.760 €', '#1f9d55'], ['− 220 € Ausrüstung', '#c0392b'], ['= 1.540 € Gewinn', '#1f9d55']],
-    check: [['nur als Hobby frei', '#1f9d55'], ['Naturschutzgebiet: verboten', '#c0392b'], ['Profis: 0,5 g pro Tag', '#c0392b'], ['Anfänger: Milligramm', '#c0392b']],
-  };
-  const hTex = tex(540, 1100, (g, w, h) => {
-    const [k1, k2, unter] = KOPF_H[hZ.modus];
-    g.fillStyle = '#f6f3ee'; g.fillRect(0, 0, w, h); g.fillStyle = '#2d2a3e'; g.fillRect(0, 0, w, 190);
-    g.fillStyle = '#ffd23f'; g.font = `900 46px ${SCHRIFT}`; g.textAlign = 'center'; g.fillText(k1, w / 2, 92); g.fillText(k2, w / 2, 150);
-    g.fillStyle = '#7a746c'; g.font = `700 32px ${SCHRIFT}`; g.fillText(unter, w / 2, 250);
-    zeilen[hZ.modus].slice(0, hZ.n).forEach(([z, f], i) => {
-      const y = 360 + i * 165;
-      g.fillStyle = f; g.fillRect(30, y - 70, w - 60, 130);
-      g.fillStyle = '#fff'; g.font = `900 ${z.length > 22 ? 32 : z.length > 15 ? 40 : 52}px ${SCHRIFT}`; g.fillText(z, w / 2, y + 14);
-    });
-  });
-  flaeche(0.07, 0.143, new THREE.MeshBasicMaterial({ map: hTex, toneMapped: false, color: '#b4b4b4' }), 0, 0, 0.0051);
-  G = szene; handy.position.set(0.012, -0.03, -0.3); handy.rotation.set(-0.12, -0.05, 0.04);
+  // Laufende Handlung: Spritzer an der Pfanne, Kies und Wasser in der Rinne, Wellenringe an den Beinen
+  const spritzMat = new THREE.MeshStandardMaterial({ color: '#eaf6fb', roughness: 0.15, transparent: true, opacity: 0.85 });
+  const spritzer = Array.from({ length: 26 }, () => { const m = netz(new THREE.SphereGeometry(0.012, 8, 6), spritzMat, 0, -5, 0); m.castShadow = false; return m; });
+  G = rinneW;
+  const kies = Array.from({ length: 34 }, (_, i) => netz(new THREE.DodecahedronGeometry(0.012 + (i % 3) * 0.006, 0), std(['#8f887a', '#a89c86', '#6f6a55'][i % 3]), 0, 0.03, 0));
+  flaeche(1.0, 0.2, new THREE.MeshStandardMaterial({ map: wasserTex, color: '#cfe8f2', transparent: true, opacity: 0.55, roughness: 0.1 }), 0.05, 0.04, 0, -Math.PI / 2);
+  G = szene;
+  const ringe = Array.from({ length: 3 }, () => netz(new THREE.RingGeometry(0.2, 0.225, 40), new THREE.MeshBasicMaterial({ color: '#ffffff', transparent: true, opacity: 0.5, depthWrite: false }), KU.x, 0.125, KU.z, -Math.PI / 2, 0, 0, false));
 
   // Nachbearbeitung wie Folge 17, Tageslicht
   const comp = new EffectComposer(r);
@@ -248,44 +231,49 @@ export function start(tl, SZ, gesamt) {
   const norm = (x) => x.toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
   const wt = (i, wort, n = 0) => { const w = SZ[i].w.filter(([x]) => norm(x).startsWith(norm(wort)))[n]; if (!w) throw new Error(`Wort ${wort} fehlt in Szene ${i + 1}`); return w[1]; };
   const S = (i) => SZ[i].start;
-  const T = {
-    nie: wt(0, 'nie'), gramm1: wt(1, 'ein'), e110: wt(2, '110'),
-    pfanne: wt(3, 'Waschpfanne'), rinne: wt(3, 'Waschrinne'), sieb: wt(3, 'Sieb'), hose: wt(3, 'Wathose'),
-    acht: wt(6, 'acht'), e1760: wt(7, '1760'), ausr7: wt(7, 'Ausrüstung'), e1540: wt(7, '1540'),
-    schaufeln: wt(8, 'Schaufeln'), sieben: wt(8, 'Sieben'), schwenken: wt(8, 'Schwenken'),
-    hobby: wt(11, 'Hobby'), verboten: wt(11, 'verboten'), halbes: wt(12, 'halbes'), mg: wt(12, 'Milligramm'),
-    waage: wt(13, 'Waage'), null3: wt(13, '03'), wasser: wt(16, 'Wasser'), petri: wt(16, 'Petri'),
-  };
+  const T = { gold0: wt(0, 'Gold'), rhein: wt(1, 'Rhein'), schaufeln: wt(12, 'Schaufeln'), sieben: wt(12, 'Sieben'), schwenken: wt(12, 'Schwenken'), kflug: wt(15, 'Goldkette'), waage: wt(18, 'Waage'), null3: wt(18, '03'), raus: wt(20, 'raus') };
   const plus = (p, x, y, z) => p.clone().add(V(x, y, z));
   const nah = (ab, p, seite, name, wisch = 0, h = 1.52) => [ab, plus(p, seite, h + 0.03, 1.75), plus(p, seite * 0.85, h + 0.03, 1.6), plus(p, 0, h, 0), plus(p, 0, h, 0), 38, plus(p, 0, h + 0.08, 0), wisch, name];
   const halb = (ab, p, seite, name, wisch = 0, h = 1.38) => [ab, plus(p, seite, h + 0.02, 2.4), plus(p, seite * 0.9, h + 0.02, 2.2), plus(p, 0, h, 0), plus(p, 0, h, 0), 42, plus(p, 0, h + 0.02, 0), wisch, name];
-  const handyBild = (ab, p, name, seite = 0.1, wisch = 1) => [ab, plus(p, seite, 1.45, 2.3), plus(p, seite, 1.45, 2.22), plus(p, 0, 1.2, 0), plus(p, 0, 1.2, 0), 45, 'handy', wisch, name];
   const HAND = plus(KU, 0, 0.92, 0); // Hände des Kumpels (Pose „halten“)
+  const RI = V(-0.9, 0.1, -0.8); // Rinne im Wasser
+  const schwenk = (ab, seite, name) => [ab, plus(HAND, 0.5 * seite, 0.55, 1.9), plus(HAND, 0.42 * seite, 0.5, 1.7), plus(HAND, 0, 0.05, 0), plus(HAND, 0, 0.08, 0), 42, plus(HAND, 0, -0.3, 0.2), 1, name];
+  const sieb = (ab, name) => [ab, plus(HAND, 0.35, 0.4, 1.5), plus(HAND, 0.3, 0.35, 1.3), plus(HAND, 0, -0.1, 0.2), plus(HAND, 0, -0.1, 0.2), 40, plus(HAND, 0, -0.1, 0.2), 1, name];
+  const flit = (ab, nahH, name, wisch = 1) => [ab, plus(PF, 0.04, nahH + 0.2, 0.3), plus(PF, 0, nahH, 0.12), PF, PF, 38, PF, wisch, name];
+  const TOTALE = [V(-2, 1.7, 4.8), V(-1.7, 1.65, 4.3), V(1.44, 0.6, -0.11), V(1.5, 0.6, -0.2), 58, plus(KU, 0, 1, 0)];
 
-  // Einstellung: [ab, Kamera von, bis, Blick von, bis, fov, Fokus, Reißschwenk, Name]
+  // Einstellung: [ab, Kamera von, bis, Blick von, bis, fov, Fokus, Reißschwenk, Name]; im Hintergrund wird immer gewaschen
   const EIN = [
-    [0, V(-2, 1.7, 4.8), V(-1.7, 1.65, 4.3), V(1.44, 0.6, -0.11), V(1.5, 0.6, -0.2), 58, plus(KU, 0, 1, 0), 0, 'totale'],
-    nah(T.nie - 0.1, AN, -0.3, 'angler1', 1, 1.48),
-    handyBild(S(1), KU, 'handynetz'),
-    [S(3), V(-0.7, 1.6, 4.0), V(-1.0, 2.0, 4.2), V(-1.2, 0.05, 2.0), V(-1.2, 0.05, 1.9), 46, plus(AUS.rinne, 0, 0, 0), 1, 'aus'],
-    [S(4), V(-2.6, 2.4, 3.9), V(-2.4, 2.3, 3.7), V(-1.2, 0, 1.8), V(-1.2, 0, 1.8), 50, plus(AUS.rinne, 0, 0, 0), 1, 'aus2'],
-    halb(S(5), AN, -0.45, 'angler2', 1, 1.4),
-    handyBild(S(6), KU, 'handyrech', 0.25),
+    flit(0, 0.32, 'flitter0', 0),
+    [T.gold0 - 0.05, ...TOTALE, 1, 'totale'],
+    schwenk(S(1), 1, 'schwenk1'),
+    [T.rhein - 0.05, V(-3.4, 1.3, 2.4), V(-3.0, 1.35, 2.0), plus(KU, 0, 0.7, 0), plus(KU, 0.3, 0.7, 0), 46, plus(KU, 0, 1, 0), 1, 'seite'],
+    [S(2), plus(WA, 0.35, 0.8, 1.3), plus(WA, 0.05, 0.45, 0.75), plus(WA, 0, 0.04, 0), plus(WA, 0, 0.05, 0), 40, WA, 1, 'waage0'],
+    schwenk(S(3), 1, 'schwenk2'),
+    [S(4), plus(RI, 0.5, 0.55, 1.0), plus(RI, 0.3, 0.45, 0.8), RI, RI, 42, RI, 1, 'rinne1'],
+    sieb(S(5), 'sieb1'),
+    [S(6), V(-1.7, 0.75, 1.1), V(-1.45, 0.7, 0.85), plus(KU, 0, 0.45, 0), plus(KU, 0, 0.5, 0), 44, plus(KU, 0, 0.5, 0), 1, 'beine'],
+    [S(7), V(-2.6, 2.4, 3.9), V(-2.4, 2.3, 3.7), V(-1.2, 0, 1.8), V(-1.2, 0, 1.8), 50, plus(AUS.rinne, 0, 0, 0), 1, 'aus2'],
+    schwenk(S(8), -1, 'schwenk3'),
+    flit(S(9), 0.62, 'flitter1'),
+    [S(10), V(-3.2, 1.6, 4.6), V(-1.2, 1.6, 4.6), V(1.0, 0.6, -0.2), V(1.6, 0.6, -0.2), 54, plus(KU, 0, 1, 0), 1, 'fahrt'],
+    halb(S(11), AN, -0.45, 'angler2', 1, 1.4),
     halb(T.schaufeln - 0.05, KU, 0.45, 'schaufel', 1, 1.0),
-    [T.sieben - 0.05, plus(HAND, 0.15, 0.25, 0.75), plus(HAND, 0.1, 0.22, 0.65), plus(HAND, 0, -0.1, 0.2), plus(HAND, 0, -0.1, 0.2), 40, plus(HAND, 0, -0.1, 0.2), 1, 'sieb'],
-    [T.schwenken - 0.05, plus(HAND, 0.5, 0.55, 1.9), plus(HAND, 0.42, 0.5, 1.7), plus(HAND, 0, 0.05, 0), plus(HAND, 0, 0.08, 0), 42, plus(HAND, 0, -0.3, 0.2), 1, 'schwenk'],
-    nah(S(9), KU, -0.3, 'kette', 1, 1.42),
-    [S(10), plus(PF, 0, 0.8, 0.28), plus(PF, 0, 0.62, 0.2), PF, PF, 40, PF, 1, 'flitter'],
-    handyBild(S(11), KU, 'handycheck', -0.2),
-    [S(13), plus(WA, 0.05, 0.5, 0.8), plus(WA, 0.03, 0.42, 0.65), plus(WA, 0, 0.04, 0), plus(WA, 0, 0.05, 0), 40, WA, 1, 'waage'],
-    [S(14), plus(WA, -0.4, 0.9, 1.6), plus(WA, -0.5, 1.0, 1.9), plus(WA, 0, 0.1, 0), plus(WA, 0, 0.2, 0), 44, WA, 0, 'waage2'],
-    nah(S(15), KU, 0.3, 'weg', 1, 1.42),
-    [S(16), V(0.2, 1.5, 3.4), V(0.5, 1.6, 3.0), V(3.4, 1.5, -0.6), V(3.4, 1.8, -0.6), 50, plus(AN, 0, 1.4, 0), 1, 'petri'],
-    nah(S(17), AN, -0.35, 'angler3', 1, 1.4),
-    [S(18), V(-2, 1.8, 5.0), V(-2.3, 1.85, 5.4), V(1.44, 0.6, -0.11), V(1.44, 0.65, -0.11), 58, plus(KU, 0, 1, 0), 1, 'ende'],
+    sieb(T.sieben - 0.05, 'sieb2'),
+    schwenk(T.schwenken - 0.05, 1, 'schwenk4'),
+    nah(S(13), KU, -0.3, 'ruecken', 1, 1.42),
+    flit(S(14), 0.3, 'flitter2'),
+    [S(15), plus(KU, -0.2, 1.3, 2.8), plus(KU, 0.2, 1.3, 2.6), plus(KU, 0, 1.1, 0), plus(KU, 0.5, 0.8, -0.5), 46, plus(KU, 0, 1.1, 0), 1, 'jubel'],
+    schwenk(S(16), -1, 'schwenk5'),
+    [S(17), plus(RI, -0.6, 0.6, 0.9), plus(RI, -0.4, 0.5, 0.75), RI, RI, 42, RI, 1, 'rinne2'],
+    [S(18), plus(WA, 0.05, 0.5, 0.8), plus(WA, 0.03, 0.42, 0.65), plus(WA, 0, 0.04, 0), plus(WA, 0, 0.05, 0), 40, WA, 1, 'waage'],
+    [S(19), plus(WA, -0.4, 0.9, 1.6), plus(WA, -0.5, 1.0, 1.9), plus(WA, 0, 0.1, 0), plus(WA, 0, 0.2, 0), 44, WA, 0, 'waage2'],
+    [S(20), V(0.2, 1.5, 3.4), V(0.5, 1.6, 3.0), V(3.4, 1.5, -0.6), V(3.4, 1.8, -0.6), 50, plus(AN, 0, 1.4, 0), 1, 'petri'],
+    nah(S(21), AN, -0.35, 'angler3', 1, 1.4),
+    [S(22), V(-2, 1.8, 5.0), V(-2.3, 1.85, 5.4), V(1.44, 0.6, -0.11), V(1.44, 0.65, -0.11), 58, plus(KU, 0, 1, 0), 1, 'ende'],
   ].sort((a, b) => a[0] - b[0]);
 
-  const RUTE_BASIS = plus(AN, 0.25, 0.95, 0.15), SPITZE_HOCH = V(4.6, 2.8, -0.6);
+  const RUTE_BASIS = plus(AN, 0.25, 0.95, 0.15), SPITZE_HOCH = V(4.6, 2.8, -0.6), LANDUNG = V(1.4, 0.12, -2.0);
   function zeichne(t) {
     let e = 0; while (e + 1 < EIN.length && t >= EIN[e + 1][0]) e++;
     const [a0, cv, cb, lv, lb, fov, fok0, wisch, nm] = EIN[e];
@@ -301,60 +289,61 @@ export function start(tl, SZ, gesamt) {
     cam.position.add(V(n(1.3) * 0.007, n(1.7, 2) * 0.007, 0));
     cam.fov = fov; cam.updateProjectionMatrix(); cam.lookAt(blick); cam.updateMatrixWorld(true);
     finish.uniforms.wisch.value = w; finish.uniforms.zeit.value = t;
-    const handyAn = nm.startsWith('handy');
-    const fokAbstand = fok0 === 'handy' ? 0.3 : cam.position.distanceTo(fok0);
+    const fokAbstand = cam.position.distanceTo(fok0);
     bokeh.uniforms.focus.value = fokAbstand;
     bokeh.uniforms.aperture.value = fokAbstand < 1 ? 0.004 : 0.0015;
     sonne.target.position.set(blick.x, 0, blick.z); sonne.position.copy(sonne.target.position).add(V(-4, 8, 6)); sonne.target.updateMatrixWorld();
     wasserTex.offset.set(t * 0.05, t * 0.012);
 
-    // Ausrüstung ploppt beim Preis auf
-    for (const [n2, zt] of [['pfanne', T.pfanne], ['rinne', T.rinne], ['eimer', T.sieb], ['hose', T.hose]]) { const s = backOut((t - zt) / 0.35); aus[n2].visible = s > 0.01; aus[n2].scale.setScalar(Math.max(0.001, s) * 1.3); }
+    // Ausrüstung ploppt bei „Zusammen“ nacheinander auf der Kiesbank auf
+    ['pfanne', 'rinne', 'eimer', 'hose'].forEach((n2, i) => { const s = backOut((t - S(7) - i * 0.15) / 0.35); aus[n2].visible = s > 0.01; aus[n2].scale.setScalar(Math.max(0.001, s) * 1.3); });
 
-    // Kumpel im Wasser, mit Kette bis zur Pointe
-    const kName = t >= S(15) ? (nm === 'ende' ? 'kumpel_weg' : 'kumpel_weg') : nm === 'kette' ? 'kumpel_stolz' : 'kumpel_pfanne';
-    zeigeFigur(kumpel, kName, KU, cam, { zeit: t, wippen: nm === 'kette' ? 0.02 : 0 }); kumpel.material.color.set('#f2eee8');
+    // Kumpel: arbeitet, Rücken, Jubel (Kette fliegt), ohne Kette, ratlos
+    const kName = t >= S(20) ? 'kumpel_weg' : t >= S(16) ? 'kumpel_ohne' : t >= T.kflug ? 'kumpel_jubel_ohne' : t >= S(15) ? 'kumpel_jubel' : t >= S(13) && t < S(14) ? 'kumpel_ruecken' : 'kumpel_pfanne';
+    zeigeFigur(kumpel, kName, KU, cam, { zeit: t, wippen: kName.startsWith('kumpel_jubel') ? 0.04 : 0 }); kumpel.material.color.set('#f2eee8');
     const zurCam = V(cam.position.x - KU.x, 0, cam.position.z - KU.z).normalize();
     const vorn = (d, h) => plus(KU, zurCam.x * d, h, zurCam.z * d);
-    // Geräte in der Hand
-    schaufel.visible = nm === 'schaufel'; sieb.visible = nm === 'sieb';
-    handPfanne.visible = !schaufel.visible && !sieb.visible && kName !== 'kumpel_weg' && kName !== 'kumpel_stolz';
+    schaufel.visible = nm === 'schaufel'; siebG.visible = nm.startsWith('sieb');
+    handPfanne.visible = !schaufel.visible && !siebG.visible && (kName === 'kumpel_pfanne' || kName === 'kumpel_ohne');
     if (schaufel.visible) { schaufel.position.copy(vorn(0.25, 0.35)); schaufel.rotation.set(0.5 + Math.sin(t * 7) * 0.25, Math.atan2(zurCam.x, zurCam.z), 0.3); }
-    if (sieb.visible) { sieb.position.copy(vorn(0.22, 0.62)).add(V(Math.sin(t * 22) * 0.02, 0, 0)); }
-    if (handPfanne.visible) { handPfanne.position.copy(vorn(0.22, nm === 'schwenk' ? 0.42 : 0.86)); handPfanne.rotation.set(0.15 + Math.sin(t * 6) * 0.12, t * 3, Math.cos(t * 6) * 0.12); }
+    if (siebG.visible) { siebG.position.copy(vorn(0.22, 0.62)).add(V(Math.sin(t * 22) * 0.02, 0, 0)); }
+    if (handPfanne.visible) { handPfanne.position.copy(vorn(0.22, nm.startsWith('schwenk') ? 0.42 : 0.86)); handPfanne.rotation.set(0.15 + Math.sin(t * 6) * 0.12, t * 3, Math.cos(t * 6) * 0.12); }
+    spritzer.forEach((m, i) => {
+      m.visible = handPfanne.visible;
+      if (!m.visible) return;
+      const q = (t * 1.6 + i * 0.37) % 1, a = i * 2.4;
+      m.position.copy(handPfanne.position).add(V(Math.cos(a) * (0.16 + q * 0.18), Math.sin(q * Math.PI) * 0.16 - q * 0.05, Math.sin(a) * (0.16 + q * 0.18)));
+      m.scale.setScalar(1 - q * 0.6);
+    });
+    kies.forEach((m, i) => { const q = (t * 0.6 + i / 34) % 1; m.position.set(0.55 - q * 1.1, 0.03 + Math.abs(Math.sin(q * 20 + i)) * 0.01, Math.sin(i * 3.1) * 0.08); m.rotation.set(t * 4 + i, i, t * 3); });
+    ringe.forEach((m, i) => { const q = (t * 0.5 + i / 3) % 1; m.scale.setScalar(1 + q * 3); m.material.opacity = 0.5 * (1 - q); });
+    pfNah.rotation.y = t * 0.8;
     flitter.forEach((f, i) => { f.material.emissiveIntensity = 0.4 + Math.max(0, Math.sin(t * 5 + i * 1.9)) * 1.6; });
 
-    // Angler mit Rute; ab „Wasser“ hebt er die Kette aus dem Rhein
-    zeigeFigur(angler, t >= S(16) ? 'angler_lacht' : 'angler', AN, cam, { zeit: t + 2 }); angler.material.color.set('#f2eee8');
-    const hoch = raus((t - T.wasser + 0.3) / 0.7);
+    // Angler mit Rute; ab „raus“ hebt er die Kette aus dem Rhein
+    zeigeFigur(angler, t >= S(20) ? 'angler_lacht' : 'angler', AN, cam, { zeit: t + 2 }); angler.material.color.set('#f2eee8');
+    const hoch = raus((t - T.raus + 0.3) / 0.7);
     const spitze = SPITZE.clone().lerp(SPITZE_HOCH, hoch);
     const dir = spitze.clone().sub(RUTE_BASIS);
     rute.position.copy(RUTE_BASIS).addScaledVector(dir, 0.5); rute.scale.set(1, dir.length(), 1);
     rute.quaternion.setFromUnitVectors(V(0, 1, 0), dir.clone().normalize());
     let ende = V(spitze.x, 0.12, spitze.z);
-    kette.visible = hoch > 0;
-    if (kette.visible) {
+    const flug = (t - T.kflug) / 1.0;
+    kette.visible = hoch > 0 || (flug > 0 && flug < 1);
+    if (flug > 0 && flug < 1) {
+      kette.position.copy(plus(KU, 0, 1.2, 0)).lerp(LANDUNG, flug); kette.position.y += Math.sin(flug * Math.PI) * 0.9;
+      kette.rotation.set(t * 6, t * 4, 0); kette.scale.setScalar(1.8);
+    } else if (hoch > 0) {
       ende = nm === 'angler3' ? plus(AN, 0.12, 1.28, 0.35) : nm === 'ende' ? plus(AN, 0.3, 1.05, 0.25) : spitze.clone().add(V(Math.sin(t * 2.5) * 0.05, -1.0 + (1 - hoch) * -1.2, 0));
-      kette.position.copy(ende); kette.rotation.y = t * 1.5; kette.scale.setScalar(nm === 'angler3' ? 1.4 : 3.2);
+      kette.position.copy(ende); kette.rotation.set(0, t * 1.5, 0); kette.scale.setScalar(nm === 'angler3' ? 1.4 : 3.2);
     }
     schnurGeo.setFromPoints([spitze, ende]);
 
-    // Feinwaage zählt hoch
+    // Feinwaage: vorher „?,?? g“, am Tag acht zählt sie hoch
     const wq = clamp((t - T.waage) / Math.max(0.3, T.null3 - T.waage));
-    const wText = `${(wq * 0.3).toFixed(2).replace('.', ',')} g`;
+    const wText = t < S(18) ? '?,?? g' : `${(wq * 0.3).toFixed(2).replace('.', ',')} g`;
     wGold.visible = wq > 0;
     if (wZ.text !== wText) { wZ.text = wText; wTex.userData.neu(); }
-
-    // Kims Hand mit Handy
-    handy.visible = handyAn; arm.visible = handyAn;
-    if (handyAn) {
-      const modus = { handynetz: 'netz', handyrech: 'rechnung', handycheck: 'check' }[nm];
-      const zeiten = { netz: [T.gramm1, T.e110], rechnung: [T.acht, T.e1760, T.ausr7, T.e1540], check: [T.hobby, T.verboten, T.halbes, T.mg] }[modus];
-      const anz = zeiten.filter((x) => t >= x).length;
-      if (hZ.modus !== modus || hZ.n !== anz) { hZ.modus = modus; hZ.n = anz; hTex.userData.neu(); }
-      handy.position.y = -0.03 + Math.sin(t * 2.1) * 0.002;
-    }
-    if (arm.visible) { zeigeFigur(arm, 'arm_kim', V(0.03, -0.43, -0.5), { position: V(0, 0, 1) }); arm.rotation.set(-0.45, 0, -0.05); arm.material.color.set('#ece6e0'); }
 
     comp.render();
   }

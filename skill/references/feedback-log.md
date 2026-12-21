@@ -201,3 +201,8 @@ Format je Eintrag:
 - Feedback: „Merke auch, dass ab jetzt die CTA mit dem Markieren erst am Ende kommt, weil dadurch eigentlich ziemlich schnell viele weg sind.“
 - Regel: Markier-Satz nur noch als letzter Satz nach der Pointe, kurz (ca. 1,5 s) über dem Schlussbild. Kein Markier-Moment mehr bei 25–35 %.
 - Geändert in SKILL.md: „Markier-Moment bei 25–35 %“ ersetzt; Punkte 8, 12 und die Regel vom 2026-12-20 angepasst.
+
+## 2026-12-21: Watchtime-Motor, Body, Payoff (Folge 18 Goldwaschen)
+- Feedback: „Ich würde gerne genau die Open Loop benutzen, die ich dir geschrieben habe … Dann gehst du erstmal die Kosten durch … alles sehr visuell gut gestalten. Viel Input da. … wenn da gerade irgendwas eingeblendet wird, quasi wirklich Gold gewaschen wird.“ Dazu Notizen: alle 1–3 s ein Reiz, offene Loops, klare Steps, Eskalation, Payoff bei ca. ¾, passt zum Hook, öffnet den CTA.
+- Regel: Open Loop des Nutzers wörtlich als Hook. Einblendungen (Kosten, Rechnung, Check) über laufender Handlung statt Handy-Vollbild. Reiz alle 1–3 s. Payoff bei ca. 75 %.
+- Geändert in SKILL.md: neuer Punkt „Watchtime-Motor, Body und Payoff“ unter „Open Loop als Hook“.
