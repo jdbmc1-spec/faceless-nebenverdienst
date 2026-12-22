@@ -215,3 +215,8 @@ Format je Eintrag:
 - Feedback: „Die Hook lief leider nicht gut.“ Hook war: „Ist es profitabel, in Deutschland Gold zu sammeln?“ (Frage, wörtlich vom Nutzer), dazu Banner „GOLD IN DEUTSCHLAND / LOHNT SICH DAS?“ und Kumpel mit Goldpfanne.
 - Vermutete Gründe (noch ohne Retention-Daten): Ja/Nein-Frage, deren Antwort jeder ahnt („nein“); abstraktes Wort „profitabel“; keine Zahl und kein Einsatz; Banner wiederholt nur den Untertitel (doppelt lesen, keine neue Info); das Bild (Pfanne voller Nuggets) beantwortet die Frage scheinbar schon.
 - Regel (vorläufig): Keine reine Ja/Nein-Frage als Hook. Der Hook braucht eine konkrete Zahl oder einen Einsatz und eine offene Lücke, die man nicht erraten kann („220 Euro Ausrüstung, acht Tage im Rhein. Das ist die Ausbeute.“ + Waage mit ?,?? g). Onscreen-Hook ergänzt den Untertitel, statt ihn zu wiederholen.
+
+## 2026-12-22: Daten Folge 18 und Themenwahl
+- Daten: Nach 3 s noch 40 % dabei, danach lief alles gut, Watchtime okay. Nur der Hook war schwach (bestätigt die Regel „keine Ja/Nein-Frage“).
+- Feedback: Das Thema muss junge Zuschauer „kribbelig“ machen: E-Scooter, Böller, illegale oder grenzwertige Sachen.
+- Regel: Ideen bevorzugt aus der Welt der Jugendlichen (Scooter, Böller, Gaming, Sneaker, Schwarzfahren, Ausweis, Vapes …), gern verboten oder grenzwertig. Das Video rechnet nach und zeigt im Deutschland-Check die echte Strafe; keine Anleitung zum Nachmachen, Urteil eher „Flop“.
