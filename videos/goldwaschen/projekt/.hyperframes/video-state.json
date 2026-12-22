@@ -1,7 +1,7 @@
 {
   "version": 1,
   "historyId": "ea9db051-2296-46e8-a52d-f96cce798682",
-  "currentRevision": "14dbfd6d-c204-4a90-b077-cff7fe0cc143",
+  "currentRevision": "32798ca0-601c-4124-82d9-72d9a2faf7f2",
   "pendingChanges": false,
   "files": {
     "RoundedBoxGeometry.js": {
@@ -199,10 +199,6 @@
     "ton/voice.mp3": {
       "hash": "a348ecd41e221d39427f274e100fae510af1c35f4e03c2f242b37aff07215f48",
       "content": "/root/.cache/hyperframes/history/ea9db051-2296-46e8-a52d-f96cce798682/blobs/a3/a348ecd41e221d39427f274e100fae510af1c35f4e03c2f242b37aff07215f48"
-    },
-    "FEHLER": {
-      "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "content": "/root/.cache/hyperframes/history/ea9db051-2296-46e8-a52d-f96cce798682/blobs/e3/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     }
   },
   "revisions": {
@@ -457,6 +453,21 @@
         "FEHLER": {
           "before": null,
           "after": "/root/.cache/hyperframes/history/ea9db051-2296-46e8-a52d-f96cce798682/blobs/e3/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    },
+    "32798ca0-601c-4124-82d9-72d9a2faf7f2": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797944638986,
+      "endedAt": 1797944638988,
+      "files": {
+        "FEHLER": {
+          "before": "/root/.cache/hyperframes/history/ea9db051-2296-46e8-a52d-f96cce798682/blobs/e3/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "after": null
         }
       }
     }

@@ -198,6 +198,8 @@ npx --yes hyperframes@0.8.223 render . -o "$f\<name>-stumm.mp4"
 ```
 Prüfen: Kontaktbögen ansehen (das erste Bild muss das Hook-Motiv schon zeigen, nichts Wichtiges unterhalb von y ≈ 1600 wegen der TikTok-Oberfläche), danach `ffprobe` (1080 × 1920, 30 fps, Dauer). Ohne Stimme beruht das Timing auf ca. 3 Wörtern pro Sekunde.
 
+Lange Renders (Cloud, Folge 18): Hintergrundaufgaben enden nach 2 h, ein 3D-Render kann länger dauern (ca. 14 Bilder/min). Dann losgelöst starten: `HYPERFRAMES_RENDER_DETACHED=1 setsid nohup bash -c '…render…' >/dev/null 2>&1 </dev/null &`. Ohne die Variable bricht hyperframes ab, sobald ein Elternprozess endet („render_cancelled_parent_exited“).
+
 ### Fassung mit Ton (feste 5 Schritte, Feedback 2026-12-02)
 1. **Stimme mit ElevenLabs, eine deutsche Stimme, nur eine Generation:** `node scripts/stimme.mjs <ordner>`. Kanal-Stimme „Barney – Dynamic & Expressive“ (`O0xZYZUFZoddgVElYTQ7`), Modell `eleven_multilingual_v2`. Liegt `stimme/voice.mp3` schon vor, bricht das Skript ab, es wird nie ein zweites Mal generiert. Große Zahlen schreibt das Skript für die Aussprache aus (`aussprache` in `video.mjs` für Sonderfälle). Key: Benutzer-Umgebungsvariable `ELEVENLABS_API_KEY`, nie ausgeben. In der Cloud-Umgebung liegt der Key als Netzwerk-Secret für `api.elevenlabs.io` (der Proxy setzt den Header): Skripte dort mit `NODE_USE_ENV_PROXY=1 ELEVENLABS_API_KEY=proxy-injected` starten.
 2. **Transkribieren mit Wortzeiten:** `node scripts/transkript.mjs <ordner>` schickt `voice.mp3` an ElevenLabs Scribe (`scribe_v1`, Deutsch, Wort-Zeitstempel), legt alles in `stimme/transkript.json` ab und ordnet jedes Skriptwort seinem gesprochenen Wort zu (`stimme/woerter.json`). Abweichungen werden gemeldet.
