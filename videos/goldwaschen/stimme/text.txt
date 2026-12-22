@@ -1,0 +1,2 @@
+Quelle: vidIQ-Voiceover, Stimme „Ben – Effortless and Casual“ (aTTiK3YzK3dXETpuDE2h), 23 Zeilen, Zahlen ausgeschrieben, Pausen gekürzt, Tempo ×1,36.
+Wortzeiten geschätzt aus Sprechpausen (skill/scripts/vidiq_stimme.py), keine Transkription.

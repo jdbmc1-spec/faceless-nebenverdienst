@@ -43,7 +43,7 @@ export default (Z) => {
     css: "@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap');",
     drei: new URL('./drei.mjs', import.meta.url).pathname,
     teppich: 'spannung',
-    nachlauf: 2.4, // knapp über 60 s (Monetarisierung)
+    nachlauf: 1.2, // knapp über 60 s (Monetarisierung)
     szenen: [
       { kapitel: 'DIE FRAGE', hook: true, text: 'Ist es *profitabel*, in Deutschland *Gold* zu sammeln?', bild: () => DEFS + BANNER, anim: [{ id: 'oh', typ: 'pop', bei: 'profitabel', von: 1.4 }], toene: [{ name: 'glitzer', bei: 'Ist' }, { name: 'whoosh', bei: 'Gold' }] },
       { text: 'Du und dein Kumpel testen es: *acht Tage* am *Rhein*.', bild: () => DEFS + hud('DER TEST', '8 Tage', 'am Rhein', { id: 'h1', versteckt: true }), anim: [{ id: 'h1', typ: 'pop', bei: 'acht', von: 1.5 }], toene: [{ name: 'platsch', bei: 'Du' }, { name: 'whoosh', bei: 'Rhein' }] },
