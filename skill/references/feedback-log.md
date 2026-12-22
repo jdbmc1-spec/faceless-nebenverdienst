@@ -210,3 +210,8 @@ Format je Eintrag:
 ## 2026-12-21: Erstes Bild = Thema in Aktion (Folge 18 Goldwaschen)
 - Feedback: „Der Blick am Anfang in den Eimer ist absolut scheiße, wenn du das liest, scrollst du weiter.“ Vorschlag: direkt zeigen, wie gefischt/gewaschen wird, oder etwas ausgezoomt eine Pfanne mit Gold, die geschüttelt wird.
 - Regel: Das erste Bild zeigt das Thema sofort erkennbar in Aktion, mit Figur und Ort (halbnah, nicht Detail-Makro). Bei Folge 18: Kumpel im Rhein rüttelt die Pfanne, große glitzernde Nuggets mittig zwischen Untertitel und Onscreen-Hook.
+
+## 2026-12-22: Hook von Folge 18 lief schlecht
+- Feedback: „Die Hook lief leider nicht gut.“ Hook war: „Ist es profitabel, in Deutschland Gold zu sammeln?“ (Frage, wörtlich vom Nutzer), dazu Banner „GOLD IN DEUTSCHLAND / LOHNT SICH DAS?“ und Kumpel mit Goldpfanne.
+- Vermutete Gründe (noch ohne Retention-Daten): Ja/Nein-Frage, deren Antwort jeder ahnt („nein“); abstraktes Wort „profitabel“; keine Zahl und kein Einsatz; Banner wiederholt nur den Untertitel (doppelt lesen, keine neue Info); das Bild (Pfanne voller Nuggets) beantwortet die Frage scheinbar schon.
+- Regel (vorläufig): Keine reine Ja/Nein-Frage als Hook. Der Hook braucht eine konkrete Zahl oder einen Einsatz und eine offene Lücke, die man nicht erraten kann („220 Euro Ausrüstung, acht Tage im Rhein. Das ist die Ausbeute.“ + Waage mit ?,?? g). Onscreen-Hook ergänzt den Untertitel, statt ihn zu wiederholen.
