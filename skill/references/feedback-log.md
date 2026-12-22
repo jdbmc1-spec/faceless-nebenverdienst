@@ -220,3 +220,8 @@ Format je Eintrag:
 - Daten: Nach 3 s noch 40 % dabei, danach lief alles gut, Watchtime okay. Nur der Hook war schwach (bestätigt die Regel „keine Ja/Nein-Frage“).
 - Feedback: Das Thema muss junge Zuschauer „kribbelig“ machen: E-Scooter, Böller, illegale oder grenzwertige Sachen.
 - Regel: Ideen bevorzugt aus der Welt der Jugendlichen (Scooter, Böller, Gaming, Sneaker, Schwarzfahren, Ausweis, Vapes …), gern verboten oder grenzwertig. Das Video rechnet nach und zeigt im Deutschland-Check die echte Strafe; keine Anleitung zum Nachmachen, Urteil eher „Flop“.
+
+## 2026-12-22: Hook max. 3 s, Tempo hoch, Ende nicht langweilig
+- Feedback: „Die Hook sollte nach so 3 Sekunden vorbei sein … Tempo hoch machen … schau in den Chat Faceless-Videos, da finde ich die Geschwindigkeit sehr gut … am Ende ist es absolut langweilig, da scrollst du weiter.“
+- Quelle: Repo `jdbmc1-spec/faceless-videos` (KORREKTUREN.md, FORMAT.md, AUFBAU.md, Schnittmessungen der Vorbilder: 6,9 und 8,0 Bildwechsel pro 10 s; Hook gesprochen in 3,1–3,6 s).
+- Regeln: siehe SKILL.md „Tempo nach Faceless-Videos“.
