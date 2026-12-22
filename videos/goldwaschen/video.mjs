@@ -44,6 +44,13 @@ export default (Z) => {
     drei: new URL('./drei.mjs', import.meta.url).pathname,
     teppich: 'spannung',
     nachlauf: 1.2, // knapp über 60 s (Monetarisierung)
+    titelbild: {
+      zeile1: 'Gold aus dem Rhein',
+      zeile2: '220 € rein – was kommt raus?',
+      strich: '220 €',
+      gross1: 96, gross2: 66,
+      bild: () => `<image href="szene.png" x="0" y="0" width="1080" height="1320"/>`,
+    },
     szenen: [
       { kapitel: 'DIE FRAGE', hook: true, text: 'Ist es *profitabel*, in Deutschland *Gold* zu sammeln?', bild: () => DEFS + BANNER, anim: [{ id: 'oh', typ: 'pop', bei: 'profitabel', von: 1.4 }], toene: [{ name: 'glitzer', bei: 'Ist' }, { name: 'whoosh', bei: 'Gold' }] },
       { text: 'Du und dein Kumpel testen es: *acht Tage* am *Rhein*.', bild: () => DEFS + hud('DER TEST', '8 Tage', 'am Rhein', { id: 'h1', versteckt: true }), anim: [{ id: 'h1', typ: 'pop', bei: 'acht', von: 1.5 }], toene: [{ name: 'platsch', bei: 'Du' }, { name: 'whoosh', bei: 'Rhein' }] },

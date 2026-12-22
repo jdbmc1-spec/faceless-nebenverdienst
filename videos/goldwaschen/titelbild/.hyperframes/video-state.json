@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "historyId": "86e9338d-18e0-4ebc-b25b-8c76cb5d6985",
+  "currentRevision": "75c19098-d4fe-4361-915f-7b8bf305691a",
+  "pendingChanges": false,
+  "files": {
+    "gsap.min.js": {
+      "hash": "92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb",
+      "content": "/root/.cache/hyperframes/history/86e9338d-18e0-4ebc-b25b-8c76cb5d6985/blobs/92/92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb"
+    },
+    "hyperframes.json": {
+      "hash": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+      "content": "/root/.cache/hyperframes/history/86e9338d-18e0-4ebc-b25b-8c76cb5d6985/blobs/ca/ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    },
+    "index.html": {
+      "hash": "2cacb2db1d6ca82d9bb935165aef843be405ff08fd6385b1d11782eec60eaee7",
+      "content": "/root/.cache/hyperframes/history/86e9338d-18e0-4ebc-b25b-8c76cb5d6985/blobs/2c/2cacb2db1d6ca82d9bb935165aef843be405ff08fd6385b1d11782eec60eaee7"
+    },
+    "szene.png": {
+      "hash": "5c7075617f3e50a80151cb8b94008a51542e400ee4f6b7e2aa3c07dacfcc095f",
+      "content": "/root/.cache/hyperframes/history/86e9338d-18e0-4ebc-b25b-8c76cb5d6985/blobs/5c/5c7075617f3e50a80151cb8b94008a51542e400ee4f6b7e2aa3c07dacfcc095f"
+    }
+  },
+  "revisions": {
+    "75c19098-d4fe-4361-915f-7b8bf305691a": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797952869992,
+      "endedAt": 1797952869995,
+      "files": {
+        "index.html": {
+          "before": "/root/.cache/hyperframes/history/86e9338d-18e0-4ebc-b25b-8c76cb5d6985/blobs/0d/0d32921bb28b601234187917654f0a5cb10d2ddf8a44bc8c747213795ffabbb4",
+          "after": "/root/.cache/hyperframes/history/86e9338d-18e0-4ebc-b25b-8c76cb5d6985/blobs/2c/2cacb2db1d6ca82d9bb935165aef843be405ff08fd6385b1d11782eec60eaee7"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": {
+      "revision": null,
+      "id": "9fa7a5e3-7c45-476c-bed0-50643c681683-1"
+    },
+    "revisions": {},
+    "unversioned": [
+      {
+        "scope": "full",
+        "id": "9fa7a5e3-7c45-476c-bed0-50643c681683-0",
+        "image": "/home/user/faceless-nebenverdienst/videos/goldwaschen/titelbild/snap/frame-00-at-0.5s.png",
+        "time": 0.5,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797952873158,
+        "contentHash": "2219a537afdad08ff9eb8eb06c2674a739b65158567d66ae595802312b6e78f5",
+        "revision": null,
+        "inputFingerprint": "18e36d80f4a249421d71bc3fa4754930a3547070845cbe2f11754f6b082e62ea",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "9fa7a5e3-7c45-476c-bed0-50643c681683-1",
+        "image": "/home/user/faceless-nebenverdienst/videos/goldwaschen/titelbild/snap/frame-01-at-0.95s.png",
+        "time": 0.95,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797952873158,
+        "contentHash": "2219a537afdad08ff9eb8eb06c2674a739b65158567d66ae595802312b6e78f5",
+        "revision": null,
+        "inputFingerprint": "18e36d80f4a249421d71bc3fa4754930a3547070845cbe2f11754f6b082e62ea",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      }
+    ]
+  }
+}
