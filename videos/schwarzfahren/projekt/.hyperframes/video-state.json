@@ -3713,13 +3713,14 @@
   },
   "renders": {
     "latest": {
-      "id": "d390d0df-419f-4b9b-b08a-01218e759176",
-      "completedAt": 1798042458835,
+      "id": "c4b17193-c2b0-4b7a-85c5-f726509592cb",
+      "completedAt": 1798054717406,
       "output": "/home/user/faceless-nebenverdienst/videos/schwarzfahren/schwarzfahren-roh.mp4",
       "status": "completed",
-      "revision": "d81f6857-72c9-4e0f-9cea-269406ed4ea4"
+      "revision": "556d7f15-d274-44dd-8512-b9814f508d07"
     },
     "retainedRevisions": [
+      "556d7f15-d274-44dd-8512-b9814f508d07",
       "d81f6857-72c9-4e0f-9cea-269406ed4ea4"
     ]
   },
