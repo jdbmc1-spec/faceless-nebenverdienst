@@ -249,3 +249,5 @@ Format je Eintrag:
 - Feedback: „Merke dir fürs nächste Video, dass man gar nicht checkt, um was es geht.“
 - Vermuteter Grund: Die Idee (Kasse, 5 € im Monat, zahlt jede Strafe) kommt erst bei Sekunde 11–13. Vorher nur Widerspruch, Mia und Zwei-Wort-Sätze. Die Regel von Folge 16 gab es schon, sie wurde beim Skript des Nutzers nicht geprüft.
 - Regel: Idee bis Sekunde 3 in Wort und Bild, danach roter Faden, Verständnis-Test vor dem Bauen (auch bei Skripten des Nutzers). Steht in SKILL.md Abschnitt 2 ganz oben mit Vorrang.
+- Ergänzt vom Nutzer: „Ich habe tatsächlich nach 60 Sekunden keine Ahnung gehabt, um was es überhaupt ging. Er muss aufs nächste Mal mehr drauf eingehen, quasi so ab Sekunde 15, 20, quasi erklären, was wir in dem Thema machen.“
+- Also war nicht nur der Anfang unklar, sondern das ganze Video. Regel: fester Erklärteil ab Sekunde 15–20 (3–4 ganze Sätze: Idee, Ablauf, wer zahlt wem, was bleibt übrig), erst danach der Streit.
