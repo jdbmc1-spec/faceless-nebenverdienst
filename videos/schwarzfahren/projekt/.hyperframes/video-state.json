@@ -3257,5 +3257,18 @@
         "attribution": "unversioned"
       }
     ]
-  }
+  },
+  "renders": {
+    "latest": {
+      "id": "d390d0df-419f-4b9b-b08a-01218e759176",
+      "completedAt": 1798042458835,
+      "output": "/home/user/faceless-nebenverdienst/videos/schwarzfahren/schwarzfahren-roh.mp4",
+      "status": "completed",
+      "revision": "d81f6857-72c9-4e0f-9cea-269406ed4ea4"
+    },
+    "retainedRevisions": [
+      "d81f6857-72c9-4e0f-9cea-269406ed4ea4"
+    ]
+  },
+  "pendingArtifactCleanup": []
 }
