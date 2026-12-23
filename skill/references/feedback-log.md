@@ -229,3 +229,7 @@ Format je Eintrag:
 ## 2026-12-23: Eigenes Skript statt Rechen-Video (Folge 19 Schwarzfahrer-Kasse)
 - Feedback: „nimm das skript: Achtzig Leute fahren schwarz. Angezeigt wird dein Kumpel. …“ (ersetzt mein Skript mit Monat 1 / Monat 2 und Rechenschritten).
 - Regel: Geschichte mit Streit statt reiner Rechnung. Hook = Widerspruch in zwei kurzen Sätzen, der Kumpel ist der Gegenspieler, wörtliche Rede, eine benannte Nebenfigur, höchstens eine Rechnung, die offene Frage (fehlendes Geld) löst erst die Pointe.
+
+## 2026-12-23: Render-Dauer immer angeben
+- Feedback: „Gib ab jetzt immer an, wie lange der Render ca. dauert.“
+- Regel: siehe SKILL.md Abschnitt 10. Messwert Folge 19: 1785 von 1807 Bildern in 64 min mit 3 Workern (ca. 28 Bilder/min); die vorher genannten 2 Stunden waren zu hoch.
