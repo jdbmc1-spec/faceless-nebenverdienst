@@ -225,3 +225,7 @@ Format je Eintrag:
 - Feedback: „Die Hook sollte nach so 3 Sekunden vorbei sein … Tempo hoch machen … schau in den Chat Faceless-Videos, da finde ich die Geschwindigkeit sehr gut … am Ende ist es absolut langweilig, da scrollst du weiter.“
 - Quelle: Repo `jdbmc1-spec/faceless-videos` (KORREKTUREN.md, FORMAT.md, AUFBAU.md, Schnittmessungen der Vorbilder: 6,9 und 8,0 Bildwechsel pro 10 s; Hook gesprochen in 3,1–3,6 s).
 - Regeln: siehe SKILL.md „Tempo nach Faceless-Videos“.
+
+## 2026-12-23: Eigenes Skript statt Rechen-Video (Folge 19 Schwarzfahrer-Kasse)
+- Feedback: „nimm das skript: Achtzig Leute fahren schwarz. Angezeigt wird dein Kumpel. …“ (ersetzt mein Skript mit Monat 1 / Monat 2 und Rechenschritten).
+- Regel: Geschichte mit Streit statt reiner Rechnung. Hook = Widerspruch in zwei kurzen Sätzen, der Kumpel ist der Gegenspieler, wörtliche Rede, eine benannte Nebenfigur, höchstens eine Rechnung, die offene Frage (fehlendes Geld) löst erst die Pointe.

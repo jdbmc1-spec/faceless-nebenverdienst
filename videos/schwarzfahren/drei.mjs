@@ -162,7 +162,8 @@ function entwerter() {
   return grp;
 }
 // Geldkassette: offener Kasten, Deckel mit Scharnier hinten, Einsatz mit Münzfächern, Scheinbündel
-const scheinTex = tex(256, 128, (g, w, h) => { g.fillStyle = '#8cc08a'; g.fillRect(0, 0, w, h); g.strokeStyle = '#4e8a4c'; g.lineWidth = 6; g.strokeRect(8, 8, w - 16, h - 16); g.fillStyle = '#2f6b2e'; g.font = `900 64px ${SCHRIFT}`; g.textAlign = 'center'; g.fillText('50 €', w / 2, 86); });
+const scheinMit = (wert) => tex(256, 128, (g, w, h) => { g.fillStyle = '#8cc08a'; g.fillRect(0, 0, w, h); g.strokeStyle = '#4e8a4c'; g.lineWidth = 6; g.strokeRect(8, 8, w - 16, h - 16); g.fillStyle = '#2f6b2e'; g.font = `900 64px ${SCHRIFT}`; g.textAlign = 'center'; g.fillText(wert, w / 2, 86); });
+const scheinTex = scheinMit('50 €'), kleinTex = [scheinMit('20 €'), scheinMit('10 €')];
 const MUENZE = phys({ color: '#d9ad3c', metalness: 1, roughness: 0.25 });
 function kassette() {
   const grp = new THREE.Group(); G = grp;
@@ -186,7 +187,12 @@ function handyBau(parent, gueltig) {
   const grp = new THREE.Group(); parent.add(grp); G = grp;
   kiste(0.078, 0.158, 0.009, std('#1b1b1f', { roughness: 0.3, metalness: 0.4 }), 0, 0, 0, 0, 0.01);
   const Zs = { modus: 'dt', n: 0 };
-  const CHAT = [['links', 'Bin dabei! 5 € geht klar'], ['rechts', 'Kasse zahlt die 60 €'], ['mitte', 'Lena hat 12 Leute hinzugefügt'], ['links', 'Ich auch, wer zahlt?'], ['mitte', '+38 neue Mitglieder'], ['links', 'Kontrolle in der U3!!']];
+  // Chat-Modi: Zeilen [Seite, Text]; „rot“ = Systemmeldung in Rot
+  const CHATS = {
+    raus: ['SCHWARZFAHR-KASSE', 'Gruppe · 80 Mitglieder', [['rechts', 'Zahlst du meine 60 €?'], ['links', 'Nein.'], ['rechts', 'Du hast unterschrieben!'], ['rot', 'Du wurdest entfernt']]],
+    zettel: ['WEITERLEITEN', 'an 80 Kontakte', [['bild', ''], ['rechts', 'Er zahlt nicht!'], ['mitte', 'Gesendet an 80 Kontakte']]],
+    dieb: ['80 NEUE NACHRICHTEN', 'Schwarzfahr-Kasse', [['links', 'DIEB!'], ['links', 'Wo ist mein Geld?'], ['links', 'Dieb!!'], ['links', 'Ich will meine 5 € zurück'], ['links', 'DIEB!!!'], ['links', 'Anzeige ist raus']]],
+  };
   const t2 = tex(540, 1100, (g, w, h) => {
     g.fillStyle = '#f6f3ee'; g.fillRect(0, 0, w, h);
     g.fillStyle = '#2d2a3e'; g.fillRect(0, 0, w, 200); g.textAlign = 'center';
@@ -199,21 +205,28 @@ function handyBau(parent, gueltig) {
       g.fillStyle = gueltig ? '#1f9d55' : '#e0531a'; g.fillRect(40, 940, w - 80, 110);
       g.fillStyle = '#fff'; g.font = `900 56px ${SCHRIFT}`; g.fillText(gueltig ? 'GÜLTIG' : 'JETZT KAUFEN', w / 2, 1015);
     } else {
-      g.fillStyle = '#ffd23f'; g.font = `900 44px ${SCHRIFT}`; g.fillText('SCHWARZFAHR-KASSE', w / 2, 92);
-      g.fillStyle = '#cfcbe0'; g.font = `700 32px ${SCHRIFT}`; g.fillText(`Gruppe · ${30 + Math.round(Zs.n / 6 * 50)} Mitglieder`, w / 2, 152);
-      CHAT.slice(0, Zs.n).forEach(([seite, txt], i) => {
-        const y = 250 + i * 140; g.font = `700 34px ${SCHRIFT}`;
-        const bw = Math.min(w - 80, g.measureText(txt).width + 50);
+      const [k1, k2, zeilen] = CHATS[Zs.modus];
+      g.fillStyle = '#ffd23f'; g.font = `900 ${k1.length > 16 ? 36 : 46}px ${SCHRIFT}`; g.fillText(k1, w / 2, 92);
+      g.fillStyle = '#cfcbe0'; g.font = `700 32px ${SCHRIFT}`; g.fillText(k2, w / 2, 152);
+      let y = 240;
+      zeilen.slice(0, Zs.n).forEach(([seite, txt]) => {
+        if (seite === 'bild') { g.fillStyle = '#ffffff'; g.fillRect(150, y, 240, 320); g.strokeStyle = '#d8d2c8'; g.lineWidth = 4; g.strokeRect(150, y, 240, 320); g.fillStyle = '#2d2a3e'; g.font = `900 26px ${SCHRIFT}`; g.fillText('KASSEN-REGELN', w / 2, y + 46); g.fillStyle = '#bbb'; for (let i = 0; i < 5; i++) g.fillRect(175, y + 80 + i * 32, 150 + (i * 23) % 40, 10); g.strokeStyle = '#1f4fb2'; g.lineWidth = 5; g.beginPath(); g.moveTo(180, y + 270); g.bezierCurveTo(220, y + 230, 240, y + 300, 280, y + 255); g.bezierCurveTo(300, y + 240, 330, y + 290, 360, y + 260); g.stroke(); y += 345; return; }
+        g.font = `${seite === 'links' && txt.startsWith('DIEB') ? 900 : 700} ${txt.startsWith('DIEB') ? 52 : 34}px ${SCHRIFT}`;
+        const hh = txt.startsWith('DIEB') ? 110 : 96;
+        const bw = Math.min(w - 60, g.measureText(txt).width + 50);
         const x = seite === 'links' ? 30 : seite === 'rechts' ? w - 30 - bw : (w - bw) / 2;
-        g.fillStyle = seite === 'rechts' ? '#c9f0c0' : seite === 'mitte' ? '#ffe9a8' : '#ffffff';
-        g.beginPath(); g.roundRect(x, y, bw, 100, 24); g.fill(); g.strokeStyle = '#d8d2c8'; g.lineWidth = 3; g.stroke();
-        g.fillStyle = '#2a2622'; g.textAlign = 'left'; g.fillText(txt, x + 25, y + 62); g.textAlign = 'center';
+        g.fillStyle = seite === 'rechts' ? '#c9f0c0' : seite === 'mitte' ? '#ffe9a8' : seite === 'rot' ? '#c0392b' : '#ffffff';
+        g.beginPath(); g.roundRect(x, y, bw, hh, 24); g.fill(); g.strokeStyle = '#d8d2c8'; g.lineWidth = 3; g.stroke();
+        g.fillStyle = seite === 'rot' ? '#fff' : txt.startsWith('DIEB') || txt.startsWith('Dieb') ? '#c0392b' : '#2a2622'; g.textAlign = 'left'; g.fillText(txt, x + 25, y + hh / 2 + 12); g.textAlign = 'center';
+        y += hh + 26;
       });
     }
   });
   flaeche(0.07, 0.143, new THREE.MeshBasicMaterial({ map: t2, toneMapped: false, color: '#b4b4b4' }), 0, 0, 0.0051);
   return { grp, Zs, t2 };
 }
+// Kassen-Regeln mit Unterschrift
+const vertragTex = tex(320, 440, (g, w, h) => { g.fillStyle = '#fbfaf5'; g.fillRect(0, 0, w, h); g.fillStyle = '#2d2a3e'; g.textAlign = 'center'; g.font = `900 34px ${SCHRIFT}`; g.fillText('KASSEN-REGELN', w / 2, 56); g.textAlign = 'left'; g.font = `700 24px ${SCHRIFT}`; g.fillText('1. Jeder zahlt 5 €', 24, 120); g.fillText('    im Monat.', 24, 150); g.fillText('2. Die Kasse zahlt', 24, 200); g.fillText('    jede Strafe.', 24, 230); g.fillStyle = '#888'; g.font = `700 20px ${SCHRIFT}`; g.fillText('Unterschrift Kassenwart:', 24, 320); g.strokeStyle = '#1f4fb2'; g.lineWidth = 5; g.beginPath(); g.moveTo(30, 390); g.bezierCurveTo(70, 340, 100, 420, 140, 370); g.bezierCurveTo(170, 340, 200, 410, 240, 375); g.lineTo(290, 380); g.stroke(); });
 // Strafzettel und Brief
 const zettelTex = tex(256, 448, (g, w, h) => { g.fillStyle = '#fbfaf5'; g.fillRect(0, 0, w, h); g.fillStyle = '#c0392b'; g.fillRect(0, 0, w, 70); g.fillStyle = '#fff'; g.font = `900 30px ${SCHRIFT}`; g.textAlign = 'center'; g.fillText('KONTROLLE', w / 2, 47); g.fillStyle = '#2a2622'; g.font = `700 20px ${SCHRIFT}`; g.fillText('Erhöhtes', w / 2, 120); g.fillText('Beförderungsentgelt', w / 2, 146); g.font = `900 72px ${SCHRIFT}`; g.fillText('60 €', w / 2, 250); g.fillStyle = '#bbb'; for (let i = 0; i < 6; i++) g.fillRect(30, 300 + i * 22, 140 + (i * 37) % 60, 8); });
 const briefTex = tex(512, 256, (g, w, h) => { g.fillStyle = '#f7f4ec'; g.fillRect(0, 0, w, h); g.fillStyle = '#2a2622'; g.font = `700 26px ${SCHRIFT}`; g.textAlign = 'left'; g.fillText('An den', 40, 140); g.font = `900 34px ${SCHRIFT}`; g.fillText('Kassenwart', 40, 182); g.fillStyle = '#bbb'; g.fillRect(40, 200, 180, 8); g.fillRect(40, 220, 140, 8);
@@ -255,6 +268,7 @@ export function start(tl, SZ, gesamt) {
   kiste(0.22, 0.11, 0.004, std('#f7f4ec', { roughness: 0.8 }), 0, 0, 0, 0, 0.002);
   flaeche(0.218, 0.108, new THREE.MeshStandardMaterial({ map: briefTex, roughness: 0.8 }), 0, 0, 0.0025);
   G = szene;
+  const vertrag = flaeche(0.16, 0.22, new THREE.MeshStandardMaterial({ map: vertragTex, roughness: 0.8, side: THREE.DoubleSide }), 0, -5, 0);
   // Gerät des Kontrolleurs mit Anzeige (grün, piept rot)
   const geraet = new THREE.Group(); szene.add(geraet); G = geraet;
   kiste(0.08, 0.15, 0.03, std('#202227', { roughness: 0.4 }), 0, 0, 0, 0, 0.01);
@@ -315,97 +329,107 @@ export function start(tl, SZ, gesamt) {
   const E = gesamt;
   const plus = (p, x, y, z) => p.clone().add(V(x, y, z));
   const um = (p, a, d, h) => plus(p, Math.sin(a) * d, h, Math.cos(a) * d);
-  // Nah/halbnah: Kamera im Winkel a um die Figur (0 = von +z), leichte Fahrt
+  // Nah/halbnah: Kamera im Winkel a um die Figur (0 = von +z), leichte Fahrt; lo senkt den Blick (Kopf rückt nach oben)
   const nah = (ab, p, a, name, { d = 1.0, h = 1.5, wisch = 1, fov = 40, lo = 0 } = {}) => [ab, um(p, a + 0.08, d * 1.1, h + 0.02), um(p, a, d, h + 0.02), plus(p, 0, h - lo, 0), plus(p, 0, h - lo, 0), fov, plus(p, 0, h, 0), wisch, name];
   const halb = (ab, p, a, name, o = {}) => nah(ab, p, a, name, { d: 1.5, h: 1.22, fov: 50, ...o });
   const det = (ab, z, o, name, { fov = 38, wisch = 1 } = {}) => [ab, z.clone().add(o.clone().multiplyScalar(1.12)), z.clone().add(o), z, z, fov, z, wisch, name];
-  const KO_A = V(-1.75, 0, -0.15), KO_B = V(-3.0, 0, -0.2), KO_C = V(0.55, 0, 0.05), KO_F = V(-4.6, 0, 0.1);
+  const KO_A = V(-1.75, 0, -0.15), KO_B = V(-3.0, 0, -0.2), KO_C = V(0.55, 0, 0.05), KO_D = V(0.2, 0, 0.05);
   const DEV = (p) => plus(p, 0.18, 0.95, 0.22);
-  const TUER = [V(0.55, 1.5, 1.1), V(0.4, 1.48, 0.95), V(0, 1.2, -1.6), V(0, 1.15, -1.6), 54, V(0, 1.2, -1.2)];
+  const VT = plus(KU, 0.15, 1.05, 0.28), VT2 = plus(KU, 0.3, 1.25, 0.5); // Kassen-Regeln: gehalten, hingehalten
   const TOT_A = [V(6.2, 1.75, 0.7), V(5.8, 1.7, 0.6), V(-1, 1.0, -0.3), V(-1, 1.0, -0.2), 58, V(1.5, 1.2, -0.3)];
   const TOT_B = [V(-6.2, 1.8, -0.6), V(-5.8, 1.75, -0.5), V(2, 1.0, 0), V(2, 1.0, -0.1), 58, V(-1.5, 1.2, 0)];
+  const HOCH = [V(3.0, 2.15, 1.0), V(2.6, 2.1, 1.0), V(0, 0.9, -0.6), V(0.2, 0.9, -0.6), 62, V(1.2, 1.2, -0.3)];
   const HANDY = (ab, name) => [ab, V(0.9, 1.45, 0.8), V(0.95, 1.45, 0.75), V(2.0, 1.0, -0.8), V(2.0, 1.0, -0.8), 45, 'handy', 1, name];
+  const BR2 = plus(BR, 0.06, 0.003, 0);
 
   // Einstellung: [ab, Kamera von, bis, Blick von, bis, fov, Fokus, Reißschwenk, Name] – mind. 7 Wechsel pro 10 s
   const EIN = [
-    [0, ...TUER, 0, 'tuer'],
-    [wt(0, 'Keiner') - 0.05, plus(AS, 0.4, 0.06, 0.95), plus(AS, 0.3, 0.02, 0.75), AS, AS, 40, AS, 1, 'automat'],
-    [wt(0, 'Ticket') - 0.05, plus(AS, 0.1, 0, 0.68), plus(AS, 0.06, 0, 0.58), AS, AS, 36, AS, 0, 'automat2'],
-    halb(S(1), KU, 0.15, 'kumpel1'),
-    det(wt(1, 'Kasse') - 0.05, KS, V(-0.25, 0.35, 0.6), 'slam', { fov: 42 }),
-    det(S(2), KS, V(0.03, 0.8, 0.3), 'muenzen', { fov: 44 }),
-    nah(wt(2, 'Monat') - 0.05, M1, -0.9, 'm1nah'),
-    det(S(3), KS, V(0.3, 0.5, 0.6), 'zettel', { fov: 44 }),
-    nah(wt(3, 'zurück') - 0.05, KU, 0.3, 'kumpelzahlt'),
-    HANDY(S(4), 'handydt'),
-    HANDY(wt(4, '63') - 0.05, 'handydt2'),
-    det(S(5), KS, V(-0.1, 0.4, 0.45), 'muenze5'),
-    [S(6), ...TOT_A, 1, 'totale'],
-    det(wt(6, '150') - 0.05, KS, V(0.02, 0.55, 0.15), 'topf'),
-    [S(7), V(-0.9, 1.55, 0.98), V(-1.05, 1.55, 0.95), V(-4.6, 1.45, 0.1), V(-4.6, 1.45, 0.1), 20, V(-4.6, 1.4, 0.1), 1, 'lang'],
-    nah(wt(7, 'Pech') - 0.05, KO_F, 0.7, 'konah1', { h: 1.58 }),
-    det(S(8), DEV(KO_A), V(0.12, 0.1, 0.45), 'geraet'),
-    nah(wt(8, 'zwei') - 0.05, M1, -0.9, 'm1oh'),
-    det(S(9), KS, V(0.2, 0.45, 0.5), 'scheine', { fov: 44 }),
-    halb(wt(9, '120') - 0.05, KU, -0.2, 'kumpeloh'),
-    halb(S(10), KU, 0.2, 'jubel', { h: 1.3 }),
-    nah(wt(10, 'Goldgrube') - 0.05, KU, -0.25, 'jubelnah', { h: 1.52 }),
-    HANDY(S(11), 'handychat'),
-    HANDY(wt(11, 'rum') - 0.05, 'handychat2'),
-    [S(12), ...TOT_B, 1, 'voll'],
-    [wt(12, 'wollen') - 0.05, V(5.9, 2.0, -0.8), V(5.6, 1.95, -0.7), V(0, 0.9, 0.3), V(0, 0.9, 0.2), 60, V(2.5, 1.2, 0), 1, 'voll2'],
-    det(S(13), EN, V(-0.35, 0.08, 0.8), 'entwerter', { fov: 44 }),
-    [wt(13, 'schwarz') - 0.05, V(3.0, 2.15, 1.0), V(2.6, 2.1, 1.0), V(-0.5, 0.8, -0.5), V(-0.8, 0.8, -0.5), 62, V(0, 1.2, -0.2), 1, 'voll3'],
-    [S(14), ...TUER, 1, 'tuer3'],
-    [wt(14, 'Kontrolleure') - 0.05, V(0.15, 1.55, 0.3), V(0.1, 1.55, 0.05), V(0, 1.45, -1.3), V(0, 1.45, -1.3), 44, V(0, 1.45, -1.1), 1, 'ko3'],
-    det(S(15), DEV(KO_B), V(0.12, 0.1, 0.45), 'geraet2'),
-    nah(wt(15, 'einer') - 0.05, M3, 0.5, 'm3oh'),
-    det(S(16), KS, V(0.25, 0.4, 0.55), 'scheine2', { fov: 44 }),
-    det(wt(16, '400') - 0.05, KS, V(0.02, 0.6, 0.2), 'muenzen2'),
-    det(S(17), KS, V(0.05, 0.7, 0.4), 'leer', { fov: 44 }),
-    nah(S(18), KU, 0.2, 'kumpelnah', { d: 0.9 }),
-    [S(19), V(3.0, 2.15, 1.0), V(2.6, 2.1, 1.0), V(0, 0.9, -0.6), V(0.2, 0.9, -0.6), 62, V(1.2, 1.2, -0.3), 1, 'totale2'],
-    nah(wt(19, 'Straftat') - 0.05, KO_C, -0.5, 'konah2', { h: 1.58, lo: 0.2, fov: 46 }),
-    halb(S(20), KU, -0.3, 'kumpel20'),
-    nah(wt(20, 'Anzeige') - 0.05, KU, 0.25, 'kumpelnah2'),
-    halb(S(21), KU, 0.2, 'brief'),
-    det(wt(21, 'Nicht') - 0.05, BR, V(0.06, 0.04, 0.38), 'briefnah'),
-    det(S(22), plus(BR, 0.06, 0.003, 0), V(0.03, 0.01, 0.2), 'siegel', { fov: 34 }),
-    det(S(23), KS, V(-0.3, 0.45, 0.6), 'kassette3', { fov: 44 }),
-    nah(wt(23, 'Versicherung') - 0.05, KU, -0.25, 'kumpelnah3'),
-    nah(S(24), KO_C, -0.4, 'konah3', { h: 1.58, lo: 0.2, fov: 46 }),
-    [wt(24, 'fünf') - 0.05, V(0.28, 1.45, -1.06), V(0.32, 1.45, -1.02), plus(KU, 0, 1.4, 0), plus(KU, 0, 1.4, 0), 40, plus(KU, 0, 1.4, 0), 1, 'gitter'],
-    det(S(25), KS, V(0, 0.5, 0.28), 'leer2', { fov: 44 }),
-    halb(wt(25, 'Plus') - 0.05, KU, 0.3, 'kumpelweg'),
-    [wt(25, 'Flop') - 0.05, ...TOT_A, 1, 'totale3'],
-    nah(S(26), KU, -0.2, 'grins'),
-    det(wt(26, 'Deutschlandticket') - 0.05, PH, V(-0.05, 0.02, 0.42), 'kuhandy'),
-    det(S(27), KS, V(-0.2, 0.4, 0.5), 'leer3', { fov: 44 }),
-    nah(wt(27, 'Kasse') - 0.05, KO_C, -0.5, 'nickt', { h: 1.58 }),
-    [S(28), ...TUER, 1, 'ende'],
+    [0, ...TOT_B, 0, 'start'],
+    [wt(0, 'schwarz') - 0.05, plus(AS, -0.2, 0.06, 1.0), plus(AS, -0.15, 0.03, 0.85), AS, AS, 40, AS, 1, 'automat'],
+    nah(S(1), KO_C, -0.5, 'konah0', { h: 1.58 }),
+    nah(wt(1, 'Kumpel') - 0.05, KU, 0.2, 'kumpelnah0'),
+    halb(S(2), KU, -0.2, 'kumpelticket'),
+    det(wt(2, 'Ticket') - 0.05, PH, V(-0.05, 0.02, 0.42), 'kuhandy0'),
+    [S(3), ...TOT_A, 1, 'totale'],
+    nah(wt(3, 'Mia') - 0.05, M3, 0.5, 'mia'),
+    det(S(4), DEV(KO_B), V(0.12, 0.1, 0.45), 'geraet'),
+    nah(S(5), M3, 0.3, 'miaoh'),
+    det(wt(5, 'Euro') - 0.05, KS, V(0.3, 0.5, 0.6), 'zettel', { fov: 44 }),
+    nah(S(6), KU, 0.3, 'kumpelzahlt'),
+    det(wt(6, 'zahlt') - 0.05, KS, V(0.2, 0.45, 0.5), 'scheine', { fov: 44 }),
+    det(S(7), KS, V(-0.25, 0.35, 0.6), 'slam', { fov: 42 }),
+    det(S(8), KS, V(0.03, 0.8, 0.3), 'muenzen', { fov: 44 }),
+    halb(wt(8, 'und') - 0.05, KU, 0.15, 'kumpel8'),
+    nah(wt(8, 'Strafe') - 0.05, M1, -0.9, 'm1nah'),
+    [S(9), plus(VT, 0.05, 0.03, 0.5), plus(VT, 0.02, -0.05, 0.3), VT, plus(VT, 0, -0.045, 0), 36, VT, 1, 'unterschrift'],
+    [S(10), ...TOT_B, 1, 'voll'],
+    det(wt(10, 'achtzig') - 0.05, KS, V(0.02, 0.6, 0.2), 'muenzen2'),
+    det(S(11), DEV(KO_A), V(0.12, 0.1, 0.45), 'geraet2'),
+    nah(wt(11, 'erwischt') - 0.05, M1, -0.9, 'm1oh', { lo: 0.2, fov: 46 }),
+    det(S(12), KS, V(-0.3, 0.45, 0.6), 'kassette12', { fov: 44 }),
+    halb(wt(12, 'drin') - 0.05, KU, 0.25, 'kumpel12'),
+    det(S(13), KS, V(0.05, 0.7, 0.4), 'drin33', { fov: 44 }),
+    nah(S(14), KU, -0.2, 'komisch'),
+    halb(wt(14, 'Kumpel') - 0.05, KU, 0.3, 'komisch2'),
+    nah(S(15), KO_D, 0, 'kodich', { h: 1.58, d: 0.95, lo: 0.15, fov: 46 }),
+    det(wt(15, 'dich') - 0.05, DEV(KO_D), V(0.02, 0.05, 0.35), 'geraet3'),
+    halb(S(16), KU, -0.25, 'hart'),
+    det(wt(16, 'nicht') - 0.05, KS, V(-0.25, 0.35, 0.6), 'zu', { fov: 42 }),
+    nah(S(17), KU, 0.1, 'zeigt', { d: 1.1 }),
+    det(wt(17, 'unterschrieben') - 0.05, plus(VT2, 0, 0.06, 0), V(-0.03, 0, 0.46), 'vertrag2'),
+    HANDY(S(18), 'handyraus'),
+    HANDY(wt(18, 'Gruppe') - 0.05, 'handyraus2'),
+    HANDY(S(19), 'handyzettel'),
+    [wt(19, 'alle') - 0.05, ...TOT_A, 1, 'alle'],
+    HANDY(S(20), 'handydieb'),
+    nah(wt(20, 'sie') - 0.05, M1, -0.9, 'm1boese'),
+    [S(21), ...TOT_B, 1, 'mob'],
+    nah(wt(21, 'Geld') - 0.05, KU, 0.2, 'kumpelmob', { d: 0.9 }),
+    det(S(22), KS, V(0.05, 0.7, 0.4), 'leer', { fov: 44 }),
+    halb(S(23), KU, 0.2, 'brief'),
+    det(S(24), BR, V(0.06, 0.04, 0.38), 'briefnah'),
+    det(S(25), BR2, V(0.03, 0.01, 0.2), 'siegel', { fov: 34 }),
+    nah(S(26), KO_C, -0.4, 'konah26', { h: 1.58, lo: 0.2, fov: 46 }),
+    nah(wt(26, 'höchstens') - 0.05, M3, 0.5, 'mia26'),
+    [wt(26, 'Haft') - 0.05, ...HOCH, 1, 'hoch26'],
+    halb(S(27), KU, 0.2, 'kumpel27'),
+    nah(wt(27, 'fünf') - 0.05, KU, 0.1, 'fuenf', { d: 1.05 }),
+    [S(28), ...HOCH, 1, 'check'],
+    det(wt(28, 'Geld') - 0.05, KS, V(-0.25, 0.4, 0.55), 'geld28', { fov: 44 }),
+    det(wt(28, 'Zahlung') - 0.05, plus(VT, 0, 0.0, 0), V(0.05, 0.02, 0.5), 'vertrag3'),
+    nah(wt(28, 'Versicherung') - 0.05, KU, -0.25, 'kumpel28', { lo: 0.12 }),
+    det(S(29), BR2, V(0.03, 0.01, 0.24), 'siegel2', { fov: 36 }),
+    nah(wt(29, 'Erlaubnis') - 0.05, KU, 0.25, 'kumpel29', { lo: 0.12 }),
+    [S(30), ...TOT_A, 1, 'flop'],
+    det(S(31), KS, V(0.0, 0.55, 0.3), 'leer31', { fov: 44 }),
+    nah(wt(31, 'Geld') - 0.05, KU, -0.2, 'grins'),
+    det(S(32), PH, V(-0.05, 0.02, 0.42), 'kuhandy'),
+    [S(33), ...TOT_B, 1, 'alle33'],
+    nah(wt(33, 'keins') - 0.05, KO_C, -0.5, 'nickt', { h: 1.58 }),
+    [S(34), ...TOT_B, 1, 'ende'],
   ].sort((a, b) => a[0] - b[0]);
 
   // Zeitverläufe
-  const T = { slam: wt(1, 'Kasse'), zurueck: wt(3, 'zurück'), zwei: wt(8, 'zwei'), f150: wt(6, '150'), r540: wt(16, '540'), r400: wt(16, '400'), ticket: wt(0, 'Ticket') };
+  const T = { slam: wt(7, 'Kasse'), zahlt: wt(6, 'zahlt'), erw: wt(4, 'Erwischt'), erw15: wt(15, 'erwischen'), drei: wt(13, 'dreiunddreißig'), zu: wt(16, 'nicht'), achtzig: wt(10, 'achtzig'), schwarz: wt(0, 'schwarz') };
   const kurve = (pkte, t) => { if (t <= pkte[0][0]) return pkte[0][1]; for (let i = 1; i < pkte.length; i++) if (t < pkte[i][0]) { const [a, va] = pkte[i - 1], [b, vb] = pkte[i]; return va + (vb - va) * clamp((t - a) / (b - a)); } return pkte.at(-1)[1]; };
-  const FUELL = [[S(2), 0], [S(2) + 0.8, 0.25], [S(6), 0.3], [T.f150 + 0.4, 1], [S(9), 1], [S(9) + 0.6, 0.2], [S(10), 0.28], [S(12), 0.28], [S(12) + 0.8, 0.95], [T.r540, 0.95], [T.r400 - 0.1, 0.1], [T.r400 + 0.4, 0.3], [S(17), 0.3], [S(17) + 0.3, 0]];
-  const REIN = [[S(2), S(3)], [S(5), S(6)], [T.f150 - 0.35, S(7)], [S(12), S(13)], [T.r400 - 0.1, S(17)]];
-  const RAUS = [[T.zurueck - 0.1, T.zurueck + 0.8], [S(9), S(10)], [T.r540 - 0.1, T.r400]];
-  const BEEP = [T.zwei, T.zwei + 0.35, ...Array.from({ length: 9 }, (_, i) => S(15) + 0.12 + i * 0.17)];
-  const TUERAUF = [[0.05, S(1)], [S(14) - 0.1, S(15)], [S(28) - 0.3, S(28) + 0.75]];
-  const HALT = [[-1, S(2)], [S(14) - 0.4, S(15) + 0.6], [S(28) - 0.3, E + 1]];
+  const FUELL = [[S(5), 0.35], [T.zahlt, 0.35], [T.zahlt + 0.6, 0.25], [S(8), 0.25], [S(8) + 0.8, 0.45], [T.achtzig, 0.45], [T.achtzig + 0.6, 1], [S(11), 1], [S(11) + 0.8, 0.75], [T.drei - 0.1, 0.75], [T.drei + 0.3, 0.12], [S(22), 0.12], [S(22) + 0.3, 0]];
+  const REIN = [[S(8), S(9)], [T.achtzig - 0.2, S(11)]];
+  const RAUS = [[T.zahlt - 0.1, S(7)], [S(11), S(12)]];
+  const BEEP = [T.erw, ...Array.from({ length: 5 }, (_, i) => S(11) + 0.12 + i * 0.2), T.erw15, T.erw15 + 0.3];
+  const TUERAUF = [[0.05, S(1)], [S(34) - 0.3, S(34) + 0.75]];
+  const HALT = [[-1, S(2)], [S(34) - 0.3, E + 1]];
+  const MENGE_AN = [[0, S(3)], [S(10), S(11)], [S(19), S(23)], [S(33), E + 1]];
   const imIntervall = (L2, t) => L2.some(([a, b]) => t >= a && t < b);
   function koPos(t) {
     if (t < S(1)) return V(0, 0, -2.3).lerp(V(0, 0, -0.95), raus((t - 0.12) / 0.9));
-    if (t < S(7)) return V(-5.6, 0, 0.2);
-    if (t < S(8)) return KO_F;
-    if (t < S(10)) return KO_A;
-    if (t < S(14)) return null;
-    if (t < S(15)) return V(-0.35, 0, -2.2).lerp(V(-0.35, 0, -1.0), raus((t - S(14)) / 0.7));
-    if (t < S(16)) return KO_B;
-    if (t < S(19)) return V(-1.2, 0, 0.1);
-    if (t < S(28)) return KO_C;
-    return V(0.3, 0, -0.6).lerp(V(0, 0, -2.3), raus((t - S(28)) / 0.9));
+    if (t < S(3)) return KO_C;
+    if (t < S(6)) return KO_B;
+    if (t >= S(11) && t < S(12)) return KO_A;
+    if (t >= S(15) && t < S(16)) return KO_D;
+    if (t >= S(26) && t < S(27)) return KO_C;
+    if (t >= S(33) && t < S(34)) return KO_C;
+    if (t >= S(34)) return V(0.3, 0, -0.6).lerp(V(0, 0, -2.3), raus((t - S(34)) / 0.9));
+    return null;
   }
 
   function zeichne(t) {
@@ -416,9 +440,10 @@ export function start(tl, SZ, gesamt) {
     cam.position.copy(cv).lerp(cb, k);
     const blick = lv.clone().lerp(lb, k);
     let w = 0;
-    if (wisch) { const q = clamp((t - a0) / 0.22); blick.add(V(-wisch * (1 - raus(q)) * 0.6, 0, 0)); w = (1 - q) * 0.06; }
+    const nahF = Math.min(1, cam.position.distanceTo(blick)); // Reißschwenk an den Abstand koppeln
+    if (wisch) { const q = clamp((t - a0) / 0.22); blick.add(V(-wisch * (1 - raus(q)) * 0.6 * nahF, 0, 0)); w = (1 - q) * 0.06; }
     const naechste = EIN[e + 1];
-    if (naechste && naechste[7]) { const q = clamp((a1 - t) / 0.12); if (q < 1) { blick.add(V(naechste[7] * (1 - q) * 0.4, 0, 0)); w = Math.max(w, (1 - q) * 0.06); } }
+    if (naechste && naechste[7]) { const q = clamp((a1 - t) / 0.12); if (q < 1) { blick.add(V(naechste[7] * (1 - q) * 0.4 * nahF, 0, 0)); w = Math.max(w, (1 - q) * 0.06); } }
     const halt = imIntervall(HALT, t);
     const n = (f, o = 0) => Math.sin(t * f + o) * Math.sin(t * f * 0.37 + 1.3 + o);
     const schw = halt ? 0.006 : 0.014; // fahrende Bahn ruckelt
@@ -436,53 +461,45 @@ export function start(tl, SZ, gesamt) {
     tunnelTex.offset.x = halt ? 0 : t * 1.4;
     const auf = Math.max(...TUERAUF.map(([a, b]) => Math.min(clamp((t - a) / 0.4), clamp((b + 0.4 - t) / 0.4))));
     fluegel[0].position.set(-0.32 - auf * 0.6, 0, -1.42); fluegel[1].position.set(0.32 + auf * 0.6, 0, -1.42);
-    // Licht flackert bei „schlimmer“
-    const flacker = t >= S(18) && t < S(19) && (Math.sin(t * 47) > 0.55 || Math.sin(t * 29 + 1) > 0.8);
-    if (lichtMat) lichtMat.emissiveIntensity = flacker ? 0.15 : 1.6;
+    // Licht flackert bei „Finanzaufsicht“
+    const flacker = t >= S(25) && t < S(26) && (Math.sin(t * 47) > 0.55 || Math.sin(t * 29 + 1) > 0.8);
+    lichtMat.emissiveIntensity = flacker ? 0.15 : 1.6;
     hemi.intensity = flacker ? 0.55 : 1.25;
-    // Automat: die „0“ blinkt rot bei „Ticket“
-    const rot = t >= T.ticket && t < S(1) && Math.sin((t - T.ticket) * 18) > 0;
+    // Automat: die „0“ blinkt rot
+    const rot = t >= T.schwarz && t < S(1) && Math.sin((t - T.schwarz) * 18) > 0;
     if (aZ.rot !== rot) { aZ.rot = rot; automatTex.userData.neu(); }
 
     // Kumpel
-    const kName = t >= S(26) ? 'kumpel_grins' : t >= S(23) ? 'kumpel_oh' : t >= S(21) ? 'kumpel_brief' : t >= S(16) ? 'kumpel_oh' : t >= S(11) ? 'kumpel' : t >= S(10) ? 'kumpel_jubel' : t >= S(9) ? 'kumpel_oh' : 'kumpel';
-    zeigeFigur(kumpel, kName, KU, cam, { zeit: t, wippen: kName === 'kumpel_jubel' ? 0.05 : 0 }); kumpel.material.color.set('#f2eee8');
-    // Kontrolleure
+    const kName = t >= S(31) ? 'kumpel_grins' : t >= S(23) ? 'kumpel_oh' : t >= S(20) ? 'kumpel_oh' : t >= S(18) ? 'kumpel_hart' : t >= S(17) ? 'kumpel_oh' : t >= S(15) ? 'kumpel_hart' : t >= S(14) ? 'kumpel_komisch' : t >= S(3) ? 'kumpel' : t >= S(2) ? 'kumpel_grins' : 'kumpel_oh';
+    zeigeFigur(kumpel, kName, KU, cam, { zeit: t }); kumpel.material.color.set('#f2eee8');
+    // Kontrolleur
     const kp = koPos(t);
-    ko[0].visible = !!kp;
-    if (kp) { zeigeFigur(ko[0], t >= S(27) && t < S(28) ? 'kontrolleur_nett' : 'kontrolleur', kp, cam, { zeit: t + 1 }); ko[0].material.color.set('#f2eee8'); if (t >= S(27) && t < S(28)) ko[0].position.y -= Math.abs(Math.sin((t - S(27)) * 7)) * 0.03; }
-    const drei = t >= S(14) && t < S(16);
-    [1, 2].forEach((i) => {
-      ko[i].visible = drei;
-      if (!drei) return;
-      const p = t < S(15) ? V(i === 1 ? 0.05 : 0.42, 0, -2.4).lerp(V(i === 1 ? 0.05 : 0.42, 0, i === 1 ? -1.7 : -1.05), raus((t - S(14) - i * 0.15) / 0.7)) : i === 1 ? V(2.6, 0, 0.2) : V(-0.8, 0, 0.3);
-      zeigeFigur(ko[i], 'kontrolleur', p, cam, { zeit: t + i * 3 }); ko[i].material.color.set('#f2eee8');
-    });
+    ko[0].visible = !!kp; ko[1].visible = ko[2].visible = false;
+    const nett = t >= S(33);
+    if (kp) { zeigeFigur(ko[0], nett ? 'kontrolleur_nett' : 'kontrolleur', kp, cam, { zeit: t + 1 }); ko[0].material.color.set('#f2eee8'); if (nett && t < S(34)) ko[0].position.y -= Math.abs(Math.sin((t - S(33)) * 7)) * 0.03; }
     // Gerät mit Piepen
-    const geraetAn = kp && ((t >= S(8) && t < S(10)) || (t >= S(15) && t < S(16)));
+    const geraetAn = kp && t >= S(1) && t < S(34) && !nett && !(t >= S(26) && t < S(27));
     geraet.visible = !!geraetAn;
     if (geraetAn) { geraet.position.copy(DEV(kp)); geraet.rotation.set(-0.35, 0.15, 0.05 + Math.sin(t * 3) * 0.03); const piep = BEEP.some((b) => t >= b && t < b + 0.12); anzeige.material.color.set(piep ? '#c0392b' : '#1f9d55'); anzeige.material.emissive.set(piep ? '#ff3a2a' : '#2fd070'); anzeige.material.emissiveIntensity = piep ? 2.2 : 0.8; }
-    // Mitfahrer
-    mit.forEach((m, i) => { const name = i === 0 && t >= S(8) && t < S(10) ? 'm1_oh' : i === 2 && t >= S(15) && t < S(17) ? 'm3_oh' : `m${i + 1}`; zeigeFigur(m, name, MP[i], cam, { zeit: t + i * 1.3 }); m.material.color.set('#f2eee8'); });
-    const voll = t >= S(12) && t < S(17);
-    menge.forEach((m, i) => { m.visible = voll; if (voll) { zeigeFigur(m, `m${(i % 4) + 1}`, MENGE[i], cam, { zeit: t + i * 0.7 }); m.material.color.set('#ece6e0'); } });
-    // Läufer: im Hook am Automaten vorbei, bei „alle“ am Entwerter vorbei
+    // Mitfahrer (Mia = m3); ab „Dieb“ sind alle sauer
+    const boese = t >= S(20) && t < S(23);
+    mit.forEach((m, i) => { const name = i === 2 && t >= S(4) && t < S(7) ? 'm3_oh' : i === 0 && t >= S(11) && t < S(12) ? 'm1_oh' : boese ? `m${i + 1}_boese` : `m${i + 1}`; zeigeFigur(m, name, MP[i], cam, { zeit: t + i * 1.3 }); m.material.color.set('#f2eee8'); });
+    const voll = imIntervall(MENGE_AN, t);
+    menge.forEach((m, i) => { m.visible = voll; if (voll) { zeigeFigur(m, `m${(i % 4) + 1}${boese ? '_boese' : ''}`, MENGE[i], cam, { zeit: t + i * 0.7, wippen: boese ? 0.03 : 0 }); m.material.color.set('#ece6e0'); } });
+    // Läufer: im Hook am Automaten vorbei
     geher.forEach((m, i) => {
-      let p = null;
-      if (t < S(1)) p = V(-2.6 + (t + i * 1.1) * 1.4, 0, -0.5 + i * 0.12);
-      else if (t >= S(13) && t < S(14)) p = V(-0.2 + (t - S(13) + i * 0.6) * 1.3, 0, -1.0 - i * 0.05);
+      const p = t < T.schwarz - 0.05 ? V(-2.6 + (t + i * 1.1) * 1.4, 0, -0.5 + i * 0.12) : null;
       m.visible = !!p;
       if (p) { zeigeFigur(m, `m${i === 0 ? 2 : 4}`, p, cam, { zeit: t * 1.5 + i, wippen: 0.03 }); m.material.color.set('#ece6e0'); }
     });
 
-    // Kassette: knallt auf die Bank, Deckel geht auf, Füllstand
-    const kasAn = t >= T.slam - 0.25;
-    kas.grp.visible = kasAn;
-    kas.grp.position.copy(KS); kas.grp.position.y += Math.max(0, (T.slam - t) / 0.25) * 0.35 + (t > T.slam && t < T.slam + 0.25 ? Math.sin((t - T.slam) / 0.25 * Math.PI) * 0.02 : 0);
-    kas.deckel.rotation.x = -1.95 * raus((t - S(2)) / 0.35);
+    // Kassette: steht ab „Sechzig“ auf der Bank, ruckt bei „Kasse“, Deckel knallt bei „nicht“ zu und geht später wieder auf
+    kas.grp.visible = t >= S(5);
+    kas.grp.position.copy(KS); kas.grp.position.y += t > T.slam && t < T.slam + 0.25 ? Math.sin((t - T.slam) / 0.25 * Math.PI) * 0.03 : 0;
+    kas.deckel.rotation.x = t >= T.zu && t < S(21) ? -1.95 * (1 - raus((t - T.zu) / 0.15)) : -1.95;
     const fuell = kurve(FUELL, t);
     kas.stapel.forEach((m, i) => { const hh = 0.002 + fuell * 0.034 * (0.7 + ((i * 3) % 4) * 0.1); m.visible = fuell > 0.02; m.scale.y = hh; m.position.y = 0.015 + hh / 2; });
-    kas.buendel.forEach((m, i) => { const hh = 0.002 + fuell * (i ? 0.022 : 0.03); m.visible = fuell > 0.05; m.scale.y = hh; m.position.y = 0.015 + hh / 2; });
+    kas.buendel.forEach((m, i) => { const hh = 0.002 + fuell * (i ? 0.022 : 0.03); const klein = t >= T.drei; m.visible = fuell > 0.05 && (klein || i === 0 || fuell > 0.3); [m.material].flat().forEach((x) => { x.map = klein ? kleinTex[i] : scheinTex; }); m.scale.y = hh; m.position.y = 0.015 + hh / 2; });
     // Münzen fliegen rein, Scheine fliegen raus
     const reinI = REIN.find(([a, b]) => t >= a && t < b + 0.6);
     muenzen.forEach((m, i) => {
@@ -503,26 +520,32 @@ export function start(tl, SZ, gesamt) {
       m.rotation.set(t * 4 + i, t * 3 + i * 2, t * 5);
     });
     // Strafzettel flattert auf die Bank
-    zettel.visible = t >= S(3) && t < S(4);
-    if (zettel.visible) { const q = raus((t - S(3)) / 0.9); zettel.position.copy(plus(KS, 0.05, 0.55, 0.3)).lerp(plus(KS, -0.26, 0.004, 0.06), q); zettel.rotation.set(-Math.PI / 2 * q + Math.sin(t * 9) * 0.4 * (1 - q), 0.3, Math.sin(t * 7) * 0.5 * (1 - q)); }
+    zettel.visible = t >= S(5) && t < S(7);
+    if (zettel.visible) { const q = raus((t - S(5)) / 0.9); zettel.position.copy(plus(KS, 0.05, 0.55, 0.3)).lerp(plus(KS, -0.26, 0.004, 0.06), q); zettel.rotation.set(-Math.PI / 2 * q + Math.sin(t * 9) * 0.4 * (1 - q), 0.3, Math.sin(t * 7) * 0.5 * (1 - q)); }
+    // Kassen-Regeln: gehalten (Unterschrift, Check), hingehalten („Du hast unterschrieben!“)
+    const vAn = (t >= S(9) && t < S(10)) || (t >= S(17) && t < S(18)) || (t >= wt(28, 'Zahlung') - 0.05 && t < wt(28, 'Versicherung') - 0.05);
+    vertrag.visible = vAn;
+    if (vAn) { vertrag.position.copy(t >= S(17) && t < S(18) ? VT2 : VT); vertrag.rotation.set(Math.sin(t * 2) * 0.04, -0.06, Math.sin(t * 1.6) * 0.03 + (t >= S(17) && t < S(18) ? Math.sin(t * 14) * 0.03 : 0)); }
     // Motte
-    const mq = (t - S(17)) / 1.4;
+    const mq = (t - S(22)) / 1.4;
     motte.visible = mq > 0 && mq < 1;
     if (motte.visible) { motte.position.copy(plus(KS, Math.sin(mq * 9) * 0.06, 0.03 + mq * 0.5, Math.cos(mq * 9) * 0.05)); motte.rotation.y = mq * 9; fl.forEach((f, i) => { f.rotation.z = (i ? 1 : -1) * Math.sin(t * 40) * 0.7; }); }
-    // Brief: fällt bei „Brief“ vor den Kumpel
-    brief.visible = t >= S(21) && t < S(23);
-    if (brief.visible) { const q = raus((t - S(21)) / 0.5); brief.position.copy(plus(BR, 0, (1 - q) * 0.8, 0)); brief.rotation.set(Math.sin(t * 2) * 0.03, -0.08, (1 - q) * 1.2 + Math.sin(t * 1.7) * 0.02); }
+    // Brief: fällt bei „Brief“ vor den Kumpel, bleibt bis zum Check
+    brief.visible = t >= S(23) && t < S(30) && !vAn;
+    if (brief.visible) { const q = raus((t - S(23)) / 0.5); brief.position.copy(plus(BR, 0, (1 - q) * 0.8, 0)); brief.rotation.set(Math.sin(t * 2) * 0.03, -0.08, (1 - q) * 1.2 + Math.sin(t * 1.7) * 0.02); }
 
     // Handys
     hKim.grp.visible = handyAn; arm.visible = handyAn;
     if (handyAn) {
-      const modus = nm.startsWith('handychat') ? 'chat' : 'dt';
-      const nn = modus === 'chat' ? Math.min(6, 2 + Math.floor((t - S(11)) / 0.3)) : 0;
+      const modus = nm.startsWith('handyraus') ? 'raus' : nm.startsWith('handyzettel') ? 'zettel' : nm.startsWith('handydieb') ? 'dieb' : 'dt';
+      const s0 = { raus: S(18), zettel: S(19), dieb: S(20) }[modus] ?? 0;
+      const nn = modus === 'dt' ? 0 : Math.min(6, 1 + Math.floor((t - s0) / (modus === 'dieb' ? 0.18 : 0.3)));
       if (hKim.Zs.modus !== modus || hKim.Zs.n !== nn) { hKim.Zs.modus = modus; hKim.Zs.n = nn; hKim.t2.userData.neu(); }
-      hKim.grp.position.set(0.012, -0.03 + Math.sin(t * 2.1) * 0.002, nm.endsWith('2') ? -0.24 : -0.3);
-      zeigeFigur(arm, 'arm_kim', V(0.03, nm.endsWith('2') ? -0.4 : -0.43, nm.endsWith('2') ? -0.44 : -0.5), { position: V(0, 0, 1) }); arm.rotation.set(-0.45, 0, -0.05); arm.material.color.set('#ece6e0');
+      const nah2 = nm.endsWith('2');
+      hKim.grp.position.set(0.012, -0.03 + Math.sin(t * 2.1) * 0.002 + (modus === 'dieb' ? Math.sin(t * 30) * 0.002 : 0), nah2 ? -0.24 : -0.3);
+      zeigeFigur(arm, 'arm_kim', V(0.03, nah2 ? -0.4 : -0.43, nah2 ? -0.44 : -0.5), { position: V(0, 0, 1) }); arm.rotation.set(-0.45, 0, -0.05); arm.material.color.set('#ece6e0');
     }
-    hKu.grp.visible = t >= S(26) && t < S(28);
+    hKu.grp.visible = (t >= S(2) && t < S(3)) || (t >= S(31) && t < S(33));
     if (hKu.grp.visible) hKu.grp.rotation.set(-0.05, -0.1 + Math.sin(t * 2) * 0.05, 0.08);
 
     comp.render();
