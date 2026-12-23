@@ -1,2 +1,2 @@
-Quelle: vidIQ-Voiceover, Stimme „Ben – Effortless and Casual“ (aTTiK3YzK3dXETpuDE2h), 40 Zeilen, 14 Credits, Pausen gekürzt, Tempo ×1,19.
-Wortzeiten geschätzt aus Sprechpausen (skill/scripts/vidiq_stimme.py), keine Transkription.
+Quelle: vom Nutzer in ElevenLabs v4 erzeugt, Stimme „Stefan Rank – Voice Agent Special“, Stability 50, Similarity 75. Text mit Tags: elevenlabs-v4.txt.
+voice.mp3 ist Satz für Satz auf die Zeiten aus woerter.json gelegt (Bild wurde mit der vidIQ-Stimme Ben gerendert). Wortzeiten: im Mittel 0,07 s, höchstens 0,22 s daneben.

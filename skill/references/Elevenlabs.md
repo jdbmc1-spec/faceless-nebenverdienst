@@ -1,0 +1,41 @@
+# Elevenlabs.md: Stimme und Emotions-Tags für „Goldgrube oder Flop“
+
+Stand: 23.12.2026, erste Fassung nach Folge 19. Stil laut Nutzer: **schnell und frech**. Die Tag-Zuordnung ist ein Vorschlag aus Folge 19; was gut oder schlecht klang, bestätigt der Nutzer noch (siehe unten).
+
+## Einstellungen
+- **Modell:** Eleven v4. **Stimme:** Stefan Rank – Voice Agent Special. **Stability:** 50, **Similarity:** 75.
+- „Enhance“ aus. Ganzen Text auf einmal erzeugen, 2–3 Versionen, zuerst den Hook anhören.
+- Der Nutzer erzeugt die Stimme selbst und lädt sie hoch. Claude liefert den fertigen Text mit Tags.
+
+## Welcher Tag an welche Stelle
+| Stelle | Tags | Beispiel |
+|---|---|---|
+| Hook | `[fast-paced, excited]` | Achtzig Leute fahren SCHWARZ. Angezeigt wird … dein Kumpel! |
+| Haken am Hook | `[mischievously]` | Dabei hat nur ER ein Ticket. |
+| Erzählen, Deal | `[fast-paced, confident]`, `[energetic]` | Fünf Euro im Monat, und er zahlt JEDE Strafe. |
+| Offene Frage | `[curious]` → `[amazed]` | Hundert Euro müssten noch drin sein. → Drin sind … dreiunddreißig?! |
+| Ausrede des Kumpels | `[sarcastic]` | „Komisch“, sagt dein Kumpel. |
+| Streit | `[angry]`, einzelne Rufe `[shouts]` | „Du hast UNTERSCHRIEBEN!“ / „DIEB!“ |
+| Brief, Behörde | `[serious]` | Dann kommt der Brief. |
+| Strafe, Schock | `[alarmed]` | Für seine Kasse vielleicht FÜNF! |
+| Deutschland-Check | `[confident, fast-paced]` | Deutschland-Check: Das kann schon eine Versicherung sein. |
+| Urteil | `[triumphant]` | Ohne Erlaubnis: FLOP! |
+| Pointe | `[mischievously]` → `[alarmed]` → `[sarcastic]` | Er hat ja ein Ticket. Piep. → GESPERRT! → Und KEINER zahlt. |
+| Letzter Satz, Markieren | `[amazed, fast-paced]` → `[excited]` | Jetzt fahren EINUNDACHTZIG schwarz! → Markier deinen Kassenwart! |
+
+## Regeln
+- Tags auf Englisch, direkt vor die Stelle, an der sich der Ton ändert. Nicht vor jeden Satz.
+- Höchstens zwei Wörter in einer Klammer, und nur solche, die in dieselbe Richtung gehen.
+- Keine Geräusch-Tags (`[laughs]`, `[sighs]`, `[gasps]` …), keine leisen Tags (`[whispers]`, `[tense]`).
+- Höchstens ein Wort pro Satz in GROSSBUCHSTABEN.
+- „…“ höchstens dreimal pro Video, nur vor einer Pointe: Jede Pause kostet Zeit. Hook in rund 3 Sekunden.
+- Zahlen ausschreiben. Die Wörter müssen genau dem Skript entsprechen, sonst passen die Untertitel nicht.
+- Länge: rund 1.400 Zeichen mit Tags ergaben 60 Sekunden, ohne Nachbeschleunigung.
+
+## Was funktioniert hat
+| Stimme | Folge | Ergebnis |
+|---|---|---|
+| Stefan Rank (v4, 50/75) | 19 | Kein Tag mitgesprochen, Tempo passt ohne Beschleunigen (gemessen). Klang: **Urteil des Nutzers offen** |
+| Ben (vidIQ, mit Tags) | nur Test | Kein Tag mitgesprochen (aus den Längen geschlossen). Klang: nicht bewertet |
+
+Vollständiges Beispiel: `videos/schwarzfahren/stimme/elevenlabs-v4.txt`.

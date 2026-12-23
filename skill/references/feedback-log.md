@@ -239,3 +239,8 @@ Format je Eintrag:
 - Grund: Nach dem Höhepunkt (Brief, „vielleicht fünf“) kamen nur noch Erklärung, Urteil und eine Pointe, die der Hook schon verraten hatte.
 - Regel: Nach dem Deutschland-Check muss noch etwas passieren (neue Szene mit Konsequenz oder Wendung), Check höchstens zwei kurze Sätze, die Pointe darf nicht schon im Hook stehen. Varianten: nur den Schluss rendern (`--start`) und anhängen.
 - Entscheidung: Ende 1 (der Kumpel wird selbst ohne gültiges Ticket erwischt), auf 60–65 s gekürzt. Regel: Der Gegenspieler bekommt am Schluss selbst die Strafe, der letzte Satz führt zurück zum Hook.
+
+## 2026-12-23: Stimme mit Emotions-Tags (Folge 19)
+- Feedback: Anleitung zu ElevenLabs v4 geschickt, Stil „Schnell und frech“, eigene Stimme (Stefan Rank) mit dem gelieferten Tag-Text erzeugt: „Hier ist die Stimme, baue sie ein.“
+- Regel: Text mit Tags liefern, der Nutzer erzeugt die Stimme. Details in `Elevenlabs.md`.
+- Technik: Neue Stimme auf ein fertiges Bild setzen geht ohne Render, wenn die Sätze ähnlich lang sind (Satz für Satz auf die alten Zeiten legen, Ton neu mischen).
