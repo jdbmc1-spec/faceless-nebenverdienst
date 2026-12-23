@@ -244,3 +244,8 @@ Format je Eintrag:
 - Feedback: Anleitung zu ElevenLabs v4 geschickt, Stil „Schnell und frech“, eigene Stimme (Stefan Rank) mit dem gelieferten Tag-Text erzeugt: „Hier ist die Stimme, baue sie ein.“
 - Regel: Text mit Tags liefern, der Nutzer erzeugt die Stimme. Details in `Elevenlabs.md`.
 - Technik: Neue Stimme auf ein fertiges Bild setzen geht ohne Render, wenn die Sätze ähnlich lang sind (Satz für Satz auf die alten Zeiten legen, Ton neu mischen).
+
+## 2026-12-23: Man checkt nicht, worum es geht (Folge 19, zum zweiten Mal nach Folge 16)
+- Feedback: „Merke dir fürs nächste Video, dass man gar nicht checkt, um was es geht.“
+- Vermuteter Grund: Die Idee (Kasse, 5 € im Monat, zahlt jede Strafe) kommt erst bei Sekunde 11–13. Vorher nur Widerspruch, Mia und Zwei-Wort-Sätze. Die Regel von Folge 16 gab es schon, sie wurde beim Skript des Nutzers nicht geprüft.
+- Regel: Idee bis Sekunde 3 in Wort und Bild, danach roter Faden, Verständnis-Test vor dem Bauen (auch bei Skripten des Nutzers). Steht in SKILL.md Abschnitt 2 ganz oben mit Vorrang.
