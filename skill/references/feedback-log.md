@@ -233,3 +233,9 @@ Format je Eintrag:
 ## 2026-12-23: Render-Dauer immer angeben
 - Feedback: „Gib ab jetzt immer an, wie lange der Render ca. dauert.“
 - Regel: siehe SKILL.md Abschnitt 10. Messwert Folge 19: 1785 von 1807 Bildern in 64 min mit 3 Workern (ca. 28 Bilder/min); die vorher genannten 2 Stunden waren zu hoch.
+
+## 2026-12-23: Letzte 10 Sekunden langweilig (Folge 19)
+- Feedback: „Keinen juckt die letzten 10 Sekunden sage ich mal so.“ Danach: „Mach alle 3 Enden mal einzeln.“
+- Grund: Nach dem Höhepunkt (Brief, „vielleicht fünf“) kamen nur noch Erklärung, Urteil und eine Pointe, die der Hook schon verraten hatte.
+- Regel: Nach dem Deutschland-Check muss noch etwas passieren (neue Szene mit Konsequenz oder Wendung), Check höchstens zwei kurze Sätze, die Pointe darf nicht schon im Hook stehen. Varianten: `ENDEN` in video.mjs, nur den Schluss rendern (`--start`) und anhängen.
+- Offen: Welches der drei Enden gewinnt, entscheidet der Nutzer.

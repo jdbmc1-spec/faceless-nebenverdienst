@@ -207,6 +207,8 @@ npx --yes hyperframes@0.8.223 render . -o "$f\<name>-stumm.mp4"
 ```
 Prüfen: Kontaktbögen ansehen (das erste Bild muss das Hook-Motiv schon zeigen, nichts Wichtiges unterhalb von y ≈ 1600 wegen der TikTok-Oberfläche), danach `ffprobe` (1080 × 1920, 30 fps, Dauer). Ohne Stimme beruht das Timing auf ca. 3 Wörtern pro Sekunde.
 
+**Schluss:** Nach dem Deutschland-Check muss noch etwas passieren (Konsequenz oder Wendung), der Check hat höchstens zwei kurze Sätze, und die Pointe steht nicht schon im Hook (Feedback Folge 19).
+
 **Render-Dauer immer nennen:** Bei jedem Render dem Nutzer beim Start die ungefähre Dauer sagen, bei Zwischenständen die Restzeit. Rechnung: Bilder (Sekunden × 30) ÷ Bilder pro Minute; 3D mit `--workers 3` in der Cloud schaffte bei Folge 19 ca. 28/min, also gut 1 Stunde für 60 s Video. Nach den ersten Minuten mit dem echten Tempo aus `render.log` nachrechnen und die Angabe korrigieren.
 
 Lange Renders (Cloud, Folge 18): Hintergrundaufgaben enden nach 2 h, ein 3D-Render kann länger dauern (ca. 14 Bilder/min). Dann losgelöst starten: `HYPERFRAMES_RENDER_DETACHED=1 setsid nohup bash -c '…render…' >/dev/null 2>&1 </dev/null &`. Ohne die Variable bricht hyperframes ab, sobald ein Elternprozess endet („render_cancelled_parent_exited“).
