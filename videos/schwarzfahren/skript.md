@@ -1,6 +1,6 @@
 # Folge 19 „Schwarzfahrer-Kasse“ (Nachgerechnet)
 
-Skript vom Nutzer (23.12.2026), wörtlich übernommen. 151 Wörter, knapp über 60 s, Schauplatz U-Bahn.
+Skript vom Nutzer (23.12.2026), Schluss neu (Ende 1, vom Nutzer aus drei Enden gewählt) und auf 61 s gekürzt. 156 Wörter, Schauplatz U-Bahn.
 
 > **DER ANFANG** Achtzig Leute fahren schwarz. Angezeigt wird dein Kumpel. Dabei hat nur er ein Ticket. Angefangen hat es mit Mia. Erwischt. Sechzig Euro. Dein Kumpel zahlt. Aus eurer Kasse.
 >
@@ -8,15 +8,15 @@ Skript vom Nutzer (23.12.2026), wörtlich übernommen. 151 Wörter, knapp über 
 >
 > **DIE RECHNUNG** Hundert Euro müssten noch drin sein. Drin sind dreiunddreißig. „Komisch“, sagt dein Kumpel.
 >
-> **DER STREIT** Dann erwischen sie dich. Dein Kumpel zahlt nicht. „Du hast unterschrieben!“ Er wirft dich aus der Gruppe. Also schickst du den Zettel an alle. „Dieb!“, schreiben sie. Jetzt wollen alle ihr Geld zurück. Er hat es nicht.
+> **DER STREIT** Dann erwischen sie dich. Dein Kumpel zahlt nicht. „Du hast unterschrieben!“ Er wirft dich aus der Gruppe. Also schickst du den Zettel an alle. „Dieb!“, schreiben sie. Jetzt wollen alle ihr Geld zurück.
 >
 > **DER BRIEF** Dann kommt der Brief. Nicht wegen Diebstahl. Von der Finanzaufsicht. Für Schwarzfahren gibt es höchstens ein Jahr Haft. Für seine Kasse vielleicht fünf.
 >
-> **DER CHECK** Deutschland-Check: Geld nehmen, Zahlung versprechen, das kann schon eine Versicherung sein. Und die braucht eine Erlaubnis.
+> **DER CHECK** Deutschland-Check: Das kann schon eine Versicherung sein. Ohne Erlaubnis: Flop.
 >
-> **DAS ERGEBNIS** Flop.
+> **DIE KONTROLLE** Dann kommt der Kontrolleur. Dein Kumpel grinst. Er hat ja ein Ticket. Aus eurer Kasse. Piep. Gesperrt. Kasse leer. Sechzig Euro. Und keiner zahlt.
 >
-> **DIE POINTE** Und das fehlende Geld? Sein Ticket. Bezahlt von allen, die keins haben. Markier deinen Kassenwart.
+> **DIE POINTE** Jetzt fahren einundachtzig schwarz. Markier deinen Kassenwart.
 
 ## Rechnung
 

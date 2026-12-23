@@ -5,8 +5,4 @@ graphify-out/
 videos/*/render.log
 videos/*/work-*/
 videos/*/*-roh.mp4
-videos/*/ende*/projekt/
-videos/*/ende*/*.mp4
-videos/*/ende*/render.log
-videos/*/ende*/FERTIG
-videos/*/ende*/FEHLER
+videos/*/ende*/

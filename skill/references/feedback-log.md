@@ -237,5 +237,5 @@ Format je Eintrag:
 ## 2026-12-23: Letzte 10 Sekunden langweilig (Folge 19)
 - Feedback: „Keinen juckt die letzten 10 Sekunden sage ich mal so.“ Danach: „Mach alle 3 Enden mal einzeln.“
 - Grund: Nach dem Höhepunkt (Brief, „vielleicht fünf“) kamen nur noch Erklärung, Urteil und eine Pointe, die der Hook schon verraten hatte.
-- Regel: Nach dem Deutschland-Check muss noch etwas passieren (neue Szene mit Konsequenz oder Wendung), Check höchstens zwei kurze Sätze, die Pointe darf nicht schon im Hook stehen. Varianten: `ENDEN` in video.mjs, nur den Schluss rendern (`--start`) und anhängen.
-- Offen: Welches der drei Enden gewinnt, entscheidet der Nutzer.
+- Regel: Nach dem Deutschland-Check muss noch etwas passieren (neue Szene mit Konsequenz oder Wendung), Check höchstens zwei kurze Sätze, die Pointe darf nicht schon im Hook stehen. Varianten: nur den Schluss rendern (`--start`) und anhängen.
+- Entscheidung: Ende 1 (der Kumpel wird selbst ohne gültiges Ticket erwischt), auf 60–65 s gekürzt. Regel: Der Gegenspieler bekommt am Schluss selbst die Strafe, der letzte Satz führt zurück zum Hook.

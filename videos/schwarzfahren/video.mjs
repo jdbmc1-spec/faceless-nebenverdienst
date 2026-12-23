@@ -33,63 +33,14 @@ const BALKEN = `<g filter="url(#schatten)"><rect x="80" y="1230" width="920" hei
 // Karte unten mit Zeilen; Zeilen ab „ab“ sind versteckt und kommen per Animation
 const KARTE = (titel, zeilen, ab, p, bis = zeilen.length) => `<g filter="url(#schatten)"><rect x="80" y="1150" width="920" height="${120 + bis * 100}" rx="28" fill="#f6f3ee" fill-opacity="0.96" stroke="#2d2a3e" stroke-width="6"/><text x="540" y="1222" text-anchor="middle" font-family="${MONO}" font-weight="700" font-size="34" letter-spacing="4" fill="#2d2a3e">${titel}</text>${zeilen.slice(0, bis).map(([z, f], i) => `<g id="${p}${i}"${i >= ab ? ' style="visibility:hidden"' : ''}><rect x="110" y="${1250 + i * 100}" width="860" height="84" rx="16" fill="${f}"/><text x="540" y="${1308 + i * 100}" text-anchor="middle" font-family="${SANS}" font-weight="900" font-size="${z.length > 24 ? 38 : 46}" fill="#fff">${z}</text></g>`).join('')}</g>`;
 const GRUEN = '#1f9d55', ROT = '#c0392b';
-const CHECK = [['Geld nehmen', '#d9822b'], ['Zahlung versprechen', '#d9822b'], ['= Versicherung', ROT], ['braucht eine Erlaubnis', ROT]];
+const CHECK = [['Geld nehmen', '#d9822b'], ['Strafen zahlen', '#d9822b'], ['= Versicherung', ROT]];
 const RECHNUNG = [['80 × 5 € = 400 € rein', GRUEN], ['5 × 60 € = 300 € raus', ROT], ['Rest: 100 €', '#2d2a3e']];
 const H = (label, zahl, zeile, id) => hud(label, zahl, zeile, { id, versteckt: true });
 
-// ende: 0 = Ursprung, 1 = Kumpel wird selbst erwischt, 2 = Mia hat ihn angezeigt, 3 = nur gekürzt (Auswahl durch den Nutzer, 2026-12-23)
-export const bau = (Z, ende = 0) => {
+export default (Z) => {
   const k = (o) => svg(Z.figurD('kumpel', { x: 0, y: 0, ...o }));
   const ko = (o) => svg(Z.figurD(KONTROLLEUR, { x: 0, y: 0, pose: 'halten', ...o }) + AUSWEIS);
   const m = (n, o) => svg(Z.figurD(M[n], { x: 0, y: 0, pose: 'halten', mund: 'laecheln', ...o }));
-  const FLOP = (o) => ({ ...o, bild: () => DEFS + Z.stempel(540, 1500, 'FLOP', { gross: 150, farbe: '#e23d4d', rot: -8, id: 'st', versteckt: true }), anim: [{ id: 'st', typ: 'pop', bei: 'Flop', von: 2, ton: 'stempel' }] });
-  const MARKIER = { text: 'Markier deinen *Kassenwart*.', bild: () => '', toene: [{ name: 'pop', bei: 'Markier' }, { name: 'klingel', bei: 'Kassenwart' }] };
-  const KURZCHECK = [
-    { kapitel: 'DER CHECK', text: '*Deutschland-Check*: *Geld nehmen*, *Strafen zahlen*, das kann schon eine *Versicherung* sein.', bild: () => DEFS + KARTE('DEUTSCHLAND-CHECK', [CHECK[0], ['Strafen zahlen', '#d9822b'], CHECK[2]], 0, 'c28_'), anim: [{ id: 'c28_0', typ: 'pop', bei: 0.3, von: 1.3, ton: 'kasse' }, { id: 'c28_1', typ: 'pop', bei: 'Strafen', von: 1.3, ton: 'kritzel' }, { id: 'c28_2', typ: 'pop', bei: 'Versicherung', von: 1.3, ton: 'fehler' }], toene: [{ name: 'handy', bei: 'Deutschland-Check' }] },
-    FLOP({ text: '*Ohne Erlaubnis*: *Flop*.' }),
-  ];
-  const ENDEN = {
-    0: [
-        { kapitel: 'DER CHECK', text: '*Deutschland-Check*: *Geld nehmen*, *Zahlung versprechen*, das kann schon eine *Versicherung* sein.', bild: () => DEFS + KARTE('DEUTSCHLAND-CHECK', CHECK, 0, 'c28_', 3), anim: [{ id: 'c28_0', typ: 'pop', bei: 0.3, von: 1.3, ton: 'kasse' }, { id: 'c28_1', typ: 'pop', bei: 'Zahlung', von: 1.3, ton: 'kritzel' }, { id: 'c28_2', typ: 'pop', bei: 'Versicherung', von: 1.3, ton: 'fehler' }], toene: [{ name: 'handy', bei: 'Deutschland-Check' }] },
-        { text: 'Und die braucht eine *Erlaubnis*.', bild: () => DEFS + KARTE('DEUTSCHLAND-CHECK', CHECK, 3, 'c29_'), anim: [{ id: 'c29_3', typ: 'pop', bei: 'Erlaubnis', von: 1.3, ton: 'stempel' }] },
-        { kapitel: 'DAS ERGEBNIS', text: '*Flop*.', bild: () => DEFS + Z.stempel(540, 1500, 'FLOP', { gross: 150, farbe: '#e23d4d', rot: -8, id: 'st', versteckt: true }), anim: [{ id: 'st', typ: 'pop', bei: 'Flop', von: 2, ton: 'stempel' }] },
-        { kapitel: 'DIE POINTE', text: 'Und das fehlende *Geld*?', bild: () => '', toene: [{ name: 'riser', bei: 'Und' }] },
-        { text: 'Sein *Ticket*.', bild: () => '', toene: [{ name: 'glitzer', bei: 'Ticket' }] },
-        { text: 'Bezahlt von *allen*, die *keins* haben.', bild: () => '', toene: [{ name: 'kasse', bei: 'Bezahlt' }, { name: 'zirpen', bei: 'keins' }] },
-        { text: 'Markier deinen *Kassenwart*.', bild: () => '', toene: [{ name: 'pop', bei: 'Markier' }, { name: 'klingel', bei: 'Kassenwart' }] },
-    ],
-    1: [
-      ...KURZCHECK,
-      { kapitel: 'DIE KONTROLLE', text: 'Dann steigt der *Kontrolleur* ein.', bild: () => '', toene: [{ name: 'klingel', bei: 'Dann' }, { name: 'boom', bei: 'Kontrolleur' }] },
-      { text: 'Dein Kumpel *grinst*.', bild: () => '', toene: [{ name: 'zirpen', bei: 'grinst' }] },
-      { text: 'Er hat ja ein *Ticket*.', bild: () => '', toene: [{ name: 'glitzer', bei: 'Ticket' }] },
-      { text: 'Bezahlt aus eurer *Kasse*.', bild: () => '', toene: [{ name: 'kasse', bei: 'Bezahlt' }] },
-      { text: '*Piep*.', bild: () => '', toene: [{ name: 'ding', bei: 'Piep' }] },
-      { text: '*Gesperrt*.', bild: () => '', toene: [{ name: 'fehler', bei: 'Gesperrt' }, { name: 'boom', bei: 'Gesperrt', versatz: 0.05 }] },
-      { text: 'Die Kasse ist *leer*.', bild: () => '', toene: [{ name: 'fliegen', bei: 'leer' }] },
-      { text: '*Sechzig Euro*.', bild: () => DEFS + `<g transform="translate(-240 780)">${SCHILD('STRAFE', '60 €', 's37', '#ff8a7a')}</g>`, anim: [{ id: 's37', typ: 'pop', bei: 'Sechzig', von: 2 }], toene: [{ name: 'stempel', bei: 'Sechzig' }] },
-      { text: 'Und *keiner* zahlt.', bild: () => '', toene: [{ name: 'deckel', bei: 'keiner' }] },
-      { kapitel: 'DIE POINTE', text: 'Jetzt fahren *einundachtzig* schwarz.', bild: () => DEFS + H('SCHWARZFAHRER', '81', 'vorher 80', 'h39'), anim: [{ id: 'h39', typ: 'pop', bei: 'einundachtzig', von: 1.5, ton: 'kasse' }, { id: 'h39', typ: 'weg', bei: 'schwarz', versatz: -0.05 }], toene: [{ name: 'fehler', bei: 'schwarz' }] },
-      MARKIER,
-    ],
-    2: [
-      ...KURZCHECK,
-      { kapitel: 'DIE POINTE', text: 'Und wer hat ihn *angezeigt*?', bild: () => '', toene: [{ name: 'riser', bei: 'Und' }] },
-      { text: '*Mia*.', bild: () => '', toene: [{ name: 'boom', bei: 'Mia' }] },
-      { text: 'Die hat jetzt eine *eigene Kasse*.', bild: () => '', toene: [{ name: 'deckel', bei: 'eigene' }] },
-      { text: '*Zehn Euro* im Monat.', bild: () => DEFS + H('PRO KOPF', '10 €', 'jeden Monat', 'h33'), anim: [{ id: 'h33', typ: 'pop', bei: 'Zehn', von: 1.5, ton: 'kasse' }] },
-      { text: 'Und *achtzig* sind schon drin.', bild: () => DEFS + H('MITGLIEDER', '80', 'schon wieder', 'h34'), anim: [{ id: 'h34', typ: 'pop', bei: 'achtzig', von: 1.5, ton: 'kasse' }], toene: [{ name: 'jubel', bei: 'Und' }] },
-      MARKIER,
-    ],
-    3: [
-      { kapitel: 'DER CHECK', text: '*Warum*?', bild: () => '', toene: [{ name: 'riser', bei: 'Warum' }] },
-      { text: 'Ohne *Erlaubnis* *Versicherung* gespielt.', bild: () => DEFS + KARTE('DEUTSCHLAND-CHECK', [['Erlaubnis: keine', '#d9822b'], ['Versicherung gespielt', ROT]], 0, 'c29_'), anim: [{ id: 'c29_0', typ: 'pop', bei: 'Erlaubnis', von: 1.3, ton: 'kritzel' }, { id: 'c29_1', typ: 'pop', bei: 'Versicherung', von: 1.3, ton: 'fehler' }] },
-      FLOP({ kapitel: 'DAS ERGEBNIS', text: '*Flop*.' }),
-      { kapitel: 'DIE POINTE', text: 'Und das fehlende *Geld*?', bild: () => '', toene: [{ name: 'riser', bei: 'Und' }] },
-      { text: 'Sein *Ticket*.', bild: () => '', toene: [{ name: 'glitzer', bei: 'Ticket' }] },
-      MARKIER,
-    ],
-  };
   return {
     sprites: {
       kumpel: k({ pose: 'halten', mund: 'lachen', brauen: 'hoch', blick: 1 }),
@@ -105,16 +56,14 @@ export const bau = (Z, ende = 0) => {
       m1: m('m1', { blick: 1 }), m2: m('m2', { pose: 'unten', blick: -1 }), m3: m('m3', { blick: 1 }), m4: m('m4', { pose: 'unten', blick: -1 }),
       m1_oh: m('m1', { mund: 'oh', brauen: 'besorgt', pose: 'ratlos' }), m3_oh: m('m3', { mund: 'oh', brauen: 'besorgt', pose: 'ratlos' }),
       ...Object.fromEntries(['m1', 'm2', 'm3', 'm4'].map((n) => [`${n}_boese`, m(n, { mund: 'oh', brauen: 'boese', pose: 'zeigt', blick: 1 })])),
-      m3_schlau: m('m3', { mund: 'lachen', brauen: 'boese', blick: 1 }),
       arm_kim: svg(Z.armD(0, 0, { o: 'macherin', lang: 420 }), ARM_VB),
     },
-    dreiOpt: { ende },
     layout: 'vollbild',
     preis: false,
     css: "@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap');",
     drei: new URL('./drei.mjs', import.meta.url).pathname,
     teppich: 'spannung',
-    nachlauf: 1.5, // knapp über 60 s (Monetarisierung); mit Stimme lieber übers Tempo regeln und auf 0.8 zurück
+    nachlauf: 0.8,
     szenen: [
       { kapitel: 'DER ANFANG', hook: true, text: 'Achtzig Leute fahren *schwarz*.', bild: () => '', toene: [{ name: 'klingel', bei: 'Achtzig' }, { name: 'fehler', bei: 'schwarz' }] },
       { text: '*Angezeigt* wird dein *Kumpel*.', bild: () => '', toene: [{ name: 'stempel', bei: 'Angezeigt' }, { name: 'boom', bei: 'Kumpel' }] },
@@ -138,15 +87,24 @@ export const bau = (Z, ende = 0) => {
       { text: 'Also schickst du den *Zettel* an *alle*.', bild: () => '', toene: [{ name: 'whoosh', bei: 'schickst' }, { name: 'handy', bei: 'alle' }] },
       { text: '„*Dieb*!“, schreiben sie.', bild: () => '', toene: [{ name: 'handy', bei: 'Dieb' }, { name: 'handy', bei: 'Dieb', versatz: 0.25 }, { name: 'boom', bei: 'schreiben' }] },
       { text: 'Jetzt wollen *alle* ihr *Geld* zurück.', bild: () => DEFS + H('ZURÜCK', '400 €', '80 × 5 €', 'h21'), anim: [{ id: 'h21', typ: 'pop', bei: 'Geld', von: 1.5, ton: 'kasse' }] },
-      { text: 'Er hat es *nicht*.', bild: () => '', toene: [{ name: 'fliegen', bei: 'nicht' }] },
-      ...(ende === 2 ? [{ text: 'Es steckt in seinem *Ticket*.', bild: () => '', toene: [{ name: 'glitzer', bei: 'Ticket' }] }] : []),
       { kapitel: 'DER BRIEF', text: 'Dann kommt der *Brief*.', bild: () => '', toene: [{ name: 'whoosh', bei: 'Brief' }] },
       { text: 'Nicht wegen *Diebstahl*.', bild: () => '', toene: [{ name: 'zirpen', bei: 'Diebstahl' }] },
       { text: 'Von der *Finanzaufsicht*.', bild: () => '', toene: [{ name: 'boom', bei: 'Finanzaufsicht' }] },
       { text: 'Für Schwarzfahren gibt es höchstens *ein Jahr* Haft.', bild: () => DEFS + SCHILD('SCHWARZFAHREN', 'max. 1 Jahr', 's26'), anim: [{ id: 's26', typ: 'pop', bei: 'Jahr', von: 2 }], toene: [{ name: 'handschellen', bei: 'Haft' }] },
       { text: 'Für seine *Kasse* vielleicht *fünf*.', bild: () => DEFS + SCHILD('SEINE KASSE', 'bis 5 Jahre', 's27', '#ff8a7a'), anim: [{ id: 's27', typ: 'pop', bei: 'fünf', von: 2, ton: false }], toene: [{ name: 'zelle', bei: 'fünf' }] },
-      ...ENDEN[ende],
+      { kapitel: 'DER CHECK', text: '*Deutschland-Check*: Das kann schon eine *Versicherung* sein.', bild: () => DEFS + KARTE('DEUTSCHLAND-CHECK', CHECK, 0, 'c28_'), anim: [{ id: 'c28_0', typ: 'pop', bei: 0.3, von: 1.3, ton: 'kasse' }, { id: 'c28_1', typ: 'pop', bei: 'kann', von: 1.3, ton: 'kritzel' }, { id: 'c28_2', typ: 'pop', bei: 'Versicherung', von: 1.3, ton: 'fehler' }], toene: [{ name: 'handy', bei: 'Deutschland-Check' }] },
+      { text: '*Ohne Erlaubnis*: *Flop*.', bild: () => DEFS + Z.stempel(540, 1500, 'FLOP', { gross: 150, farbe: '#e23d4d', rot: -8, id: 'st', versteckt: true }), anim: [{ id: 'st', typ: 'pop', bei: 'Flop', von: 2, ton: 'stempel' }] },
+      { kapitel: 'DIE KONTROLLE', text: 'Dann kommt der *Kontrolleur*.', bild: () => '', toene: [{ name: 'klingel', bei: 'Dann' }, { name: 'boom', bei: 'Kontrolleur' }] },
+      { text: 'Dein Kumpel *grinst*.', bild: () => '', toene: [{ name: 'zirpen', bei: 'grinst' }] },
+      { text: 'Er hat ja ein *Ticket*.', bild: () => '', toene: [{ name: 'glitzer', bei: 'Ticket' }] },
+      { text: 'Aus eurer *Kasse*.', bild: () => '', toene: [{ name: 'kasse', bei: 'Aus' }] },
+      { text: '*Piep*.', bild: () => '', toene: [{ name: 'ding', bei: 'Piep' }] },
+      { text: '*Gesperrt*.', bild: () => '', toene: [{ name: 'fehler', bei: 'Gesperrt' }, { name: 'boom', bei: 'Gesperrt', versatz: 0.05 }] },
+      { text: 'Kasse *leer*.', bild: () => '', toene: [{ name: 'fliegen', bei: 'leer' }] },
+      { text: '*Sechzig Euro*.', bild: () => DEFS + `<g transform="translate(-240 780)">${SCHILD('STRAFE', '60 €', 's37', '#ff8a7a')}</g>`, anim: [{ id: 's37', typ: 'pop', bei: 'Sechzig', von: 2 }], toene: [{ name: 'stempel', bei: 'Sechzig' }] },
+      { text: 'Und *keiner* zahlt.', bild: () => '', toene: [{ name: 'deckel', bei: 'keiner' }] },
+      { kapitel: 'DIE POINTE', text: 'Jetzt fahren *einundachtzig* schwarz.', bild: () => DEFS + H('SCHWARZFAHRER', '81', 'vorher 80', 'h39'), anim: [{ id: 'h39', typ: 'pop', bei: 'einundachtzig', von: 1.5, ton: 'kasse' }, { id: 'h39', typ: 'weg', bei: 'schwarz', versatz: -0.05 }], toene: [{ name: 'fehler', bei: 'schwarz' }] },
+      { text: 'Markier deinen *Kassenwart*.', bild: () => '', toene: [{ name: 'pop', bei: 'Markier' }, { name: 'klingel', bei: 'Kassenwart' }] },
     ],
   };
 };
-export default (Z) => bau(Z);
