@@ -35,7 +35,7 @@ Zeiten: gerechnet mit 2,58 Wörtern pro Sekunde (gemessene Kanal-Stimme), noch n
 | 61,63-64,73 | Schick das dem, der montags immer krank ist. | Durch deine Augen: Schultisch, der Platz neben dir ist leer, auf dem Stuhl liegt der abgefallene Schnurrbart | Schnitt 61,64; Zoom 63,18 | MONTAGS KRANK? |
 
 ## Die drei Wörter
-- Frage bei Sekunde 8 bis 13, Erinnerung um Sekunde 33, falsche Lösung um Sekunde 50, Auflösung um Sekunde 55.
+- Frage bei Sekunde 8 bis 13, Erinnerung um Sekunde 33, „Zum letzten Mal“ um Sekunde 51, Auflösung um Sekunde 55.
 - „Meiner gleich auch“ hat genau drei Wörter. Beim Vertonen nicht ändern.
 - Stimme: „gleich“ betonen, trocken und drohend, danach eine kurze Pause.
 - Die drei leeren Kästchen sind jedes Mal gleich groß und am gleichen Platz.
