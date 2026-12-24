@@ -370,13 +370,15 @@
   },
   "renders": {
     "latest": {
-      "id": "7f100cf6-dbb0-4788-b74a-b4d6efe26b8f",
-      "completedAt": 1798107704844,
-      "output": "/home/user/faceless-nebenverdienst/videos/entschuldigung/entschuldigung-roh.mp4",
+      "id": "a00d2e4c-e434-4ece-9874-d3f9bc1e5bbd",
+      "completedAt": 1798116495313,
+      "output": "/home/user/faceless-nebenverdienst/videos/entschuldigung/entschuldigung-ton.mp4",
       "status": "completed",
-      "revision": null
+      "revision": "7c97f1d9-dc3d-4e73-8a7f-1f953a92f384"
     },
-    "retainedRevisions": []
+    "retainedRevisions": [
+      "7c97f1d9-dc3d-4e73-8a7f-1f953a92f384"
+    ]
   },
   "pendingArtifactCleanup": []
 }
