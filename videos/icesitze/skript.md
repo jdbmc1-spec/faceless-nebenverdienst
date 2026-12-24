@@ -1,6 +1,6 @@
 # Acht Plätze im ICE
 
-Status: Folge 21, Skript zur Freigabe, noch nicht gebaut (Stand 24.12.2026)
+Status: Folge 21, Skript freigegeben am 24.12.2026, stumme Fassung gebaut
 Format: Geld
 Serie: Goldgrube oder Flop
 Kommentar-Anlass: Stehst du auf, wenn jemand sagt: „Das ist mein Platz“?
@@ -58,12 +58,12 @@ Zeiten: gerechnet mit 2,74 Wörtern pro Sekunde (gemessen an der Stimme von Folg
 
 ## Fakten (am 24.12.2026 nur in Suchergebnissen gelesen)
 - **Der Anspruch erlischt, wenn der Platz 15 Minuten nach Abfahrt nicht eingenommen ist** [hoch]: Beförderungsbedingungen der Bahn, Neuausgabe vom 13.12.2026, https://assets.static-bahn.de/dam/jcr:bacbda1c-487c-4515-9033-94950f9dadad/Bef%C3%B6rderungsbedingungen%20der%20DB%20AG%20-%20Stand%2014.12.2026.a7e29b257f19362c36359ee8f44a4004.pdf, dazu https://www.bahn.de/faq/ab-wann-verfaellt-die-sitzplatzreservierung
-- **Jeder Reisende darf nur einen Sitzplatz belegen** [mittel, Bedingungen nur aus einem Forum zitiert]: https://www.gutefrage.net/frage/wenn-ich-keinen-nachbarn-im-zug-will---sitzplatzreservierung, dazu https://www.inside-digital.de/news/mehr-platz-in-der-bahn-dieser-trick-ist-nicht-erlaubt
+- **Jeder Reisende darf nur einen Sitzplatz belegen** [hoch, laut Suche Ziffer 6.1 der Beförderungsbedingungen, Fassungen 2023 bis 2026; Original nicht selbst geöffnet]: https://www.gutefrage.net/frage/wenn-ich-keinen-nachbarn-im-zug-will---sitzplatzreservierung, dazu https://www.inside-digital.de/news/mehr-platz-in-der-bahn-dieser-trick-ist-nicht-erlaubt
 - **5,50 € pro Reservierung, 2. Klasse** [mittel]: https://www.bahndampf.de/deutsche-bahn/sitzplatzreservierung
 - **Hamburg–München: Sprinter 5:20 Stunden, sonst ca. 20 Minuten länger** [hoch]: https://www.deutschebahn.com/de/presse/presse-regional/pr-hamburg-de/aktuell/presseinformationen-regional/Update-Fahrplan-2027-14109180
 
 ## Vor dem Bauen
-- Die Regel „nur ein Sitzplatz“ im Original nachlesen.
+- Abweichung vom Szenenplan: Im Schlussbild verlangt die Oma 300 € für seinen Platz statt 30 €.
 - Neu zu bauen: ICE-Großraumwagen mit zwei Vierertischen, Schaffnerin, Oma, Vater mit Kind, Anzugträger. Wiederverwendbar: Fahrgäste und Haltestangen aus Folge 19 (`videos/schwarzfahren/drei.mjs`).
 - Zugdesign neutral halten, kein DB-Logo.
 - Render: ca. 65 bis 80 Minuten.

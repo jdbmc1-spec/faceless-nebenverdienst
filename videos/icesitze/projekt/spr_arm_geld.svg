@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-90 -140 180 580" width="360" height="1160"><g transform="translate(0 -92) rotate(4)"><rect x="-70" y="-62" width="132" height="76" rx="6" transform="rotate(-12)" fill="#c98d7c" stroke="#2d2a3e" stroke-width="5"/><rect x="-66" y="-46" width="132" height="76" rx="6" fill="#8fb0d8" stroke="#2d2a3e" stroke-width="5"/><rect x="-55" y="-35" width="110" height="54" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="4"/><text x="0" y="12" text-anchor="middle" font-family="Inter, 'DejaVu Sans', sans-serif" font-weight="900" font-size="46" fill="#2d2a3e">30 €</text></g><g><g transform="translate(0 0) rotate(0) scale(1)">
+<path d="M-62 420 L-58 40 C-58 10 -36 0 0 0 C36 0 58 10 58 40 L62 420 Z" fill="#7b4fd6" stroke="#2d2a3e" stroke-width="5" stroke-linejoin="round"/>
+<path d="M30 420 L32 40" stroke="#000" stroke-opacity=".15" stroke-width="22"/>
+<rect x="-50" y="-10" width="100" height="40" rx="14" fill="#7b4fd6" stroke="#2d2a3e" stroke-width="5"/>
+<g transform="translate(0 -6) rotate(180) scale(2.4)"><g transform="scale(1 1)"><path d="M-13 0 C-17 10 -18 22 -15 34 C-13 42 -6 46 2 46 C10 46 16 40 16 30 L16 6 C16 0 12 -2 8 -2 Z" fill="#b97a52" stroke="#2d2a3e" stroke-width="4" stroke-linejoin="round"/>
+<path d="M16 12 C24 12 28 18 24 26 C22 30 18 30 16 28" fill="#b97a52" stroke="#2d2a3e" stroke-width="4" stroke-linejoin="round"/>
+<path d="M-8 34 V43 M0 35 V46 M8 34 V44" stroke="#2d2a3e" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M-13 12 C-10 20 -10 28 -12 34" fill="none" stroke="#9c6240" stroke-width="4" stroke-linecap="round"/></g></g>
+</g></g></svg>
