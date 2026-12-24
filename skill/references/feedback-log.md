@@ -251,3 +251,9 @@ Format je Eintrag:
 - Regel: Idee bis Sekunde 3 in Wort und Bild, danach roter Faden, Verständnis-Test vor dem Bauen (auch bei Skripten des Nutzers). Steht in SKILL.md Abschnitt 2 ganz oben mit Vorrang.
 - Ergänzt vom Nutzer: „Ich habe tatsächlich nach 60 Sekunden keine Ahnung gehabt, um was es überhaupt ging. Er muss aufs nächste Mal mehr drauf eingehen, quasi so ab Sekunde 15, 20, quasi erklären, was wir in dem Thema machen.“
 - Also war nicht nur der Anfang unklar, sondern das ganze Video. Regel: fester Erklärteil ab Sekunde 15–20 (3–4 ganze Sätze: Idee, Ablauf, wer zahlt wem, was bleibt übrig), erst danach der Streit.
+
+## 2026-12-24: Zahlen Folge 19, Payoff später und stärker
+- Zahlen: 1.500 Views, 25,9 s durchschnittliche Wiedergabezeit bei 61,2 s Länge (ca. 42 %), nach 10 s noch 50 %. Hook lief sehr gut. Danach langsam schlechter, das Ende hat nicht geliefert, Shares und Kommentare schwach.
+- Feedback: „Es gibt irgendwas, was dieser wissen möchte, das wirklich erst in den letzten 5 Sekunden kommt, und dann ein guter CTA.“ Dazu Notizen: Payoff passt zur Hook, klar und präzise, Belohnung, öffnet den CTA; Fehler: langweilig, zu klein, Gelaber, zu spät. In den Notizen steht „bei drei Vierteln“; die eigene Ansage des Nutzers (letzte 5–10 s) hat Vorrang.
+- Diagnose Folge 19: „Dabei hat nur er ein Ticket“ verrät die Lösung schon bei 3,5 s. Die Frage nach den fehlenden 67 € wird nach Sekunde 22 nicht mehr gestellt und am Schluss nur angedeutet („Aus eurer Kasse“). Der CTA gibt keinen Grund zum Teilen.
+- Regeln: Payoff in den letzten 10 s, Frage wachhalten, CTA aus dem Payoff. Korrigiert: Der Widerspruchs-Hook bleibt (gestern fälschlich als unverständlich eingestuft); die Idee erklärt der Erklärteil ab Sekunde 15–20.
