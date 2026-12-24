@@ -199,6 +199,7 @@ Bisheriger Favorit aus Runde 10: Nr. 10 (Für andere Schlange stehen). Muster di
 | Thema | Skript | Stand |
 |---|---|---|
 | **Kindergeld für 40 erfundene Kinder** (Frage: Das Amt glaubt ihm alles. Warum ruiniert ihn das? → Er muss Unterhalt zahlen) | `videos/kindergeld/skript.md` | 24.12.2026: Entwurf mit Szenenplan, 62,8 s, noch nicht freigegeben. Vor dem Bauen Kindergeld- und Unterhaltsbetrag neu prüfen. |
+| **Acht Plätze im ICE** (Folge 21, gewählt am 24.12.) | `videos/icesitze/skript.md` | Skript mit Szenenplan zur Freigabe, noch nicht gebaut. |
 
 ## Schon im Chat vorgeschlagen (nicht wiederholen)
 - **Für Folge 19 (22.12.):** Ausweis vermieten, E-Scooter-Tuning, Magnetfischen, Greifautomat, Vapes aus Tschechien, Fortnite-Accounts, Pokémon-Booster aus Japan, Drohne überm Freibad, Fake-Sneaker.
