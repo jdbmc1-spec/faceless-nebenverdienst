@@ -1,0 +1,1001 @@
+{
+ "text": "Dein Kumpel hat 30 Kinder. Er ist 17. Montagmorgen. Er ruft die Schule an. Mein Sohn ist krank. Der Sohn bist du. Bald hört er drei Wörter. Danach ruft er nie wieder an. Welche. So läuft sein Geschäft. Du willst schwänzen und zahlst 5 Euro. Dafür spielt er am Telefon deinen Vater und unterschreibt deine Entschuldigung. 30 Schüler machen mit. 150 Euro am Tag. Dein Lehrer fragt: 30 Entschuldigungen eine Handschrift? Dein Kumpel kauft einen zweiten Stift. Deutschland-Check. Unterschriftenfälschen ist ab 14 strafbar. Schlimmer sind die drei Wörter. Du warnst ihn. Seine Mutter erzählt vom neuen Job. Er hört nicht hin. 30 Kinder machen Arbeit. Vor der Mathe-Arbeit will er 10 Euro. Du zahlst nicht und schreibst eine 6. Also gehst du ins Sekretariat und willst Petzen. Da ruft er an. Zum letzten Mal. Eine neue Sekretärin geht ran. Mein Sohn ist krank. Meiner gleich auch. Es ist seine Mutter. Jetzt hat er 30 Kinder und Hausarrest. Flopp. Schickt das dem, der montags immer krank ist.",
+ "words": [
+  {
+   "type": "word",
+   "text": "Dein",
+   "start": 0.0,
+   "end": 0.32
+  },
+  {
+   "type": "word",
+   "text": "Kumpel",
+   "start": 0.32,
+   "end": 0.72
+  },
+  {
+   "type": "word",
+   "text": "hat",
+   "start": 0.72,
+   "end": 0.96
+  },
+  {
+   "type": "word",
+   "text": "30",
+   "start": 0.96,
+   "end": 1.44
+  },
+  {
+   "type": "word",
+   "text": "Kinder.",
+   "start": 1.44,
+   "end": 1.92
+  },
+  {
+   "type": "word",
+   "text": "Er",
+   "start": 2.16,
+   "end": 2.4
+  },
+  {
+   "type": "word",
+   "text": "ist",
+   "start": 2.4,
+   "end": 2.64
+  },
+  {
+   "type": "word",
+   "text": "17.",
+   "start": 2.64,
+   "end": 3.12
+  },
+  {
+   "type": "word",
+   "text": "Montagmorgen.",
+   "start": 3.44,
+   "end": 4.4
+  },
+  {
+   "type": "word",
+   "text": "Er",
+   "start": 4.4,
+   "end": 4.56
+  },
+  {
+   "type": "word",
+   "text": "ruft",
+   "start": 4.56,
+   "end": 4.88
+  },
+  {
+   "type": "word",
+   "text": "die",
+   "start": 4.88,
+   "end": 4.96
+  },
+  {
+   "type": "word",
+   "text": "Schule",
+   "start": 4.96,
+   "end": 5.28
+  },
+  {
+   "type": "word",
+   "text": "an.",
+   "start": 5.28,
+   "end": 5.52
+  },
+  {
+   "type": "word",
+   "text": "Mein",
+   "start": 5.68,
+   "end": 5.92
+  },
+  {
+   "type": "word",
+   "text": "Sohn",
+   "start": 5.92,
+   "end": 6.24
+  },
+  {
+   "type": "word",
+   "text": "ist",
+   "start": 6.24,
+   "end": 6.4
+  },
+  {
+   "type": "word",
+   "text": "krank.",
+   "start": 6.4,
+   "end": 6.88
+  },
+  {
+   "type": "word",
+   "text": "Der",
+   "start": 6.96,
+   "end": 7.2
+  },
+  {
+   "type": "word",
+   "text": "Sohn",
+   "start": 7.2,
+   "end": 7.6
+  },
+  {
+   "type": "word",
+   "text": "bist",
+   "start": 7.6,
+   "end": 7.92
+  },
+  {
+   "type": "word",
+   "text": "du.",
+   "start": 7.92,
+   "end": 8.16
+  },
+  {
+   "type": "word",
+   "text": "Bald",
+   "start": 8.32,
+   "end": 8.72
+  },
+  {
+   "type": "word",
+   "text": "hört",
+   "start": 8.72,
+   "end": 8.96
+  },
+  {
+   "type": "word",
+   "text": "er",
+   "start": 8.96,
+   "end": 9.12
+  },
+  {
+   "type": "word",
+   "text": "drei",
+   "start": 9.12,
+   "end": 9.36
+  },
+  {
+   "type": "word",
+   "text": "Wörter.",
+   "start": 9.36,
+   "end": 9.84
+  },
+  {
+   "type": "word",
+   "text": "Danach",
+   "start": 9.92,
+   "end": 10.32
+  },
+  {
+   "type": "word",
+   "text": "ruft",
+   "start": 10.32,
+   "end": 10.64
+  },
+  {
+   "type": "word",
+   "text": "er",
+   "start": 10.64,
+   "end": 10.8
+  },
+  {
+   "type": "word",
+   "text": "nie",
+   "start": 10.8,
+   "end": 11.04
+  },
+  {
+   "type": "word",
+   "text": "wieder",
+   "start": 11.04,
+   "end": 11.28
+  },
+  {
+   "type": "word",
+   "text": "an.",
+   "start": 11.28,
+   "end": 11.52
+  },
+  {
+   "type": "word",
+   "text": "Welche.",
+   "start": 11.68,
+   "end": 12.16
+  },
+  {
+   "type": "word",
+   "text": "So",
+   "start": 12.32,
+   "end": 12.56
+  },
+  {
+   "type": "word",
+   "text": "läuft",
+   "start": 12.56,
+   "end": 12.88
+  },
+  {
+   "type": "word",
+   "text": "sein",
+   "start": 12.88,
+   "end": 13.12
+  },
+  {
+   "type": "word",
+   "text": "Geschäft.",
+   "start": 13.12,
+   "end": 13.52
+  },
+  {
+   "type": "word",
+   "text": "Du",
+   "start": 13.6,
+   "end": 13.76
+  },
+  {
+   "type": "word",
+   "text": "willst",
+   "start": 13.76,
+   "end": 14.08
+  },
+  {
+   "type": "word",
+   "text": "schwänzen",
+   "start": 14.08,
+   "end": 14.56
+  },
+  {
+   "type": "word",
+   "text": "und",
+   "start": 14.56,
+   "end": 14.72
+  },
+  {
+   "type": "word",
+   "text": "zahlst",
+   "start": 14.72,
+   "end": 15.12
+  },
+  {
+   "type": "word",
+   "text": "5",
+   "start": 15.12,
+   "end": 15.44
+  },
+  {
+   "type": "word",
+   "text": "Euro.",
+   "start": 15.52,
+   "end": 15.76
+  },
+  {
+   "type": "word",
+   "text": "Dafür",
+   "start": 15.92,
+   "end": 16.24
+  },
+  {
+   "type": "word",
+   "text": "spielt",
+   "start": 16.24,
+   "end": 16.56
+  },
+  {
+   "type": "word",
+   "text": "er",
+   "start": 16.56,
+   "end": 16.72
+  },
+  {
+   "type": "word",
+   "text": "am",
+   "start": 16.72,
+   "end": 16.88
+  },
+  {
+   "type": "word",
+   "text": "Telefon",
+   "start": 16.88,
+   "end": 17.36
+  },
+  {
+   "type": "word",
+   "text": "deinen",
+   "start": 17.36,
+   "end": 17.68
+  },
+  {
+   "type": "word",
+   "text": "Vater",
+   "start": 17.68,
+   "end": 18.08
+  },
+  {
+   "type": "word",
+   "text": "und",
+   "start": 18.08,
+   "end": 18.24
+  },
+  {
+   "type": "word",
+   "text": "unterschreibt",
+   "start": 18.24,
+   "end": 18.88
+  },
+  {
+   "type": "word",
+   "text": "deine",
+   "start": 18.88,
+   "end": 19.2
+  },
+  {
+   "type": "word",
+   "text": "Entschuldigung.",
+   "start": 19.2,
+   "end": 19.92
+  },
+  {
+   "type": "word",
+   "text": "30",
+   "start": 20.0,
+   "end": 20.48
+  },
+  {
+   "type": "word",
+   "text": "Schüler",
+   "start": 20.48,
+   "end": 20.88
+  },
+  {
+   "type": "word",
+   "text": "machen",
+   "start": 20.88,
+   "end": 21.2
+  },
+  {
+   "type": "word",
+   "text": "mit.",
+   "start": 21.2,
+   "end": 21.44
+  },
+  {
+   "type": "word",
+   "text": "150",
+   "start": 21.6,
+   "end": 22.48
+  },
+  {
+   "type": "word",
+   "text": "Euro",
+   "start": 22.56,
+   "end": 22.8
+  },
+  {
+   "type": "word",
+   "text": "am",
+   "start": 22.88,
+   "end": 23.12
+  },
+  {
+   "type": "word",
+   "text": "Tag.",
+   "start": 23.2,
+   "end": 23.44
+  },
+  {
+   "type": "word",
+   "text": "Dein",
+   "start": 23.68,
+   "end": 23.92
+  },
+  {
+   "type": "word",
+   "text": "Lehrer",
+   "start": 23.92,
+   "end": 24.32
+  },
+  {
+   "type": "word",
+   "text": "fragt:",
+   "start": 24.32,
+   "end": 24.72
+  },
+  {
+   "type": "word",
+   "text": "30",
+   "start": 24.88,
+   "end": 25.36
+  },
+  {
+   "type": "word",
+   "text": "Entschuldigungen",
+   "start": 25.36,
+   "end": 26.08
+  },
+  {
+   "type": "word",
+   "text": "eine",
+   "start": 26.24,
+   "end": 26.48
+  },
+  {
+   "type": "word",
+   "text": "Handschrift?",
+   "start": 26.48,
+   "end": 27.12
+  },
+  {
+   "type": "word",
+   "text": "Dein",
+   "start": 27.2,
+   "end": 27.44
+  },
+  {
+   "type": "word",
+   "text": "Kumpel",
+   "start": 27.44,
+   "end": 27.84
+  },
+  {
+   "type": "word",
+   "text": "kauft",
+   "start": 27.84,
+   "end": 28.16
+  },
+  {
+   "type": "word",
+   "text": "einen",
+   "start": 28.16,
+   "end": 28.4
+  },
+  {
+   "type": "word",
+   "text": "zweiten",
+   "start": 28.4,
+   "end": 28.8
+  },
+  {
+   "type": "word",
+   "text": "Stift.",
+   "start": 28.8,
+   "end": 29.2
+  },
+  {
+   "type": "word",
+   "text": "Deutschland-Check.",
+   "start": 29.36,
+   "end": 30.32
+  },
+  {
+   "type": "word",
+   "text": "Unterschriftenfälschen",
+   "start": 30.32,
+   "end": 31.44
+  },
+  {
+   "type": "word",
+   "text": "ist",
+   "start": 31.44,
+   "end": 31.6
+  },
+  {
+   "type": "word",
+   "text": "ab",
+   "start": 31.6,
+   "end": 31.76
+  },
+  {
+   "type": "word",
+   "text": "14",
+   "start": 31.76,
+   "end": 32.16
+  },
+  {
+   "type": "word",
+   "text": "strafbar.",
+   "start": 32.24,
+   "end": 32.88
+  },
+  {
+   "type": "word",
+   "text": "Schlimmer",
+   "start": 32.96,
+   "end": 33.44
+  },
+  {
+   "type": "word",
+   "text": "sind",
+   "start": 33.44,
+   "end": 33.6
+  },
+  {
+   "type": "word",
+   "text": "die",
+   "start": 33.6,
+   "end": 33.76
+  },
+  {
+   "type": "word",
+   "text": "drei",
+   "start": 33.76,
+   "end": 34.0
+  },
+  {
+   "type": "word",
+   "text": "Wörter.",
+   "start": 34.0,
+   "end": 34.4
+  },
+  {
+   "type": "word",
+   "text": "Du",
+   "start": 34.48,
+   "end": 34.64
+  },
+  {
+   "type": "word",
+   "text": "warnst",
+   "start": 34.64,
+   "end": 35.12
+  },
+  {
+   "type": "word",
+   "text": "ihn.",
+   "start": 35.12,
+   "end": 35.36
+  },
+  {
+   "type": "word",
+   "text": "Seine",
+   "start": 35.44,
+   "end": 35.68
+  },
+  {
+   "type": "word",
+   "text": "Mutter",
+   "start": 35.68,
+   "end": 35.92
+  },
+  {
+   "type": "word",
+   "text": "erzählt",
+   "start": 35.92,
+   "end": 36.24
+  },
+  {
+   "type": "word",
+   "text": "vom",
+   "start": 36.24,
+   "end": 36.48
+  },
+  {
+   "type": "word",
+   "text": "neuen",
+   "start": 36.48,
+   "end": 36.72
+  },
+  {
+   "type": "word",
+   "text": "Job.",
+   "start": 36.72,
+   "end": 37.04
+  },
+  {
+   "type": "word",
+   "text": "Er",
+   "start": 37.12,
+   "end": 37.28
+  },
+  {
+   "type": "word",
+   "text": "hört",
+   "start": 37.28,
+   "end": 37.6
+  },
+  {
+   "type": "word",
+   "text": "nicht",
+   "start": 37.6,
+   "end": 37.84
+  },
+  {
+   "type": "word",
+   "text": "hin.",
+   "start": 37.84,
+   "end": 38.08
+  },
+  {
+   "type": "word",
+   "text": "30",
+   "start": 38.24,
+   "end": 38.8
+  },
+  {
+   "type": "word",
+   "text": "Kinder",
+   "start": 38.8,
+   "end": 39.12
+  },
+  {
+   "type": "word",
+   "text": "machen",
+   "start": 39.12,
+   "end": 39.44
+  },
+  {
+   "type": "word",
+   "text": "Arbeit.",
+   "start": 39.44,
+   "end": 39.84
+  },
+  {
+   "type": "word",
+   "text": "Vor",
+   "start": 40.0,
+   "end": 40.16
+  },
+  {
+   "type": "word",
+   "text": "der",
+   "start": 40.16,
+   "end": 40.32
+  },
+  {
+   "type": "word",
+   "text": "Mathe-Arbeit",
+   "start": 40.32,
+   "end": 41.04
+  },
+  {
+   "type": "word",
+   "text": "will",
+   "start": 41.04,
+   "end": 41.2
+  },
+  {
+   "type": "word",
+   "text": "er",
+   "start": 41.2,
+   "end": 41.44
+  },
+  {
+   "type": "word",
+   "text": "10",
+   "start": 41.44,
+   "end": 41.84
+  },
+  {
+   "type": "word",
+   "text": "Euro.",
+   "start": 41.84,
+   "end": 42.08
+  },
+  {
+   "type": "word",
+   "text": "Du",
+   "start": 42.24,
+   "end": 42.4
+  },
+  {
+   "type": "word",
+   "text": "zahlst",
+   "start": 42.4,
+   "end": 42.88
+  },
+  {
+   "type": "word",
+   "text": "nicht",
+   "start": 42.88,
+   "end": 43.04
+  },
+  {
+   "type": "word",
+   "text": "und",
+   "start": 43.04,
+   "end": 43.2
+  },
+  {
+   "type": "word",
+   "text": "schreibst",
+   "start": 43.2,
+   "end": 43.68
+  },
+  {
+   "type": "word",
+   "text": "eine",
+   "start": 43.68,
+   "end": 43.92
+  },
+  {
+   "type": "word",
+   "text": "6.",
+   "start": 43.92,
+   "end": 44.24
+  },
+  {
+   "type": "word",
+   "text": "Also",
+   "start": 44.4,
+   "end": 44.72
+  },
+  {
+   "type": "word",
+   "text": "gehst",
+   "start": 44.72,
+   "end": 45.04
+  },
+  {
+   "type": "word",
+   "text": "du",
+   "start": 45.04,
+   "end": 45.2
+  },
+  {
+   "type": "word",
+   "text": "ins",
+   "start": 45.2,
+   "end": 45.44
+  },
+  {
+   "type": "word",
+   "text": "Sekretariat",
+   "start": 45.44,
+   "end": 46.16
+  },
+  {
+   "type": "word",
+   "text": "und",
+   "start": 46.16,
+   "end": 46.32
+  },
+  {
+   "type": "word",
+   "text": "willst",
+   "start": 46.32,
+   "end": 46.64
+  },
+  {
+   "type": "word",
+   "text": "Petzen.",
+   "start": 46.64,
+   "end": 47.12
+  },
+  {
+   "type": "word",
+   "text": "Da",
+   "start": 47.2,
+   "end": 47.44
+  },
+  {
+   "type": "word",
+   "text": "ruft",
+   "start": 47.44,
+   "end": 47.68
+  },
+  {
+   "type": "word",
+   "text": "er",
+   "start": 47.68,
+   "end": 47.84
+  },
+  {
+   "type": "word",
+   "text": "an.",
+   "start": 47.84,
+   "end": 48.08
+  },
+  {
+   "type": "word",
+   "text": "Zum",
+   "start": 48.24,
+   "end": 48.48
+  },
+  {
+   "type": "word",
+   "text": "letzten",
+   "start": 48.48,
+   "end": 48.88
+  },
+  {
+   "type": "word",
+   "text": "Mal.",
+   "start": 48.88,
+   "end": 49.12
+  },
+  {
+   "type": "word",
+   "text": "Eine",
+   "start": 49.28,
+   "end": 49.52
+  },
+  {
+   "type": "word",
+   "text": "neue",
+   "start": 49.52,
+   "end": 49.76
+  },
+  {
+   "type": "word",
+   "text": "Sekretärin",
+   "start": 49.76,
+   "end": 50.48
+  },
+  {
+   "type": "word",
+   "text": "geht",
+   "start": 50.48,
+   "end": 50.64
+  },
+  {
+   "type": "word",
+   "text": "ran.",
+   "start": 50.64,
+   "end": 50.88
+  },
+  {
+   "type": "word",
+   "text": "Mein",
+   "start": 51.04,
+   "end": 51.28
+  },
+  {
+   "type": "word",
+   "text": "Sohn",
+   "start": 51.28,
+   "end": 51.52
+  },
+  {
+   "type": "word",
+   "text": "ist",
+   "start": 51.52,
+   "end": 51.68
+  },
+  {
+   "type": "word",
+   "text": "krank.",
+   "start": 51.68,
+   "end": 52.08
+  },
+  {
+   "type": "word",
+   "text": "Meiner",
+   "start": 52.24,
+   "end": 52.64
+  },
+  {
+   "type": "word",
+   "text": "gleich",
+   "start": 52.8,
+   "end": 53.28
+  },
+  {
+   "type": "word",
+   "text": "auch.",
+   "start": 53.28,
+   "end": 53.52
+  },
+  {
+   "type": "word",
+   "text": "Es",
+   "start": 53.76,
+   "end": 53.92
+  },
+  {
+   "type": "word",
+   "text": "ist",
+   "start": 53.92,
+   "end": 54.16
+  },
+  {
+   "type": "word",
+   "text": "seine",
+   "start": 54.16,
+   "end": 54.4
+  },
+  {
+   "type": "word",
+   "text": "Mutter.",
+   "start": 54.48,
+   "end": 54.96
+  },
+  {
+   "type": "word",
+   "text": "Jetzt",
+   "start": 55.04,
+   "end": 55.36
+  },
+  {
+   "type": "word",
+   "text": "hat",
+   "start": 55.36,
+   "end": 55.52
+  },
+  {
+   "type": "word",
+   "text": "er",
+   "start": 55.52,
+   "end": 55.68
+  },
+  {
+   "type": "word",
+   "text": "30",
+   "start": 55.68,
+   "end": 56.16
+  },
+  {
+   "type": "word",
+   "text": "Kinder",
+   "start": 56.16,
+   "end": 56.56
+  },
+  {
+   "type": "word",
+   "text": "und",
+   "start": 56.56,
+   "end": 56.8
+  },
+  {
+   "type": "word",
+   "text": "Hausarrest.",
+   "start": 56.8,
+   "end": 57.68
+  },
+  {
+   "type": "word",
+   "text": "Flopp.",
+   "start": 57.76,
+   "end": 58.32
+  },
+  {
+   "type": "word",
+   "text": "Schickt",
+   "start": 58.4,
+   "end": 58.8
+  },
+  {
+   "type": "word",
+   "text": "das",
+   "start": 58.8,
+   "end": 59.04
+  },
+  {
+   "type": "word",
+   "text": "dem,",
+   "start": 59.04,
+   "end": 59.28
+  },
+  {
+   "type": "word",
+   "text": "der",
+   "start": 59.36,
+   "end": 59.52
+  },
+  {
+   "type": "word",
+   "text": "montags",
+   "start": 59.52,
+   "end": 60.08
+  },
+  {
+   "type": "word",
+   "text": "immer",
+   "start": 60.08,
+   "end": 60.32
+  },
+  {
+   "type": "word",
+   "text": "krank",
+   "start": 60.32,
+   "end": 60.64
+  },
+  {
+   "type": "word",
+   "text": "ist.",
+   "start": 60.64,
+   "end": 60.88
+  }
+ ]
+}
