@@ -194,3 +194,8 @@ Bisheriger Favorit aus Runde 10: Nr. 10 (Für andere Schlange stehen). Muster di
 - Frage: Lohnt es sich, Gold aus Flüssen zu waschen (z. B. Rheingold)? Ins Duo-Format einbinden: du und dein Kumpel mit Waschpfanne am Fluss.
 - Für Folge 18 vormerken: Hook als Open Loop, Markier-CTA erst am Ende.
 - Noch prüfen: Ertrag pro Tag, aktueller Goldpreis, Rechtslage (Bergrecht / Gemeingebrauch, Naturschutz), Ausrüstungskosten.
+
+## Fertige Skripte auf Vorrat
+| Thema | Skript | Stand |
+|---|---|---|
+| **Kindergeld für 40 erfundene Kinder** (Frage: Das Amt glaubt ihm alles. Warum ruiniert ihn das? → Er muss Unterhalt zahlen) | `videos/kindergeld/skript.md` | 24.12.2026: Entwurf mit Szenenplan, 62,8 s, noch nicht freigegeben. Vor dem Bauen Kindergeld- und Unterhaltsbetrag neu prüfen. |
