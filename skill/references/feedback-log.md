@@ -262,3 +262,7 @@ Format je Eintrag:
 ## 2026-12-24: Skripte prüft der Scriptmeister
 - Feedback: „Warum nutzt du den Subagenten? Wir haben doch Scriptmeister.“
 - Regel: Jedes Skript läuft vor dem Zeigen und Bauen durch den Scriptmeister (Repo `jdbmc1-spec/script-meister-`), nicht durch einen allgemeinen Prüf-Agenten.
+
+## 2026-12-24: Folge 20, die offene Frage war egal
+- Feedback: „Bald lässt ihn jemand auffliegen, aber wer?“ hat „eine extrem wichtige Funktion und muss auch drin bleiben. Aber niemanden juckt es, wer ihn auffliegen lassen hat. Das muss etwas viel Besseres sein.“ Skript sonst „vom Prinzip ganz gut“.
+- Regel: Der Satz mit der großen Frage bleibt Pflicht, die Frage selbst muss konkret sein und jeden jucken. „Wer war es?“ reicht nicht.
