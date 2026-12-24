@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "historyId": "613bfa51-6c6c-4848-9d74-d69dc1888bd8",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "gsap.min.js": {
+      "hash": "92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb",
+      "content": "/root/.cache/hyperframes/history/613bfa51-6c6c-4848-9d74-d69dc1888bd8/blobs/92/92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb"
+    },
+    "hyperframes.json": {
+      "hash": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+      "content": "/root/.cache/hyperframes/history/613bfa51-6c6c-4848-9d74-d69dc1888bd8/blobs/ca/ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    },
+    "index.html": {
+      "hash": "08c66571749a9519d2702fde56dd64fa76c38697061b8db05e807844a29f7027",
+      "content": "/root/.cache/hyperframes/history/613bfa51-6c6c-4848-9d74-d69dc1888bd8/blobs/08/08c66571749a9519d2702fde56dd64fa76c38697061b8db05e807844a29f7027"
+    },
+    "szene.png": {
+      "hash": "c1bc55b4381e7553e8ad5c351ca7e250183d454fd95c432d871ba0907ec8c271",
+      "content": "/root/.cache/hyperframes/history/613bfa51-6c6c-4848-9d74-d69dc1888bd8/blobs/c1/c1bc55b4381e7553e8ad5c351ca7e250183d454fd95c432d871ba0907ec8c271"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": {
+      "revision": null,
+      "id": "2387027a-42b9-4192-b4fd-914e6cb4fff0-1"
+    },
+    "revisions": {},
+    "unversioned": [
+      {
+        "scope": "full",
+        "id": "2387027a-42b9-4192-b4fd-914e6cb4fff0-0",
+        "image": "/home/user/faceless-nebenverdienst/videos/entschuldigung/titelbild/snap/frame-00-at-0.5s.png",
+        "time": 0.5,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798117445681,
+        "contentHash": "2da6497f430fd959cffecbdd7ca2a6125819e506c86de6ec31257f8b54f75a02",
+        "revision": null,
+        "inputFingerprint": "88f8b5ef90d8f3731dc0bea349bb689e70c3a5efb7a43e8ca3e88bf6ffba4109",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "2387027a-42b9-4192-b4fd-914e6cb4fff0-1",
+        "image": "/home/user/faceless-nebenverdienst/videos/entschuldigung/titelbild/snap/frame-01-at-0.95s.png",
+        "time": 0.95,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798117445681,
+        "contentHash": "2da6497f430fd959cffecbdd7ca2a6125819e506c86de6ec31257f8b54f75a02",
+        "revision": null,
+        "inputFingerprint": "88f8b5ef90d8f3731dc0bea349bb689e70c3a5efb7a43e8ca3e88bf6ffba4109",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      }
+    ]
+  }
+}

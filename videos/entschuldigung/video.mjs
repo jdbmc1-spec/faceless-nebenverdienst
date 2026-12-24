@@ -84,6 +84,13 @@ export default (Z) => {
     drei: new URL('./drei.mjs', import.meta.url).pathname,
     teppich: 'spannung',
     nachlauf: 0.6,
+    titelbild: {
+      zeile1: '30 Kinder mit 17',
+      zeile2: '150 € am Tag?',
+      strich: '150 €',
+      gross1: 112, gross2: 116,
+      bild: () => `<image href="szene.png" x="0" y="0" width="1080" height="1320"/>`,
+    },
     szenen: [
       { kapitel: 'DER PAPA', hook: true, text: 'Dein Kumpel hat *dreißig Kinder*.', bild: () => DEFS + hud('HEUTE KRANKGEMELDET', '0 / 30', 'noch keins', {}), toene: [{ name: 'klingel', bei: 'Dein' }, { name: 'ding', bei: 'dreißig' }] },
       { text: 'Er ist *siebzehn*.', bild: () => '', toene: [{ name: 'boom', bei: 'siebzehn' }] },
