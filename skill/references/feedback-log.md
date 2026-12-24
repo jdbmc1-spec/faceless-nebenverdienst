@@ -258,3 +258,7 @@ Format je Eintrag:
 - Diagnose Folge 19: „Dabei hat nur er ein Ticket“ verrät die Lösung schon bei 3,5 s. Die Frage nach den fehlenden 67 € wird nach Sekunde 22 nicht mehr gestellt und am Schluss nur angedeutet („Aus eurer Kasse“). Der CTA gibt keinen Grund zum Teilen.
 - Regeln: Payoff in den letzten 10 s, Frage wachhalten, CTA aus dem Payoff. Korrigiert: Der Widerspruchs-Hook bleibt (gestern fälschlich als unverständlich eingestuft); die Idee erklärt der Erklärteil ab Sekunde 15–20.
 - Klargestellt vom Nutzer (2026-12-24): „Die Hook hat so noch gepasst, nur der Body war dann halt …“ Das „Man checkt nicht, um was es geht“ meint also den Body. Erklärteil und roter Faden im Body haben Vorrang, am Hook-Stil nichts ändern.
+
+## 2026-12-24: Skripte prüft der Scriptmeister
+- Feedback: „Warum nutzt du den Subagenten? Wir haben doch Scriptmeister.“
+- Regel: Jedes Skript läuft vor dem Zeigen und Bauen durch den Scriptmeister (Repo `jdbmc1-spec/script-meister-`), nicht durch einen allgemeinen Prüf-Agenten.

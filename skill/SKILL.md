@@ -193,6 +193,7 @@ Rein abstrakte Finanz-Themen (Investieren, Aktien, Immobilien allgemein) nur mit
 ## 9. Ablauf für ein neues Video
 
 1. Idee nach Abschnitt 8 prüfen, 3 Hook-Varianten vorschlagen.
+   - **Pflicht: Skript durch den Scriptmeister prüfen lassen (Wunsch des Nutzers, 2026-12-24)**, bevor er es bekommt und bevor gebaut wird. Repo `jdbmc1-spec/script-meister-` (mit add_repo holen), Anleitung `.claude/agents/script-meister.md`, Regeln `.claude/skills/script-regeln/`. Keinen anderen Prüf-Agenten nehmen. Wo sich Regeln widersprechen, gelten die Ansagen des Nutzers hier (z. B. Payoff in den letzten 5–10 s).
 2. 10 Hooks als Situationen schreiben und bewerten (Abschnitt 2), Trick(s) und Wachstums-Mechanik festlegen, Pointe für den Rückbezug festlegen, dann Skript schreiben (160–175 Wörter im Telegrammstil, 50–60 s), danach Wörter zählen.
 3. Szenenliste: pro **Satz** eine Zeile mit Zeit, Kapitel (5–7 Kapitel, Name 1–3 Wörter in Versalien), Sprechtext, **Einstellung** (Nah / eigene Augen / von hinten / Karte / Totale / Handy), Bildbeschreibung, Schlüsselwörter, Stand des Preis-Zählers. Prüfen: alle 2 s ein neues Bild, mindestens die Pflicht-Einstellungen aus Abschnitt 6.
 4. Rechnungen gegenprüfen.
