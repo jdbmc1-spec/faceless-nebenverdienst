@@ -1,27 +1,30 @@
 # Folge 20 „Vater von 30 Kindern“
 
-Stand 24.12.2026, Entwurf, noch nicht freigegeben. Schauplätze: Flur zu Hause, Sekretariat, Klassenzimmer.
+Stand 24.12.2026: Fassung 4 (Scriptmeister), vom Nutzer freigegeben und stumm gebaut. 167 Wörter. Szenenplan: szenenplan.md.
 
-**Frage und Antwort:** Wer lässt ihn auffliegen? → Die neue Sekretärin. Es ist seine Mutter.
+**Frage und Antwort:** Welche drei Wörter hört er, nach denen er nie wieder anruft? → „Meiner gleich auch.“ Die neue Sekretärin ist seine Mutter.
 
-> **HOOK** Dein Kumpel hat dreißig Kinder. Er ist siebzehn.
+> Dein Kumpel hat dreißig Kinder. Er ist siebzehn.
 >
-> **DER ANRUF** Montag, zwanzig vor acht. Er ruft in der Schule an. „Mein Sohn ist krank.“ Der Sohn bist du. Du schläfst weiter. Dann klingelt sein Handy. Das nächste Kind.
+> Montagmorgen. Er ruft die Schule an: „Mein Sohn ist krank.“ Der Sohn bist du. Bald hört er drei Wörter. Danach ruft er nie wieder an. Welche?
 >
-> **SO LÄUFT ES** So läuft das Geschäft: Du hast keine Lust auf Schule. Dein Kumpel spielt am Telefon deinen Vater. Dann unterschreibt er deine Entschuldigung. Das kostet fünf Euro. Bald sind es dreißig Schüler. Hundertfünfzig Euro am Tag.
+> So läuft sein Geschäft: Du willst schwänzen und zahlst fünf Euro. Dafür spielt er am Telefon deinen Vater und unterschreibt deine Entschuldigung. Dreißig Schüler machen mit. Hundertfünfzig Euro am Tag.
 >
-> **DIE FRAGE** Jemand lässt ihn auffliegen. Aber wer? Herr Krause? Dreißig Entschuldigungen, eine Schrift. Dein Kumpel kauft einen zweiten Stift.
+> Dein Lehrer fragt: Dreißig Entschuldigungen, eine Handschrift? Dein Kumpel kauft einen zweiten Stift.
 >
-> **DER STREIT** Dann kommt die Mathearbeit. Plötzlich will er zehn Euro. Du zahlst nicht. Also meldet er dich gesund. Sechs in Mathe. „Du verrätst mich!“, sagt er. Du hältst dicht.
+> Deutschland-Check: Unterschriften fälschen ist ab vierzehn strafbar. Schlimmer sind die drei Wörter.
 >
-> **DER CHECK** Deutschland-Check: Unterschriften fälschen ist Urkundenfälschung. Strafbar ab vierzehn. Flop.
+> Du warnst ihn. Seine Mutter erzählt vom neuen Job. Er hört nicht hin. Dreißig Kinder machen Arbeit.
 >
-> **DER PAYOFF** Dienstag. Er ruft wieder an. Eine neue Sekretärin geht ran. „Mein Sohn ist krank.“ „Meiner gleich auch.“ Es ist seine Mutter.
+> Vor der Mathearbeit will er zehn Euro. Du zahlst nicht und schreibst eine Sechs.
 >
-> **DER SCHLUSS** Jetzt hat er dreißig Kinder und Hausarrest. Schick das dem, der heute krank ist.
+> Also gehst du ins Sekretariat und willst petzen. Da ruft er an. Zum letzten Mal. Eine neue Sekretärin geht ran.
+>
+> „Mein Sohn ist krank.“ „Meiner gleich auch.“ Es ist seine Mutter.
+>
+> Jetzt hat er dreißig Kinder und Hausarrest. Flop. Schick das dem, der montags immer krank ist.
 
-**Bild 1:** Kumpel im Flur mit angeklebtem Schnurrbart und Handy am Ohr, hinter ihm eine Schlange aus Schülern mit Fünf-Euro-Scheinen. Einblendung: „PAPA AM TELEFON: 5 € pro Anruf“.
-**Nicht verraten:** Mutter und neue Sekretärin vor dem Payoff weder zeigen noch erwähnen.
+**Nicht verraten:** Vor „Es ist seine Mutter“ zeigt das Sekretariat nur die Stuhllehne und eine Hand, nichts Gelbes.
 
 ## Rechnung
 - 30 Schüler × 5 € = 150 € am Tag (erfunden).
