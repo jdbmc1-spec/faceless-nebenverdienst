@@ -148,6 +148,11 @@ const schildTex = tex(640, 460, (g, w, h) => { g.fillStyle = '#d9ab72'; g.fillRe
 const geldTex = tex(256, 128, (g, w, h) => { g.fillStyle = '#8fb0d8'; g.fillRect(0, 0, w, h); g.strokeStyle = '#5d7fae'; g.lineWidth = 7; g.strokeRect(9, 9, w - 18, h - 18); text(g, '30 €', w / 2, 88, 66, '#24344f'); });
 const zweis = (t, f = '#ffffff') => new THREE.MeshStandardMaterial({ map: t, color: f, roughness: 0.8, side: THREE.DoubleSide });
 
+// Leuchtkasten mit Urlaubsplakat (Sprite als Bild)
+function plakatKasten(name, x, y, z, ry, w, h) {
+  const g = new THREE.Group(), alt = G; alt.add(g); G = g; g.position.set(x, y, z); g.rotation.y = ry;
+  kiste(w + 0.08, h + 0.08, 0.08, '#39414f', 0, 0, 0, 0, 0.02); innen(flaeche(w, h, new THREE.MeshBasicMaterial({ map: sprTex(name), toneMapped: false, color: '#ebe6de' }), 0, 0, 0.045)); G = alt;
+}
 function baueOrte(szene) {
   ort(szene, 'wagen', () => {
     const teppich = tex(256, 256, (g, w, h) => { g.fillStyle = '#46526b'; g.fillRect(0, 0, w, h); rausch(g, w, h, 1500, () => 'rgba(20,26,44,0.35)', 3); rausch(g, w, h, 500, () => 'rgba(170,190,225,0.3)', 3); }, [4, 12]);
@@ -179,6 +184,8 @@ function baueOrte(szene) {
     D.flieg = Array.from({ length: 9 }, () => flaeche(0.17, 0.09, zweis(geldTex), 0, -5, 0));
     D.schild = new THREE.Group(); { const alt = G; alt.add(D.schild); G = D.schild; kiste(0.46, 0.33, 0.014, std('#c99a62', { roughness: 0.95 }), 0, 0, 0, 0, 0.004); flaeche(0.45, 0.322, new THREE.MeshStandardMaterial({ map: schildTex, roughness: 0.8 }), 0, 0, 0.009); G = alt; }
     D.handy = new THREE.Group(); { const alt = G; alt.add(D.handy); G = D.handy; kiste(0.15, 0.306, 0.014, phys({ color: '#1b1b1f', roughness: 0.3, metalness: 0.4 }), 0, 0, 0, 0, 0.012); flaeche(0.138, 0.286, new THREE.MeshBasicMaterial({ map: planTex, toneMapped: false, color: '#cfcfcf' }), 0, 0, 0.008); G = alt; }
+    // Laptop auf dem linken Tisch: Dating-App mit der Mutter, erst nach dem Sturm auf die Plätze
+    D.laptop = new THREE.Group(); { const alt = G; alt.add(D.laptop); G = D.laptop; const m = phys({ color: '#aeb4bf', metalness: 0.6, roughness: 0.35 }); kiste(0.46, 0.018, 0.28, m, 0, 0.01, 0.12, 0, 0.006); const d = new THREE.Group(); G.add(d); G = d; d.position.set(0, 0.02, -0.02); d.rotation.x = -0.22; kiste(0.46, 0.3, 0.014, m, 0, 0.15, 0, 0, 0.008); innen(flaeche(0.44, 0.275, new THREE.MeshBasicMaterial({ map: sprTex('dating'), toneMapped: false, color: '#f2eee8' }), 0, 0.15, 0.009)); G = alt; } D.laptop.position.set(-0.8, 0.745, 1.2); D.laptop.rotation.y = 0.18;
     // Dein lila Rucksack hält deinen Platz
     D.ruck = new THREE.Group(); { const alt = G; alt.add(D.ruck); G = D.ruck; const l = std('#7b4fd6', { roughness: 0.9 }); kiste(0.34, 0.46, 0.2, l, 0, 0.24, 0, 0, 0.08); kiste(0.24, 0.2, 0.08, std('#9470e6', { roughness: 0.9 }), 0, 0.16, 0.12, 0, 0.035); netz(new THREE.TorusGeometry(0.05, 0.012, 8, 20), '#4c2f94', 0, 0.48, 0); G = alt; } D.ruck.position.set(SX[2], 0.5, ZA + 0.08);
     // Armbanduhr der Schaffnerin
@@ -192,6 +199,7 @@ function baueOrte(szene) {
       kiste(24, 2.9, 0.5, lack, 0, 1.75, -2.4, 0, 0.12); innen(kiste(24.02, 0.12, 0.52, '#1fa39a', 0, 0.95, -2.4, 0, 0.01)); innen(kiste(24.02, 1.0, 0.51, std('#1c222e', { roughness: 0.15 }), 0, 1.95, -2.4, 0, 0.02));
       for (let i = -6; i <= 6; i++) innen(kiste(1.5, 0.82, 0.02, new THREE.MeshStandardMaterial({ color: '#cdb98f', emissive: '#ffe2a8', emissiveIntensity: 0.55 }), i * 1.8, 1.95, -2.14, 0, 0.06)); for (const x of [-3.6, 3.6]) { innen(kiste(1.0, 2.3, 0.05, phys({ color: '#1fa39a', roughness: 0.35 }), x, 1.55, -2.13, 0, 0.04)); innen(kiste(0.6, 0.9, 0.06, '#cdb98f', x, 1.95, -2.12, 0, 0.05)); } innen(kiste(24.02, 0.35, 0.4, '#3a4150', 0, 0.2, -2.35)); D.zugK = [-1.8, -1.35, 0.15, -0.35, 1.6, 2.1].map((x) => V(x, 0.52, -2.05)); G = alt; }
     innen(flaeche(30, 7, std('#4c5361'), 0, 3.9, 1.5, Math.PI / 2)); for (const x of [-4, 0, 4]) { zyl(0.09, 0.09, 3.9, '#5d6675', x + 1.7, 1.95, 0.6); innen(netz(new THREE.BoxGeometry(2.4, 0.05, 0.2), LAMPE, x, 3.8, -0.2, 0, 0, 0, false)); }
+    plakatKasten('plakat', 0.5, 1.13, -0.3, -0.08, 0.84, 1.26);
     D.uhrS = zeigerUhr(0.42); D.uhrS.position.set(0, 2.85, -0.3); zyl(0.03, 0.03, 0.6, '#23202a', 0, 3.6, -0.35);
     innen(kiste(2.5, 0.44, 0.06, phys({ color: '#24489a', roughness: 0.35 }), 0, 2.02, -0.4, 0, 0.02)); innen(flaeche(2.4, 0.36, tafelBild(1200, 180, (g, w, h) => { g.fillStyle = '#24489a'; g.fillRect(0, 0, w, h); text(g, 'HAMBURG', w / 2, 134, 140, '#fff'); }), 0, 2.02, -0.365));
     for (const x of [-1.15, 1.15]) zyl(0.02, 0.02, 1.7, '#23202a', x, 3.05, -0.42, 10);
@@ -203,7 +211,8 @@ function baueOrte(szene) {
     for (const x of [-1.02, -0.22]) innen(kiste(0.05, 2.2, 0.12, '#39414f', x, 1.1, -0.56));
     kiste(0.82, 2.02, 0.06, phys({ color: '#1fa39a', roughness: 0.35 }), 0.55, 1.01, -0.54, 0, 0.02); kiste(0.05, 0.16, 0.06, STAHL, 0.24, 1.0, -0.5, 0, 0.02);
     innen(flaeche(0.5, 0.34, tafelBild(500, 340, (g, W2, h) => { g.fillStyle = '#ffffff'; g.fillRect(0, 0, W2, h); text(g, 'WC', W2 / 2, 176, 170, '#25365c'); g.fillStyle = ROT; g.fillRect(0, 226, W2, 114); text(g, 'BESETZT', W2 / 2, 308, 80, '#fff'); }), 0.55, 1.62, -0.505));
-    koffer(-0.62, 0, 0.42, 0, 1.15, 0.2); koffer(-0.6, 0.72, 0.36, 3, 0.8, -0.25); koffer(0.5, 0, 0.45, 1, 1.2, -0.15); koffer(0.52, 0.76, 0.42, 2, 0.75, 0.3); koffer(0.02, 0, 0.62, 5, 0.75, 0.05);
+    plakatKasten('plakat_haha', -0.52, 1.4, -0.5, 0.04, 0.7, 1.05);
+    koffer(-0.62, 0, 0.42, 0, 1.15, 0.2); koffer(0.62, 0, 0.3, 1, 1.2, -0.15); koffer(-0.18, 0, 0.5, 5, 0.75, 0.05);
   });
 }
 
@@ -220,7 +229,7 @@ export function start(tl, SZ, gesamt) {
   const sonne = new THREE.DirectionalLight('#fff0d8', 1.9); sonne.castShadow = true; sonne.shadow.mapSize.set(2048, 2048);
   Object.assign(sonne.shadow.camera, { left: -4, right: 4, top: 4, bottom: -4, near: 0.5, far: 20 }); sonne.shadow.bias = -0.0005; sonne.shadow.radius = 3;
   szene.add(sonne, sonne.target);
-  baueOrte(szene); G = szene;
+  baueOrte(szene); G = szene; szene.add(D.handy, ...D.quitt); // liegen auch auf dem Bahnsteig in seiner Hand
   const pmrem = new THREE.PMREMGenerator(r);
   const envTex = tex(512, 256, (g, w, h) => { const gr = g.createLinearGradient(0, 0, 0, h); gr.addColorStop(0, '#ffffff'); gr.addColorStop(0.45, '#e8e0d4'); gr.addColorStop(0.55, '#8a7c70'); gr.addColorStop(1, '#4a4038'); g.fillStyle = gr; g.fillRect(0, 0, w, h); });
   envTex.mapping = THREE.EquirectangularReflectionMapping;
@@ -284,11 +293,12 @@ export function start(tl, SZ, gesamt) {
   const det = (ab, set, z, v, o = {}) => { const { fov = 38, ...rest } = o; return E(ab, set, z.clone().add(v.clone().multiplyScalar(1.14)), z.clone().add(v), z, z, fov, rest); };
 
   const wg = (x, y, z) => P('wagen', x, y, z);
-  const KS = wg(SX[1], SY, ZA + 0.06), KG = wg(0, 0, 0.9), KL = wg(0.9, 0.8, 0.74), SFP = wg(0, 0, 0.92), TI = wg(-0.8, 0.75, 1.22), KV = P('vorraum', -0.3, 0, -0.1), KR = wg(0.5, 0, 1.72);
+  const KS = wg(SX[1], SY, ZA + 0.06), KG = wg(0, 0, 0.9), KL = wg(0.9, 0.8, 0.74), SFP = wg(0, 0, 0.92), TI = wg(-0.8, 0.75, 1.22), KV = P('vorraum', 0.12, 0, 0.1), KR = wg(0.5, 0, 1.72);
   const K = (name, p = KS) => [[name, `${name}_red`], p], K1 = (name, p = KS) => [[name], p];
   const TOT = [wg(0.1, 1.98, 3.75), wg(0, 1.92, 3.3), wg(0, 1.04, 0), wg(0, 1.08, 0), 70];
   const HOCH = [wg(-0.2, 2.3, 2.35), wg(0, 2.28, 1.95), wg(0, 1.0, -0.3), wg(0, 0.98, -0.3), 72];
   const DU = [wg(0.95, 1.2, 1.0), wg(0.9, 1.18, 0.92), wg(-0.5, 1.12, 0.64), wg(-0.5, 1.14, 0.64), 50]; // Blick von deinem Platz
+  const KSt = P('steig', -0.34, 0, 0.75), HST = P('steig', 0.06, 1.2, 1.15); // er und sein Handy auf dem Bahnsteig
   const KD = wg(SX[2], SY, ZA + 0.06); // dein Platz, am Ende sitzt er dort
   const REIHE = [wg(0.5, 1.75, 1.95), wg(0.3, 1.72, 1.7), wg(-0.05, 1.25, -1.2), wg(-0.05, 1.28, -1.2), 58];
 
@@ -298,78 +308,79 @@ export function start(tl, SZ, gesamt) {
     E(0, 'wagen', ...TOT, { wisch: 0, nm: 'lieg' }),
     nah(W(0, 'ICE'), 'wagen', wg(-0.72, 0, 0.76), 0.1, { nm: 'lieg', h: 1.08, d: 1.35, fov: 52 }),
     E(S(1), 'wagen', wg(-0.15, 2.28, 2.6), wg(0, 2.26, 2.25), wg(0, 0.72, 0), wg(0, 0.7, 0), 70, { nm: 'lieg' }),
-    E(W(1, 'Plätzen'), 'wagen', wg(0.75, 1.62, 2.5), wg(0.6, 1.6, 2.1), wg(0, 1.05, 0.2), wg(0, 1.08, 0.2), 60, { nm: 'lieg' }),
+    E(W(1, 'Plätzen'), 'wagen', wg(0.75, 1.62, 2.5), wg(0.6, 1.6, 2.1), wg(0, 1.05, 0.2), wg(0, 1.08, 0.2), 60, { nm: 'lieg', wisch: 0 }),
 
     det(S(2), 'wagen', wg(0, 2.1, -0.95), V(0.1, -0.08, 2.0), { nm: 'anz', fov: 46, vorab: 1 }),
     E(W(2, 'zahlt'), 'wagen', wg(0.46, 0.94, 2.1), wg(0.38, 0.98, 1.95), wg(0.17, 1.38, 0.9), wg(0.17, 1.4, 0.9), 62, { k: K1('k_zahl', KG), vorab: 1, dunkel: 0.8 }),
-    nah(W(2, 'zweihundert'), 'wagen', KG, 0.1, { k: K1('k_zahl', KG), vorab: 1, dunkel: 0.85, h: 1.36, d: 0.85, dx: 0.27, fov: 50 }),
+    nah(W(2, 'zweihundert'), 'wagen', KG, 0.1, { k: K1('k_zahl', KG), vorab: 1, dunkel: 0.85, h: 1.36, d: 0.95, dx: 0.33, fov: 52, wisch: 0 }),
     E(S(3), 'wagen', wg(0.75, 1.8, 1.7), wg(0.55, 1.78, 1.55), wg(-0.1, 1.0, -0.2), wg(-0.15, 1.0, -0.15), 66, { nm: 'plaetze' }),
-    det(W(3, 'davon'), 'wagen', wg(SX[2], 1.22, ZA - 0.05), V(0.06, 0.04, 0.95), { nm: 'plaetze', fov: 46 }),
-    E(S(4), 'wagen', wg(0.46, 0.94, 2.1), wg(0.38, 0.98, 1.95), wg(0.17, 1.38, 0.9), wg(0.17, 1.4, 0.9), 56, { k: K1('k_leer', KG), vorab: 1, dunkel: 0.7 }),
+    det(W(3, 'davon'), 'wagen', wg(SX[2], 1.22, ZA - 0.05), V(0.06, 0.04, 0.95), { nm: 'plaetze', fov: 46, wisch: 0 }),
+    E(S(4), 'wagen', wg(0.46, 0.94, 2.1), wg(0.38, 0.98, 1.95), wg(0.2, 1.38, 0.9), wg(0.2, 1.4, 0.9), 64, { k: K1('k_leer', KG), vorab: 1, dunkel: 0.7 }),
 
-    halb(S(5), 'wagen', KS, -0.2, { k: K('k_sitz'), d: 1.3, h: 1.45 }),
-    halb(W(5, 'reserviert'), 'wagen', plus(TI, 0.32, 0, -0.2), 0.0, { nm: 'handy', h: 0.4, d: 0.66, fov: 50, hand: 1 }),
-    det(W(5, 'acht'), 'wagen', plus(TI, 0.32, 0.395, -0.2), V(0.02, 0.0, 0.47), { nm: 'handy', fov: 46, hand: 1 }),
-    E(W(5, 'für'), 'wagen', wg(-0.5, 1.55, 2.0), wg(-0.55, 1.42, 1.85), plus(TI, 0, 0.05, 0), plus(TI, 0, 0, 0), 46, { nm: 'quitt', k: K('k_sitz') }),
-    det(W(5, 'fünfzig'), 'wagen', TI, V(0.05, 0.42, 0.42), { nm: 'quitt', fov: 48 }),
+    E(S(5), 'steig', P('steig', 0.3, 1.42, 3.3), P('steig', 0.16, 1.4, 2.85), P('steig', 0.1, 1.3, 0.3), P('steig', 0.1, 1.32, 0.3), 56, { k: K('k_steig', KSt), reden: 1 }),
+    det(W(5, 'reserviert'), 'steig', plus(HST, 0, 0.045, 0), V(0.02, 0.03, 0.62), { nm: 'handy', fov: 50, hand: 1 }),
+    det(W(5, 'acht'), 'steig', plus(HST, 0, 0.045, 0), V(0.02, 0.0, 0.5), { nm: 'handy', fov: 46, hand: 1, wisch: 0 }),
+    nah(W(5, 'für'), 'steig', KSt, 0.12, { k: K1('k_belege', KSt), nm: 'fuchtel', h: 1.36, d: 1.5, dx: 0.12, fov: 54 }),
+    det(W(5, 'fünfzig'), 'steig', plus(KSt, -0.2, 1.47, 0.08), V(0.1, 0.02, 0.72), { k: K1('k_belege', KSt), nm: 'fuchtel', fov: 46, wisch: 0 }),
     det(S(6), 'steig', P('steig', 0, 2.72, -0.3), V(0.1, -0.1, 1.9), { fov: 40 }),
     E(W(6, 'Abfahrt'), 'steig', P('steig', -0.7, 1.5, 3.3), P('steig', -0.35, 1.5, 2.9), P('steig', 0, 1.85, -1), P('steig', 0, 1.88, -1), 58, { nm: 'ab' }),
     E(S(7), 'wagen', ...REIHE, { nm: 'gang' }),
-    nah(W(7, 'stehen'), 'wagen', GANG[1], 0.15, { h: 1.35, d: 1.1, fov: 52, nm: 'gang' }),
+    nah(W(7, 'stehen'), 'wagen', GANG[0], -0.1, { h: 1.42, d: 1.25, fov: 52, nm: 'gang', wisch: 0 }),
     nah(S(8), 'wagen', KS, 0.25, { k: K1('k_reib'), h: 1.42, d: 1.05, fov: 48 }),
-    halb(W(8, 'er'), 'wagen', KS, 0.05, { k: K1('k_sitz'), h: 1.3, d: 1.7, fov: 50, nm: 'schildauf' }),
+    halb(W(8, 'er'), 'wagen', KS, 0.05, { k: K1('k_sitz'), h: 1.3, d: 1.7, fov: 50, nm: 'schildauf', wisch: 0 }),
     det(W(8, 'dreißig'), 'wagen', wg(-0.86, 0.95, 1.2), V(0.08, 0.08, 1.02), { k: K1('k_sitz'), fov: 42 }),
 
     E(S(9), 'wagen', wg(0.35, 1.72, 1.65), wg(0.3, 1.7, 1.5), wg(-0.32, 1.08, 0.6), wg(-0.3, 1.06, 0.6), 56, { k: K1('k_hand'), arm: 'stange' }),
-    halb(W(9, 'zahlst'), 'wagen', KS, 0.4, { k: K1('k_hand'), arm: 'geld', h: 1.35, d: 1.3 }),
-    nah(S(10), 'wagen', KS, 0.0, { k: K1('k_hand'), h: 1.47, d: 0.8, lo: 0.06, fov: 52 }),
+    halb(W(9, 'zahlst'), 'wagen', KS, 0.4, { k: K1('k_hand'), arm: 'geld', h: 1.35, d: 1.3, wisch: 0 }),
+    nah(S(10), 'wagen', KS, 0.0, { k: K1('k_hand'), h: 1.47, d: 0.8, lo: 0.06, fov: 52, wisch: 0 }),
     E(W(10, 'Freund'), 'wagen', wg(0.95, 1.65, 1.2), DU[1], wg(-0.4, 1.35, 0.6), DU[3], 52, { k: K1('k_sitz'), nm: 'hinsetz' }),
 
     halb(S(11), 'wagen', KG, 0.1, { oma: 'oma_geld', oP: KG, h: 1.36, d: 1.75, dx: 0.17, fov: 54 }),
-    nah(W(11, 'bietet'), 'wagen', KG, 0.12, { oma: 'oma_geld', oP: KG, h: 1.46, d: 1.25, dx: 0.22, fov: 54 }),
+    nah(W(11, 'bietet'), 'wagen', KG, 0.12, { oma: 'oma_geld', oP: KG, h: 1.46, d: 1.35, dx: 0.27, fov: 54, wisch: 0 }),
     halb(W(11, 'ein', 1), 'wagen', KG, 0.1, { anzug: 'anzug_80', h: 1.5, d: 1.75, dx: 0.17, fov: 56, zu: 1.25 }),
-    nah(W(11, 'achtzig'), 'wagen', KG, 0.05, { anzug: 'anzug_80', h: 1.66, d: 1.2, dx: 0.22, fov: 56 }),
+    nah(W(11, 'achtzig'), 'wagen', KG, 0.05, { anzug: 'anzug_80', h: 1.66, d: 1.4, dx: 0.28, fov: 56, wisch: 0 }),
     nah(S(12), 'wagen', KS, 0.1, { k: K1('k_reib'), h: 1.42, d: 1.05, fov: 50 }),
     E(W(12, 'steht'), 'wagen', wg(0.35, 1.5, 2.7), wg(0.25, 1.5, 2.45), wg(-0.05, 1.12, 0.7), wg(0, 1.2, 0.8), 58, { nm: 'aufsteh', k: K1('k_ruf', KG) }),
     E(S(13), 'wagen', wg(-0.3, 1.9, 3.1), wg(-0.2, 1.86, 2.8), wg(0, 1.05, 0.3), wg(0, 1.08, 0.3), 66, { nm: 'plaetze', k: K('k_schild', KG), reden: 1, schild: 1 }),
-    det(W(13, 'hundert'), 'wagen', plus(KG, 0, 1.0, 0.3), V(0.05, 0.08, 1.05), { k: K1('k_schild_gier', KG), schild: 1, fov: 46 }),
+    det(W(13, 'hundert'), 'wagen', plus(KG, 0, 1.0, 0.3), V(0.05, 0.08, 1.05), { k: K1('k_schild_gier', KG), schild: 1, fov: 46, wisch: 0 }),
 
     E(S(14), 'wagen', wg(0.12, 1.6, 2.9), wg(0.08, 1.55, 2.55), wg(0, 1.25, 0.4), wg(0, 1.3, 0.6), 54, { sf: 'sf', nm: 'kommt' }),
     nah(W(14, 'Schaffnerin'), 'wagen', SFP, 0.1, { sf: 'sf', h: 1.52, d: 1.1, fov: 48 }),
     nah(S(15), 'wagen', KG, 0.2, { k: K('k_grins', KG), reden: 1, h: 1.4, d: 1.25, fov: 52 }),
-    nah(W(15, 'grinst'), 'wagen', KG, -0.1, { k: K1('k_grins', KG), h: 1.48, d: 0.8, lo: 0.06, fov: 50 }),
+    nah(W(15, 'grinst'), 'wagen', KG, -0.1, { k: K1('k_grins', KG), h: 1.48, d: 0.8, lo: 0.06, fov: 50, wisch: 0 }),
     nah(S(16), 'wagen', SFP, 0.12, { sf: 'sf_streng', h: 1.5, d: 1.05, fov: 52 }),
     det(W(16, 'Uhr'), 'wagen', wg(0, 1.22, 1.35), V(0.02, 0.07, 0.5), { sf: 'sf', nm: 'uhr', fov: 42 }),
 
-    det(S(17), 'wagen', wg(0, 1.22, 1.35), V(0.0, 0.05, 0.4), { sf: 'sf_streng', nm: 'uhr', fov: 42, dunkel: 0.75 }),
+    det(S(17), 'wagen', wg(0, 1.22, 1.35), V(0.0, 0.05, 0.4), { sf: 'sf_streng', nm: 'uhr', fov: 42, dunkel: 0.75, wisch: 0 }),
     nah(W(17, 'acht'), 'wagen', KG, 0, { k: K1('k_oh', KG), h: 1.48, d: 0.85, lo: 0.1, fov: 50, dunkel: 0.75 }),
     nah(S(18), 'wagen', SFP, 0.08, { sf: 'sf_zieht', reden: 1, h: 1.55, d: 1.6, fov: 58 }),
     E(W(18, 'sie'), 'wagen', ...TOT.slice(0, 4), 66, { sf: 'sf_zieht', nm: 'riss', k: K1('k_oh', KR) }),
 
     E(S(19), 'wagen', wg(0.2, 1.95, 3.3), wg(0.1, 1.9, 3.0), wg(0, 0.84, 0.4), wg(0, 0.86, 0.4), 66, { nm: 'sturm', k: K1('k_oh', KG) }),
-    nah(W(19, 'Nach'), 'wagen', KS, 0.1, { nm: 'sturm', h: 1.35, lo: 0.2, d: 1.5, fov: 58 }),
-    E(W(19, 'Minuten'), 'wagen', wg(-0.45, 1.95, 2.6), wg(-0.3, 1.92, 2.4), wg(0, 0.78, 0.5), wg(0, 0.8, 0.5), 74, { nm: 'sturm', k: K1('k_oh', KG) }),
+    nah(W(19, 'Nach'), 'wagen', KS, 0.1, { nm: 'sturm', dx: -0.14, h: 1.35, lo: 0.2, d: 1.5, fov: 58 }),
+    E(W(19, 'Minuten'), 'wagen', wg(-0.45, 1.95, 2.6), wg(-0.3, 1.92, 2.4), wg(0, 0.78, 0.5), wg(0, 0.8, 0.5), 74, { nm: 'sturm', k: K1('k_oh', KG), wisch: 0 }),
     nah(W(19, 'jeder'), 'wagen', wg(SX[3], SY, ZA + 0.06), -0.1, { nm: 'sturm', h: 1.35, lo: 0.2, d: 1.5, fov: 58 }),
     nah(W(19, 'Platz'), 'wagen', KG, 0.1, { nm: 'sitzen', k: K1('k_oh', KG), h: 1.46, lo: 0.22, d: 1.15, fov: 56 }),
 
     E(S(20), 'wagen', ...TOT, { nm: 'sitzen', k: K1('k_traurig', KG) }),
-    nah(S(21), 'wagen', KG, 0.05, { nm: 'sitzen', k: K1('k_traurig', KG), h: 1.45, d: 1.0, fov: 52 }),
-    E(W(21, 'bis'), 'wagen', ...HOCH, { nm: 'sitzen', k: K1('k_oh', KG) }),
+    E(S(21), 'vorraum', P('vorraum', 0.12, 1.42, 2.9), P('vorraum', 0.06, 1.4, 2.55), P('vorraum', 0.02, 1.3, 0), P('vorraum', 0.02, 1.32, 0), 60, { k: K1('k_klemm', KV) }),
+    E(W(21, 'bis'), 'vorraum', P('vorraum', -0.05, 1.46, 1.85), P('vorraum', -0.08, 1.46, 1.65), P('vorraum', -0.16, 1.44, 0), P('vorraum', -0.16, 1.45, 0), 58, { k: K1('k_klemm', KV), wisch: 0 }),
 
     E(S(22), 'wagen', ...VOR(1.9), 54, { nm: 'sitzen', k: K1('k_traurig', KG) }),
-    E(W(22, 'dich'), 'wagen', ...VOR(1.35), 50, { nm: 'sitzen', k: K1('k_bitte', KG) }),
-    E(S(23), 'wagen', ...VOR(1.15), 50, { nm: 'sitzen', k: K1('k_hoff', KG) }),
+    E(W(22, 'dich'), 'wagen', ...VOR(1.35), 50, { nm: 'sitzen', k: K1('k_bitte', KG), wisch: 0 }),
+    E(S(23), 'wagen', ...VOR(1.15), 50, { nm: 'sitzen', k: K1('k_hoff', KG), wisch: 0 }),
     E(S(24), 'wagen', ...VOR(1.7), 54, { nm: 'sitzen', k: K1('k_oh', KG), mein: 1 }),
-    E(S(25), 'wagen', ...VOR(1.4, 0.16), 54, { nm: 'sitzen', k: K1('k_zahl', KG), arm: 'greif' }),
-    E(S(26), 'wagen', ...VOR(1.55, 0.14), 54, { nm: 'sitzen', k: K1('k_leer', KG), arm: 'zwei' }),
-    E(W(26, 'Euro'), 'wagen', wg(0.46, 0.94, 2.1), wg(0.38, 0.98, 1.95), wg(0.17, 1.38, 0.9), wg(0.17, 1.4, 0.9), 56, { nm: 'sitzen', k: K1('k_leer', KG) }),
+    E(S(25), 'wagen', ...VOR(1.5, 0.24), 56, { nm: 'sitzen', k: K1('k_zahl', KG), arm: 'greif', wisch: 0 }),
+    E(S(26), 'wagen', ...VOR(1.55, 0.2), 56, { nm: 'sitzen', k: K1('k_leer', KG), arm: 'zwei' }),
+    E(W(26, 'Euro'), 'wagen', wg(0.46, 0.94, 2.1), wg(0.38, 0.98, 1.95), wg(0.2, 1.38, 0.9), wg(0.2, 1.4, 0.9), 64, { nm: 'sitzen', k: K1('k_leer', KG), wisch: 0 }),
     E(S(27), 'wagen', wg(0.35, 1.7, 2.7), wg(0.25, 1.65, 2.45), wg(0, 1.0, 0.3), wg(0, 1.02, 0.3), 62, { nm: 'sitzen', k: K1('k_oh', KG), wisch: 0 }),
     nah(S(28), 'wagen', KD, -0.35, { nm: 'schluss', k: K1('k_leer_sitz', KD), h: 1.36, d: 1.45, dx: 0.12, fov: 54, arm: 'zwei' }),
-    nah(W(28, 'dir'), 'wagen', KD, -0.1, { nm: 'schluss', k: K1('k_leer_sitz', KD), h: 1.42, d: 1.1, fov: 54, dx: 0.15, arm: 'zwei' }),
+    nah(W(28, 'dir'), 'wagen', KD, -0.1, { nm: 'schluss', k: K1('k_leer_sitz', KD), h: 1.42, d: 1.2, fov: 56, dx: 0.2, arm: 'zwei', wisch: 0 }),
     E(W(28, 'schuldet'), 'wagen', ...TOT, { nm: 'schluss', k: K1('k_leer_sitz', KD), arm: 'zwei' }),
   ].sort((a, b) => a.ab - b.ab);
 
   const T = { frei: W(18, 'frei'), sturm: S(19) + 0.1, hundert: wt(13, 'hundert'), zwei: S(24), auf: W(8, 'er'), setz: W(10, 'Freund'), h815: S(17) + 0.3, h800: S(6) + 0.3, taps: [wt(5, 'reserviert'), wt(5, 'fünf') - 0.15] };
+  const BX = D.becher.position.x;
   const neu = (z, key, wert, t2) => { if (z[key] !== wert) { z[key] = wert; t2.userData.neu(); } };
   const haltAn = (m, ziel, px, py, gr, dreh = 0) => { m.quaternion.copy(cam.quaternion); m.rotateZ(dreh); m.scale.setScalar(gr); const k0 = 0.5 / FIG_EINHEITEN * gr; m.position.copy(ziel).sub(V(px * k0, -py * k0, 0).applyQuaternion(m.quaternion)); };
   const sitzOrt = (i, dz = 0.06) => wg(PLATZ[i][0], SY, PLATZ[i][1] + dz);
@@ -385,7 +396,7 @@ export function start(tl, SZ, gesamt) {
     const blick = s.lv.clone().lerp(s.lb, k);
     let w = 0; const nahF = Math.min(1, cam.position.distanceTo(blick));
     if (s.wisch) { const q = clamp((t - a0) / 0.2); blick.add(V(-(1 - raus(q)) * 0.5 * nahF, 0, 0).applyAxisAngle(V(0, 1, 0), Math.atan2(cam.position.x - blick.x, cam.position.z - blick.z))); w = (1 - q) * 0.05; }
-    if (naechste) { const q = clamp((a1 - t) / 0.1); if (q < 1) w = Math.max(w, (1 - q) * 0.05); }
+    if (naechste?.wisch) { const q = clamp((a1 - t) / 0.1); if (q < 1) w = Math.max(w, (1 - q) * 0.05); }
     const n = (f, o = 0) => Math.sin(t * f + o) * Math.sin(t * f * 0.37 + 1.3 + o);
     const faehrt = set === 'steig' ? 0 : Math.sin(t * 15) * 0.0016; // Zug ruckelt leise
     cam.position.add(V(n(1.3) * 0.012 * nahF, n(1.7, 2) * 0.012 * nahF + faehrt, 0));
@@ -441,16 +452,12 @@ export function start(tl, SZ, gesamt) {
         if (ab > 0) { g.position.set(o.x + Math.sin(i * 2.7) * 0.9 * ab, o.y + 1.5 * ab - 2.2 * ab * ab, o.z + 1.4 * ab); g.rotation.set(ab * (7 + i), ab * 5, ab * (6 - i)); g.scale.setScalar(1.15); }
         else { g.position.copy(o); g.rotation.set(0, 0, Math.sin(t * 3 + i * 1.3) * 0.04); const pl = nm === 'plaetze' || (nm === 'lieg' && t >= S(1)) ? Math.max(0, Math.sin((t - a0) * 9 - i * 0.7)) * 0.16 : 0; g.scale.setScalar(1 + pl); }
       });
+      D.laptop.visible = t >= T.sturm; D.becher.position.x = t >= T.sturm ? -0.42 : BX;
       D.ruck.visible = t >= T.setz && nm !== 'hinsetz' && nm !== 'schluss';
       neu(zAnz, 'zeit', uhrzeit(t), anzTex); D.anz.visible = nm === 'anz' || s.cv === TOT[0]; // sonst hängt sie hinter den Untertiteln
       D.anz.scale.setScalar(nm === 'anz' ? 1 + Math.max(0, Math.sin(t * 8)) * 0.05 : 1);
       // Tischsachen
       D.becher.visible = !(s.k && s.k[0][0].startsWith('k_kaffee'));
-      const tq = t - W(5, 'für');
-      D.quitt.forEach((m, i) => {
-        if (nm === 'fuchtel') { m.visible = true; const li = i % 2 ? 1 : -1, a = (Math.floor(i / 2) - 1.5) * 0.3 + Math.sin(t * 12 + li) * 0.16; m.position.copy(plus(KG, li * 0.235 + Math.sin(a) * 0.12, 1.42 + Math.cos(a) * 0.12, 0.05 + i * 0.004)); m.rotation.set(0, 0, -a); return; }
-        m.visible = nm === 'quitt' || (t >= S(8) && t < S(9)); if (!m.visible) return;
-        const q = raus((tq - i * 0.1) / 0.45), z = plus(TI, -0.3 + (i % 4) * 0.17, 0.003 + i * 0.001, i < 4 ? -0.12 : 0.1); m.position.copy(plus(z, Math.sin(i * 3) * 0.3 * (1 - q), 0.6 * (1 - q), 0)); m.rotation.set(-Math.PI / 2 + (1 - q) * 1.4, (1 - q) * 0.9, Math.sin(i * 4.1) * 0.22 + (1 - q) * 2); });
       D.stapel.forEach((m) => { m.visible = false; }); D.flieg.forEach((m) => { m.visible = false; });
       // Pappschild: steht ab „verkauft“ auf dem Tisch, er hält es bei „hundert“ hoch, am Ende du (mein)
       const ns = t >= T.zwei ? '200' : t >= T.hundert ? '100' : '30'; neu(schild, 'n', ns, schildTex);
@@ -460,15 +467,19 @@ export function start(tl, SZ, gesamt) {
       if (auftisch) { const q = backOut((t - T.auf) / 0.3); D.schild.position.set(-0.86, 0.905, 1.2); D.schild.rotation.set(-0.12 - (1 - q) * 1.4, 0.05, 0.02); }
       if (s.schild) { D.schild.position.copy(plus(KG, 0, 0.93 + Math.sin(t * 3) * 0.008, 0.26)); D.schild.rotation.set(-0.05, 0, Math.sin(t * 2.4) * 0.05); }
       if (s.mein) { const q = backOut((t - a0) / 0.28); D.schild.position.copy(cam.localToWorld(V(0, -0.42 + q * 0.26, -0.8))); D.schild.quaternion.copy(cam.quaternion); D.schild.rotateZ(Math.sin(t * 5) * 0.03); D.schild.scale.setScalar(0.72); }
-      // Handy mit Sitzplan
-      D.handy.visible = nm === 'handy';
-      if (D.handy.visible) { neu(plan, 'n', Math.round(clamp((t - T.taps[0]) / (T.taps[1] - T.taps[0])) * 8), planTex); D.handy.position.copy(plus(TI, 0.32, 0.36, -0.2)); D.handy.rotation.set(-0.12, Math.sin(t * 1.5) * 0.06, 0.03); }
       // Armbanduhr: springt bei „Viertel nach acht“ von :14 auf :15
       D.armUhr.visible = nm === 'uhr';
       if (D.armUhr.visible) { D.armUhr.position.copy(wg(0, 1.22, 1.3)); D.armUhr.rotation.set(-0.1, 0, -0.12 + Math.sin(t * 1.8) * 0.02); const spr = backOut((t - T.h815) / 0.16), m = t < T.h815 ? 14 : 14 + spr; D.uhrA.userData.stelle(m, t < T.h815 ? Math.min(59, 57 + Math.floor((t - W(16, 'Uhr')) * 1.8)) : Math.floor((t - T.h815) * 2)); }
     }
-    if (set === 'steig') { D.uhrS.userData.stelle(t < T.h800 ? -1 : -1 + backOut((t - T.h800) / 0.16), t < T.h800 ? 57 + Math.floor((t - S(6)) * 8) : 0); const q = nm === 'ab' ? Math.max(0, t - a0) : 0; D.zug.position.x = q * q * 1.3 + q * 0.4; [m0(0), m0(1)].forEach((m, i) => { zeigeFigur(m, i ? 'm5_staun' : 'm2_staun', P('steig', i ? 0.62 : -0.62, 0, 0.35 + i * 0.25), cam, { zeit: t + i }); m.visible = nm === 'ab'; grau(m); }); D.zugK.forEach((p, i) => { zeigeFigur(menge[i], `m${i % 5 + 1}_kopf`, P('steig', p.x + D.zug.position.x, p.y, p.z), cam, { zeit: t * 1.5 + i }); grau(menge[i], 0.8); }); }
-    if (set === 'vorraum') [[0, 'm1_boese', -0.95, -0.25], [1, 'm4_boese', 0.75, -0.2]].forEach(([i, nn, x, z]) => { zeigeFigur(extra[i], nn, P('vorraum', x, 0, z), cam, { zeit: t + i * 2 }); grau(extra[i]); });
+      const tq = t - W(5, 'für');
+      D.quitt.forEach((m, i) => {
+        if (nm === 'fuchtel') { m.visible = true; const li = i % 2 ? 1 : -1, a = (Math.floor(i / 2) - 1.5) * 0.3 + Math.sin(t * 12 + li) * 0.16; m.position.copy(plus(KSt, li * 0.235 + Math.sin(a) * 0.12, 1.42 + Math.cos(a) * 0.12, 0.05 + i * 0.004)); m.rotation.set(0, 0, -a); return; }
+        m.visible = set === 'wagen' && t >= S(8) && t < S(9); if (!m.visible) return;
+        const q = raus((tq - i * 0.1) / 0.45), z = plus(TI, -0.3 + (i % 4) * 0.17, 0.003 + i * 0.001, i < 4 ? -0.12 : 0.1); m.position.copy(plus(z, Math.sin(i * 3) * 0.3 * (1 - q), 0.6 * (1 - q), 0)); m.rotation.set(-Math.PI / 2 + (1 - q) * 1.4, (1 - q) * 0.9, Math.sin(i * 4.1) * 0.22 + (1 - q) * 2); });
+      // Handy mit Sitzplan
+      D.handy.visible = nm === 'handy';
+      if (D.handy.visible) { neu(plan, 'n', Math.round(clamp((t - T.taps[0]) / (T.taps[1] - T.taps[0])) * 8), planTex); D.handy.position.copy(HST); D.handy.rotation.set(-0.12, Math.sin(t * 1.5) * 0.06, 0.03); }
+    if (set === 'steig') { D.uhrS.userData.stelle(t < T.h800 ? -1 : -1 + backOut((t - T.h800) / 0.16), t < T.h800 ? 57 + Math.floor((t - S(6)) * 8) : 0); const q = nm === 'ab' ? Math.max(0, t - a0) : 0; D.zug.position.x = q * q * 1.3 + q * 0.4; [m0(0), m0(1)].forEach((m, i) => { zeigeFigur(m, i ? 'm5_staun' : 'm2_staun', P('steig', i ? 0.62 : -0.62, 0, 0.35 + i * 0.25), cam, { zeit: t + i }); m.visible = nm === 'ab'; grau(m); }); D.zugK.forEach((p, i) => { zeigeFigur(menge[i], i === 3 && nm === 'ab' ? 'k_kopf' : `m${i % 5 + 1}_kopf`, P('steig', p.x + D.zug.position.x, p.y, p.z), cam, { zeit: t * 1.5 + i }); grau(menge[i], 0.8); }); }
 
     // Hände: tippt im Sitzplan, tippt auf die Karte
     hand.visible = !!s.hand;

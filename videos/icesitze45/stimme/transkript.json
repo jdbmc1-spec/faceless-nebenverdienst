@@ -1,5 +1,5 @@
 {
- "text": "Dein Kumpel sitzt im ICE auf 8 Plätzen. Um Viertel nach acht zahlt er 200 Euro. Für einen davon. Warum? So läuft sein Geschäft. Er reserviert acht Plätze für je 5,50 Euro. 8 Uhr, Abfahrt. Alle anderen stehen. Jetzt verkauft er jeden Platz für 30. Sogar du zahlst. Sein bester Freund. Eine Oma bietet 30, ein Anzugträger 80. Dein Kumpel steht auf. Wer bietet 100? Da kommt die Schaffnerin. Alles reserviert, grinst er. Sie schaut auf die Uhr. Viertel nach acht. Jetzt sind sie frei. Deutschlandcheck. Nach 15 Minuten verfällt jeder Lehre Platz. Alle sitzen. Er steht bis München. Er schaut dich an. Klar, sagst du. 200. Er zahlt. Macht 214 Euro Verlust. Flopp. Markier den, der dir Geld schuldet.",
+ "text": "Dein Kumpel sitzt im ICE. Auf 8 Plätzen. Um Viertel nach acht zahlt er 200 Euro. Für einen davon. Warum? So läuft sein Geschäft. Er reserviert acht Plätze für je 5,50 Euro. 8 Uhr, Abfahrt. Alle anderen stehen. Jetzt verkauft er jeden Platz für 30. Sogar du zahlst. Sein bester Freund. Eine Oma bietet 30, ein Anzugträger 80. Dein Kumpel steht auf. Wer bietet 100? Da kommt die Schaffnerin. Alles reserviert, grinst er. Sie schaut auf die Uhr. Viertel nach acht. Jetzt sind sie frei. Deutschlandcheck. Nach 15 Minuten verfällt jeder leere Platz. Alle sitzen. Er steht bis München. Er schaut dich an. Klar, sagst du. 200. Er zahlt, macht 214 Euro Verlust. Flopp. Markier den, der dir Geld schuldet.",
  "words": [
   {
    "type": "word",
@@ -27,699 +27,699 @@
   },
   {
    "type": "word",
-   "text": "ICE",
+   "text": "ICE.",
    "start": 1.12,
    "end": 1.76
   },
   {
    "type": "word",
-   "text": "auf",
-   "start": 2.08,
+   "text": "Auf",
+   "start": 2.0,
    "end": 2.32
   },
   {
    "type": "word",
    "text": "8",
    "start": 2.32,
-   "end": 2.72
+   "end": 2.64
   },
   {
    "type": "word",
    "text": "Plätzen.",
-   "start": 2.72,
-   "end": 3.36
+   "start": 2.64,
+   "end": 3.2
   },
   {
    "type": "word",
    "text": "Um",
-   "start": 3.44,
-   "end": 3.68
+   "start": 3.28,
+   "end": 3.52
   },
   {
    "type": "word",
    "text": "Viertel",
-   "start": 3.68,
-   "end": 4.16
+   "start": 3.52,
+   "end": 3.92
   },
   {
    "type": "word",
    "text": "nach",
-   "start": 4.16,
-   "end": 4.32
+   "start": 3.92,
+   "end": 4.08
   },
   {
    "type": "word",
    "text": "acht",
-   "start": 4.32,
-   "end": 4.56
+   "start": 4.08,
+   "end": 4.32
   },
   {
    "type": "word",
    "text": "zahlt",
-   "start": 4.56,
-   "end": 4.88
+   "start": 4.32,
+   "end": 4.64
   },
   {
    "type": "word",
    "text": "er",
-   "start": 4.88,
-   "end": 5.04
+   "start": 4.64,
+   "end": 4.8
   },
   {
    "type": "word",
    "text": "200",
-   "start": 5.04,
-   "end": 5.68
+   "start": 4.8,
+   "end": 5.36
   },
   {
    "type": "word",
    "text": "Euro.",
-   "start": 5.68,
-   "end": 5.92
+   "start": 5.36,
+   "end": 5.6
   },
   {
    "type": "word",
    "text": "Für",
-   "start": 6.16,
-   "end": 6.48
+   "start": 5.84,
+   "end": 6.16
   },
   {
    "type": "word",
    "text": "einen",
-   "start": 6.48,
-   "end": 6.72
+   "start": 6.16,
+   "end": 6.4
   },
   {
    "type": "word",
    "text": "davon.",
-   "start": 6.8,
-   "end": 7.28
+   "start": 6.4,
+   "end": 6.8
   },
   {
    "type": "word",
    "text": "Warum?",
-   "start": 7.36,
-   "end": 7.84
+   "start": 6.88,
+   "end": 7.28
   },
   {
    "type": "word",
    "text": "So",
-   "start": 8.0,
-   "end": 8.24
+   "start": 7.36,
+   "end": 7.6
   },
   {
    "type": "word",
    "text": "läuft",
-   "start": 8.24,
-   "end": 8.64
+   "start": 7.6,
+   "end": 7.92
   },
   {
    "type": "word",
    "text": "sein",
+   "start": 7.92,
+   "end": 8.16
+  },
+  {
+   "type": "word",
+   "text": "Geschäft.",
+   "start": 8.16,
+   "end": 8.64
+  },
+  {
+   "type": "word",
+   "text": "Er",
    "start": 8.64,
    "end": 8.8
   },
   {
    "type": "word",
-   "text": "Geschäft.",
-   "start": 8.8,
-   "end": 9.28
-  },
-  {
-   "type": "word",
-   "text": "Er",
-   "start": 9.36,
-   "end": 9.52
-  },
-  {
-   "type": "word",
    "text": "reserviert",
-   "start": 9.52,
-   "end": 10.08
+   "start": 8.8,
+   "end": 9.36
   },
   {
    "type": "word",
    "text": "acht",
-   "start": 10.08,
-   "end": 10.32
+   "start": 9.36,
+   "end": 9.6
   },
   {
    "type": "word",
    "text": "Plätze",
-   "start": 10.32,
-   "end": 10.72
+   "start": 9.6,
+   "end": 10.0
   },
   {
    "type": "word",
    "text": "für",
-   "start": 10.72,
-   "end": 10.88
+   "start": 10.0,
+   "end": 10.24
   },
   {
    "type": "word",
    "text": "je",
-   "start": 10.88,
-   "end": 11.12
+   "start": 10.24,
+   "end": 10.48
   },
   {
    "type": "word",
    "text": "5,50",
-   "start": 11.12,
-   "end": 12.0
+   "start": 10.48,
+   "end": 11.28
   },
   {
    "type": "word",
    "text": "Euro.",
-   "start": 12.0,
-   "end": 12.24
+   "start": 11.28,
+   "end": 11.52
   },
   {
    "type": "word",
    "text": "8",
-   "start": 12.4,
-   "end": 12.72
+   "start": 11.6,
+   "end": 11.92
   },
   {
    "type": "word",
    "text": "Uhr,",
-   "start": 12.72,
-   "end": 13.04
+   "start": 11.92,
+   "end": 12.32
   },
   {
    "type": "word",
    "text": "Abfahrt.",
-   "start": 13.12,
-   "end": 13.76
+   "start": 12.32,
+   "end": 12.96
   },
   {
    "type": "word",
    "text": "Alle",
-   "start": 13.84,
-   "end": 14.08
+   "start": 13.04,
+   "end": 13.36
   },
   {
    "type": "word",
    "text": "anderen",
-   "start": 14.08,
-   "end": 14.32
+   "start": 13.36,
+   "end": 13.6
   },
   {
    "type": "word",
    "text": "stehen.",
-   "start": 14.56,
-   "end": 15.04
+   "start": 13.76,
+   "end": 14.24
   },
   {
    "type": "word",
    "text": "Jetzt",
-   "start": 15.2,
-   "end": 15.44
+   "start": 14.32,
+   "end": 14.64
   },
   {
    "type": "word",
    "text": "verkauft",
-   "start": 15.44,
-   "end": 16.0
+   "start": 14.64,
+   "end": 15.12
   },
   {
    "type": "word",
    "text": "er",
-   "start": 16.0,
-   "end": 16.16
+   "start": 15.12,
+   "end": 15.28
   },
   {
    "type": "word",
    "text": "jeden",
-   "start": 16.16,
-   "end": 16.4
+   "start": 15.28,
+   "end": 15.52
   },
   {
    "type": "word",
    "text": "Platz",
-   "start": 16.4,
-   "end": 16.72
+   "start": 15.6,
+   "end": 15.92
   },
   {
    "type": "word",
    "text": "für",
-   "start": 16.72,
-   "end": 16.88
+   "start": 15.92,
+   "end": 16.08
   },
   {
    "type": "word",
    "text": "30.",
-   "start": 16.88,
-   "end": 17.36
+   "start": 16.08,
+   "end": 16.56
   },
   {
    "type": "word",
    "text": "Sogar",
-   "start": 17.6,
-   "end": 18.08
+   "start": 16.8,
+   "end": 17.2
   },
   {
    "type": "word",
    "text": "du",
-   "start": 18.08,
-   "end": 18.32
+   "start": 17.2,
+   "end": 17.44
   },
   {
    "type": "word",
    "text": "zahlst.",
-   "start": 18.32,
-   "end": 18.88
+   "start": 17.44,
+   "end": 18.0
   },
   {
    "type": "word",
    "text": "Sein",
-   "start": 18.96,
-   "end": 19.28
+   "start": 18.16,
+   "end": 18.48
   },
   {
    "type": "word",
    "text": "bester",
-   "start": 19.28,
-   "end": 19.68
+   "start": 18.48,
+   "end": 18.88
   },
   {
    "type": "word",
    "text": "Freund.",
-   "start": 19.68,
-   "end": 20.16
+   "start": 18.88,
+   "end": 19.28
   },
   {
    "type": "word",
    "text": "Eine",
-   "start": 20.32,
-   "end": 20.64
+   "start": 19.36,
+   "end": 19.6
   },
   {
    "type": "word",
    "text": "Oma",
-   "start": 20.64,
-   "end": 21.04
+   "start": 19.6,
+   "end": 20.0
   },
   {
    "type": "word",
    "text": "bietet",
-   "start": 21.04,
-   "end": 21.36
+   "start": 20.0,
+   "end": 20.32
   },
   {
    "type": "word",
    "text": "30,",
-   "start": 21.36,
-   "end": 21.76
+   "start": 20.32,
+   "end": 20.72
   },
   {
    "type": "word",
    "text": "ein",
-   "start": 21.92,
-   "end": 22.16
+   "start": 20.88,
+   "end": 21.12
   },
   {
    "type": "word",
    "text": "Anzugträger",
-   "start": 22.16,
-   "end": 23.04
+   "start": 21.12,
+   "end": 22.0
   },
   {
    "type": "word",
    "text": "80.",
-   "start": 23.04,
-   "end": 23.44
+   "start": 22.0,
+   "end": 22.4
   },
   {
    "type": "word",
    "text": "Dein",
-   "start": 23.6,
-   "end": 23.84
+   "start": 22.48,
+   "end": 22.72
   },
   {
    "type": "word",
    "text": "Kumpel",
-   "start": 23.84,
-   "end": 24.24
+   "start": 22.72,
+   "end": 23.12
   },
   {
    "type": "word",
    "text": "steht",
-   "start": 24.24,
-   "end": 24.48
+   "start": 23.12,
+   "end": 23.36
   },
   {
    "type": "word",
    "text": "auf.",
-   "start": 24.48,
-   "end": 24.72
+   "start": 23.36,
+   "end": 23.6
   },
   {
    "type": "word",
    "text": "Wer",
-   "start": 24.88,
-   "end": 25.12
+   "start": 23.76,
+   "end": 24.0
   },
   {
    "type": "word",
    "text": "bietet",
-   "start": 25.12,
-   "end": 25.52
+   "start": 24.0,
+   "end": 24.32
   },
   {
    "type": "word",
    "text": "100?",
-   "start": 25.52,
-   "end": 25.92
+   "start": 24.32,
+   "end": 24.72
   },
   {
    "type": "word",
    "text": "Da",
-   "start": 26.08,
-   "end": 26.24
+   "start": 24.88,
+   "end": 25.04
   },
   {
    "type": "word",
    "text": "kommt",
-   "start": 26.24,
-   "end": 26.4
+   "start": 25.04,
+   "end": 25.2
   },
   {
    "type": "word",
    "text": "die",
-   "start": 26.4,
-   "end": 26.48
+   "start": 25.2,
+   "end": 25.28
   },
   {
    "type": "word",
    "text": "Schaffnerin.",
-   "start": 26.48,
-   "end": 27.2
+   "start": 25.28,
+   "end": 26.0
   },
   {
    "type": "word",
    "text": "Alles",
-   "start": 27.28,
-   "end": 27.68
+   "start": 26.0,
+   "end": 26.32
   },
   {
    "type": "word",
    "text": "reserviert,",
-   "start": 27.68,
-   "end": 28.24
+   "start": 26.32,
+   "end": 26.96
   },
   {
    "type": "word",
    "text": "grinst",
-   "start": 28.32,
-   "end": 28.72
+   "start": 27.04,
+   "end": 27.44
   },
   {
    "type": "word",
    "text": "er.",
-   "start": 28.8,
-   "end": 29.04
+   "start": 27.52,
+   "end": 27.76
   },
   {
    "type": "word",
    "text": "Sie",
-   "start": 29.2,
-   "end": 29.36
+   "start": 27.76,
+   "end": 27.92
   },
   {
    "type": "word",
    "text": "schaut",
-   "start": 29.36,
-   "end": 29.68
+   "start": 27.92,
+   "end": 28.24
   },
   {
    "type": "word",
    "text": "auf",
-   "start": 29.68,
-   "end": 29.84
+   "start": 28.24,
+   "end": 28.32
   },
   {
    "type": "word",
    "text": "die",
-   "start": 29.84,
-   "end": 29.92
+   "start": 28.32,
+   "end": 28.48
   },
   {
    "type": "word",
    "text": "Uhr.",
-   "start": 29.92,
-   "end": 30.32
+   "start": 28.48,
+   "end": 28.8
   },
   {
    "type": "word",
    "text": "Viertel",
-   "start": 30.4,
-   "end": 30.88
+   "start": 28.88,
+   "end": 29.28
   },
   {
    "type": "word",
    "text": "nach",
-   "start": 30.88,
-   "end": 31.04
+   "start": 29.28,
+   "end": 29.52
   },
   {
    "type": "word",
    "text": "acht.",
-   "start": 31.04,
-   "end": 31.36
+   "start": 29.52,
+   "end": 29.84
   },
   {
    "type": "word",
    "text": "Jetzt",
-   "start": 31.6,
-   "end": 32.0
+   "start": 30.0,
+   "end": 30.32
   },
   {
    "type": "word",
    "text": "sind",
-   "start": 32.0,
-   "end": 32.24
+   "start": 30.32,
+   "end": 30.56
   },
   {
    "type": "word",
    "text": "sie",
-   "start": 32.24,
-   "end": 32.4
+   "start": 30.56,
+   "end": 30.72
   },
   {
    "type": "word",
    "text": "frei.",
-   "start": 32.4,
-   "end": 32.8
+   "start": 30.72,
+   "end": 31.04
   },
   {
    "type": "word",
    "text": "Deutschlandcheck.",
-   "start": 32.96,
-   "end": 33.92
+   "start": 31.2,
+   "end": 32.08
   },
   {
    "type": "word",
    "text": "Nach",
-   "start": 34.0,
-   "end": 34.16
+   "start": 32.16,
+   "end": 32.32
   },
   {
    "type": "word",
    "text": "15",
-   "start": 34.16,
-   "end": 34.56
+   "start": 32.32,
+   "end": 32.8
   },
   {
    "type": "word",
    "text": "Minuten",
-   "start": 34.56,
-   "end": 34.88
+   "start": 32.8,
+   "end": 33.12
   },
   {
    "type": "word",
    "text": "verfällt",
-   "start": 34.88,
-   "end": 35.36
+   "start": 33.12,
+   "end": 33.6
   },
   {
    "type": "word",
    "text": "jeder",
-   "start": 35.36,
-   "end": 35.68
+   "start": 33.6,
+   "end": 33.84
   },
   {
    "type": "word",
-   "text": "Lehre",
-   "start": 35.68,
-   "end": 36.08
+   "text": "leere",
+   "start": 33.84,
+   "end": 34.24
   },
   {
    "type": "word",
    "text": "Platz.",
-   "start": 36.08,
-   "end": 36.48
+   "start": 34.32,
+   "end": 34.72
   },
   {
    "type": "word",
    "text": "Alle",
-   "start": 36.56,
-   "end": 36.88
+   "start": 34.8,
+   "end": 35.04
   },
   {
    "type": "word",
    "text": "sitzen.",
-   "start": 36.88,
-   "end": 37.36
+   "start": 35.04,
+   "end": 35.52
   },
   {
    "type": "word",
    "text": "Er",
+   "start": 35.68,
+   "end": 35.92
+  },
+  {
+   "type": "word",
+   "text": "steht",
+   "start": 35.92,
+   "end": 36.24
+  },
+  {
+   "type": "word",
+   "text": "bis",
+   "start": 36.24,
+   "end": 36.48
+  },
+  {
+   "type": "word",
+   "text": "München.",
+   "start": 36.48,
+   "end": 36.96
+  },
+  {
+   "type": "word",
+   "text": "Er",
+   "start": 36.96,
+   "end": 37.12
+  },
+  {
+   "type": "word",
+   "text": "schaut",
+   "start": 37.12,
+   "end": 37.36
+  },
+  {
+   "type": "word",
+   "text": "dich",
+   "start": 37.36,
+   "end": 37.52
+  },
+  {
+   "type": "word",
+   "text": "an.",
    "start": 37.52,
    "end": 37.76
   },
   {
    "type": "word",
-   "text": "steht",
-   "start": 37.76,
-   "end": 38.08
-  },
-  {
-   "type": "word",
-   "text": "bis",
-   "start": 38.08,
-   "end": 38.32
-  },
-  {
-   "type": "word",
-   "text": "München.",
-   "start": 38.32,
-   "end": 38.8
-  },
-  {
-   "type": "word",
-   "text": "Er",
-   "start": 38.88,
-   "end": 39.04
-  },
-  {
-   "type": "word",
-   "text": "schaut",
-   "start": 39.04,
-   "end": 39.36
-  },
-  {
-   "type": "word",
-   "text": "dich",
-   "start": 39.36,
-   "end": 39.6
-  },
-  {
-   "type": "word",
-   "text": "an.",
-   "start": 39.6,
-   "end": 39.84
-  },
-  {
-   "type": "word",
    "text": "Klar,",
-   "start": 40.0,
-   "end": 40.4
+   "start": 37.84,
+   "end": 38.24
   },
   {
    "type": "word",
    "text": "sagst",
-   "start": 40.56,
-   "end": 40.88
+   "start": 38.4,
+   "end": 38.72
   },
   {
    "type": "word",
    "text": "du.",
-   "start": 40.88,
-   "end": 41.12
+   "start": 38.72,
+   "end": 38.96
   },
   {
    "type": "word",
    "text": "200.",
-   "start": 41.36,
-   "end": 42.08
+   "start": 39.2,
+   "end": 39.92
   },
   {
    "type": "word",
    "text": "Er",
-   "start": 42.4,
-   "end": 42.64
+   "start": 40.16,
+   "end": 40.4
   },
   {
    "type": "word",
-   "text": "zahlt.",
-   "start": 42.72,
-   "end": 43.28
+   "text": "zahlt,",
+   "start": 40.4,
+   "end": 40.96
   },
   {
    "type": "word",
-   "text": "Macht",
-   "start": 43.36,
-   "end": 43.76
+   "text": "macht",
+   "start": 41.04,
+   "end": 41.44
   },
   {
    "type": "word",
    "text": "214",
-   "start": 43.76,
-   "end": 44.64
+   "start": 41.44,
+   "end": 42.32
   },
   {
    "type": "word",
    "text": "Euro",
-   "start": 44.72,
-   "end": 44.96
+   "start": 42.32,
+   "end": 42.56
   },
   {
    "type": "word",
    "text": "Verlust.",
-   "start": 44.96,
-   "end": 45.36
+   "start": 42.64,
+   "end": 43.04
   },
   {
    "type": "word",
    "text": "Flopp.",
-   "start": 45.6,
-   "end": 46.24
+   "start": 43.28,
+   "end": 43.84
   },
   {
    "type": "word",
    "text": "Markier",
-   "start": 46.32,
-   "end": 46.8
+   "start": 43.92,
+   "end": 44.32
   },
   {
    "type": "word",
    "text": "den,",
-   "start": 46.8,
-   "end": 47.04
+   "start": 44.32,
+   "end": 44.56
   },
   {
    "type": "word",
    "text": "der",
-   "start": 47.04,
-   "end": 47.2
+   "start": 44.56,
+   "end": 44.8
   },
   {
    "type": "word",
    "text": "dir",
-   "start": 47.2,
-   "end": 47.36
+   "start": 44.8,
+   "end": 44.96
   },
   {
    "type": "word",
    "text": "Geld",
-   "start": 47.36,
-   "end": 47.6
+   "start": 44.96,
+   "end": 45.2
   },
   {
    "type": "word",
    "text": "schuldet.",
-   "start": 47.6,
-   "end": 48.16
+   "start": 45.2,
+   "end": 45.68
   }
  ]
 }

@@ -27,6 +27,12 @@ Zeiten: gerechnet mit 2,74 Wörtern pro Sekunde (gemessen an der Stimme von Folg
 | 39,42-41,97 | Er zahlt. Macht zweihundertvierzehn Euro Verlust. Flop. | A: Die zwei Hunderter aus Sekunde 4, diesmal sieht man deine lila Hand zugreifen. B: Stempel FLOP kracht auf die Rechnung | Schnitt 39,43; Schnitt 40,19; Sound 41,47 | 44 − 30 + 200<br>= 214 € WEG |
 | 41,97-44,16 | Markier den, der dir Geld schuldet. | A: Er sitzt mit leerer Geldbörse auf deinem alten Platz, deine Hand hält die zwei Hunderter. B: Gleiche Kamera wie im ersten Bild, aus 8 von 8 Plätzen ist 1 von 8 geworden | Schnitt 41,98; Zoom 43,08 | 1 / 8 |
 
+## Fassung mit Stimme (25.12.2026, Wünsche des Nutzers)
+- Stimme von ihm (Stefan Rank, v4), Pausen auf 0,22 s gekürzt: 48,2 → 45,8 s. Text unverändert.
+- Neue Orte: „So läuft sein Geschäft … fünfzig“ spielt auf dem Bahnsteig, „Er steht bis München“ vor dem besetzten WC. Keine Rückblende.
+- Hintergrund-Gags: Urlaubsplakat mit erfundener Frau im Bikini (Bahnsteig: winkt, WC: lacht ihn aus), Laptop auf dem Tisch mit Dating-App „Deine Mutter, 47, 0 km weg“ (ab dem Sturm auf die Plätze).
+- 40 statt 61 Wischer. `drei.mjs` und `video.mjs` werden ab jetzt direkt bearbeitet.
+
 ## Frage und Antwort
 - **Frage (Sekunde 3 bis 7):** Um Viertel nach acht zahlt er 200 € für einen von seinen eigenen acht Plätzen. Warum?
 - **Antwort, Teil 1 (Wendung):** Leere Plätze verfallen nach 15 Minuten. Er war aufgestanden, um mehr Geld zu verlangen.
