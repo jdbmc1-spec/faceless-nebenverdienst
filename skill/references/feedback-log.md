@@ -272,3 +272,7 @@ Format je Eintrag:
 - Vermuteter Grund: Bei Folge 21 war die Auflösung nur eine Bahn-Regel (15 Minuten). Das ist eine Info, kein Gefühl, und gibt keinen Grund zu markieren.
 - Regel: 45 s (ca. 123 Wörter). Payoff = Tat zwischen dir und dem Kumpel, die Regel ist nur die Wendung davor. CTA neckt einen Freundestyp, den jeder kennt.
 - Antwort auf das Skript: „Ende: Markier den, der dir Geld schuldet. Ich habe noch lange keine 10k Follower, deswegen war das nie ein Thema. Ja, bau das Video.“ → Schlusssatz von ihm übernommen, Monetarisierung nicht mehr ansprechen.
+
+## 2026-12-25: Weniger Wischer, Hintergrund-Gags, Ortswechsel (Folge 21, stumme Fassung)
+- Feedback: Die Bildwechsel sind „sehr gut“, die Wischer aber „ein bisschen weniger, aber nicht zu viel weniger“. Es muss „noch mehr im Hintergrund passieren, was die Leute zum Kommentieren bringen kann“, gern sus. Dazu „ein paar Ortwechsel“. Zum Vorschlag „OnlyTrains“: „irgendwas mit Zügen, das bringt dir niemanden zu kommentieren“, lieber eine Frau. Rückblende ins Zimmer: „gibt keinen Sinn, du musst sofort wissen, um was es geht.“
+- Regel: Etwa zwei Drittel der Schnitte wischen (neue Person, neuer Ort), sonst harter Schnitt. Hintergrund-Gag = eine Person, die man kennt oder entdeckt, kein Wortspiel zum Thema. Keine echten Personen, keine Marken von Erwachsenenseiten. Orte wechseln nur, wenn die Geschichte in derselben Zeit weiterläuft, keine Rückblende.
