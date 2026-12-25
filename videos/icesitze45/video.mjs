@@ -122,6 +122,13 @@ export default (Z) => {
     drei: new URL('./drei.mjs', import.meta.url).pathname,
     teppich: 'spannung',
     nachlauf: 0.6,
+    titelbild: {
+      zeile1: '8 Plätze im ICE',
+      zeile2: '240 € pro Fahrt?',
+      strich: '240 €',
+      gross1: 116, gross2: 112,
+      bild: () => `<image href="szene.png" x="0" y="0" width="1080" height="1320"/>`,
+    },
     szenen: [
       { kapitel: 'DER ZUG', hook: true, text: 'Dein Kumpel sitzt im *ICE*.', bild: () => DEFS + hud('RESERVIERT', '8 / 8', 'alle für ihn', {}), toene: [{ name: 'gloeckchen', bei: 'Dein' }, { name: 'ding', bei: 'ICE' }] },
       { text: 'Auf *acht Plätzen*.', bild: () => DEFS + hud('RESERVIERT', '8 / 8', 'alle für ihn', {}), toene: [{ name: 'boom', bei: 'acht' }] },

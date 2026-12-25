@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "historyId": "3ac2f961-1a25-4fa0-bea8-8962d7468677",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "gsap.min.js": {
+      "hash": "92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb",
+      "content": "/root/.cache/hyperframes/history/3ac2f961-1a25-4fa0-bea8-8962d7468677/blobs/92/92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb"
+    },
+    "hyperframes.json": {
+      "hash": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+      "content": "/root/.cache/hyperframes/history/3ac2f961-1a25-4fa0-bea8-8962d7468677/blobs/ca/ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    },
+    "index.html": {
+      "hash": "34c161f9a590295916e81355331f0e16e9904d50722ab97eb157d5022c1d8b2c",
+      "content": "/root/.cache/hyperframes/history/3ac2f961-1a25-4fa0-bea8-8962d7468677/blobs/34/34c161f9a590295916e81355331f0e16e9904d50722ab97eb157d5022c1d8b2c"
+    },
+    "szene.png": {
+      "hash": "ed0b6a216a7adaf7acf8e6bacea05c363ca4db5361a326fd4095abbfdadc34d3",
+      "content": "/root/.cache/hyperframes/history/3ac2f961-1a25-4fa0-bea8-8962d7468677/blobs/ed/ed0b6a216a7adaf7acf8e6bacea05c363ca4db5361a326fd4095abbfdadc34d3"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": {
+      "revision": null,
+      "id": "bdabdd59-652c-4a1c-84eb-1ab5fae731dd-1"
+    },
+    "revisions": {},
+    "unversioned": [
+      {
+        "scope": "full",
+        "id": "bdabdd59-652c-4a1c-84eb-1ab5fae731dd-0",
+        "image": "/home/user/faceless-nebenverdienst/videos/icesitze45/titelbild/snap/frame-00-at-0.5s.png",
+        "time": 0.5,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798228773034,
+        "contentHash": "323803d438135c640f74ba641865cb46230315a5d17c0763e5f38ef4006c59a0",
+        "revision": null,
+        "inputFingerprint": "1041b4d148055c01cf632634aeb36c69cf6385a3cb0bc7506c61e7608c1ecd33",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "bdabdd59-652c-4a1c-84eb-1ab5fae731dd-1",
+        "image": "/home/user/faceless-nebenverdienst/videos/icesitze45/titelbild/snap/frame-01-at-0.95s.png",
+        "time": 0.95,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798228773034,
+        "contentHash": "323803d438135c640f74ba641865cb46230315a5d17c0763e5f38ef4006c59a0",
+        "revision": null,
+        "inputFingerprint": "1041b4d148055c01cf632634aeb36c69cf6385a3cb0bc7506c61e7608c1ecd33",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      }
+    ]
+  }
+}
