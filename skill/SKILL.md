@@ -230,6 +230,8 @@ Prüfen: Kontaktbögen ansehen (das erste Bild muss das Hook-Motiv schon zeigen,
 
 **Render-Dauer immer nennen:** Bei jedem Render dem Nutzer beim Start die ungefähre Dauer sagen, bei Zwischenständen die Restzeit. Rechnung: Bilder (Sekunden × 30) ÷ Bilder pro Minute; 3D mit `--workers 3` in der Cloud schaffte bei Folge 19 ca. 28/min, bei Folge 20 mit Ton nur 24/min (76 Minuten für 61,5 s). Deshalb 65 bis 80 Minuten für 60 s Video ansagen. Nach den ersten Minuten mit dem echten Tempo aus `render.log` nachrechnen und die Angabe korrigieren.
 
+**Lange 3D-Renders in Teilen (Folge 21, Container-Neustart bei 55 %):** `skill/scripts/render-teile.sh` rendert je 6 s einzeln und fügt sie zusammen. Nach einem Neustart denselben Befehl noch einmal starten.
+
 Lange Renders (Cloud, Folge 18): Hintergrundaufgaben enden nach 2 h, ein 3D-Render kann länger dauern (ca. 14 Bilder/min). Dann losgelöst starten: `HYPERFRAMES_RENDER_DETACHED=1 setsid nohup bash -c '…render…' >/dev/null 2>&1 </dev/null &`. Ohne die Variable bricht hyperframes ab, sobald ein Elternprozess endet („render_cancelled_parent_exited“).
 
 ### Fassung mit Ton (feste 5 Schritte, Feedback 2026-12-02)
