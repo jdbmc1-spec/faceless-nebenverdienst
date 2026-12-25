@@ -271,3 +271,4 @@ Format je Eintrag:
 - Feedback: „Ich würde gerne mal die Länge des Videos auf 45 Sekunden runterziehen … Dazu sind die Interaktionen noch sehr schlecht, da müssen wir vor allem ran. Die Hook im Video davor war gut. Nur dann der Payoff sehr schlecht.“
 - Vermuteter Grund: Bei Folge 21 war die Auflösung nur eine Bahn-Regel (15 Minuten). Das ist eine Info, kein Gefühl, und gibt keinen Grund zu markieren.
 - Regel: 45 s (ca. 123 Wörter). Payoff = Tat zwischen dir und dem Kumpel, die Regel ist nur die Wendung davor. CTA neckt einen Freundestyp, den jeder kennt.
+- Antwort auf das Skript: „Ende: Markier den, der dir Geld schuldet. Ich habe noch lange keine 10k Follower, deswegen war das nie ein Thema. Ja, bau das Video.“ → Schlusssatz von ihm übernommen, Monetarisierung nicht mehr ansprechen.

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-150 -290 300 730" width="600" height="1460"><g transform="translate(0 -112) rotate(4)"><g transform="rotate(-20)"><rect x="-84" y="-78" width="140" height="80" rx="6" fill="#79b77c" stroke="#2d2a3e" stroke-width="5"/><rect x="-73" y="-67" width="118" height="58" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="4"/><text x="-14" y="-22" text-anchor="middle" font-family="Inter, 'DejaVu Sans', sans-serif" font-weight="900" font-size="44" fill="#2d2a3e">100 €</text></g><g transform="rotate(2)"><rect x="-70" y="-50" width="140" height="80" rx="6" fill="#79b77c" stroke="#2d2a3e" stroke-width="5"/><rect x="-59" y="-39" width="118" height="58" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="4"/><text x="0" y="6" text-anchor="middle" font-family="Inter, 'DejaVu Sans', sans-serif" font-weight="900" font-size="44" fill="#2d2a3e">100 €</text></g></g><g><g transform="translate(0 0) rotate(0) scale(1)">
+<path d="M-62 420 L-58 40 C-58 10 -36 0 0 0 C36 0 58 10 58 40 L62 420 Z" fill="#7b4fd6" stroke="#2d2a3e" stroke-width="5" stroke-linejoin="round"/>
+<path d="M30 420 L32 40" stroke="#000" stroke-opacity=".15" stroke-width="22"/>
+<rect x="-50" y="-10" width="100" height="40" rx="14" fill="#7b4fd6" stroke="#2d2a3e" stroke-width="5"/>
+<g transform="translate(0 -6) rotate(180) scale(2.4)"><g transform="scale(1 1)"><path d="M-13 0 C-17 10 -18 22 -15 34 C-13 42 -6 46 2 46 C10 46 16 40 16 30 L16 6 C16 0 12 -2 8 -2 Z" fill="#b97a52" stroke="#2d2a3e" stroke-width="4" stroke-linejoin="round"/>
+<path d="M16 12 C24 12 28 18 24 26 C22 30 18 30 16 28" fill="#b97a52" stroke="#2d2a3e" stroke-width="4" stroke-linejoin="round"/>
+<path d="M-8 34 V43 M0 35 V46 M8 34 V44" stroke="#2d2a3e" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M-13 12 C-10 20 -10 28 -12 34" fill="none" stroke="#9c6240" stroke-width="4" stroke-linecap="round"/></g></g>
+</g></g></svg>

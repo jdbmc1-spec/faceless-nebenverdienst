@@ -1,15 +1,15 @@
 # Acht Plätze im ICE (Kurzfassung 45 Sekunden)
 
-Status: Folge 21, Kurzfassung zur Freigabe, noch nicht gebaut (Stand 25.12.2026). Die 62-Sekunden-Fassung steht in skript.md
+Status: Folge 21, Kurzfassung, vom Nutzer freigegeben am 25.12.2026 (Schlusssatz von ihm), stumm gebaut. Lange Fassung: videos/icesitze/skript.md
 Format: Geld
 Serie: Goldgrube oder Flop
 Kommentar-Anlass: Würdest du von deinem besten Freund dreißig Euro für einen Sitzplatz nehmen?
 Untertitel: oberes Drittel, weiß mit dunkler Kontur, gesprochenes Wort farbig, der ganze Hook steht ab Bild 0 da
 Hook-Note: 8, Widerspruch in 8 Wörtern und nach 3 Sekunden vorbei: Einer liegt auf acht Plätzen, alle anderen stehen, das Bild ist ohne Ton klar
 Halten-Note: 8, ab Sekunde 3 steht eine Zahl im Raum, die keinen Sinn ergibt: Er zahlt 200 € für einen Platz, der ihm schon gehört. Warum und an wen, kommt erst in den letzten 9 Sekunden. Risiko: Wer oft ICE fährt, kennt die 15-Minuten-Regel, aber nicht die Rache
-Caption: Markier den, der sogar von dir Geld nimmt. Er verkauft Sitzplätze im ICE, auch an seinen besten Freund. Geschichte erfunden, die Bahn-Regel ist echt. #Bahn #ICE #GoldgrubeOderFlop
+Caption: Markier den, der dir Geld schuldet. Er verkauft Sitzplätze im ICE, auch an seinen besten Freund. Geschichte erfunden, die Bahn-Regel ist echt. #Bahn #ICE #GoldgrubeOderFlop
 Quellen: stehen unten unter „Fakten“
-Zeiten: gerechnet mit 2,74 Wörtern pro Sekunde (gemessen an der Stimme von Folge 20), 123 Wörter, 44,89 Sekunden
+Zeiten: gerechnet mit 2,74 Wörtern pro Sekunde (gemessen an der Stimme von Folge 20), 121 Wörter, 44,16 Sekunden
 
 | Zeit | Sprechtext | Bild | Reiz | Text im Bild |
 |---|---|---|---|---|
@@ -25,7 +25,7 @@ Zeiten: gerechnet mit 2,74 Wörtern pro Sekunde (gemessen an der Stimme von Folg
 | 34,31-36,5 | Alle sitzen. Er steht bis München. | A: Gleiche Kamera wie im ersten Bild: Alle Plätze sind voll, er steht allein im Gang. B: Nah: Schweiß, verzogener Mund | Schnitt 34,32; Schnitt 35,19 | NOCH 5 STUNDEN |
 | 36,5-39,42 | [P] Er schaut dich an. „Klar“, sagst du. „Zweihundert.“ | A: Durch deine Augen: Er beugt sich zu dir herunter und faltet die Hände. B: Deine lila Arme halten sein eigenes Pappschild hoch: 30 € durchgestrichen, 200 € | Schnitt 36,51; Schnitt 37,67; Sound 38,7 | 30 €<br>200 € |
 | 39,42-41,97 | Er zahlt. Macht zweihundertvierzehn Euro Verlust. Flop. | A: Die zwei Hunderter aus Sekunde 4, diesmal sieht man deine lila Hand zugreifen. B: Stempel FLOP kracht auf die Rechnung | Schnitt 39,43; Schnitt 40,19; Sound 41,47 | 44 − 30 + 200<br>= 214 € WEG |
-| 41,97-44,89 | Markier den, der sogar von dir Geld nimmt. | Er liegt wieder wie im ersten Bild, aber nur noch auf einem Platz, eingequetscht zwischen Oma und Anzugträger. Du stehst daneben und zählst dein Geld | Schnitt 41,98; Zoom 43,44 | DU: +170 € |
+| 41,97-44,16 | Markier den, der dir Geld schuldet. | A: Er sitzt mit leerer Geldbörse auf deinem alten Platz, deine Hand hält die zwei Hunderter. B: Gleiche Kamera wie im ersten Bild, aus 8 von 8 Plätzen ist 1 von 8 geworden | Schnitt 41,98; Zoom 43,08 | 1 / 8 |
 
 ## Frage und Antwort
 - **Frage (Sekunde 3 bis 7):** Um Viertel nach acht zahlt er 200 € für einen von seinen eigenen acht Plätzen. Warum?
