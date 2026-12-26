@@ -112,7 +112,7 @@ export default (Z) => {
       { kapitel: 'DIE ADRESSE', text: 'Jetzt steht da: *eure*.', bild: leer, toene: [{ name: 'stempel', bei: 'eure' }] },
       { text: 'Es *klingelt*.', bild: leer, toene: [{ name: 'klingel', bei: 'klingelt' }] },
       { kapitel: 'DIE TÜR', text: '*Kunde eins* steht vor der Tür: euer *Chef*.', bild: () => DEFS + H('KUNDE 1', 'CHEF', 'ihr seid „krank“', 'h18'), anim: [pop('h18', 'Chef', 'fehler')], toene: [{ name: 'riser', bei: 'Kunde' }, { name: 'boom', bei: 'Chef' }] },
-      { text: 'Er zeigt auf *Bild sieben*.', bild: leer, toene: [{ name: 'pop', bei: 'zeigt' }, { name: 'scratch', bei: 'sieben' }] },
+      { text: 'Er zeigt auf *Bild sieben*.', bild: leer, toene: [{ name: 'pop', bei: 'zeigt' }, { name: 'scratch', bei: 'Bild' }] },
       { text: 'Dann auf *deine Füße*.', bild: leer, toene: [{ name: 'boom', bei: 'deine' }] },
       { kapitel: 'DER VERRAT', text: 'Dein Kumpel hat *deine* mitverkauft.', bild: () => DEFS + H('DEIN ANTEIL', '5 €', 'von 1.000 €', 'h21'), anim: [pop('h21', 'Dein', 'kasse', { versatz: 0.15 }), { id: 'h21', typ: 'weg', bei: 'hat', versatz: -0.05 }], toene: [{ name: 'boom', bei: 'deine' }] },
       { kapitel: 'DAS URTEIL', whoosh: false, text: '*Job* weg.', bild: leer, toene: [{ name: 'scratch', bei: 'Job' }] },

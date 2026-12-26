@@ -1,0 +1,725 @@
+{
+ "text": "Dein Kumpel verkauft Fußbilder. Du knippst. 5 Euro pro Bild. Kunde 1 schreibt, ich kenne dich. Nicht ihn. Dich. So läuft euer Geschäft. Er hält die Füße hin, du fotografierst fremde Zahlen. 10 Bilder 50 Euro. Mit Socke kostet extra. Einer will Füße im Nudelsalat 200 Euro. Freitag 1000 Euro. Montag meldet ihr euch beim Chefkrank. Und Kunde 1 kauft immer nur Bild 7. Deutschlandcheck. Wer im Netz verkauft, braucht ein Impressum mit echter Adresse. Sonst bis zu 50.000 Euro Bußgeld. Jetzt steht da eure. Es klingelt. Kunde 1 steht vor der Tür. Euer Chef. Er zeigt auf Bild 7. Dann auf deine Füße. Dein Kumpel hat deine mitverkauft. Job weg. Flop. Markier den, der dich für 5 Euro verkauft.",
+ "words": [
+  {
+   "type": "word",
+   "text": "Dein",
+   "start": 0.0,
+   "end": 0.24
+  },
+  {
+   "type": "word",
+   "text": "Kumpel",
+   "start": 0.24,
+   "end": 0.64
+  },
+  {
+   "type": "word",
+   "text": "verkauft",
+   "start": 0.64,
+   "end": 1.04
+  },
+  {
+   "type": "word",
+   "text": "Fußbilder.",
+   "start": 1.04,
+   "end": 1.68
+  },
+  {
+   "type": "word",
+   "text": "Du",
+   "start": 1.76,
+   "end": 1.92
+  },
+  {
+   "type": "word",
+   "text": "knippst.",
+   "start": 1.92,
+   "end": 2.48
+  },
+  {
+   "type": "word",
+   "text": "5",
+   "start": 2.56,
+   "end": 2.88
+  },
+  {
+   "type": "word",
+   "text": "Euro",
+   "start": 2.96,
+   "end": 3.2
+  },
+  {
+   "type": "word",
+   "text": "pro",
+   "start": 3.2,
+   "end": 3.36
+  },
+  {
+   "type": "word",
+   "text": "Bild.",
+   "start": 3.36,
+   "end": 3.68
+  },
+  {
+   "type": "word",
+   "text": "Kunde",
+   "start": 3.76,
+   "end": 4.08
+  },
+  {
+   "type": "word",
+   "text": "1",
+   "start": 4.08,
+   "end": 4.4
+  },
+  {
+   "type": "word",
+   "text": "schreibt,",
+   "start": 4.4,
+   "end": 4.88
+  },
+  {
+   "type": "word",
+   "text": "ich",
+   "start": 4.96,
+   "end": 5.12
+  },
+  {
+   "type": "word",
+   "text": "kenne",
+   "start": 5.12,
+   "end": 5.44
+  },
+  {
+   "type": "word",
+   "text": "dich.",
+   "start": 5.44,
+   "end": 5.84
+  },
+  {
+   "type": "word",
+   "text": "Nicht",
+   "start": 6.0,
+   "end": 6.4
+  },
+  {
+   "type": "word",
+   "text": "ihn.",
+   "start": 6.4,
+   "end": 6.64
+  },
+  {
+   "type": "word",
+   "text": "Dich.",
+   "start": 6.96,
+   "end": 7.36
+  },
+  {
+   "type": "word",
+   "text": "So",
+   "start": 7.52,
+   "end": 7.76
+  },
+  {
+   "type": "word",
+   "text": "läuft",
+   "start": 7.76,
+   "end": 8.08
+  },
+  {
+   "type": "word",
+   "text": "euer",
+   "start": 8.08,
+   "end": 8.32
+  },
+  {
+   "type": "word",
+   "text": "Geschäft.",
+   "start": 8.32,
+   "end": 8.8
+  },
+  {
+   "type": "word",
+   "text": "Er",
+   "start": 8.8,
+   "end": 8.96
+  },
+  {
+   "type": "word",
+   "text": "hält",
+   "start": 8.96,
+   "end": 9.28
+  },
+  {
+   "type": "word",
+   "text": "die",
+   "start": 9.28,
+   "end": 9.36
+  },
+  {
+   "type": "word",
+   "text": "Füße",
+   "start": 9.36,
+   "end": 9.68
+  },
+  {
+   "type": "word",
+   "text": "hin,",
+   "start": 9.68,
+   "end": 9.92
+  },
+  {
+   "type": "word",
+   "text": "du",
+   "start": 9.92,
+   "end": 10.08
+  },
+  {
+   "type": "word",
+   "text": "fotografierst",
+   "start": 10.08,
+   "end": 10.88
+  },
+  {
+   "type": "word",
+   "text": "fremde",
+   "start": 10.88,
+   "end": 11.44
+  },
+  {
+   "type": "word",
+   "text": "Zahlen.",
+   "start": 11.44,
+   "end": 11.84
+  },
+  {
+   "type": "word",
+   "text": "10",
+   "start": 11.84,
+   "end": 12.08
+  },
+  {
+   "type": "word",
+   "text": "Bilder",
+   "start": 12.08,
+   "end": 12.48
+  },
+  {
+   "type": "word",
+   "text": "50",
+   "start": 12.56,
+   "end": 12.96
+  },
+  {
+   "type": "word",
+   "text": "Euro.",
+   "start": 12.96,
+   "end": 13.2
+  },
+  {
+   "type": "word",
+   "text": "Mit",
+   "start": 13.36,
+   "end": 13.52
+  },
+  {
+   "type": "word",
+   "text": "Socke",
+   "start": 13.52,
+   "end": 14.0
+  },
+  {
+   "type": "word",
+   "text": "kostet",
+   "start": 14.0,
+   "end": 14.4
+  },
+  {
+   "type": "word",
+   "text": "extra.",
+   "start": 14.4,
+   "end": 14.8
+  },
+  {
+   "type": "word",
+   "text": "Einer",
+   "start": 14.88,
+   "end": 15.2
+  },
+  {
+   "type": "word",
+   "text": "will",
+   "start": 15.2,
+   "end": 15.44
+  },
+  {
+   "type": "word",
+   "text": "Füße",
+   "start": 15.44,
+   "end": 15.76
+  },
+  {
+   "type": "word",
+   "text": "im",
+   "start": 15.76,
+   "end": 15.92
+  },
+  {
+   "type": "word",
+   "text": "Nudelsalat",
+   "start": 15.92,
+   "end": 16.8
+  },
+  {
+   "type": "word",
+   "text": "200",
+   "start": 16.96,
+   "end": 17.6
+  },
+  {
+   "type": "word",
+   "text": "Euro.",
+   "start": 17.6,
+   "end": 17.84
+  },
+  {
+   "type": "word",
+   "text": "Freitag",
+   "start": 18.16,
+   "end": 18.8
+  },
+  {
+   "type": "word",
+   "text": "1000",
+   "start": 18.88,
+   "end": 19.44
+  },
+  {
+   "type": "word",
+   "text": "Euro.",
+   "start": 19.44,
+   "end": 19.68
+  },
+  {
+   "type": "word",
+   "text": "Montag",
+   "start": 20.0,
+   "end": 20.48
+  },
+  {
+   "type": "word",
+   "text": "meldet",
+   "start": 20.48,
+   "end": 20.8
+  },
+  {
+   "type": "word",
+   "text": "ihr",
+   "start": 20.8,
+   "end": 20.96
+  },
+  {
+   "type": "word",
+   "text": "euch",
+   "start": 20.96,
+   "end": 21.12
+  },
+  {
+   "type": "word",
+   "text": "beim",
+   "start": 21.12,
+   "end": 21.28
+  },
+  {
+   "type": "word",
+   "text": "Chefkrank.",
+   "start": 21.28,
+   "end": 22.08
+  },
+  {
+   "type": "word",
+   "text": "Und",
+   "start": 22.08,
+   "end": 22.24
+  },
+  {
+   "type": "word",
+   "text": "Kunde",
+   "start": 22.24,
+   "end": 22.64
+  },
+  {
+   "type": "word",
+   "text": "1",
+   "start": 22.64,
+   "end": 22.96
+  },
+  {
+   "type": "word",
+   "text": "kauft",
+   "start": 22.96,
+   "end": 23.28
+  },
+  {
+   "type": "word",
+   "text": "immer",
+   "start": 23.36,
+   "end": 23.52
+  },
+  {
+   "type": "word",
+   "text": "nur",
+   "start": 23.52,
+   "end": 23.68
+  },
+  {
+   "type": "word",
+   "text": "Bild",
+   "start": 23.68,
+   "end": 24.0
+  },
+  {
+   "type": "word",
+   "text": "7.",
+   "start": 24.0,
+   "end": 24.32
+  },
+  {
+   "type": "word",
+   "text": "Deutschlandcheck.",
+   "start": 24.48,
+   "end": 25.44
+  },
+  {
+   "type": "word",
+   "text": "Wer",
+   "start": 25.44,
+   "end": 25.6
+  },
+  {
+   "type": "word",
+   "text": "im",
+   "start": 25.6,
+   "end": 25.76
+  },
+  {
+   "type": "word",
+   "text": "Netz",
+   "start": 25.76,
+   "end": 26.08
+  },
+  {
+   "type": "word",
+   "text": "verkauft,",
+   "start": 26.08,
+   "end": 26.56
+  },
+  {
+   "type": "word",
+   "text": "braucht",
+   "start": 26.56,
+   "end": 26.8
+  },
+  {
+   "type": "word",
+   "text": "ein",
+   "start": 26.8,
+   "end": 26.88
+  },
+  {
+   "type": "word",
+   "text": "Impressum",
+   "start": 26.88,
+   "end": 27.52
+  },
+  {
+   "type": "word",
+   "text": "mit",
+   "start": 27.52,
+   "end": 27.68
+  },
+  {
+   "type": "word",
+   "text": "echter",
+   "start": 27.68,
+   "end": 28.0
+  },
+  {
+   "type": "word",
+   "text": "Adresse.",
+   "start": 28.0,
+   "end": 28.56
+  },
+  {
+   "type": "word",
+   "text": "Sonst",
+   "start": 28.64,
+   "end": 28.96
+  },
+  {
+   "type": "word",
+   "text": "bis",
+   "start": 28.96,
+   "end": 29.2
+  },
+  {
+   "type": "word",
+   "text": "zu",
+   "start": 29.2,
+   "end": 29.44
+  },
+  {
+   "type": "word",
+   "text": "50.000",
+   "start": 29.44,
+   "end": 30.16
+  },
+  {
+   "type": "word",
+   "text": "Euro",
+   "start": 30.16,
+   "end": 30.4
+  },
+  {
+   "type": "word",
+   "text": "Bußgeld.",
+   "start": 30.48,
+   "end": 31.28
+  },
+  {
+   "type": "word",
+   "text": "Jetzt",
+   "start": 31.36,
+   "end": 31.6
+  },
+  {
+   "type": "word",
+   "text": "steht",
+   "start": 31.6,
+   "end": 32.0
+  },
+  {
+   "type": "word",
+   "text": "da",
+   "start": 32.0,
+   "end": 32.24
+  },
+  {
+   "type": "word",
+   "text": "eure.",
+   "start": 32.32,
+   "end": 32.72
+  },
+  {
+   "type": "word",
+   "text": "Es",
+   "start": 32.96,
+   "end": 33.12
+  },
+  {
+   "type": "word",
+   "text": "klingelt.",
+   "start": 33.12,
+   "end": 33.76
+  },
+  {
+   "type": "word",
+   "text": "Kunde",
+   "start": 33.76,
+   "end": 34.08
+  },
+  {
+   "type": "word",
+   "text": "1",
+   "start": 34.08,
+   "end": 34.4
+  },
+  {
+   "type": "word",
+   "text": "steht",
+   "start": 34.4,
+   "end": 34.56
+  },
+  {
+   "type": "word",
+   "text": "vor",
+   "start": 34.56,
+   "end": 34.72
+  },
+  {
+   "type": "word",
+   "text": "der",
+   "start": 34.72,
+   "end": 34.8
+  },
+  {
+   "type": "word",
+   "text": "Tür.",
+   "start": 34.8,
+   "end": 35.12
+  },
+  {
+   "type": "word",
+   "text": "Euer",
+   "start": 35.2,
+   "end": 35.52
+  },
+  {
+   "type": "word",
+   "text": "Chef.",
+   "start": 35.52,
+   "end": 35.92
+  },
+  {
+   "type": "word",
+   "text": "Er",
+   "start": 35.92,
+   "end": 36.08
+  },
+  {
+   "type": "word",
+   "text": "zeigt",
+   "start": 36.08,
+   "end": 36.4
+  },
+  {
+   "type": "word",
+   "text": "auf",
+   "start": 36.4,
+   "end": 36.56
+  },
+  {
+   "type": "word",
+   "text": "Bild",
+   "start": 36.56,
+   "end": 36.88
+  },
+  {
+   "type": "word",
+   "text": "7.",
+   "start": 36.88,
+   "end": 37.2
+  },
+  {
+   "type": "word",
+   "text": "Dann",
+   "start": 37.28,
+   "end": 37.6
+  },
+  {
+   "type": "word",
+   "text": "auf",
+   "start": 37.6,
+   "end": 37.76
+  },
+  {
+   "type": "word",
+   "text": "deine",
+   "start": 37.76,
+   "end": 38.08
+  },
+  {
+   "type": "word",
+   "text": "Füße.",
+   "start": 38.08,
+   "end": 38.64
+  },
+  {
+   "type": "word",
+   "text": "Dein",
+   "start": 38.72,
+   "end": 38.96
+  },
+  {
+   "type": "word",
+   "text": "Kumpel",
+   "start": 38.96,
+   "end": 39.36
+  },
+  {
+   "type": "word",
+   "text": "hat",
+   "start": 39.36,
+   "end": 39.52
+  },
+  {
+   "type": "word",
+   "text": "deine",
+   "start": 39.52,
+   "end": 39.84
+  },
+  {
+   "type": "word",
+   "text": "mitverkauft.",
+   "start": 39.84,
+   "end": 40.64
+  },
+  {
+   "type": "word",
+   "text": "Job",
+   "start": 40.64,
+   "end": 41.04
+  },
+  {
+   "type": "word",
+   "text": "weg.",
+   "start": 41.04,
+   "end": 41.28
+  },
+  {
+   "type": "word",
+   "text": "Flop.",
+   "start": 41.44,
+   "end": 42.08
+  },
+  {
+   "type": "word",
+   "text": "Markier",
+   "start": 42.16,
+   "end": 42.64
+  },
+  {
+   "type": "word",
+   "text": "den,",
+   "start": 42.64,
+   "end": 42.88
+  },
+  {
+   "type": "word",
+   "text": "der",
+   "start": 42.88,
+   "end": 43.04
+  },
+  {
+   "type": "word",
+   "text": "dich",
+   "start": 43.04,
+   "end": 43.2
+  },
+  {
+   "type": "word",
+   "text": "für",
+   "start": 43.2,
+   "end": 43.36
+  },
+  {
+   "type": "word",
+   "text": "5",
+   "start": 43.36,
+   "end": 43.68
+  },
+  {
+   "type": "word",
+   "text": "Euro",
+   "start": 43.68,
+   "end": 43.92
+  },
+  {
+   "type": "word",
+   "text": "verkauft.",
+   "start": 43.92,
+   "end": 44.48
+  }
+ ]
+}

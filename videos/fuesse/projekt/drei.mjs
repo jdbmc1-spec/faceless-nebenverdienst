@@ -298,8 +298,7 @@ export function start(tl, SZ, gesamt) {
     E(W(5, 'Er'), 'studio', st(-0.5, 0.95, 1.7), st(-0.38, 0.92, 1.35), st(0, 0.95, -0.2), st(0, 0.97, -0.2), 54, { k: k1('s_chill'), fuss: 'fuss', streck: 1, wisch: 0 }),
     det(W(5, 'Füße'), 'studio', st(0, 0.82, 0.3), V(0.1, 0.04, 1.2), { k: k1('s_chill'), fuss: 'fuss', fov: 52, wisch: 0 }),
     det(W(5, 'du'), 'studio', st(0, 0.9, 0.2), V(0, 0.12, 1.5), { k: k1('s_chill'), fuss: 'fuss', fov: 46, blitz: 1 }),
-    HD(W(5, 'Fremde'), 'galerie', { d: 0.6 }),
-    HD(W(5, 'zahlen'), 'galerie', { d: 0.46, wisch: 0, muenz: 1 }),
+    HD(W(5, 'Fremde'), 'galerie', { d: 0.52, muenz: 1 }),
 
     E(S(6), 'studio', TI.clone().add(V(0.02, 1.5, 0.66)), TI.clone().add(V(0.02, 1.32, 0.56)), TI.clone().add(V(0, 0, 0.06)), TI.clone().add(V(0, 0, 0.04)), 52, { fotos: 1, meinSpiel: 1 }),
     det(W(6, 'fünfzig'), 'studio', TI.clone().add(V(0, 0.12, 0)), V(0.12, 0.42, 0.85), { fotos: 1, fov: 46, wisch: 0 }),
@@ -332,8 +331,7 @@ export function start(tl, SZ, gesamt) {
     nah(W(15, 'Bußgeld'), 'studio', KS, 0.1, { k: k1('s_oh'), h: 1.48, d: 1.0, fov: 50, wisch: 0 }),
 
     HD(S(16), 'impressum', { d: 0.5 }),
-    E(S(17), 'flur', fl(0.15, 1.45, 2.2), fl(0.1, 1.45, 1.8), fl(0, 1.3, -1.4), fl(0, 1.32, -1.4), 58, { tuer: 0, chef: ['c_tel'], cP: fl(0.05, 0, -1.95), dunkelC: 1, k: k1('k_oh'), kP: fl(-0.42, 0, 0.0) }),
-    E(W(17, 'klingelt'), 'flur', fl(0.5, 1.7, 0.1), fl(0.5, 1.72, -0.15), fl(0.62, 1.85, -1.4), fl(0.62, 1.87, -1.4), 50, { tuer: 0, chef: ['c_tel'], cP: fl(0.05, 0, -1.95), dunkelC: 1, wisch: 0 }),
+    E(S(17), 'flur', fl(0.5, 1.7, 0.1), fl(0.5, 1.72, -0.15), fl(0.62, 1.85, -1.4), fl(0.62, 1.87, -1.4), 50, { tuer: 0, chef: ['c_tel'], cP: fl(0.05, 0, -1.95), dunkelC: 1 }),
 
     E(S(18), 'flur', fl(0.1, 1.3, 1.9), fl(0.05, 1.3, 1.55), fl(0, 1.2, -1.4), fl(0, 1.22, -1.4), 56, { tuer: 1, chef: ['c_handy'], cP: fl(0, 0, -1.75), dunkelC: 1 }),
     E(W(18, 'vor'), 'flur', fl(0, 0.7, 0.6), fl(0, 0.8, 0.35), fl(0, 1.3, -1.6), fl(0, 1.4, -1.6), 58, { tuer: 1, chef: ['c_handy'], cP: fl(0, 0, -1.6), dunkelC: 1, wisch: 0 }),
@@ -350,15 +348,15 @@ export function start(tl, SZ, gesamt) {
     E(S(23), 'flur', fl(0.2, 1.45, 1.8), fl(0.15, 1.42, 1.6), fl(-0.05, 1.25, -0.5), fl(-0.05, 1.25, -0.5), 56, { tuer: 1, chef: ['c_riss'], cP: fl(0.28, 0, -0.95), k: k1('k_oh'), kP: fl(-0.38, 0, -0.3), wisch: 0 }),
 
     E(S(24), 'studio', ...FS, 52, { k: k1('s_knips'), fuss: 'mein', top: 1 }),
-    det(W(24, 'dich'), 'studio', st(0, 0.86, 0.3), V(0.1, 0.12, 1.15), { k: k1('s_knips'), fuss: 'mein', top: 1, fov: 48, wisch: 0 }),
+    det(W(24, 'den'), 'studio', st(0, 0.86, 0.3), V(0.1, 0.12, 1.15), { k: k1('s_knips'), fuss: 'mein', top: 1, fov: 48, wisch: 0 }),
     E(W(24, 'fünf'), 'studio', st(0.2, 1.1, 1.9), st(0, 1.12, 2.4), st(0, 1.08, -0.4), st(0, 1.06, -0.2), 52, { k: k1('s_knips'), fuss: 'mein', top: 1, wisch: 0 }),
   ].sort((a, b) => a.ab - b.ab);
 
   // Leuchtschrift nur, wenn sie ganz unter dem Untertitel steht (sonst zwei Schriften übereinander)
   for (const s of EIN) s.neon = !s.handy && [[s.cv, s.lv], [s.cb, s.lb]].every(([c, l]) => { cam.position.copy(c); cam.fov = s.fov; cam.updateProjectionMatrix(); cam.lookAt(l); cam.updateMatrixWorld(true); const y = 960 - 960 * st(0, 2.04, -1.7).project(cam).y; return y > (s.ab < S(1) ? 440 : 350); });
   // Blitze: Kamera löst aus (höchstens zwei pro Sekunde)
-  const BL = [0.12, W(0, 'Fußbilder') + 0.1, S(1) + 0.32, W(5, 'du') + 0.45, W(5, 'du') + 0.95, S(24) + 0.25, W(24, 'dich') + 0.2, W(24, 'fünf') + 0.45];
-  const T = { chat: W(3, 'Ich'), kauf: wt(2, 'Euro'), eure: W(16, 'eure'), block: wt(15, 'fünfzigtausend') - 0.02, klopf: wt(17, 'klingelt'), auf: S(18), sieben: wt(19, 'sieben') + 0.05, zehn: S(6) + 0.08, fuenfzig: wt(6, 'fünfzig'), brief: S(13) };
+  const BL = [0.12, W(0, 'Fußbilder') + 0.1, S(1) + 0.32, W(5, 'du') + 0.45, W(5, 'du') + 0.95, S(24) + 0.25, W(24, 'den') + 0.2, W(24, 'fünf') + 0.45];
+  const T = { chat: W(3, 'Ich'), kauf: wt(2, 'Euro'), eure: W(16, 'eure'), block: wt(15, 'fünfzigtausend') - 0.02, klopf: wt(17, 'klingelt'), auf: S(18), sieben: wt(19, 'Bild') + 0.04, zehn: S(6) + 0.08, fuenfzig: wt(6, 'fünfzig'), brief: S(13) };
   const neu = (z, werte, t2) => { let a = false; for (const [q, v] of Object.entries(werte)) if (z[q] !== v) { z[q] = v; a = true; } if (a) t2.userData.neu(); };
   const amKopf = (m, x, y, z, gr, dreh = 0) => { m.position.set(x, y, z); m.rotation.set(0, 0, dreh); m.scale.setScalar(gr); };
 
