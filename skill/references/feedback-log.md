@@ -285,3 +285,7 @@ Format je Eintrag:
 - Vermuteter Grund: Seit Folge 19 sind es erfundene Geschichten über den Kumpel statt Ideen zum Mitmachen. Die Leute schauen zu, haben aber keinen Grund, es jemandem zu schicken.
 - Regel: Mitmach-Idee mit Schick-Grund (vier Fragen), Tempo über neue Handlung, Sekunde 3–7 ohne Zeitsprung, Pin-Kommentar beim Posten.
 - Geändert in SKILL.md: Abschnitte 2, 7 und 8
+
+## 2026-12-26: Folge 22, „Fußbilder“ statt „Füße“
+- Feedback zum Skript: „Mach es auf Fußbilder und dann stumm.“
+- Regel: Im Hook das Wort nehmen, unter dem die Leute die Sache kennen („verkauft Fußbilder“), nicht eine Umschreibung, die erst nach einem Wortwitz klingt („verkauft seine Füße“).
