@@ -28,6 +28,7 @@ Stand: 23.12.2026, erste Fassung nach Folge 19. Stil laut Nutzer: **schnell und 
 - Höchstens zwei Wörter in einer Klammer, und nur solche, die in dieselbe Richtung gehen.
 - Keine Geräusch-Tags (`[laughs]`, `[sighs]`, `[gasps]` …), keine leisen Tags (`[whispers]`, `[tense]`).
 - Höchstens ein Wort pro Satz in GROSSBUCHSTABEN.
+- Wörter mit ß nie in Großbuchstaben: Aus „Fußbilder“ wird sonst „FUSSBILDER“, das kann falsch (kurzes u) gesprochen werden.
 - „…“ höchstens dreimal pro Video, nur vor einer Pointe: Jede Pause kostet Zeit. Hook in rund 3 Sekunden.
 - Zahlen ausschreiben. Die Wörter müssen genau dem Skript entsprechen, sonst passen die Untertitel nicht.
 - Länge: rund 1.400 Zeichen mit Tags ergaben 60 Sekunden, ohne Nachbeschleunigung.
