@@ -278,3 +278,10 @@ Format je Eintrag:
 - Regel: Etwa zwei Drittel der Schnitte wischen (neue Person, neuer Ort), sonst harter Schnitt. Hintergrund-Gag = eine Person, die man kennt oder entdeckt, kein Wortspiel zum Thema. Keine echten Personen, keine Marken von Erwachsenenseiten. Orte wechseln nur, wenn die Geschichte in derselben Zeit weiterläuft, keine Rückblende.
 - Antwort auf die Streamerin: „Mach es so, wie ich gesagt habe, als ein Poster mit einer Frau im Bikini.“ Rückblende ins Zimmer: nein, Bahnsteig: ja.
 - Regel: Gag im Hintergrund muss ohne Lesen in einer halben Sekunde wirken. Umgesetzt als Urlaubsplakat mit erfundener Figur, das sich beim zweiten Auftritt ändert (winkt → lacht ihn aus). Keine Hand einer Figur vor dem Plakat.
+
+## 2026-12-26: Folge 21 schwach, Shares wie beim Scooter holen
+- Feedback: „Video lief wieder absolut beschissen, obwohl die Watchtime eigentlich ganz okay war. Du musst vor allem versuchen, die Interactions, Kommentare und Shares sowie das Tempo im Body zu erhöhen.“ Vorbild ist die Scooter-Folge: 46 Shares bei 4.700 Aufrufen. „Wenn wir es schaffen, diese Shares auf ein Video mit so einer Watchtime zu bekommen … wäre das ein echter Gewinn.“
+- Zahlen: 736 Aufrufe, Ø 20,9 s (45 %), 14,4 % ganz angesehen, 19 Likes, 0 Kommentare, 0 Shares, 3 Saves. Details: `videos/icesitze45/analyse.md`.
+- Vermuteter Grund: Seit Folge 19 sind es erfundene Geschichten über den Kumpel statt Ideen zum Mitmachen. Die Leute schauen zu, haben aber keinen Grund, es jemandem zu schicken.
+- Regel: Mitmach-Idee mit Schick-Grund (vier Fragen), Tempo über neue Handlung, Sekunde 3–7 ohne Zeitsprung, Pin-Kommentar beim Posten.
+- Geändert in SKILL.md: Abschnitte 2, 7 und 8
