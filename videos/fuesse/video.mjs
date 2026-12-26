@@ -92,6 +92,13 @@ export default (Z) => {
     css: "@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap');",
     drei: new URL('./drei.mjs', import.meta.url).pathname,
     teppich: 'spannung', nachlauf: 0.6,
+    titelbild: {
+      zeile1: 'Fußbilder verkaufen',
+      zeile2: '1.000 € pro Woche?',
+      strich: '1.000 €',
+      gross1: 98, gross2: 98,
+      bild: () => `<image href="szene.png" x="0" y="0" width="1080" height="1320"/>`,
+    },
     szenen: [
       { kapitel: 'FUSSBILDER', hook: true, text: 'Dein Kumpel verkauft *Fußbilder*.', bild: () => DEFS, toene: [{ name: 'pop', bei: 'Dein' }, { name: 'ding', bei: 'Fußbilder' }] },
       { text: 'Du *knipst*.', bild: leer, toene: [{ name: 'deckel', bei: 'knipst' }] },
