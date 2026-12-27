@@ -458,7 +458,7 @@ export function start(tl, SZ, gesamt) {
       neu(hz, { m, n: c }, handyTex);
       const b0 = { echt: T.kunde, loesch: T.weg, rech: T.macht, bruch: T.bruch }[m], stoss = b0 && t >= b0 ? Math.exp(-(t - b0) * 8) : m === 'anruf' ? 0.8 : m === 'mia' && s.ab < S(21) ? Math.exp(-dt * 6) : 0;
       hand.position.copy(s.hp ?? HP[set]); hand.lookAt(cam.position); hand.rotateX(-0.05); hand.rotateY(Math.sin(t * 1.5) * 0.05); hand.rotateZ((s.hp ? -0.1 : 0.02) + Math.sin(t * 60) * 0.02 * stoss + Math.sin(t * 2.3) * 0.015); hand.scale.setScalar((s.hs ?? 1) * (1 + stoss * 0.06)); if (s.hp) hand.position.y += Math.sin(t * 3) * 0.004;
-      zeigeBild(halter, 'arm'); halter.material.color.set(nacht ? '#b9bfe8' : '#f2eee8'); HAUTDU.color.set('#b97a52').multiplyScalar(nacht ? 1.5 : 0.52);
+      zeigeBild(halter, 'arm'); halter.material.color.set(nacht ? '#b9bfe8' : '#f2eee8'); const seins = m === 'geheim'; halter.visible = !seins; HAUTDU.color.set(seins ? '#e9b994' : '#b97a52').multiplyScalar(seins ? 1.7 : nacht ? 1.5 : 0.52); // dieses Handy hält der Kumpel
     }
     // Herzen steigen auf, Geldregen
     herzen.forEach((m, i) => { m.visible = !!s.herz; if (!m.visible) return; const q = (t * 0.62 + i * 0.0719) % 1, a = i * 2.4; m.position.copy(s.herz).add(V(Math.sin(a) * (0.05 + q * 0.42) + Math.sin(t * 3 + i) * 0.02 + (s.ring ? 0.13 : s.handy ? 0 : 0.15) * Math.sign(Math.sin(a)), q * 0.85, Math.cos(a) * 0.1 - q * 0.25)); m.rotation.set(0, Math.sin(t * 2.4 + i) * 0.6, Math.sin(t * 2 + i * 2) * 0.3); m.scale.setScalar(Math.sin(Math.min(1, q * 1.15) * Math.PI) * (0.55 + (i % 3) * 0.3) * (s.handy && !s.hp ? 0.45 : 1)); });
