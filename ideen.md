@@ -201,7 +201,7 @@ Bisheriger Favorit aus Runde 10: Nr. 10 (Für andere Schlange stehen). Muster di
 | **Kindergeld für 40 erfundene Kinder** (Frage: Das Amt glaubt ihm alles. Warum ruiniert ihn das? → Er muss Unterhalt zahlen) | `videos/kindergeld/skript.md` | 24.12.2026: Entwurf mit Szenenplan, 62,8 s, noch nicht freigegeben. Vor dem Bauen Kindergeld- und Unterhaltsbetrag neu prüfen. |
 | **Acht Plätze im ICE** (Folge 21, gewählt am 24.12.) | `videos/icesitze/skript.md` | Freigegeben, stumme Fassung gebaut am 24.12.2026. Kurzfassung mit 45 Sekunden freigegeben und stumm gebaut am 25.12.2026: `videos/icesitze45/`. |
 | **Fußbilder zu verkaufen** (Folge 22, gewählt am 26.12.) | `videos/fuesse/skript.md` | 26.12.2026: Freigegeben, fertig mit Stimme (`fuesse-ton.mp4`, 45 s), gepostet 26.12., 23:18. Nach 17 h: 1.340 Aufrufe, Ø 56 %, 19 Shares (Bestwert), siehe `videos/fuesse/analyse.md`. |
-| **Dein Kumpel ist online eine Frau** (Folge 23, Runde 15 Nr. 2, gewählt am 27.12.) | `videos/onlinefreundin/skript.md` | 27.12.2026: Zweite Fassung nach strenger Prüfung, freigegeben. Stumme Fassung gebaut am 27.12.2026, 47,9 s. |
+| **Dein Kumpel ist online eine Frau** (Folge 23, Runde 15 Nr. 2, gewählt am 27.12.) | `videos/onlinefreundin/skript.md` | 27.12.2026: Zweite Fassung nach strenger Prüfung, freigegeben. Stumme Fassung gebaut am 27.12.2026, 47,9 s. Stimme eingebaut am 27.12.2026, 45,3 s. |
 
 ## Vom Nutzer vorgemerkt (27.12.2026, Runde 15)
 - **Nr. 8 Kumpel zu vermieten:** „Dein Kumpel vermietet einen Freund. Dich.“ Vor dem Skript klären, ob beim Vermieten eines Kumpels überhaupt eine Erlaubnis nötig ist.

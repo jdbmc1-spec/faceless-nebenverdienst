@@ -1,6 +1,6 @@
 # Dein Kumpel ist online eine Frau
 
-Status: Folge 23, zweite Fassung vom 27.12.2026 nach strenger Prüfung, freigegeben am 27.12.2026 („Video stumm bauen“), stumme Fassung gebaut am 27.12.2026
+Status: Folge 23, zweite Fassung vom 27.12.2026 nach strenger Prüfung, freigegeben am 27.12.2026 („Video stumm bauen“), stumme Fassung gebaut am 27.12.2026, Stimme eingebaut am 27.12.2026
 Format: Geld
 Serie: Goldgrube oder Flop
 Kommentar-Anlass: Hast du schon mal mit einem Fake-Profil geschrieben?

@@ -1,0 +1,731 @@
+{
+ "text": "Dein Kumpel ist online eine Frau. Du tippst. 5 Euro pro Nachricht. Einen Kunden hält er geheim. 20 Nachrichten 100 Euro. Einer fragt, bist du echt? Ihr schickt ein Foto. Von hinten. Der nächste will telefonieren. Das macht jetzt Oma. 200 Euro. Sonntag 1000 Euro. 700 davon vom geheimen Kunden. Du fragst, wer das ist. Dein Kumpel wird rot. Deutschlandcheck. Wer Liebe vorspielt und dafür kassiert, begeht Betrug. Bis zu fünf Jahre Gefängnis. Ihr löscht alles. Nur einen Chat behält er. Nachts schreibt er dem geheimen Kunden, Schlafgutschatz. Dein Handy macht Pling. Der geheime Kunde bist. Du. 700 Euro. Von dir. Er wusste es. Und schreibt, macht 5 Euro. Herz gebrochen. Konto leer. Flop. Markier den, der darauf reinfällt.",
+ "words": [
+  {
+   "type": "word",
+   "text": "Dein",
+   "start": 0.0,
+   "end": 0.303
+  },
+  {
+   "type": "word",
+   "text": "Kumpel",
+   "start": 0.303,
+   "end": 0.607
+  },
+  {
+   "type": "word",
+   "text": "ist",
+   "start": 0.607,
+   "end": 0.758
+  },
+  {
+   "type": "word",
+   "text": "online",
+   "start": 0.758,
+   "end": 0.986
+  },
+  {
+   "type": "word",
+   "text": "eine",
+   "start": 1.137,
+   "end": 1.365
+  },
+  {
+   "type": "word",
+   "text": "Frau.",
+   "start": 1.365,
+   "end": 1.744
+  },
+  {
+   "type": "word",
+   "text": "Du",
+   "start": 1.82,
+   "end": 2.047
+  },
+  {
+   "type": "word",
+   "text": "tippst.",
+   "start": 2.123,
+   "end": 2.578
+  },
+  {
+   "type": "word",
+   "text": "5",
+   "start": 2.73,
+   "end": 3.033
+  },
+  {
+   "type": "word",
+   "text": "Euro",
+   "start": 3.109,
+   "end": 3.336
+  },
+  {
+   "type": "word",
+   "text": "pro",
+   "start": 3.336,
+   "end": 3.564
+  },
+  {
+   "type": "word",
+   "text": "Nachricht.",
+   "start": 3.564,
+   "end": 4.019
+  },
+  {
+   "type": "word",
+   "text": "Einen",
+   "start": 4.095,
+   "end": 4.398
+  },
+  {
+   "type": "word",
+   "text": "Kunden",
+   "start": 4.398,
+   "end": 4.777
+  },
+  {
+   "type": "word",
+   "text": "hält",
+   "start": 4.777,
+   "end": 5.005
+  },
+  {
+   "type": "word",
+   "text": "er",
+   "start": 5.005,
+   "end": 5.156
+  },
+  {
+   "type": "word",
+   "text": "geheim.",
+   "start": 5.156,
+   "end": 5.611
+  },
+  {
+   "type": "word",
+   "text": "20",
+   "start": 5.687,
+   "end": 6.142
+  },
+  {
+   "type": "word",
+   "text": "Nachrichten",
+   "start": 6.142,
+   "end": 6.673
+  },
+  {
+   "type": "word",
+   "text": "100",
+   "start": 6.749,
+   "end": 7.128
+  },
+  {
+   "type": "word",
+   "text": "Euro.",
+   "start": 7.128,
+   "end": 7.355
+  },
+  {
+   "type": "word",
+   "text": "Einer",
+   "start": 7.583,
+   "end": 7.886
+  },
+  {
+   "type": "word",
+   "text": "fragt,",
+   "start": 7.886,
+   "end": 8.265
+  },
+  {
+   "type": "word",
+   "text": "bist",
+   "start": 8.417,
+   "end": 8.645
+  },
+  {
+   "type": "word",
+   "text": "du",
+   "start": 8.645,
+   "end": 8.872
+  },
+  {
+   "type": "word",
+   "text": "echt?",
+   "start": 8.872,
+   "end": 9.1
+  },
+  {
+   "type": "word",
+   "text": "Ihr",
+   "start": 9.251,
+   "end": 9.479
+  },
+  {
+   "type": "word",
+   "text": "schickt",
+   "start": 9.479,
+   "end": 9.782
+  },
+  {
+   "type": "word",
+   "text": "ein",
+   "start": 9.782,
+   "end": 9.934
+  },
+  {
+   "type": "word",
+   "text": "Foto.",
+   "start": 9.934,
+   "end": 10.313
+  },
+  {
+   "type": "word",
+   "text": "Von",
+   "start": 10.464,
+   "end": 10.768
+  },
+  {
+   "type": "word",
+   "text": "hinten.",
+   "start": 10.768,
+   "end": 11.147
+  },
+  {
+   "type": "word",
+   "text": "Der",
+   "start": 11.299,
+   "end": 11.45
+  },
+  {
+   "type": "word",
+   "text": "nächste",
+   "start": 11.45,
+   "end": 11.754
+  },
+  {
+   "type": "word",
+   "text": "will",
+   "start": 11.754,
+   "end": 11.981
+  },
+  {
+   "type": "word",
+   "text": "telefonieren.",
+   "start": 11.981,
+   "end": 12.664
+  },
+  {
+   "type": "word",
+   "text": "Das",
+   "start": 12.739,
+   "end": 12.967
+  },
+  {
+   "type": "word",
+   "text": "macht",
+   "start": 12.967,
+   "end": 13.194
+  },
+  {
+   "type": "word",
+   "text": "jetzt",
+   "start": 13.194,
+   "end": 13.422
+  },
+  {
+   "type": "word",
+   "text": "Oma.",
+   "start": 13.498,
+   "end": 13.953
+  },
+  {
+   "type": "word",
+   "text": "200",
+   "start": 14.104,
+   "end": 14.787
+  },
+  {
+   "type": "word",
+   "text": "Euro.",
+   "start": 14.787,
+   "end": 15.014
+  },
+  {
+   "type": "word",
+   "text": "Sonntag",
+   "start": 15.242,
+   "end": 15.773
+  },
+  {
+   "type": "word",
+   "text": "1000",
+   "start": 16.0,
+   "end": 16.531
+  },
+  {
+   "type": "word",
+   "text": "Euro.",
+   "start": 16.531,
+   "end": 16.758
+  },
+  {
+   "type": "word",
+   "text": "700",
+   "start": 17.062,
+   "end": 17.668
+  },
+  {
+   "type": "word",
+   "text": "davon",
+   "start": 17.668,
+   "end": 17.972
+  },
+  {
+   "type": "word",
+   "text": "vom",
+   "start": 17.972,
+   "end": 18.199
+  },
+  {
+   "type": "word",
+   "text": "geheimen",
+   "start": 18.199,
+   "end": 18.654
+  },
+  {
+   "type": "word",
+   "text": "Kunden.",
+   "start": 18.654,
+   "end": 19.033
+  },
+  {
+   "type": "word",
+   "text": "Du",
+   "start": 19.109,
+   "end": 19.261
+  },
+  {
+   "type": "word",
+   "text": "fragst,",
+   "start": 19.261,
+   "end": 19.791
+  },
+  {
+   "type": "word",
+   "text": "wer",
+   "start": 19.791,
+   "end": 20.019
+  },
+  {
+   "type": "word",
+   "text": "das",
+   "start": 20.019,
+   "end": 20.171
+  },
+  {
+   "type": "word",
+   "text": "ist.",
+   "start": 20.171,
+   "end": 20.398
+  },
+  {
+   "type": "word",
+   "text": "Dein",
+   "start": 20.55,
+   "end": 20.777
+  },
+  {
+   "type": "word",
+   "text": "Kumpel",
+   "start": 20.777,
+   "end": 21.232
+  },
+  {
+   "type": "word",
+   "text": "wird",
+   "start": 21.232,
+   "end": 21.384
+  },
+  {
+   "type": "word",
+   "text": "rot.",
+   "start": 21.384,
+   "end": 21.763
+  },
+  {
+   "type": "word",
+   "text": "Deutschlandcheck.",
+   "start": 21.839,
+   "end": 22.673
+  },
+  {
+   "type": "word",
+   "text": "Wer",
+   "start": 22.749,
+   "end": 22.976
+  },
+  {
+   "type": "word",
+   "text": "Liebe",
+   "start": 22.976,
+   "end": 23.204
+  },
+  {
+   "type": "word",
+   "text": "vorspielt",
+   "start": 23.204,
+   "end": 23.735
+  },
+  {
+   "type": "word",
+   "text": "und",
+   "start": 23.735,
+   "end": 23.81
+  },
+  {
+   "type": "word",
+   "text": "dafür",
+   "start": 23.81,
+   "end": 24.038
+  },
+  {
+   "type": "word",
+   "text": "kassiert,",
+   "start": 24.038,
+   "end": 24.569
+  },
+  {
+   "type": "word",
+   "text": "begeht",
+   "start": 24.569,
+   "end": 24.948
+  },
+  {
+   "type": "word",
+   "text": "Betrug.",
+   "start": 24.948,
+   "end": 25.479
+  },
+  {
+   "type": "word",
+   "text": "Bis",
+   "start": 25.479,
+   "end": 25.706
+  },
+  {
+   "type": "word",
+   "text": "zu",
+   "start": 25.706,
+   "end": 25.858
+  },
+  {
+   "type": "word",
+   "text": "fünf",
+   "start": 25.858,
+   "end": 26.161
+  },
+  {
+   "type": "word",
+   "text": "Jahre",
+   "start": 26.161,
+   "end": 26.464
+  },
+  {
+   "type": "word",
+   "text": "Gefängnis.",
+   "start": 26.464,
+   "end": 27.071
+  },
+  {
+   "type": "word",
+   "text": "Ihr",
+   "start": 27.147,
+   "end": 27.299
+  },
+  {
+   "type": "word",
+   "text": "löscht",
+   "start": 27.299,
+   "end": 27.829
+  },
+  {
+   "type": "word",
+   "text": "alles.",
+   "start": 27.829,
+   "end": 28.057
+  },
+  {
+   "type": "word",
+   "text": "Nur",
+   "start": 28.284,
+   "end": 28.588
+  },
+  {
+   "type": "word",
+   "text": "einen",
+   "start": 28.588,
+   "end": 28.815
+  },
+  {
+   "type": "word",
+   "text": "Chat",
+   "start": 28.815,
+   "end": 29.194
+  },
+  {
+   "type": "word",
+   "text": "behält",
+   "start": 29.194,
+   "end": 29.498
+  },
+  {
+   "type": "word",
+   "text": "er.",
+   "start": 29.498,
+   "end": 29.725
+  },
+  {
+   "type": "word",
+   "text": "Nachts",
+   "start": 29.801,
+   "end": 30.18
+  },
+  {
+   "type": "word",
+   "text": "schreibt",
+   "start": 30.18,
+   "end": 30.408
+  },
+  {
+   "type": "word",
+   "text": "er",
+   "start": 30.408,
+   "end": 30.483
+  },
+  {
+   "type": "word",
+   "text": "dem",
+   "start": 30.483,
+   "end": 30.635
+  },
+  {
+   "type": "word",
+   "text": "geheimen",
+   "start": 30.635,
+   "end": 31.09
+  },
+  {
+   "type": "word",
+   "text": "Kunden,",
+   "start": 31.09,
+   "end": 31.469
+  },
+  {
+   "type": "word",
+   "text": "Schlaf",
+   "start": 31.507,
+   "end": 31.81
+  },
+  {
+   "type": "word",
+   "text": "gut,",
+   "start": 31.848,
+   "end": 32.0
+  },
+  {
+   "type": "word",
+   "text": "Schatz.",
+   "start": 32.009,
+   "end": 32.436
+  },
+  {
+   "type": "word",
+   "text": "Dein",
+   "start": 32.607,
+   "end": 32.834
+  },
+  {
+   "type": "word",
+   "text": "Handy",
+   "start": 32.834,
+   "end": 33.137
+  },
+  {
+   "type": "word",
+   "text": "macht",
+   "start": 33.137,
+   "end": 33.441
+  },
+  {
+   "type": "word",
+   "text": "Pling.",
+   "start": 33.441,
+   "end": 33.744
+  },
+  {
+   "type": "word",
+   "text": "Der",
+   "start": 34.123,
+   "end": 34.275
+  },
+  {
+   "type": "word",
+   "text": "geheime",
+   "start": 34.275,
+   "end": 34.654
+  },
+  {
+   "type": "word",
+   "text": "Kunde",
+   "start": 34.654,
+   "end": 35.033
+  },
+  {
+   "type": "word",
+   "text": "bist.",
+   "start": 35.033,
+   "end": 35.336
+  },
+  {
+   "type": "word",
+   "text": "Du.",
+   "start": 35.412,
+   "end": 35.64
+  },
+  {
+   "type": "word",
+   "text": "700",
+   "start": 35.943,
+   "end": 36.626
+  },
+  {
+   "type": "word",
+   "text": "Euro.",
+   "start": 36.626,
+   "end": 36.853
+  },
+  {
+   "type": "word",
+   "text": "Von",
+   "start": 37.081,
+   "end": 37.384
+  },
+  {
+   "type": "word",
+   "text": "dir.",
+   "start": 37.384,
+   "end": 37.611
+  },
+  {
+   "type": "word",
+   "text": "Er",
+   "start": 37.839,
+   "end": 38.066
+  },
+  {
+   "type": "word",
+   "text": "wusste",
+   "start": 38.066,
+   "end": 38.521
+  },
+  {
+   "type": "word",
+   "text": "es.",
+   "start": 38.521,
+   "end": 38.749
+  },
+  {
+   "type": "word",
+   "text": "Und",
+   "start": 38.825,
+   "end": 38.976
+  },
+  {
+   "type": "word",
+   "text": "schreibt,",
+   "start": 38.976,
+   "end": 39.431
+  },
+  {
+   "type": "word",
+   "text": "macht",
+   "start": 39.583,
+   "end": 39.886
+  },
+  {
+   "type": "word",
+   "text": "5",
+   "start": 39.886,
+   "end": 40.19
+  },
+  {
+   "type": "word",
+   "text": "Euro.",
+   "start": 40.265,
+   "end": 40.493
+  },
+  {
+   "type": "word",
+   "text": "Herz",
+   "start": 40.645,
+   "end": 41.024
+  },
+  {
+   "type": "word",
+   "text": "gebrochen.",
+   "start": 41.024,
+   "end": 41.555
+  },
+  {
+   "type": "word",
+   "text": "Konto",
+   "start": 41.63,
+   "end": 42.085
+  },
+  {
+   "type": "word",
+   "text": "leer.",
+   "start": 42.085,
+   "end": 42.54
+  },
+  {
+   "type": "word",
+   "text": "Flop.",
+   "start": 42.616,
+   "end": 43.147
+  },
+  {
+   "type": "word",
+   "text": "Markier",
+   "start": 43.223,
+   "end": 43.678
+  },
+  {
+   "type": "word",
+   "text": "den,",
+   "start": 43.678,
+   "end": 43.905
+  },
+  {
+   "type": "word",
+   "text": "der",
+   "start": 43.905,
+   "end": 44.057
+  },
+  {
+   "type": "word",
+   "text": "darauf",
+   "start": 44.057,
+   "end": 44.36
+  },
+  {
+   "type": "word",
+   "text": "reinfällt.",
+   "start": 44.36,
+   "end": 44.967
+  }
+ ]
+}

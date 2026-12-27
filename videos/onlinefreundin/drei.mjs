@@ -309,7 +309,7 @@ export function start(tl, SZ, gesamt) {
     E(W(2, 'pro'), 'studio', st(-0.2, 1.25, 1.35), st(-0.12, 1.25, 1.12), st(0.1, 1.14, -0.9), st(0.1, 1.16, -0.9), 54, { k: 'l_schein', wisch: 0 }),
 
     det(S(3), 'studio', st(0.3, TY + 0.11, 0.02), V(-0.3, 0.08, 0.55), { rosa: 't', fov: 46 }),
-    E(W(3, 'hält'), 'studio', st(0.15, 1.2, 1.35), st(0.1, 1.2, 1.15), st(0.03, 1.02, -0.8), st(0.03, 1.02, -0.8), 54, { k: 'l_deckt', wisch: 0 }),
+    E(W(3, 'hält') - 0.06, 'studio', st(0.15, 1.2, 1.35), st(0.1, 1.2, 1.15), st(0.03, 1.02, -0.8), st(0.03, 1.02, -0.8), 54, { k: 'l_deckt', wisch: 0 }),
     nah(W(3, 'geheim'), 'studio', KS, 0.05, { k: 'l_handy', h: 1.46, d: 1.3, dx: 0.13, fov: 50, wisch: 0, zu: 1.3 }),
 
     HD(S(4), 'stapel', { d: 0.56, k: 'l_jubel', tipp: 1 }),
@@ -322,8 +322,7 @@ export function start(tl, SZ, gesamt) {
     HD(S(7), 'foto', { d: 0.5 }),
 
     HD(S(8), 'anruf', { d: 0.56 }),
-    E(W(8, 'Nächste') + 0.2, 'studio', st(-0.2, 1.22, 1.35), st(-0.14, 1.2, 1.1), st(0, 1.1, -0.9), st(0, 1.12, -0.9), 54, { k: 'l_oh', stapel: 1, wisch: 0 }),
-    HD(W(8, 'telefonieren'), 'anruf', { d: 0.48, wisch: 0 }),
+    E(W(8, 'telefonieren'), 'studio', st(-0.2, 1.22, 1.35), st(-0.14, 1.2, 1.1), st(0, 1.1, -0.9), st(0, 1.12, -0.9), 54, { k: 'l_oh', stapel: 1, wisch: 0 }),
 
     E(S(9), 'kueche', ku(0.35, 1.45, 2.05), ku(0.22, 1.4, 1.75), ku(0.05, 0.92, -0.4), ku(0.05, 0.94, -0.4), 54, { oma: 1 }),
     nah(W(9, 'Oma'), 'kueche', KO, 0.02, { oma: 1, h: 1.26, lo: 0.06, d: 1.12, fov: 52, wisch: 0, herz: ku(0, 0.8, -0.4) }),
@@ -345,11 +344,11 @@ export function start(tl, SZ, gesamt) {
     E(W(15, 'kassiert'), 'studio', st(0.25, 1.15, 1.35), st(0.18, 1.12, 1.15), st(0, 0.9, -0.5), st(0, 0.92, -0.5), 56, { k: 'l_jubel', stapel: 7, regen: 1, wisch: 0 }),
     E(W(15, 'begeht'), 'studio', st(0, 1.25, 1.9), st(0, 1.22, 1.7), st(0, 0.95, -0.4), st(0, 0.95, -0.4), 56, { k: 'l_oh', stapel: 7, gitter: 1, wisch: 0 }),
     E(S(16), 'studio', st(0.35, 1.3, 2.1), st(0.25, 1.25, 1.85), st(0, 0.98, -0.2), st(0, 0.98, -0.2), 54, { k: 'l_oh', block: 1, stapel: 7, gitter: 1 }),
-    det(W(16, 'fünf'), 'studio', st(0, TY + 0.19, 0), V(0.14, 0.2, 1.15), { k: 'l_oh', block: 1, stapel: 7, fov: 50, wisch: 0 }),
+    det(W(16, 'fünf') + 0.08, 'studio', st(0, TY + 0.19, 0), V(0.14, 0.2, 1.15), { k: 'l_oh', block: 1, stapel: 7, fov: 50, wisch: 0 }),
     nah(W(16, 'Gefängnis'), 'studio', KS, 0.0, { k: 'l_oh', h: 1.48, d: 1.35, fov: 46, gitter: 2, wisch: 0 }),
 
     HD(S(17), 'loesch', { d: 0.54, tipp: 1 }),
-    nah(W(17, 'alles'), 'studio', KS, 0.05, { k: 'k_ab', h: 1.4, d: 1.4, dx: 0.12, fov: 54, wisch: 0 }),
+    nah(W(17, 'alles') - 0.06, 'studio', KS, 0.05, { k: 'k_ab', h: 1.4, d: 1.4, dx: 0.12, fov: 54, wisch: 0 }),
     nah(S(18), 'studio', KS, -0.05, { k: 'k_pfeif', h: 1.42, d: 1.45, dx: 0.12, fov: 54 }),
     det(W(18, 'Chat'), 'studio', st(0.3, 0.86, -0.86), V(0.02, 0.05, 0.95), { k: 'k_pfeif', fov: 46, wisch: 0 }),
 
@@ -454,7 +453,7 @@ export function start(tl, SZ, gesamt) {
     // Handy in deiner Hand, immer zur Kamera gedreht
     hand.visible = !!s.handy;
     if (s.handy) {
-      const m = s.handy, konto = t < S(27) ? Math.max(0, 700 - Math.max(0, Math.floor((t - S(22) - 0.12) / 0.045)) * 50) : Math.max(0, 50 - Math.floor((t - S(27)) / 0.05) * 25);
+      const m = s.handy, konto = t < S(27) ? Math.max(0, 700 - Math.max(0, Math.floor((t - S(22) - 0.1) / 0.028)) * 50) : Math.max(0, 50 - Math.floor((t - S(27)) / 0.05) * 25);
       const c = { chat: () => (t < S(2) ? clamp(Math.floor((t - S(1)) / 0.22) + 1, 1, 3) : clamp(Math.floor((t - S(2)) / 0.22) + 1, 1, 3)), stapel: () => clamp(Math.floor((t - S(4)) / 0.042) + 1, 1, 20), echt: () => (t >= T.kunde ? 1 : 0), anruf: () => Math.floor(t * 8) % 3, loesch: () => (t >= T.weg ? 1 : 0), geheim: () => clamp(Math.floor((t - T.schreib) / 0.03), 0, 24), konto: () => konto, rech: () => (t >= T.macht ? 1 : 0), bruch: () => Math.round(raus((t - T.bruch) / 0.35) * 8) }[m]?.() ?? 0;
       neu(hz, { m, n: c }, handyTex);
       const b0 = { echt: T.kunde, loesch: T.weg, rech: T.macht, bruch: T.bruch }[m], stoss = b0 && t >= b0 ? Math.exp(-(t - b0) * 8) : m === 'anruf' ? 0.8 : m === 'mia' && s.ab < S(21) ? Math.exp(-dt * 6) : 0;
