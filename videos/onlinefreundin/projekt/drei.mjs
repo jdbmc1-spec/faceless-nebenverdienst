@@ -444,7 +444,7 @@ export function start(tl, SZ, gesamt) {
     if (set === 'foto') D.venti.userData.b.rotation.z = t * 23;
     if (set === 'kueche') {
       const l = 0.22 + clamp((t - S(9)) / 2.4) * 0.42; D.schal.scale.y = l; D.schalT.repeat.set(1, l / 0.3); D.schalT.offset.y = -l / 0.3;
-      D.korbGeld.forEach((m, i) => { const q = clamp((t - S(10) - 0.12 - i * 0.16) / 0.28), b = 1 - q; m.visible = !!s.korb && q > 0; m.position.copy(ku(0.42 + i * 0.16 + Math.sin(q * 5) * b * 0.15, 1.0 + b * 0.6, 0.1 + i * 0.04)); m.rotation.set(-0.35 - b * 2, 0.2 - i * 0.5, (i ? -0.35 : 0.4) + b * 2); });
+      D.korbGeld.forEach((m, i) => { const q = clamp((t - S(10) - 0.12 - i * 0.16) / 0.28), b = 1 - q; m.visible = !!s.korb && q > 0; m.position.copy(V(0.42 + i * 0.16 + Math.sin(q * 5) * b * 0.15, 1.0 + b * 0.6, 0.1 + i * 0.04)); m.rotation.set(-0.35 - b * 2, 0.2 - i * 0.5, (i ? -0.35 : 0.4) + b * 2); });
     }
     if (nacht) {
       D.wand.forEach((m) => { const r = m.userData.r, q = s.offen ? 1 : clamp((t - T.wand - r * 0.32) / 0.4); const loch = r < 0.74; m.visible = s.offen === 2 ? false : !(loch && q >= 1); if (!m.visible) return; const f = loch ? q : 0; if (!m.userData.p) m.userData.p = m.position.clone(); m.position.copy(m.userData.p).add(V(m.userData.p.x * f * 0.8, f * 0.15 - f * f * 0.7, f * 0.7)); m.rotation.set(f * 3, f * 2, f * m.userData.p.x * 3); m.scale.setScalar(1 - f * 0.75); });
