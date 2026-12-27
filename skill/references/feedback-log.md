@@ -295,5 +295,5 @@ Format je Eintrag:
 - Zahlen nach 17 h: 1.340 Aufrufe, Ø 25,1 s (56 %), 22 % ganz angesehen, 19 Shares (1,42 %, Bestwert), 28 Likes, 1 Kommentar. Details: `videos/fuesse/analyse.md`.
 - Regel: Themen wie Fußbilder bevorzugen (bekannter Netz-Witz mit Geld, leicht peinlich, jeder hat sofort eine Meinung, der Kumpel verrät am Ende dich). Hook-Form „Dein Kumpel verkauft X. Du machst mit.“ beibehalten.
 - Eigene Fehler: Deutschland-Check hatte 4 Sätze (erlaubt 2), Markier-Satz mit Nachlauf 2,9 s (erlaubt ca. 1,5 s). Beides vor dem Bauen prüfen.
-- Vorschlag, noch nicht freigegeben: Erklärteil weglassen, wenn der Hook die Idee schon ganz erklärt (8–10 s war die schwächste Stelle im Body).
-- Geändert in SKILL.md: Abschnitt 8 und Schluss-Regel
+- Freigegeben am 27.12. („Ja“): Erklärteil weglassen, wenn der Hook die Idee schon ganz erklärt (8–10 s war die schwächste Stelle im Body).
+- Geändert in SKILL.md: Abschnitt 8, Schluss-Regel und Ausnahme vom Erklärteil
