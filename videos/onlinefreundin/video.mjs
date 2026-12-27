@@ -86,6 +86,13 @@ export default (Z) => {
     css: "@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap');",
     drei: new URL('./drei.mjs', import.meta.url).pathname,
     teppich: 'spannung', nachlauf: 0.35,
+    titelbild: {
+      zeile1: 'Online eine Frau',
+      zeile2: '1.000 € pro Woche?',
+      strich: '1.000 €',
+      gross1: 104, gross2: 98,
+      bild: () => `<image href="szene.png" x="0" y="0" width="1080" height="1320"/>`,
+    },
     szenen: [
       { kapitel: 'LENA, 24', hook: true, text: 'Dein Kumpel ist online eine *Frau*.', bild: () => DEFS, toene: [{ name: 'pop', bei: 'Dein' }, { name: 'glitzer', bei: 'online' }, { name: 'ding', bei: 'Frau' }] },
       { text: 'Du *tippst*.', bild: leer, toene: [{ name: 'handy', bei: 'tippst' }] },

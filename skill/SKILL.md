@@ -237,6 +237,8 @@ npx --yes hyperframes@0.8.223 render . -o "$f\<name>-stumm.mp4"
 ```
 Prüfen: Kontaktbögen ansehen (das erste Bild muss das Hook-Motiv schon zeigen, nichts Wichtiges unterhalb von y ≈ 1600 wegen der TikTok-Oberfläche), danach `ffprobe` (1080 × 1920, 30 fps, Dauer). Ohne Stimme beruht das Timing auf ca. 3 Wörtern pro Sekunde.
 
+**Deutschland-Check nicht zu früh (Feedback 2026-12-27, Pflicht):** Er beginnt frühestens nach zwei Dritteln des Videos, bei 45 s ab Sekunde 30, direkt vor dem Payoff. Bei Folge 23 kam er bei 49 %, das war zu früh. Schon beim Skript nachrechnen.
+
 **Schluss:** Nach dem Deutschland-Check muss noch etwas passieren (Konsequenz oder Wendung), der Check hat höchstens zwei kurze Sätze (vor dem Bauen nachzählen, bei Folge 22 waren es vier und die Kurve fiel dort schneller), der Markier-Satz dauert mit Nachlauf höchstens 2 s, und die Pointe steht nicht schon im Hook (Feedback Folge 19).
 
 **Render-Dauer immer nennen:** Bei jedem Render dem Nutzer beim Start die ungefähre Dauer sagen, bei Zwischenständen die Restzeit. Rechnung: Bilder (Sekunden × 30) ÷ Bilder pro Minute; 3D mit `--workers 3` in der Cloud schaffte bei Folge 19 ca. 28/min, bei Folge 20 mit Ton nur 24/min (76 Minuten für 61,5 s). Deshalb 65 bis 80 Minuten für 60 s Video ansagen. Nach den ersten Minuten mit dem echten Tempo aus `render.log` nachrechnen und die Angabe korrigieren.

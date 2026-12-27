@@ -1,0 +1,110 @@
+{
+  "version": 1,
+  "historyId": "6bef5a82-4141-44f4-b50b-1e9103bf41f5",
+  "currentRevision": "d6129725-07c5-4649-bc66-89b09507dea3",
+  "pendingChanges": false,
+  "files": {
+    "gsap.min.js": {
+      "hash": "92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb",
+      "content": "/root/.cache/hyperframes/history/6bef5a82-4141-44f4-b50b-1e9103bf41f5/blobs/92/92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb"
+    },
+    "hyperframes.json": {
+      "hash": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+      "content": "/root/.cache/hyperframes/history/6bef5a82-4141-44f4-b50b-1e9103bf41f5/blobs/ca/ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    },
+    "index.html": {
+      "hash": "aab1c2b15e2d671ace01247b77ecdb2b6dee32513618c5310a5df32045aa5bd9",
+      "content": "/root/.cache/hyperframes/history/6bef5a82-4141-44f4-b50b-1e9103bf41f5/blobs/aa/aab1c2b15e2d671ace01247b77ecdb2b6dee32513618c5310a5df32045aa5bd9"
+    },
+    "szene.png": {
+      "hash": "22ef529611e277ef3635e4a5d0a6d4b43b8cf612d002c867ca1fb0da18a83168",
+      "content": "/root/.cache/hyperframes/history/6bef5a82-4141-44f4-b50b-1e9103bf41f5/blobs/22/22ef529611e277ef3635e4a5d0a6d4b43b8cf612d002c867ca1fb0da18a83168"
+    }
+  },
+  "revisions": {
+    "c6e14751-0adb-44c1-aaa4-4d4cd57adce8": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1798402458619,
+      "endedAt": 1798402458624,
+      "files": {
+        "szene.png": {
+          "before": "/root/.cache/hyperframes/history/6bef5a82-4141-44f4-b50b-1e9103bf41f5/blobs/72/722db83c96ce90bf2b130491476bafc0459e47defb11c7baca5c282b7c9f87b5",
+          "after": "/root/.cache/hyperframes/history/6bef5a82-4141-44f4-b50b-1e9103bf41f5/blobs/e7/e73a8c2c1ba86e113aad88e94a89fc98b267bc4392a7f45fc713e7c4f6463905"
+        }
+      }
+    },
+    "d6129725-07c5-4649-bc66-89b09507dea3": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1798402482424,
+      "endedAt": 1798402482428,
+      "files": {
+        "szene.png": {
+          "before": "/root/.cache/hyperframes/history/6bef5a82-4141-44f4-b50b-1e9103bf41f5/blobs/e7/e73a8c2c1ba86e113aad88e94a89fc98b267bc4392a7f45fc713e7c4f6463905",
+          "after": "/root/.cache/hyperframes/history/6bef5a82-4141-44f4-b50b-1e9103bf41f5/blobs/22/22ef529611e277ef3635e4a5d0a6d4b43b8cf612d002c867ca1fb0da18a83168"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": {
+      "revision": null,
+      "id": "a9bde82c-aea8-4365-aaa5-5a58a7462647-1"
+    },
+    "revisions": {},
+    "unversioned": [
+      {
+        "scope": "full",
+        "id": "a9bde82c-aea8-4365-aaa5-5a58a7462647-0",
+        "image": "/home/user/faceless-nebenverdienst/videos/onlinefreundin/titelbild/snap/frame-00-at-0.5s.png",
+        "time": 0.5,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798402485869,
+        "contentHash": "27fdf7b5f8afb4fea58434fddd919b969eeec9c83ec09c73edcf79cff6e58573",
+        "revision": null,
+        "inputFingerprint": "06355409398fbc6e44f0412edede82c67a14a59b5ab4d064808d4cfcd2ca795a",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "a9bde82c-aea8-4365-aaa5-5a58a7462647-1",
+        "image": "/home/user/faceless-nebenverdienst/videos/onlinefreundin/titelbild/snap/frame-01-at-0.95s.png",
+        "time": 0.95,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798402485869,
+        "contentHash": "27fdf7b5f8afb4fea58434fddd919b969eeec9c83ec09c73edcf79cff6e58573",
+        "revision": null,
+        "inputFingerprint": "06355409398fbc6e44f0412edede82c67a14a59b5ab4d064808d4cfcd2ca795a",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      }
+    ]
+  }
+}

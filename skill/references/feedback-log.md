@@ -301,3 +301,9 @@ Format je Eintrag:
 ## 2026-12-27: Folge 23, Skript vor dem Zeigen streng prüfen
 - Feedback: „Hast du es bereits vom Agenten durchchecken lassen?“ Bis dahin lief nur das Prüfprogramm, die Noten waren selbst vergeben.
 - Regel: Vor dem Zeigen nicht nur das Prüfprogramm vom Scriptmeister laufen lassen, sondern auch seinen Teil „Streng bewerten“ und „Bitte selbst ansehen“. Dabei Satz für Satz fragen: Ab wann kann man die Antwort erraten? Kein Satz direkt vor dem Payoff darf sie vorwegnehmen. Beim Zeigen dazusagen, wer geprüft hat.
+
+## 2026-12-27: Folge 23, Deutschland-Check kam zu früh
+- Feedback: „Merke dir für die Zukunft, dass ich den Deutschland-Check zu früh fand.“ (sinngemäß) Das Video selbst bleibt, wie es ist.
+- Messung: Der Check begann bei Sekunde 21,8 von 45 (49 %). Folge 22 lag bei 56 %, Folge 21 bei 68 %, Folge 19 bei 71 %. Unser Fahrplan sah Sekunde 29–36 vor und wurde nicht eingehalten.
+- Regel: Der Deutschland-Check beginnt frühestens nach zwei Dritteln des Videos (bei 45 s ab Sekunde 30), direkt vor dem Payoff. Schon beim Skript nachrechnen und die Sekunde beim Zeigen dazuschreiben.
+- Geändert in SKILL.md: Abschnitt 8, Schluss-Regel
