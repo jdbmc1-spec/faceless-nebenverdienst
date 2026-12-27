@@ -191,6 +191,7 @@ Gute Themen haben alle vier Merkmale:
 4. **Ein sichtbares Bild** für den Hook, das man in 1 Sekunde versteht.
 - **Beibehalten (2026-12-03):** Saisonale Themen mit typisch deutscher Regel bevorzugen (Räumpflicht, Pfand, Friedhofssatzung).
 - **Duo-Pflicht (2026-12-09):** Die Idee braucht zwei Leute (siehe Duo-Format oben).
+- **Vorbild-Thema Folge 22 „Fußbilder“ (Feedback 2026-12-27: „genau solche Themen brauchen wir“):** Bestwerte bei Ø-Wiedergabe (56 %) und Shares (1,42 %). Gesucht sind bekannte Netz-Witze, mit denen angeblich leicht Geld zu machen ist, leicht peinlich, jeder hat sofort eine Meinung, zwei Leute machen mit, und am Ende verrät der Kumpel **dich**. Hook-Form: „Dein Kumpel verkauft Fußbilder. Du knipst.“ Details: `videos/fuesse/analyse.md`.
 - **PFLICHT: Mitmach-Idee mit Schick-Grund (Feedback 2026-12-26, Vergleich Folge 21 und Scooter, ab Folge 22, Vorrang vor allen anderen Ideen-Regeln):** Ziel sind die Shares vom Scooter (46 bei 4.700 Aufrufen) mit mindestens der Watchtime von Folge 21 (45 %). Eine Idee wird nur gebaut, wenn alle vier Fragen mit Ja beantwortet sind:
   1. **Könntet ihr das morgen selbst machen?** „Du und dein Kumpel“ machen es zusammen. Keine erfundene Geschichte, in der der Kumpel allein etwas Absurdes tut.
   2. **Haben die meisten schon davon gehört oder daran gedacht?** Bekannter Trick, Alltagsgegenstand.
@@ -234,7 +235,7 @@ npx --yes hyperframes@0.8.223 render . -o "$f\<name>-stumm.mp4"
 ```
 Prüfen: Kontaktbögen ansehen (das erste Bild muss das Hook-Motiv schon zeigen, nichts Wichtiges unterhalb von y ≈ 1600 wegen der TikTok-Oberfläche), danach `ffprobe` (1080 × 1920, 30 fps, Dauer). Ohne Stimme beruht das Timing auf ca. 3 Wörtern pro Sekunde.
 
-**Schluss:** Nach dem Deutschland-Check muss noch etwas passieren (Konsequenz oder Wendung), der Check hat höchstens zwei kurze Sätze, und die Pointe steht nicht schon im Hook (Feedback Folge 19).
+**Schluss:** Nach dem Deutschland-Check muss noch etwas passieren (Konsequenz oder Wendung), der Check hat höchstens zwei kurze Sätze (vor dem Bauen nachzählen, bei Folge 22 waren es vier und die Kurve fiel dort schneller), der Markier-Satz dauert mit Nachlauf höchstens 2 s, und die Pointe steht nicht schon im Hook (Feedback Folge 19).
 
 **Render-Dauer immer nennen:** Bei jedem Render dem Nutzer beim Start die ungefähre Dauer sagen, bei Zwischenständen die Restzeit. Rechnung: Bilder (Sekunden × 30) ÷ Bilder pro Minute; 3D mit `--workers 3` in der Cloud schaffte bei Folge 19 ca. 28/min, bei Folge 20 mit Ton nur 24/min (76 Minuten für 61,5 s). Deshalb 65 bis 80 Minuten für 60 s Video ansagen. Nach den ersten Minuten mit dem echten Tempo aus `render.log` nachrechnen und die Angabe korrigieren.
 

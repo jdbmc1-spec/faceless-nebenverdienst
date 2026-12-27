@@ -289,3 +289,11 @@ Format je Eintrag:
 ## 2026-12-26: Folge 22, „Fußbilder“ statt „Füße“
 - Feedback zum Skript: „Mach es auf Fußbilder und dann stumm.“
 - Regel: Im Hook das Wort nehmen, unter dem die Leute die Sache kennen („verkauft Fußbilder“), nicht eine Umschreibung, die erst nach einem Wortwitz klingt („verkauft seine Füße“).
+
+## 2026-12-27: Folge 22 „Fußbilder“ sehr gut, genau solche Themen
+- Feedback: „Watchtime und Kurve war crazy … das war die beste Hook, was ich jemals gesehen habe … Die Shares waren auch besser … genau solche Themen brauchen wir und müssen genauso weitermachen.“ Ziel für die Watchtime: 30 bis 35 Sekunden.
+- Zahlen nach 17 h: 1.340 Aufrufe, Ø 25,1 s (56 %), 22 % ganz angesehen, 19 Shares (1,42 %, Bestwert), 28 Likes, 1 Kommentar. Details: `videos/fuesse/analyse.md`.
+- Regel: Themen wie Fußbilder bevorzugen (bekannter Netz-Witz mit Geld, leicht peinlich, jeder hat sofort eine Meinung, der Kumpel verrät am Ende dich). Hook-Form „Dein Kumpel verkauft X. Du machst mit.“ beibehalten.
+- Eigene Fehler: Deutschland-Check hatte 4 Sätze (erlaubt 2), Markier-Satz mit Nachlauf 2,9 s (erlaubt ca. 1,5 s). Beides vor dem Bauen prüfen.
+- Vorschlag, noch nicht freigegeben: Erklärteil weglassen, wenn der Hook die Idee schon ganz erklärt (8–10 s war die schwächste Stelle im Body).
+- Geändert in SKILL.md: Abschnitt 8 und Schluss-Regel
