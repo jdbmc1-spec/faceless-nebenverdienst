@@ -1,7 +1,7 @@
 {
   "version": 1,
   "historyId": "3eb07b46-72f7-497b-b972-44798d4ecad3",
-  "currentRevision": "f96d522c-f859-4234-b462-8d2171e15f2f",
+  "currentRevision": "8fb06243-7693-4eb5-ad80-385318adcb5a",
   "pendingChanges": false,
   "files": {
     "RoundedBoxGeometry.js": {
@@ -57,8 +57,8 @@
       "content": "/root/.cache/hyperframes/history/3eb07b46-72f7-497b-b972-44798d4ecad3/blobs/49/4944cecd49c0d4d1520a4d927bde8a590fd43f041ee913252b9451855a01d0f0"
     },
     "drei.mjs": {
-      "hash": "e493cb5a90b38d59cfd53b3c46691f315590496894b1911d767d1c33b35bfc4d",
-      "content": "/root/.cache/hyperframes/history/3eb07b46-72f7-497b-b972-44798d4ecad3/blobs/e4/e493cb5a90b38d59cfd53b3c46691f315590496894b1911d767d1c33b35bfc4d"
+      "hash": "da1a5999f41fc147ba2843b8dec21b0d49befce1ef519a4347784af3a350672b",
+      "content": "/root/.cache/hyperframes/history/3eb07b46-72f7-497b-b972-44798d4ecad3/blobs/da/da1a5999f41fc147ba2843b8dec21b0d49befce1ef519a4347784af3a350672b"
     },
     "gsap.min.js": {
       "hash": "92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb",
@@ -69,8 +69,8 @@
       "content": "/root/.cache/hyperframes/history/3eb07b46-72f7-497b-b972-44798d4ecad3/blobs/ca/ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
     },
     "index.html": {
-      "hash": "0b4a2bd37ad6e47923319640c6b864b01b086e8cc95b778803443e1a3039b6a7",
-      "content": "/root/.cache/hyperframes/history/3eb07b46-72f7-497b-b972-44798d4ecad3/blobs/0b/0b4a2bd37ad6e47923319640c6b864b01b086e8cc95b778803443e1a3039b6a7"
+      "hash": "5fa8b7152898bcc93004c5a678d32d42f91a9aeea4e0e9cfec7d3c76742251fd",
+      "content": "/root/.cache/hyperframes/history/3eb07b46-72f7-497b-b972-44798d4ecad3/blobs/5f/5fa8b7152898bcc93004c5a678d32d42f91a9aeea4e0e9cfec7d3c76742251fd"
     },
     "spr_arm.svg": {
       "hash": "cdf439f5ac07feca09416d3f7f9ccdf5af048d0b31a07d3b6271f2fa04c07b7c",
@@ -267,6 +267,10 @@
     "ton/zirpen.mp3": {
       "hash": "f19b10a48babb4c831772be29aa524521498a7b33dc128a56522e30f58ae78f9",
       "content": "/root/.cache/hyperframes/history/3eb07b46-72f7-497b-b972-44798d4ecad3/blobs/f1/f19b10a48babb4c831772be29aa524521498a7b33dc128a56522e30f58ae78f9"
+    },
+    "ton/voice.mp3": {
+      "hash": "04ee47ff7bfc06260f52733b3279dd4e9c6521659a8011dc7603c6e1d376a998",
+      "content": "/root/.cache/hyperframes/history/3eb07b46-72f7-497b-b972-44798d4ecad3/blobs/04/04ee47ff7bfc06260f52733b3279dd4e9c6521659a8011dc7603c6e1d376a998"
     }
   },
   "revisions": {
@@ -282,6 +286,29 @@
         "drei.mjs": {
           "before": "/root/.cache/hyperframes/history/3eb07b46-72f7-497b-b972-44798d4ecad3/blobs/50/50bafc3b9bce76f786faf4be8a93f4a29b6d65d504edef058eb7c2274d20fa41",
           "after": "/root/.cache/hyperframes/history/3eb07b46-72f7-497b-b972-44798d4ecad3/blobs/e4/e493cb5a90b38d59cfd53b3c46691f315590496894b1911d767d1c33b35bfc4d"
+        }
+      }
+    },
+    "8fb06243-7693-4eb5-ad80-385318adcb5a": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1798393031871,
+      "endedAt": 1798393031960,
+      "files": {
+        "drei.mjs": {
+          "before": "/root/.cache/hyperframes/history/3eb07b46-72f7-497b-b972-44798d4ecad3/blobs/e4/e493cb5a90b38d59cfd53b3c46691f315590496894b1911d767d1c33b35bfc4d",
+          "after": "/root/.cache/hyperframes/history/3eb07b46-72f7-497b-b972-44798d4ecad3/blobs/da/da1a5999f41fc147ba2843b8dec21b0d49befce1ef519a4347784af3a350672b"
+        },
+        "index.html": {
+          "before": "/root/.cache/hyperframes/history/3eb07b46-72f7-497b-b972-44798d4ecad3/blobs/0b/0b4a2bd37ad6e47923319640c6b864b01b086e8cc95b778803443e1a3039b6a7",
+          "after": "/root/.cache/hyperframes/history/3eb07b46-72f7-497b-b972-44798d4ecad3/blobs/5f/5fa8b7152898bcc93004c5a678d32d42f91a9aeea4e0e9cfec7d3c76742251fd"
+        },
+        "ton/voice.mp3": {
+          "before": null,
+          "after": "/root/.cache/hyperframes/history/3eb07b46-72f7-497b-b972-44798d4ecad3/blobs/04/04ee47ff7bfc06260f52733b3279dd4e9c6521659a8011dc7603c6e1d376a998"
         }
       }
     }
