@@ -297,3 +297,7 @@ Format je Eintrag:
 - Eigene Fehler: Deutschland-Check hatte 4 Sätze (erlaubt 2), Markier-Satz mit Nachlauf 2,9 s (erlaubt ca. 1,5 s). Beides vor dem Bauen prüfen.
 - Freigegeben am 27.12. („Ja“): Erklärteil weglassen, wenn der Hook die Idee schon ganz erklärt (8–10 s war die schwächste Stelle im Body).
 - Geändert in SKILL.md: Abschnitt 8, Schluss-Regel und Ausnahme vom Erklärteil
+
+## 2026-12-27: Folge 23, Skript vor dem Zeigen streng prüfen
+- Feedback: „Hast du es bereits vom Agenten durchchecken lassen?“ Bis dahin lief nur das Prüfprogramm, die Noten waren selbst vergeben.
+- Regel: Vor dem Zeigen nicht nur das Prüfprogramm vom Scriptmeister laufen lassen, sondern auch seinen Teil „Streng bewerten“ und „Bitte selbst ansehen“. Dabei Satz für Satz fragen: Ab wann kann man die Antwort erraten? Kein Satz direkt vor dem Payoff darf sie vorwegnehmen. Beim Zeigen dazusagen, wer geprüft hat.
