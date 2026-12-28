@@ -312,5 +312,5 @@ Format je Eintrag:
 - Feedback: „Lief wieder nicht so gut. Shares waren okay, Watchtime ungefähr 20 Sekunden.“ (ca. 44 % von 45 s; Folge 22: 56 %) „Geh nochmal genau an die Animationen und den Stil ran, probier neue Stile aus.“
 - Befund: Der Kumpel war ein flaches Einzelbild. Zwischen zwei Bildwechseln bewegten sich nur Kamera und Herzen, die Figur selbst stand still.
 - Regel: Figuren haben ein Skelett (Arme, Kopf, Lider, Mund, Haare) und tun in jeder Einstellung etwas: ausholen, handeln, nachschwingen. Der Hook zeigt eine Verwandlung oder Tat, kein Standbild (hier: Perücke auf, Lippenstift, Profilbild).
-- Stiltest: Knete, Papier-Stopmotion und Comic-Heft in `videos/stiltest/`. Wahl des Nutzers steht aus; bis dahin keine ganze Folge in neuem Stil rendern.
+- Stiltest: Knete, Papier-Stopmotion und Comic-Heft in `videos/stiltest/`. Der Nutzer hat am 28.12.2026 mit „1“ Knete gewählt: Die nächste Folge wird in Knete gebaut.
 - Geändert in SKILL.md: Abschnitt mit „Bewegung in jeder Einstellung“
