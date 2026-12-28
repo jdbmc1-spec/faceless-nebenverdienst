@@ -314,3 +314,15 @@ Format je Eintrag:
 - Regel: Figuren haben ein Skelett (Arme, Kopf, Lider, Mund, Haare) und tun in jeder Einstellung etwas: ausholen, handeln, nachschwingen. Der Hook zeigt eine Verwandlung oder Tat, kein Standbild (hier: Perücke auf, Lippenstift, Profilbild).
 - Stiltest: Knete, Papier-Stopmotion und Comic-Heft in `videos/stiltest/`. Der Nutzer hat am 28.12.2026 mit „1“ Knete gewählt: Die nächste Folge wird in Knete gebaut.
 - Geändert in SKILL.md: Abschnitt mit „Bewegung in jeder Einstellung“
+
+## 2026-12-28: Badewanne, Prüfung durch unabhängigen Agenten
+- Feedback: „Alles einbauen“ (alle Punkte der Prüfung mit einem Bild pro halbe Sekunde, samt drei neuer Sätze).
+- Regel Auflösung: Vor dem Payoff ca. 0,4 s Stille mit einem Bild, das etwas ankündigt. Der Untertitel erscheint dort Wort für Wort und verrät nichts vor dem Bild. Danach reagiert „du“ sichtbar (Arme hoch).
+- Regel Schriftzüge: Kein Schriftzug wiederholt den Untertitel. Erlaubt sind neue Zahlen, ein Witz oder eine Frage. Derselbe Preis steht im Hook nur einmal.
+- Regel Wischer: etwa ein Viertel bis ein Drittel der Schnitte (vorher zwei Drittel), nur bei neuem Ort.
+- Regel Hände: Dinge werden gehalten, liegen auf oder fallen sichtbar. Geld und Briefe wandern sichtbar von Hand zu Hand, nichts springt.
+- Regel Schatten: Unheimliche Figuren nur als Umriss an der Wand, nie als schwarze Figur mit weißen Augen.
+- Regel Suche: Eine Suche findet immer eine Spur (Schlafanzug), nicht nur nichts.
+- Regel CTA: Er nennt genau das, was im Video passiert ist („der dein Bett vermietet“), nicht „sowas“.
+- Regel Logik: Tageszeit in Text, Licht und Schild passt zusammen.
+- Geändert in SKILL.md: Wischer-Regel und Abschnitt „Knete-Stil“
