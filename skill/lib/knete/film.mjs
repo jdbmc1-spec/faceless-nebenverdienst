@@ -1,7 +1,7 @@
-// Prüfblatt: node film.mjs <video> blatt.jpg 0,0.5,1.2   |   Film: node film.mjs <video> aus.mp4 <bilderordner> [ton.m4a] [von-bis,von-bis in Sekunden neu rendern]
+// Prüfblatt: node film.mjs <video> blatt.jpg 0,0.5,1.2   |   Einzelbild in voller Größe: node film.mjs <video> titelbild.png -1 (T < 0 = Vorschaubild)   |   Film: node film.mjs <video> aus.mp4 <bilderordner> [ton.m4a] [von-bis,von-bis in Sekunden neu rendern]
 import { createRequire } from 'module'; import http from 'http'; import fs from 'fs'; import path from 'path'; import { execFileSync, execSync } from 'child_process'; import os from 'os';
 const { chromium } = createRequire(execSync('npm root -g').toString().trim() + '/')('playwright');
-const [, , video, aus, extra, ton, nur] = process.argv, blatt = /\.jpe?g$/.test(aus), FPS = 30, wurzel = path.resolve(path.dirname(new URL(import.meta.url).pathname), '../../..');
+const [, , video, aus, extra, ton, nur] = process.argv, blatt = /\.(jpe?g|png)$/.test(aus), FPS = 30, wurzel = path.resolve(path.dirname(new URL(import.meta.url).pathname), '../../..');
 const typ = { '.js': 'text/javascript', '.html': 'text/html', '.woff2': 'font/woff2', '.json': 'application/json' };
 const srv = http.createServer((q, a) => { const f = path.join(wurzel, decodeURIComponent(q.url.split('?')[0])); if (!f.startsWith(wurzel) || !fs.existsSync(f)) { a.writeHead(404); return a.end(); } a.writeHead(200, { 'content-type': typ[path.extname(f)] ?? 'application/octet-stream' }); fs.createReadStream(f).pipe(a); }).listen(0, '127.0.0.1');
 await new Promise((r) => srv.on('listening', r));
@@ -19,6 +19,6 @@ await Promise.all(Array.from({ length: N }, async () => {
   await b.close();
 }));
 srv.close();
-if (blatt) { execFileSync('montage', [...zeiten.map((_, i) => name(i)), '-resize', '400x', '-tile', '6x', '-geometry', '+5+5', aus]); fs.rmSync(ordner, { recursive: true }); }
+if (blatt) { if (aus.endsWith('.png')) execFileSync('convert', [name(0), aus]); else execFileSync('montage', [...zeiten.map((_, i) => name(i)), '-resize', '400x', '-tile', '6x', '-geometry', '+5+5', aus]); fs.rmSync(ordner, { recursive: true }); }
 else { const mitTon = ton && ton !== '-'; execFileSync('ffmpeg', ['-v', 'error', '-y', '-framerate', String(FPS), '-i', path.join(ordner, '%05d.jpg'), ...(mitTon ? ['-i', ton, '-c:a', 'copy'] : []), '-frames:v', String(n), '-c:v', 'libx264', '-crf', '18', '-preset', 'medium', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', aus]); }
 console.log(aus, Math.round((Date.now() - t0) / 1000) + ' s');

@@ -195,7 +195,14 @@ export async function start(ziel) {
 
   // Untertitel: ein Eintrag je Satz, der Hook steht ganz da
   const UT = [], BRUCH = { 10: [5, 2], 11: [1, 2, 5] }; { const saetze = []; let r = -1; for (const x of WORT) { if (x.r !== r || /[.?!]“?$/.test(saetze.at(-1).at(-1).w)) saetze.push([]); r = x.r; saetze.at(-1).push(x); } for (const s of saetze) { const n = Math.ceil(s.length / 6), teile = s[0].i === 0 && BRUCH[s[0].r] || Array.from({ length: n }, (_, i) => Math.floor(((i + 1) * s.length) / n) - Math.floor((i * s.length) / n)); let k = 0; for (const l of teile) { const w = s.slice(k, k + l); k += l; UT.push({ ab: w[0].ab, w: w.map((x) => [x.w, x.ab]), hook: !UT.length, einzeln: s[0].r === 13 }); } } UT.push({ ab: SCHNITTE.find((c) => c.name === 'bett').von, w: [] }); UT.sort((a, b) => a.ab - b.ab); }
+  // Vorschaubild (T < 0): Hook-Bild gestellt, oben heller Streifen mit zwei Zeilen
+  const titelbild = () => { const { aus } = w; w.leer(0); bad(); mieterSachen(); dampf(0.45, -3.6, 5.4, -0.6, 0.8); HAHN.userData.s.visible = true;
+    M1.stelle({ pos: [-0.3, -0.75, -2.0], sitz: true, kopf: [-0.05, 0.1, 0.08], blick: [0.1, 0], mund: 'lach', brauen: 22, zu: -1, L: [-2.5, 0.9, 1.7], dL: -0.2, R: [1.7, -1.5, 2.2], dR: 0 }, 0);
+    KU.stelle({ pos: [4.5, 0, 1.6], dreh: -0.3, neig: 0.04, kopf: [0.02, 0.12, -0.08], blick: [0, 0], mund: 'lach', brauen: 20, zu: -1, euro: 1, L: [-2.3, -2.2, 2.9], gL: true, dL: 0, R: [0.9, -2.0, 3.1], gR: true, dR: 0 }, 0); halte(FAECHER[0], KU.hand[1], -0.35, -0.75, 0.3, 0, 0, 0, 1.15);
+    legen(ZIMMER, -0.5, 4.15, 4.6, 0, 0, -0.03, 1.0); kam([-2.4, 12.6, 40], [1.0, 9.9, 0]);
+    w.bild(); w.rand(); const B = 600, or = '#e2571c'; aus.save(); aus.fillStyle = '#fbf4ea'; aus.fillRect(0, 0, 1080, B); aus.fillStyle = '#1d1b26'; aus.fillRect(0, B, 1080, 6); aus.textAlign = 'center'; aus.letterSpacing = '-2px'; aus.font = '900 106px Inter'; aus.fillText('Alles vermietet', 540, 414, 990); aus.fillStyle = aus.strokeStyle = or; aus.fillText('1.200 € im Monat?', 540, 530, 990); const l = 540 - Math.min(990, aus.measureText('1.200 € im Monat?').width) / 2, br = aus.measureText('1.200 €').width; aus.lineWidth = 10; aus.lineCap = 'round'; aus.beginPath(); aus.moveTo(l - 6, 562); aus.bezierCurveTo(l + br * 0.25, 548, l + br * 0.6, 546, l + br + 4, 556); aus.stroke(); aus.restore(); };
   return async (T) => {
+    if (T < 0) return titelbild();
     T = Math.min(T, DAUER - 0.001); const i = SCHNITTE.findLastIndex((s) => T >= s.von - 1e-6), s = SCHNITTE[i], g = T - s.von, len = s.bis - s.von, t = Math.floor(g * 15 + 0.001) / 15;
     w.leer(T); const ueber = S[s.name]({ t, g, q: clamp(g / len), len, T }); w.bild();
     const nxt = SCHNITTE[i + 1], a = s.wisch ? (1 - clamp(g / 0.14)) ** 2 : 0, b = nxt?.wisch ? clamp(1 - (s.bis - T) / 0.1) ** 2 : 0; if (a > 0.01) w.wisch(a); else if (b > 0.01) w.wisch(-b);

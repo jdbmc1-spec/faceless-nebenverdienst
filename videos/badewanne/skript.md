@@ -8,7 +8,7 @@ Kommentar-Anlass: Was zahlst du für dein Zimmer?
 Untertitel: oberes Drittel, weiß mit dunkler Kontur, gesprochenes Wort farbig, der ganze Hook steht ab Bild 0 da
 Hook-Note: 8, der Widerspruch steckt im ersten Satz, die Wanne mit Mieter und Preisschild ist ohne Ton klar, nach 2,9 Sekunden vorbei. Keine 9: Die unheimliche Frage kommt erst danach
 Halten-Note: 8, eine Frage, die unheimlich ist (Wer wohnt heimlich hier?), dreimal neu angeheizt (800 Euro zu viel, Zahnbürste, Krause ist unauffindbar), und nach der Antwort kommt noch ein Schlag. Keine 9: Wer gut rät, tippt nach der Zahnbürste auf das eigene Zimmer
-Caption: Markier den, der dein Bett vermietet. Mein Kumpel vermietet unsere Badewanne, und irgendwer wohnt heimlich hier. Was zahlst du für dein Zimmer? Geschichte erfunden, das Bußgeld gibt es wirklich. #Miete #Wohnungssuche #GoldgrubeOderFlop #BesterFreund
+Caption: Markier den, der sogar eure Badewanne vermieten würde. Mein Kumpel vermietet unsere Badewanne, und irgendwer wohnt heimlich hier. Was zahlst du für dein Zimmer? Geschichte erfunden, das Bußgeld gibt es wirklich. #Miete #Wohnungssuche #GoldgrubeOderFlop #BesterFreund
 Quellen: stehen unten unter „Fakten“
 Zeiten: gerechnet mit 2,74 Wörtern pro Sekunde, 118 Wörter, 43,5 Sekunden, davon 0,45 Sekunden Stille vor der Auflösung
 
