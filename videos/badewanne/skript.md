@@ -1,6 +1,6 @@
 # Dein Kumpel vermietet eure Badewanne
 
-Status: Folge 24, freigegeben am 28.12.2026 („Video stumm bauen“), stumme Fassung 2 in Knete am 28.12.2026 nach der Prüfung durch einen unabhängigen Agenten („Alles einbauen“): `badewanne-stumm.mp4` (43,5 s)
+Status: Folge 24, freigegeben am 28.12.2026 („Video stumm bauen“), stumme Fassung 2 in Knete am 28.12.2026 nach der Prüfung durch einen unabhängigen Agenten („Alles einbauen“): `badewanne-stumm.mp4` (43,5 s); mit Stimme (Ben über vidIQ, weil der Nutzer nicht am PC war): `badewanne.mp4` (44,2 s)
 Format: Geld
 Serie: Goldgrube oder Flop
 Stil: Knete

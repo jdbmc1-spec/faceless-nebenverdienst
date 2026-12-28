@@ -26,8 +26,9 @@ if (!fs.existsSync(rohDatei) || process.argv.includes('--neu')) {
 const roh = JSON.parse(fs.readFileSync(rohDatei, 'utf8'));
 const gehoert = roh.words.filter((w) => w.type === 'word').map((w) => ({ text: w.text, t0: w.start, t1: w.end }));
 
-const video = (await import(pathToFileURL(path.join(ordner, 'video.mjs')).href)).default(Z);
-const skript = video.szenen.flatMap((s, si) => s.text.trim().split(/\s+/).map((r) => ({ text: r.replace(/\*/g, ''), szene: si + 1 })));
+// Knete-Videos haben statt video.mjs eine ablauf.js mit TEXT
+const saetze = fs.existsSync(path.join(ordner, 'video.mjs')) ? (await import(pathToFileURL(path.join(ordner, 'video.mjs')).href)).default(Z).szenen.map((s) => s.text) : (await import(pathToFileURL(path.join(ordner, 'ablauf.js')).href)).TEXT;
+const skript = saetze.flatMap((s, si) => s.trim().split(/\s+/).map((r) => ({ text: r.replace(/\*/g, ''), szene: si + 1 })));
 
 // Normalform: Kleinbuchstaben, nur Buchstaben/Ziffern, Zahlen ohne Punkte
 const norm = (t) => t.toLowerCase().replace(/(\d)\.(?=\d)/g, '$1').replace(/[^\p{L}\p{N}]/gu, '');

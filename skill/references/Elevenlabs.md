@@ -37,6 +37,7 @@ Stand: 23.12.2026, erste Fassung nach Folge 19. Stil laut Nutzer: **schnell und 
 | Stimme | Folge | Ergebnis |
 |---|---|---|
 | Stefan Rank (v4, 50/75) | 19 | Kein Tag mitgesprochen, Tempo passt ohne Beschleunigen (gemessen). Klang: **Urteil des Nutzers offen** |
+| Ben (vidIQ, mit Tags) | 24 | Ersatz, wenn der Nutzer nicht am PC ist (14 Credits für 1.000 Zeichen). Alle Wörter richtig, kein Tag mitgesprochen. Zu langsam (51,8 s): Pausen auf 0,11 s gekürzt und Tempo 1,1 ergaben 44 s. Klang: **Urteil des Nutzers offen** |
 | Ben (vidIQ, mit Tags) | nur Test | Kein Tag mitgesprochen (aus den Längen geschlossen). Klang: nicht bewertet |
 
 Vollständiges Beispiel: `videos/schwarzfahren/stimme/elevenlabs-v4.txt`.
