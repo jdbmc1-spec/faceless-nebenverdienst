@@ -307,3 +307,10 @@ Format je Eintrag:
 - Messung: Der Check begann bei Sekunde 21,8 von 45 (49 %). Folge 22 lag bei 56 %, Folge 21 bei 68 %, Folge 19 bei 71 %. Unser Fahrplan sah Sekunde 29–36 vor und wurde nicht eingehalten.
 - Regel: Der Deutschland-Check beginnt frühestens nach zwei Dritteln des Videos (bei 45 s ab Sekunde 30), direkt vor dem Payoff. Schon beim Skript nachrechnen und die Sekunde beim Zeigen dazuschreiben.
 - Geändert in SKILL.md: Abschnitt 8, Schluss-Regel
+
+## 2026-12-28: Folge 23 lief nicht gut, Animation und Stil verbessern
+- Feedback: „Lief wieder nicht so gut. Shares waren okay, Watchtime ungefähr 20 Sekunden.“ (ca. 44 % von 45 s; Folge 22: 56 %) „Geh nochmal genau an die Animationen und den Stil ran, probier neue Stile aus.“
+- Befund: Der Kumpel war ein flaches Einzelbild. Zwischen zwei Bildwechseln bewegten sich nur Kamera und Herzen, die Figur selbst stand still.
+- Regel: Figuren haben ein Skelett (Arme, Kopf, Lider, Mund, Haare) und tun in jeder Einstellung etwas: ausholen, handeln, nachschwingen. Der Hook zeigt eine Verwandlung oder Tat, kein Standbild (hier: Perücke auf, Lippenstift, Profilbild).
+- Stiltest: Knete, Papier-Stopmotion und Comic-Heft in `videos/stiltest/`. Wahl des Nutzers steht aus; bis dahin keine ganze Folge in neuem Stil rendern.
+- Geändert in SKILL.md: Abschnitt mit „Bewegung in jeder Einstellung“
