@@ -51,7 +51,7 @@ export const SCHNITTE = [
   ['socken', 10, 4, 0, [['whoosh', 0, 0.5], ['boing', 0.45, 0.3], ['matsch', 0.78, 0.4], ['zirpen', 1.1, 0.35]]],
   ['brief', 11, 0, 1, [['stempel', 0, 0.8], ['boom', 0.05, 0.5], ['whoosh', 0.4, 0.4]]],
   ['latte', 11, 3, 0, [['pop', 0.15, 0.4], ['pop', 0.45, 0.4], ['pop', 0.75, 0.4], ['fehler', 1.15, 0.45]]],
-  ['stempel', 11, 8, 0, [['whoosh', 0.35, 0.4], ['stempel', 0.62, 0.9], ['boom', 0.62, 0.5]]],
+  ['stempel', 11, 8, 0, [['whoosh', 0.08, 0.4], ['stempel', 0.36, 0.9], ['boom', 0.36, 0.5]]],
   ['auszug', 12, 0, 1, [['matsch', 0.05, 0.2], ['matsch', 0.3, 0.2]]],
   ['leer', 12, 2, 0, [['quietsch', 0.2, 0.12], ['quietsch', 0.8, 0.12]]],
   ['bett', 13, 0, 0, [['whoosh', 0.46, 0.55], ['boing', 0.64, 0.55], ['scratch', 0.74, 0.35]], PAUSE],
