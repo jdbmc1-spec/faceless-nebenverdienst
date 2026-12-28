@@ -242,6 +242,12 @@ Prüfen: Kontaktbögen ansehen (das erste Bild muss das Hook-Motiv schon zeigen,
 
 **Schluss:** Nach dem Deutschland-Check muss noch etwas passieren (Konsequenz oder Wendung), der Check hat höchstens zwei kurze Sätze (vor dem Bauen nachzählen, bei Folge 22 waren es vier und die Kurve fiel dort schneller), der Markier-Satz dauert mit Nachlauf höchstens 2 s, und die Pointe steht nicht schon im Hook (Feedback Folge 19).
 
+**Knete-Stil (seit Folge 24, vom Nutzer am 28.12.2026 gewählt):** ohne HyperFrames, mit dem Baukasten in `skill/lib/knete/`. Vorlage: `videos/badewanne/`.
+- `ablauf.js`: Text, Schnitte (an Wörtern verankert), Geräusche je Schnitt, Musik. `STIMME` bleibt `null`, bis die Stimme da ist; dann kommen dort die Wortzeiten hinein. `szenen.js`: Figuren, Requisiten, eine Funktion pro Einstellung.
+- Erst Prüfbogen, dann Film: `node skill/lib/knete/film.mjs <video> bogen.jpg 0,0.5,1.2`. Jede Einstellung mindestens zweimal ansehen (Anfang und Ende).
+- Ton: `node skill/lib/knete/ton.mjs <video> ton.m4a [stimme.mp3]`. Film: `node skill/lib/knete/film.mjs <video> aus.mp4 <bilderordner> ton.m4a [von-bis,…]`. Fertige Bilder bleiben liegen, nur genannte Bereiche werden neu gerendert. Bilderordner nicht ins Repo legen.
+- Render-Dauer in der Cloud: ca. 2 Bilder pro Sekunde, also etwa 12 Minuten für 46 s.
+
 **Render-Dauer immer nennen:** Bei jedem Render dem Nutzer beim Start die ungefähre Dauer sagen, bei Zwischenständen die Restzeit. Rechnung: Bilder (Sekunden × 30) ÷ Bilder pro Minute; 3D mit `--workers 3` in der Cloud schaffte bei Folge 19 ca. 28/min, bei Folge 20 mit Ton nur 24/min (76 Minuten für 61,5 s). Deshalb 65 bis 80 Minuten für 60 s Video ansagen. Nach den ersten Minuten mit dem echten Tempo aus `render.log` nachrechnen und die Angabe korrigieren.
 
 **Lange 3D-Renders in Teilen (Folge 21, Container-Neustart bei 55 %):** `skill/scripts/render-teile.sh` rendert je 6 s einzeln und fügt sie zusammen. Nach einem Neustart denselben Befehl noch einmal starten.

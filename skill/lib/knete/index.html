@@ -1,0 +1,10 @@
+<!doctype html><meta charset="utf-8"><title>Knete</title>
+<style>@font-face{font-family:Lucky;src:url(schrift/luckiest-guy-latin-400-normal.woff2)}body{margin:0;background:#222}canvas{display:block}</style>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script type="importmap">{"imports":{"three":"/skill/lib/three/three.js","three/addons/":"/skill/lib/three/addons/","knete/":"/skill/lib/knete/"}}</script>
+<script type="module">
+const q = new URLSearchParams(location.search);
+await Promise.all(['100px Lucky', '900 100px Inter'].map((f) => document.fonts.load(f, 'Aä€')));
+const m = await import(`/videos/${q.get('video')}/szenen.js`);
+window.zeichne = await m.start(document.getElementById('c')); window.bereit = true;
+</script>
