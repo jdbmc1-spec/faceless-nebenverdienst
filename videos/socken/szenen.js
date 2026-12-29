@@ -158,7 +158,15 @@ export async function start(ziel) {
   // Untertitel: ein Eintrag je Satz, der ganze Hook (Zeile 0) steht ab Bild 0 da, die Auflösung kommt Wort für Wort
   const BRUCH = { 1.4: [4, 3], 3.2: [3, 5], 8.6: [1, 4], '9.0': [1, 5, 4, 2] };
   const UT = [{ ab: 0, w: WORT.filter((x) => x.r === 0).map((x) => [x.w, x.ab, x.i === 5]), hook: true }]; { const saetze = []; let r = 0; for (const x of WORT) { if (!x.r) continue; if (x.r !== r || /[.?!]“?$/.test(saetze.at(-1).at(-1).w)) saetze.push([]); r = x.r; saetze.at(-1).push(x); } for (const s of saetze) { const n = Math.ceil(s.length / 6), teile = BRUCH[`${s[0].r}.${s[0].i}`] ?? Array.from({ length: n }, (_, i) => Math.floor(((i + 1) * s.length) / n) - Math.floor((i * s.length) / n)); let k = 0; for (const l of teile) { const w2 = s.slice(k, k + l); k += l; UT.push({ ab: w2[0].ab, w: w2.map((x) => [x.w, x.ab]), einzeln: s[0].r === 10 || s[0].r === 11 }); } } UT.push({ ab: s0('paket'), w: [] }); UT.sort((a, b) => a.ab - b.ab); }
+  // Vorschaubild: verrät weder Oma noch das Paket
+  const FAECHER = ding(() => { for (let n = 0; n < 4; n++) gr((g) => { g.position.set((n - 1.5) * 0.45, 1.3 - abs(n - 1.5) * 0.14, n * 0.09); g.rotation.z = 0.5 - n * 0.33; schein(); }); });
+  const titelbild = () => { w.leer(0); KELLER.visible = true; leine(0.2, { y: 13.4 }); legen(BRETT, 0, -0.6, 2.4);
+    KU.stelle({ pos: [0.7, 0, 0.2], neig: 0.03, kopf: [0.02, 0.05, -0.08], blick: [0, 0], mund: 'lach', brauen: 22, zu: -1, euro: 1.1, L: [-2.7, 2.7, 1.5], gL: true, dL: 0.05, R: [1.6, -1.3, 3.0], gR: true, dR: -0.1 }, 0);
+    halte(SOCKEN[0], KU.hand[0], -0.1, -3.15, -0.35, 0, 0, 0.06, 1.4); halte(FAECHER, KU.hand[1], -0.2, -0.3, 0.4, 0, 0, -0.1, 1.05); wolke(GESTANK, 0.35, -4.4, 6.4, 2.6, 0.75, 2.6);
+    kam([-1.6, 11.4, 32], [0, 9.6, 0]);
+    w.bild(); w.rand(); const B = 600, z2 = '50 € pro Stück?'; aus.save(); aus.fillStyle = '#fbf4ea'; aus.fillRect(0, 0, 1080, B); aus.fillStyle = '#1d1b26'; aus.fillRect(0, B, 1080, 6); aus.textAlign = 'center'; aus.letterSpacing = '-2px'; aus.font = '900 106px Inter'; aus.fillText('Getragene Socken', 540, 414, 990); aus.fillStyle = aus.strokeStyle = '#e2571c'; aus.fillText(z2, 540, 530, 990); const l = 540 - Math.min(990, aus.measureText(z2).width) / 2, br = aus.measureText('50 €').width; aus.lineWidth = 10; aus.lineCap = 'round'; aus.beginPath(); aus.moveTo(l - 6, 562); aus.bezierCurveTo(l + br * 0.25, 548, l + br * 0.6, 546, l + br + 4, 556); aus.stroke(); aus.restore(); };
   return async (T) => {
+    if (T < 0) return titelbild();
     T = Math.min(T, DAUER - 0.001); const i = SCHNITTE.findLastIndex((s) => T >= s.von - 1e-6), s = SCHNITTE[i], g = T - s.von, len = s.bis - s.von, t = Math.floor(g * 15 + 0.001) / 15;
     w.leer(T); const ueber = S[s.name]({ t, g, q: clamp(g / len), len, T }); w.bild();
     const nxt = SCHNITTE[i + 1], a = s.wisch ? (1 - clamp(g / 0.14)) ** 2 : 0, b = nxt?.wisch ? clamp(1 - (s.bis - T) / 0.1) ** 2 : 0; if (a > 0.01) w.wisch(a); else if (b > 0.01) w.wisch(-b);
