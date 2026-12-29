@@ -37,7 +37,7 @@ Nicht zu trennen: Mit dem Skript waren auch Knete-Stil, Stimme (Ben) und Uhrzeit
 | Figuren und Mimik | wir |
 | Farbe und Licht | wir |
 
-**Vorschläge, noch nicht freigegeben:**
+**Vorschläge, am 29.12.2026 ungefähr übernommen (Punkt 5 nicht: Das Tempo bleibt variabel):**
 1. Erstes Bild nur mit Figur, Ding und einem Schild, Hintergrund blasser.
 2. Bis 1,5 s eine sichtbare Tat, die man ohne Lesen versteht.
 3. Das eine Ding aus der Skript-Engine groß durchs ganze Video führen.

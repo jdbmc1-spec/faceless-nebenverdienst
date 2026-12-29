@@ -332,5 +332,10 @@ Format je Eintrag:
 - Zahlen nach 14 h: 687 Aufrufe, Ø 15,5 s (35 %), 9,3 % ganz angesehen, 1 Share, 1 Kommentar. Details und Bildvergleich: `videos/badewanne/analyse.md`.
 - Regel: Jedes Skript entsteht mit `skript-engine.md`. „Du“ handelst in den ersten 3 Sekunden, keine Liste im Mittelteil (Tausch-Test), der Schlusssatz wird zuerst geschrieben.
 - Beibehalten: Der Knete-Stil bleibt, der Nutzer findet unser Bild besser als das Original.
-- Regel: Das €-Zeichen in der Comicschrift vor dem nächsten Render lesbar machen.
+- Behoben: Das €-Zeichen der Comicschrift war winzig, es kommt jetzt aus Inter Black (`skill/lib/knete/index.html`).
 - Geändert in SKILL.md: Abschnitt 9, Schritt 1
+
+## 2026-12-29: Bild-Vorschläge ungefähr übernehmen, Tempo variabel
+- Feedback: „Ungefähr übernehmen, aber bei 5 können wir ja komplett variabel bleiben.“ (sinngemäß)
+- Regel: Die Bildregeln 1–4 gelten als Richtschnur. Das Schnitttempo ist frei und richtet sich nach der Szene.
+- Geändert in SKILL.md: Abschnitte 1 und 10 (Knete-Stil)

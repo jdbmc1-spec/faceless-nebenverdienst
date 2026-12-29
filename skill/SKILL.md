@@ -50,7 +50,8 @@ Das Vorbild liefert nur Tempo und Dramaturgie. Jedes Video braucht das eigene Ka
 - **Früher: Länge 50–60 Sekunden (Feedback 2026-12-04, ersetzt 60–80 s).** Die Referenzen liegen zwar bei 64–81 s, der Nutzer will kürzer.
 - **Dichte statt Hast (Feedback 2026-12-06):** Das Vorbild schafft 3,0 Wörter pro Sekunde, wir 2,6 (gemessen). Ziel **160–175 Wörter** in Telegrammstil (Abschnitt 5). Nach der Stimme die Länge messen; liegt sie über 60 s, erst Sätze streichen, dann `tempo` bis höchstens 1,15 anheben.
 - **Wischer, Hintergrund, Orte (Feedback 2026-12-25):** Etwa ein Viertel bis ein Drittel der Schnitte wischt, und zwar bei einem neuen Ort, der Rest ist ein harter Schnitt (seit Folge 24, vorher zwei Drittel). Pro Video 1–2 Gags im Hintergrund, über die man kommentiert: eine erfundene Person mit eigener Mini-Geschichte, kein Wortspiel zum Thema, keine echten Personen. Nicht in den ersten 3 Sekunden und nicht im Payoff. Zwei bis drei Orte pro Video, ohne Rückblende.
-- **Bildwechsel alle 2 Sekunden (Feedback 2026-12-06):** Das Vorbild wechselt alle 2,2 s die Einstellung, wir lagen bei 3,4–6,5 s. **Ein Satz = ein Bild.** Ein Aufploppen auf demselben Hintergrund zählt nicht als Bildwechsel.
+- **Schnitttempo ist variabel (Feedback 2026-12-29, Vorrang vor allen festen Takt-Vorgaben in dieser Datei):** Es richtet sich nach der Szene. Schnell bei Witz und Hektik, ein wichtiges Bild darf stehen. Keine Mindestzahl an Bildwechseln, keine feste Höchstdauer.
+- **Bildwechsel alle 2 Sekunden (Feedback 2026-12-06, nur noch Orientierung):** Das Vorbild wechselt alle 2,2 s die Einstellung, wir lagen bei 3,4–6,5 s. **Ein Satz = ein Bild.** Ein Aufploppen auf demselben Hintergrund zählt nicht als Bildwechsel.
 - **5–7 Kapitel** (wie das Vorbild), jedes mit 4–8 Einstellungen. Der Kapitelname bleibt oben stehen, während die Bilder wechseln.
 - **Etwa alle 8 Sekunden eine kleine Wendung:** Problem → cleverer Trick → Geschäft wird größer.
 - **Ein Satz = höchstens 2 Untertitel-Zeilen** (ca. 1,5–2 s Sprechzeit pro Satzteil). Kein Satz länger als ca. 15 Wörter.
@@ -246,6 +247,11 @@ Prüfen: Kontaktbögen ansehen (das erste Bild muss das Hook-Motiv schon zeigen,
 
 **Knete-Stil (seit Folge 24, vom Nutzer am 28.12.2026 gewählt):** ohne HyperFrames, mit dem Baukasten in `skill/lib/knete/`. Vorlage: `videos/badewanne/`.
 - `ablauf.js`: Text, Schnitte (an Wörtern verankert), Geräusche je Schnitt, Musik. `STIMME` bleibt `null`, bis die Stimme da ist; dann kommen dort die Wortzeiten hinein. `szenen.js`: Figuren, Requisiten, eine Funktion pro Einstellung.
+- **Bildregeln aus dem Vergleich mit dem Original (Feedback 2026-12-29: „ungefähr übernehmen“, also Richtschnur, keine Strenge):**
+  1. Erstes Bild: möglichst nur Figur, Gegenstand und ein Schild, Hintergrund blasser.
+  2. Bis ca. 1,5 s passiert etwas Sichtbares, das man ohne Lesen versteht.
+  3. Der Gegenstand aus der Skript-Engine zieht sich groß durchs ganze Video.
+  4. Ruhige Fläche hinter dem Untertitel, möglichst kein zweiter Text zur gleichen Zeit.
 - Erst Prüfbogen, dann Film: `node skill/lib/knete/film.mjs <video> bogen.jpg 0,0.5,1.2`. Jede Einstellung mindestens zweimal ansehen (Anfang und Ende).
 - Ton: `node skill/lib/knete/ton.mjs <video> ton.m4a [stimme.mp3]`. Film: `node skill/lib/knete/film.mjs <video> aus.mp4 <bilderordner> ton.m4a [von-bis,…]`. Fertige Bilder bleiben liegen, nur genannte Bereiche werden neu gerendert. Bilderordner nicht ins Repo legen.
 - Render-Dauer in der Cloud: ca. 2 Bilder pro Sekunde, also etwa 12 Minuten für 46 s.
