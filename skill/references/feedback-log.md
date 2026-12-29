@@ -326,3 +326,11 @@ Format je Eintrag:
 - Regel CTA: Er nennt genau das, was im Video passiert ist („der dein Bett vermietet“), nicht „sowas“.
 - Regel Logik: Tageszeit in Text, Licht und Schild passt zusammen.
 - Geändert in SKILL.md: Wischer-Regel und Abschnitt „Knete-Stil“
+
+## 2026-12-29: Folge 24 „Badewanne“ lief nicht gut, Skript-Engine aus 10 Vorbildern
+- Feedback: „Lief echt nicht so gut.“ Wunsch: fünf neue und die fünf besten Videos des Originals holen, aus den 10 Skripten eine Skript-Engine bauen, dann das Visuelle vergleichen lassen. „Auch wenn ich da unseres besser finde.“
+- Zahlen nach 14 h: 687 Aufrufe, Ø 15,5 s (35 %), 9,3 % ganz angesehen, 1 Share, 1 Kommentar. Details und Bildvergleich: `videos/badewanne/analyse.md`.
+- Regel: Jedes Skript entsteht mit `skript-engine.md`. „Du“ handelst in den ersten 3 Sekunden, keine Liste im Mittelteil (Tausch-Test), der Schlusssatz wird zuerst geschrieben.
+- Beibehalten: Der Knete-Stil bleibt, der Nutzer findet unser Bild besser als das Original.
+- Regel: Das €-Zeichen in der Comicschrift vor dem nächsten Render lesbar machen.
+- Geändert in SKILL.md: Abschnitt 9, Schritt 1

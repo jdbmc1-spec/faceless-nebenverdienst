@@ -1,0 +1,432 @@
+# Die 10 Vorbild-Skripte, auf denen skill/scripts/skript_engine.py misst. Quelle: @ballfieber1, Zahlen vom 29.12.2026.
+# Zum Messen, nicht zum Abschreiben. Lokale Spracherkennung mit Satzzeiten, einzelne Hörfehler sind möglich.
+
+### Holzplatte | 73 s | 62400 Aufrufe | 2.2 % Likes | 0.11 % Shares | 20261227 | 7724052661300923687
+  0.2s Du hast noch genau 30 Euro.
+  2.2s Also gehst du in den Baumarkt und kaufst eine Holzplatte.
+  4.7s An der Kasse fragt Uwe: Und wofür ist die?
+  6.9s Säckchen.
+  7.6s 5 Cent zurück.
+  8.5s Latten und Farbe hast du noch in der Garage.
+ 10.3s Die halbe Platte reicht.
+ 11.5s Einmal in der Mitte durch, zwei Bretter, je 60 x 120.
+ 15.0s Latten drunter, hinten zwei Beine dran.
+ 16.9s Oben zeichnest du einen Kreis, 15 cm.
+ 19.2s Stichsäge rein, einmal rum.
+ 21.0s Loch.
+ 21.4s Schleifen, streichen, Klebeband ab.
+ 23.6s Und die Säckchen nähst du aus deiner alten Jeans.
+ 25.6s Innen drin Mais.
+ 27.0s Fertig ist dein Cornhole-Set.
+ 28.6s Abends kommt Uwe vorbei.
+ 29.8s Wegen der Säckchen.
+ 30.7s Gut 8 Meter Abstand.
+ 31.9s Auf dem Brett ein Punkt.
+ 33.2s Im Loch?
+ 33.8s Drei.
+ 34.2s Nur ein Wurf.
+ 35.1s Sein Säckchen bleibt kurz vorm Loch liegen.
+ 37.1s Deins rutscht hinterher, schiebt seins an und rein.
+ 40.0s Drei Punkte.
+ 40.9s Für Uwe.
+ 41.6s Um 11 wirft er immer noch.
+ 42.9s Du schaust auf Etsy, was so ein Set mit Namen drauf kostet.
+ 45.5s Deins stellst du für 299 Euro rein.
+ 48.0s Geht auch Oma gegen Opa?
+ 49.5s Geht.
+ 49.8s Oma holt es direkt in der Garage ab.
+ 51.8s Aus 30 Euro werden 300 Euro Umsatz.
+ 54.4s Mit dem Geld baust du nach und nach neue Sets.
+ 56.7s Erst drei, dann sieben.
+ 57.8s Macht
+ 58.4s 10 weitere Sets, rund 3000 Euro Umsatz.
+ 61.2s Davon bleiben dir nach Gebühren, Porto und Material knapp 1400 Euro Gewinn vor Steuern.
+ 66.0s Und angefangen hat alles mit einer einzigen Holzplatte.
+ 68.8s Du machst Kasse und Uwe macht seine zu.
+ 70.9s Warum ist hier zu?
+ 72.4s Säckchen.
+
+### Krimi-Dinner | 70 s | 41100 Aufrufe | 4.0 % Likes | 0.04 % Shares | 20261225 | 7723286222227000609
+  0.2s Du bist gerade gestorben.
+  1.8s Und jeder hier hat dafür bezahlt.
+  3.7s 64 Euro mit Nachtisch.
+  5.6s Zwei Monate vorher, dasselbe Lokal.
+  7.5s 40 Stühle, neun Gäste.
+  9.2s Und montags ist hier alles tot.
+ 11.2s Tot?
+ 11.7s Du schlägst ihm ein Krimi-Dinner vor.
+ 13.4s Er kocht, du stirbst.
+ 14.6s Und wenn keiner kommt, dann kochen sie nicht.
+ 16.6s Erst ab 25 Karten.
+ 18.0s Zuerst fragst du den Stammtisch.
+ 19.4s Der bringt gleich den Kegelclub mit.
+ 20.9s Schauspieler sind zu teuer.
+ 22.2s Also spielen die Gäste die Verdächtigen.
+ 24.0s Und einer bekommt die Täterkarte.
+ 25.7s Erste Probe.
+ 26.6s Heiß!
+ 27.3s Merke, auch Leichen müssen pusten.
+ 29.3s Donnerstag, Premiere.
+ 30.7s Du stirbst zur Vorspeise und kommst als Kommissar zurück.
+ 33.4s Der Erbe schwitzt, die Witwe grinst.
+ 35.7s Aber ein Teller ist noch voll.
+ 37.5s Ich mag keine Suppe.
+ 38.6s Die Mörderin.
+ 39.4s 82.
+ 40.2s Nach dem Applaus steht eine Personalchefin vor dir.
+ 42.6s Tod ernst.
+ 43.3s Sterben sie auch montags?
+ 44.6s 35 Kollegen, 1190 Euro.
+ 47.1s Eine einzige Unterschrift.
+ 48.3s Und der Ruhetag ist ausgebucht.
+ 50.1s Eine andere Firma will das Opfer selbst aussuchen.
+ 52.3s Für 300 Euro mehr stirbt der Chef.
+ 54.3s 39 Verdächtige.
+ 55.6s Alle mit Motiv.
+ 56.6s Vier Lokale.
+ 57.3s Acht Donnerstage.
+ 58.4s Vier Montage.
+ 59.2s Läuft die Saison gut?
+ 60.1s Bleiben 6400 Euro vor Steuern.
+ 62.8s Für rund 260 Stunden.
+ 64.2s An deinem ersten freien Montag lädst du die nette Mörderin zum Essen ein.
+ 67.6s Und Sie?
+ 68.0s Essen Sie nichts?
+ 68.9s Ich mag keine Suppe.
+
+### Tornetz | 73 s | 28200 Aufrufe | 1.4 % Likes | 0.03 % Shares | 20261228 | 7724401618531126567
+  0.3s Kaputt.
+  1.2s Hat ein Loch?
+  2.2s Nur eins?
+  2.9s Gestern Aufstieg, heute Tonne.
+  5.0s Und was willst du damit?
+  6.2s Die Löcher verkaufen.
+  7.3s Der Platzwart lacht und bleibt mit dem Schlüsselbund im Loch hängen.
+ 10.3s Da hast du dein Produkt.
+ 11.4s Schlüsselanhänger.
+ 12.2s Zum Üben kriegst du das alte Trainingsnetz.
+ 14.2s Einschnitt zu viel und das Loch ist weg.
+ 16.2s Also, außenrum, Enden verschmelzen, zweimal falten, Ring dran.
+ 19.8s Knopf zu, Anhänger.
+ 21.1s Knopf auf, Loch.
+ 22.3s Fünf Muster, 35 Euro.
+ 24.1s Mehr hast du nicht.
+ 24.9s Trotzdem versprichst du dem Verein ein neues Netz.
+ 27.5s Und was kostet uns das?
+ 28.8s Nur die Löcher.
+ 29.6s Einstimmig.
+ 30.3s Vereinsrekord.
+ 31.2s Erst verkaufen, dann schneiden.
+ 32.8s Das ist die ganze Masche.
+ 34.1s Das Tor wird zum Sitzplan.
+ 35.5s Jeder Platz 14,90.
+ 37.0s Nur die kaputte Masche ist gesperrt.
+ 38.7s Dein erster Kunde trägt Handschuhe.
+ 40.5s Es ist der Torwart.
+ 41.5s Vom Gegner.
+ 42.2s Er will ausgerechnet die kaputte.
+ 43.7s Dann nehme ich die daneben.
+ 44.9s Genau da war meine Hand.
+ 46.3s Seitdem steht der Platzwart jeden Abend davor und sagt kein Wort.
+ 49.8s Nach zehn Tagen ist das Tor ausverkauft.
+ 51.9s Die Anzahlung bezahlt das neue Netz.
+ 53.7s Und der Verein hat 80 neue Anhänger.
+ 55.7s Der Torwart nimmt dich mit zum Staffeltag.
+ 57.6s Jeder Verein dort hat so ein Tor.
+ 59.3s Wir sind abgestiegen, auch durch ein Tor.
+ 61.3s Fünf wollen tauschen und du hast genau eine Schere.
+ 64.1s Nach 14 Wochen bleiben dir rund 3.500 Euro Gewinn vor Steuern.
+ 68.0s Und eine kaputte Masche.
+ 69.4s Was kostet die?
+ 70.3s Kaputt.
+ 71.0s Hat ein Loch.
+ 72.0s Nur eins.
+ 72.9s Das war mein Sohn.
+
+### Tischnamen | 74 s | 7009 Aufrufe | 3.1 % Likes | 0.16 % Shares | 20261226 | 7723658324964560161
+  0.2s Der Bräutigam sitzt am Kindertisch, neben dir.
+  2.7s Der Wind hat die Karten neu gemischt.
+  4.5s Jetzt sitzt die Ex neben der Braut.
+  6.3s Ich bin der Bräutigam.
+  7.6s Karte ist Karte.
+  8.6s Nur Emmas Name sitzt mit Knete.
+ 10.6s Gibt's das auch in Schön?
+ 11.7s Da steckt Knete drin.
+ 12.7s Du kaufst einen 3D-Drucker und druckst Thomas.
+ 15.2s 2 Gramm, ein Ring und Thomas geht nirgendwo mehr hin.
+ 18.1s Dann holst du den Laubbläser.
+ 19.4s Karte weg, Glas weg, Thomas noch dran.
+ 21.4s Das Video kommt auf Etsy.
+ 22.8s Ein Name 1 Euro.
+ 24.0s Deine erste Kundin ist die Ex.
+ 25.7s Scheidungsparty.
+ 26.6s Der Ring geht ja auch wieder ab.
+ 27.7s Und das Brautpaar?
+ 28.7s Das war erst das Standesamt.
+ 30.0s Jetzt kommt die große Feier.
+ 31.6s 87 Namen.
+ 32.8s Bis Samstag.
+ 33.6s Du baust jeden einzeln.
+ 34.8s Bei Sabine schläfst du ein.
+ 36.1s Am Morgen ist sie zwei Meter lang.
+ 37.8s Also schreibst du ein Programm.
+ 39.0s Liste rein, Namen raus.
+ 40.4s Zweimal Thomas?
+ 41.6s Ja, wir haben zwei.
+ 42.5s Fehlt jemand?
+ 43.2s Nein, passt alles.
+ 44.2s Am Freitag passt die ganze Hochzeit in einen Schuhkarton.
+ 47.0s Nach Tischen sortiert.
+ 48.0s Jeder Gast nimmt seinen Namen mit.
+ 49.6s 2 Gramm Werbung.
+ 50.5s Im Mai fragt Sabine: Schaffst du 100 bis Freitag?
+ 53.0s Also stellst du einen zweiten Drucker ein.
+ 54.8s Jetzt schon.
+ 55.3s Bis September 17.000 Namen.
+ 57.5s Bleiben geschätzt 8.000 Euro Gewinn.
+ 59.5s Für die ganze Saison vor Steuern.
+ 61.4s Und dann kommt das Hochzeitsvideo.
+ 63.3s Derselbe Wind.
+ 64.5s Alle sitzen.
+ 65.3s Nur das Brautpaar steht noch.
+ 67.1s Name: Thomas.
+ 68.9s Sitzen beide schon.
+ 70.8s Papa, ich hab noch Knete.
+ 72.9s Ein Name - ein Euro.
+
+### Dorfspiel | 78 s | 1820 Aufrufe | 2.4 % Likes | 0.55 % Shares | 20261225 | 7723157790545464615
+  0.2s „350!“ „400!“
+  2.3s Zwei Bäcker kämpfen um das beste Grundstück im Ort.
+  5.2s Vier Zentimeter breit.
+  6.4s Aus Pappe.
+  7.2s Zwölf Stunden vorher.
+  8.3s Spieleabend.
+  9.1s Alle streiten um eine Straße, in der noch keiner war.
+ 11.7s Und vor dem Fenster?
+ 12.7s Eine echte, mit echten Läden.
+ 14.6s Also baust du euren Ort nach.
+ 16.3s Eine Nacht viel zu viel Kleber.
+ 18.3s Die Aufgabe rettet das Dorffest vor dem Gewitter.
+ 21.1s Mit Strom, Musik, Bühne und Torte.
+ 23.9s 350 Euro für Pappe?
+ 26.1s Das Gemeindeblatt ist nächste Woche Altpapier.
+ 28.3s Das hier kommt jedes Weihnachten auf den Tisch.
+ 30.4s Da schaut der Bäcker von gegenüber rein.
+ 32.3s Noch frei?
+ 32.9s 350!
+ 34.1s 400!
+ 34.7s Und was meine Torte kostet, bestimme ich.
+ 36.9s Verkauft.
+ 37.5s Der andere kriegt den Brötchenstand.
+ 39.3s Neben dem Klo.
+ 40.2s Jede Unterschrift ein neues Haus.
+ 42.1s 28 Partner.
+ 43.3s Über 9000 Euro.
+ 44.8s Erst verkaufst du die Felder.
+ 46.1s Dann das ganze Spiel.
+ 47.3s Auf dem echten Dorffest 120 Vorbestellungen.
+ 50.1s Firmen bestellen 50 als Weihnachtsgeschenke.
+ 52.5s Erst jetzt lässt du drucken.
+ 54.0s Am Ende kaufen 250 Familien ihren eigenen Ort.
+ 57.5s Rund 18.000 Euro rein, 12.500 raus.
+ 60.9s Bleiben rund 5.500 Euro vor Steuern, nach fast einem Jahr.
+ 64.9s Und 122 Spiele im Flur.
+ 67.1s Silvester, ihr spielt auf den Kartons.
+ 69.1s Das Gewitter ist ein Feld entfernt, nur die Torte fehlt.
+ 72.0s Und die verkauft nur einer.
+ 73.6s 100, 200, 300, 400.
+
+### Inkasso | 73 s | 679900 Aufrufe | 4.3 % Likes | 2.15 % Shares | 20260804 | 7670072809447640352
+  0.0s Du bekommst eine Inkasso-Forderung über 340 Euro für eine Rechnung von 80 Euro.
+  4.8s Der normale Mensch überweist sofort aus Angst vor der Schufa.
+  8.2s Genau darauf ist das Geschäft gebaut.
+ 10.0s 80 Euro Hauptforderung.
+ 11.5s Der Rest Mahngebühren.
+ 12.8s Auskunftskosten.
+ 13.6s Kontoführung, Verarbeitung.
+ 15.1s Fett draufgeschlagen.
+ 16.3s 70% der Rechnung wäre vor Gericht Luft.
+ 19.0s Warte, du zahlst nicht die 340 Euro.
+ 21.0s Du zahlst nicht null.
+ 22.0s Du schickst ein Einschreiben.
+ 23.4s Ein Satz reicht.
+ 24.5s Hauptforderung anerkannt.
+ 25.8s Alle Nebenforderungen bestritten.
+ 27.4s Gemäß 4 R DGG und BGH.
+ 30.8s Urteil zu Inkassokosten.
+ 32.5s Zahlung nur der 80 Euro plus erstattungsfähige Geschäftsgebühr nach RVG.
+ 37.5s Bitte um korrigierte Aufstellung.
+ 39.1s Das war der ganze Trick.
+ 40.2s Kein Anwalt, kein Prozess, kein Anruf.
+ 42.4s Der Einwand, aber die drohen mit Schufa können sie nicht.
+ 45.1s Die Hauptforderung ist bezahlt.
+ 46.5s Der Rest ist bestritten.
+ 47.6s Bestrittene Forderungen werden nicht eingetragen.
+ 49.9s Das steht im Gesetz.
+ 50.9s Am Ende bleiben 80 Euro Hauptforderung plus rund 30 Euro Gebühr.
+ 54.8s Macht 110 Euro.
+ 56.2s Du sparst 230 Euro.
+ 58.4s Das Inkasso zieht sich zurück.
+ 60.0s Ein Prozess wäre teurer als der Restbetrag.
+ 62.3s Sie rechnen kalt.
+ 63.5s Du solltest es auch.
+ 64.4s Inkassobüros leben von Leuten, die den Brief mit Herzrasen lesen.
+ 68.3s Wer ihm mit Taschenrechner liest, zahlt ein Drittel.
+ 70.8s Der Rest finanziert die Panik der anderen.
+
+### Golfbälle | 77 s | 661700 Aufrufe | 9.7 % Likes | 0.59 % Shares | 20261127 | 7712905550006062375
+  0.0s Du siehst zu, wie ein Golfer an Loch 7 einen 4-Dollar-Ball in den Teich schlägt und einfach einen neuen auspackt.
+  6.6s Du schaust aufs Wasser.
+  7.6s Wie viele liegen da unten?
+  8.7s Du gehst zum Platzwart und bietest an, seinen Teich aufzuräumen.
+ 11.8s Gratis, er ist einverstanden.
+ 13.4s Unter einer Bedingung.
+ 14.6s Für jeden Ball, den du rausholst, bekommt er 10 Cent.
+ 17.6s Am Samstag springst du rein.
+ 19.0s Taucherbrille, Neoprenanzug, zwei Nummern zu groß.
+ 22.1s Da unten siehst du nichts.
+ 23.2s Du tastest dich durch den Schlamm, einen Schuh, ein Frosch und Golfbälle.
+ 27.1s Überall Golfbälle.
+ 28.6s Am Abend hast du 3000 Stück.
+ 30.3s Du wäschst sie in einem Betonmischer, sortierst sie nach Marke und packst sie in 12er-Packs.
+ 34.7s Ein neuer Ball kostet 4 Dollar.
+ 36.5s Deiner kostet einen.
+ 37.8s Du stellst sie online und die Golfer kaufen alles.
+ 40.8s 3000 Bälle, 3000 Dollar.
+ 42.8s Minus 300 für den Golfplatz.
+ 44.5s 2700 Dollar für einen Samstag im Schlamm.
+ 47.7s Und am Montag liegen schon wieder neue Bälle im Teich.
+ 50.2s Die Golfer füllen ihn für dich auf.
+ 52.1s Jeden Tag.
+ 52.8s Also fährst du zu 15 Golfplätzen.
+ 55.0s Alle unterschreiben.
+ 55.9s Du stellst zwei Taucher ein, auch für 10 Cent pro Ball.
+ 58.6s Jeder Platz liefert dir 2000 Bälle im Monat.
+ 61.3s Das sind 30.000 Bälle.
+ 63.0s 30.000 Dollar.
+ 64.2s Minus 3.000 für die Plätze, minus 3.000 für die Taucher.
+ 67.4s Hier bleiben 24.000 Dollar im Monat.
+ 69.9s Und der Golfer von Loch 7 schlägt gerade wieder einen Ball ins Wasser.
+ 73.5s Einen, den er bei dir gekauft hat.
+
+### Rollladengurte | 66 s | 540200 Aufrufe | 3.9 % Likes | 0.10 % Shares | 20261206 | 7716242744426958113
+  0.0s Der Gurt reißt.
+  1.0s Der Rollladen knallt runter.
+  2.4s Herr Krüger steht im Dunkeln, den Rest vom Gurt in der Hand.
+  5.0s Sein Vermieter: Ich kümmere mich nächste Woche.
+  7.3s Eine Woche im Dunkeln.
+  8.5s Ein Fachbetrieb.
+  9.4s 40 bis 80 Euro Arbeitslohn.
+ 11.4s Plus Anfahrt.
+ 12.1s Du kommst mit einer Rolle Gurtband.
+ 13.8s 4,99 Euro.
+ 15.0s Du öffnest den Kasten und tausch den alten Gurt aus.
+ 18.0s Krüger zieht.
+ 18.8s Der Rollladen fährt hoch.
+ 20.0s Licht 45 Euro.
+ 21.4s Beim Gehen prüfst du das Fenster daneben.
+ 23.3s Der Gurt franst.
+ 24.4s An derselben Stelle.
+ 25.4s Gleiches Haus, gleiche Gurte, gleiches Alter.
+ 27.8s Krüger schickt seinem Vermieter ein Foto.
+ 29.6s Rollladen oben, deine Quittung.
+ 31.7s Der ausgefranste Gurt.
+ 32.9s Eine Stunde später ruft der Vermieter an.
+ 34.7s Den Fachbetrieb hat er abgesagt.
+ 36.4s Prüfen Sie alle 24 Rollläden.
+ 38.9s Du ziehst jeden hoch und prüfst den Gurt.
+ 41.0s Neun sind fällig.
+ 41.9s Am Samstag tauscht du sie alle auf einmal.
+ 44.1s Manche gehen schnell.
+ 44.9s Bei manchen muss der Kasten auf.
+ 46.5s Neun mal 35 Euro.
+ 48.2s 315.
+ 49.2s Der Vermieter hat noch sechs Häuser und er kennt andere Vermieter.
+ 52.5s Vier Häuser im Monat, im Schnitt neun Gurte, 1260 Euro Umsatz.
+ 57.5s Nach Material- und Fahrtkosten rund 1052 Euro.
+ 60.8s Abends ziehst du an deinem eigenen Gurt.
+ 62.8s Klack, dunkel.
+ 63.6s Dann leuchtet dein Handy.
+ 64.7s Haben Sie Samstag Zeit?
+
+### Treppenhäuser | 64 s | 495400 Aufrufe | 4.2 % Likes | 0.09 % Shares | 20261207 | 7716609154760101159
+  0.0s Frau Häberle hat Kehrwoche.
+  1.7s Und Rücken.
+  2.3s Du nimmst ihr den Besen ab.
+  3.7s Vier Stockwerke.
+  4.8s Fegen Wischen.
+  5.9s Sie drückt dir 15 Euro in die Hand.
+  8.2s Ab da hängt das Schild jede Woche bei dir.
+ 10.2s Mit 15 Euro dran.
+ 11.4s Bei der Hausverwaltung ein Stapel Beschwerden über die Kehrwoche.
+ 14.6s Du sagst, Ich mache das ganze Haus.
+ 16.5s Jede Woche.
+ 17.2s Sie sagt ja und gibt dir sechs Häuser mehr.
+ 19.6s 45 Euro pro Treppenhaus.
+ 21.7s Aber quer durch Stuttgart.
+ 23.8s Sechs Stunden putzen, zweieinhalb Stunden fahren.
+ 26.6s Du kreist auf der Liste ein Viertel ein.
+ 28.5s Geben Sie mir die Häuser hier im Viertel.
+ 30.1s Dann nehme ich 40 statt 45 Euro.
+ 32.3s Die Verwaltung zahlt weniger pro Treppenhaus.
+ 34.3s Und du?
+ 34.7s Statt Stau?
+ 35.7s 5 Minuten zu Fuß.
+ 36.9s Erst ein paar Adressen.
+ 38.1s Dann die ganze Straße.
+ 39.5s Dann eine zweite Verwaltung.
+ 41.0s Nach rund 9 Monaten 35 Häuser.
+ 43.7s Ein kleines Haus, jede Woche geputzt, 50 Minuten.
+ 46.7s Sieben am Tag.
+ 47.7s 6080 Euro Umsatz im Monat.
+ 50.1s Nach Kosten bleiben rund 4.940.
+ 52.8s Vor Steuern und Abgaben.
+ 54.0s Freitagabend.
+ 54.9s An deiner Tür hängt ein neues Schild.
+ 56.8s Große Kehrwoche.
+ 57.9s Du klingelst bei Frau Häberle und gibst ihr die 15 Euro von damals.
+
+### Möbelaufbau | 67 s | 396400 Aufrufe | 5.0 % Likes | 0.10 % Shares | 20261205 | 7715869707210935591
+  0.0s Dein Nachbar hält dir 20 Euro hin.
+  2.0s Seine Schranktür hängt verkehrt herum.
+  3.7s Den Griff erreicht er nur auf Zehenspitzen.
+  5.8s Du stützt die Tür mit der Schulter.
+  7.3s Du drehst die Tür um und hängst sie richtig ein.
+  9.6s Jetzt sitzt der Griff auf Hüfthöhe.
+ 11.5s 20 Euro für 10 Minuten.
+ 13.6s Ein Foto vorher, eins nachher.
+ 15.6s Ab in die Nachbarschaftsgruppe.
+ 17.0s Am Abend sieben Nachrichten.
+ 18.5s Ein Regal wackelt.
+ 19.6s Eine Schublade klemmt.
+ 20.8s Eine Tür schließt nicht.
+ 21.9s Du fährst quer durchs Viertel, suchst einen Parkplatz, trägst die Kiste hoch.
+ 25.3s Beim ersten Kunden 20 Minuten Arbeit.
+ 27.7s Dann wieder ins Auto.
+ 29.1s Fünf Einsätze.
+ 30.3s 100 Euro.
+ 31.0s Und der Tag ist weg.
+ 32.1s Neues Angebot.
+ 33.1s Ein Besuch.
+ 33.6s Alle Kartons, ein Preis.
+ 35.2s Die erste Antwort: Ein paar.
+ 36.7s Gerade eingezogen.
+ 37.6s Vor Ort?
+ 38.3s Das Bett halbfertig.
+ 39.5s Dahinter noch fünf Kartons.
+ 41.1s Seit gestern reden die beiden nicht mehr.
+ 42.8s Du sortierst die Schrauben.
+ 44.0s Eine Schale pro Möbel.
+ 45.3s Bett, Schrank, Kommode, Sideboard.
+ 47.5s Drei Regale, sieben Möbel.
+ 49.2s Ein Besuch.
+ 49.9s Keine Fahrt dazwischen.
+ 51.0s 300 Euro.
+ 52.0s Und die beiden reden wieder.
+ 53.2s Ihr Vorher-Nachher landet in der Gruppe.
+ 55.1s Wer umzieht, schreibt dir.
+ 56.6s Zwei Wohnungen pro Woche.
+ 57.8s Acht im Monat.
+ 58.7s Das sind 2.400 Euro Umsatz im Monat.
+ 61.8s Abends greifst du nach deinem eigenen Schrank auf Zehenspitzen.
+ 65.1s Die Tür hängt immer noch verkehrt herum.
