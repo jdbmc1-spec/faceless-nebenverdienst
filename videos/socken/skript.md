@@ -1,6 +1,6 @@
 # Dein Kumpel verkauft getragene Socken
 
-Status: Folge 25, freigegeben am 29.12.2026 („Soll ich das Video so stumm bauen?“ – „Ja“), stumme Fassung in Knete: `socken-stumm.mp4` (43,5 s)
+Status: Folge 25, freigegeben am 29.12.2026 („Soll ich das Video so stumm bauen?“ – „Ja“), stumme Fassung in Knete: `socken-stumm.mp4` (43,5 s); mit Stimme (Stefan Rank v4, Pausen gekürzt, Tempo unverändert): `socken-ton.mp4` (44,2 s)
 Format: Geld
 Serie: Goldgrube oder Flop
 Stil: Knete
