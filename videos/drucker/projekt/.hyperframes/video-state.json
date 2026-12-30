@@ -1,7 +1,7 @@
 {
   "version": 1,
   "historyId": "f32885c1-cd12-403d-b1c0-9c430c87e4bf",
-  "currentRevision": "5cc25729-7145-4cf4-8aa2-06f3396929de",
+  "currentRevision": "9295688f-5326-440c-ac27-dfeaef738c13",
   "pendingChanges": false,
   "files": {
     "RoundedBoxGeometry.js": {
@@ -57,8 +57,8 @@
       "content": "/root/.cache/hyperframes/history/f32885c1-cd12-403d-b1c0-9c430c87e4bf/blobs/49/4944cecd49c0d4d1520a4d927bde8a590fd43f041ee913252b9451855a01d0f0"
     },
     "drei.mjs": {
-      "hash": "403068f3d37f1e11ef1481e6f56e6acba946e938db61e5516138b72f1e6c5fc8",
-      "content": "/root/.cache/hyperframes/history/f32885c1-cd12-403d-b1c0-9c430c87e4bf/blobs/40/403068f3d37f1e11ef1481e6f56e6acba946e938db61e5516138b72f1e6c5fc8"
+      "hash": "0dfc52b7e0d5c26b8063b5f50774b5a384f9c2be51d6245902caa30a52206171",
+      "content": "/root/.cache/hyperframes/history/f32885c1-cd12-403d-b1c0-9c430c87e4bf/blobs/0d/0dfc52b7e0d5c26b8063b5f50774b5a384f9c2be51d6245902caa30a52206171"
     },
     "gsap.min.js": {
       "hash": "92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb",
@@ -69,8 +69,8 @@
       "content": "/root/.cache/hyperframes/history/f32885c1-cd12-403d-b1c0-9c430c87e4bf/blobs/ca/ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
     },
     "index.html": {
-      "hash": "08ef53660ec266942025603eec7594dd3b6db1da12fb77a29acdc87df3436b64",
-      "content": "/root/.cache/hyperframes/history/f32885c1-cd12-403d-b1c0-9c430c87e4bf/blobs/08/08ef53660ec266942025603eec7594dd3b6db1da12fb77a29acdc87df3436b64"
+      "hash": "3b437c26c65651ae061cf9e4b35ea1f48b3178fa97a4ebe30a12a3d49331b0d1",
+      "content": "/root/.cache/hyperframes/history/f32885c1-cd12-403d-b1c0-9c430c87e4bf/blobs/3b/3b437c26c65651ae061cf9e4b35ea1f48b3178fa97a4ebe30a12a3d49331b0d1"
     },
     "spr_arm.svg": {
       "hash": "f9e1ddadfa81705acf577287b185b2063a951395e15b4cd68de9e15702f8c127",
@@ -335,6 +335,10 @@
     "spr_opa_wartet.svg": {
       "hash": "cc7b24800e6722ae3b68f3317205483afa8e00fe628857d35ddcc5c6a726aba7",
       "content": "/root/.cache/hyperframes/history/f32885c1-cd12-403d-b1c0-9c430c87e4bf/blobs/cc/cc7b24800e6722ae3b68f3317205483afa8e00fe628857d35ddcc5c6a726aba7"
+    },
+    "ton/voice.mp3": {
+      "hash": "1530def85726e4d6b9bf1864f6f876e6ff840fbba11433e4901dfb8b502ea18a",
+      "content": "/root/.cache/hyperframes/history/f32885c1-cd12-403d-b1c0-9c430c87e4bf/blobs/15/1530def85726e4d6b9bf1864f6f876e6ff840fbba11433e4901dfb8b502ea18a"
     }
   },
   "revisions": {
@@ -571,6 +575,29 @@
         "spr_opa_wartet.svg": {
           "before": null,
           "after": "/root/.cache/hyperframes/history/f32885c1-cd12-403d-b1c0-9c430c87e4bf/blobs/cc/cc7b24800e6722ae3b68f3317205483afa8e00fe628857d35ddcc5c6a726aba7"
+        }
+      }
+    },
+    "9295688f-5326-440c-ac27-dfeaef738c13": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1798664917207,
+      "endedAt": 1798664917288,
+      "files": {
+        "drei.mjs": {
+          "before": "/root/.cache/hyperframes/history/f32885c1-cd12-403d-b1c0-9c430c87e4bf/blobs/40/403068f3d37f1e11ef1481e6f56e6acba946e938db61e5516138b72f1e6c5fc8",
+          "after": "/root/.cache/hyperframes/history/f32885c1-cd12-403d-b1c0-9c430c87e4bf/blobs/0d/0dfc52b7e0d5c26b8063b5f50774b5a384f9c2be51d6245902caa30a52206171"
+        },
+        "index.html": {
+          "before": "/root/.cache/hyperframes/history/f32885c1-cd12-403d-b1c0-9c430c87e4bf/blobs/08/08ef53660ec266942025603eec7594dd3b6db1da12fb77a29acdc87df3436b64",
+          "after": "/root/.cache/hyperframes/history/f32885c1-cd12-403d-b1c0-9c430c87e4bf/blobs/3b/3b437c26c65651ae061cf9e4b35ea1f48b3178fa97a4ebe30a12a3d49331b0d1"
+        },
+        "ton/voice.mp3": {
+          "before": null,
+          "after": "/root/.cache/hyperframes/history/f32885c1-cd12-403d-b1c0-9c430c87e4bf/blobs/15/1530def85726e4d6b9bf1864f6f876e6ff840fbba11433e4901dfb8b502ea18a"
         }
       }
     }
