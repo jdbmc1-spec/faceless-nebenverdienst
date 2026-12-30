@@ -114,7 +114,7 @@ function giesse(teile) { // sechster Wert 1 = Detail ohne Kontur
     f.set(farbe); const a = g.attributes;
     for (let i = 0; i < a.position.count; i++) { p.push(a.position.getX(i), a.position.getY(i), a.position.getZ(i)); q.set(a.normal.getX(i), a.normal.getY(i), a.normal.getZ(i)).normalize(); n.push(q.x, q.y, q.z); c.push(f.r, f.g, f.b); const l = detail ? 0 : 1; ohne.push(l, l, l); }
   }
-  const mach = (d) => { const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(p.map((v, i) => (d ? ohne[i] * (v + n[i] * d) : v)), 3)); g.setAttribute('normal', new THREE.Float32BufferAttribute(n, 3)); g.setAttribute('color', new THREE.Float32BufferAttribute(c, 3)); return g; };
+  const mach = (d) => { const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(p.map((v, i) => (d ? ohne[i] * (v + n[i] * d) : v) + (i % 3 === 1 ? 0.016 : 0)), 3)) /* etwas angehoben, sonst schneidet der Tisch die Kontur unter den Füßen ab */; g.setAttribute('normal', new THREE.Float32BufferAttribute(n, 3)); g.setAttribute('color', new THREE.Float32BufferAttribute(c, 3)); return g; };
   return { koerper: mach(0), kontur: mach(0.016) };
 }
 const KUGEL = [new THREE.SphereGeometry(1, 40, 28), new THREE.SphereGeometry(1, 16, 11)], KL = new THREE.SphereGeometry(1, 12, 8), RI = new THREE.TorusGeometry(1, 0.26, 8, 22);
@@ -257,6 +257,7 @@ export function start(tl, SZ, gesamt) {
   const hand = gruppe(() => {
     kiste(0.15, 0.306, 0.014, phys({ color: '#1b1b1f', roughness: 0.3, metalness: 0.4 }), 0, 0, 0, 0, 0.012); innen(flaeche(0.138, 0.286, new THREE.MeshBasicMaterial({ map: handyTex, toneMapped: false, color: '#dcdcdc' }), 0, 0, 0.008));
     halter = figur(0.5, ARM); halter.castShadow = false; halter.position.set(0.012, -0.1, -0.03); halter.rotation.z = 0.12; halter.scale.setScalar(0.95);
+    [0, 0.0022].forEach((d) => { const f = innen(netz(new THREE.CapsuleGeometry(0.021 + d, 0.05, 8, 18), d ? kontur() : HAUTDU)); f.position.set(-0.058, -0.128, -0.03); f.rotation.z = 0.3; }); // Handballen
     [0.05, 0.022, 0.024, 0.02].forEach((l, i) => [0, 0.0022].forEach((d) => { const f = innen(netz(new THREE.CapsuleGeometry((i ? 0.0105 : 0.013) + d, l, 6, 14), d ? kontur() : HAUTDU)); f.position.copy(i ? V(0.069, -0.078 - (i - 1) * 0.023, 0.024) : V(-0.071, -0.112, 0.026)); f.rotation.z = i ? Math.PI / 2 : -0.35; }));
   }, szene);
   drucker();
@@ -266,6 +267,7 @@ export function start(tl, SZ, gesamt) {
   const teilF = einzeln(FROSCH, MK, MO);
   // Mini-Du: deine gezeichnete Hauptfigur als Büste auf gelbem Sockel
   const miniDu = (schneiden) => { const g = gruppe(() => { netz(new THREE.CylinderGeometry(0.115, 0.125, 0.04, 36), phys({ color: '#ffd23f', roughness: 0.35, clearcoat: 0.6, ...(schneiden ? { clippingPlanes: [schnitt] } : {}) }), 0, 0.02, 0); }), f = figur(0.69, { x: -190, y: -790, w: 380, h: 450 }); f.position.y = 0.04 - 0.308; if (schneiden) f.material.clippingPlanes = [schnitt]; g.add(f); g.userData.f = f; return g; };
+  const leute = Array.from({ length: 6 }, () => figur(1.72)), LAGE = [[-0.92, -2.3, 0.05], [0.95, -2.4, 0.05], [-0.5, -3.0, 0.15], [0.55, -3.1, 0.15], [1.7, -3.0, 0.1], [-1.75, -2.9, 0.1]];
   const teilD = miniDu(true), dus = Array.from({ length: 10 }, () => miniDu(false));
   const vorn = figur(1.72); vorn.castShadow = false; vorn.material.depthTest = false; vorn.renderOrder = 4; // Arm vom Opa vor dem Umschlag
   const schein = figur(0.5, { x: -60, y: 16, w: 120, h: 76 }); schein.castShadow = false; schein.material.depthTest = false; schein.renderOrder = 4;
@@ -337,7 +339,7 @@ export function start(tl, SZ, gesamt) {
     det(S(5), 'zimmer', zi(0, TY + 0.15, 0.12), V(0.05, 0.1, 0.98), { fov: 42, gross: zi(0, TY, 0.12), gs: 0.34, klebt: 1 }),
 
     E(S(6), 'markt', ma(0.35, 1.65, 2.3), ma(0.2, 1.55, 1.85), ma(0, 1.12, -0.6), ma(0, 1.12, -0.6), 52, { k: 'k_ruft', kP: ma(0.1, 0, -0.72), reihe: 10, preis: 1, wisch: 1 }),
-    E(S(7), 'markt', ma(-0.1, 1.5, 1.5), ma(0, 1.45, 1.3), ma(0, 1.22, -0.6), ma(0, 1.22, -0.6), 54, { k: 'kd_drei', kP: KM, reihe: 10 }),
+    E(S(7), 'markt', ma(-0.1, 1.5, 1.5), ma(0, 1.45, 1.3), ma(0, 1.22, -0.6), ma(0, 1.22, -0.6), 54, { k: 'kd_drei', kP: KM, reihe: 10, opaDa: 1 }),
     nah(W(7, 'alle'), 'markt', ma(0.12, 0, -0.72), 0.06, { k: 'k_kasse', kP: ma(0.2, 0, -0.72), h: 1.3, lo: 0.06, d: 1.6, fov: 50 }),
     E(S(8), 'markt', ma(0.1, 1.5, 1.5), ma(0.06, 1.48, 1.25), ma(0.02, 1.3, -0.9), ma(0.02, 1.3, -0.9), 50, { k: 'opa_foto', kP: ma(0.02, 0, -0.85), gr: 0.96, wisch: 1 }),
     nah(W(8, 'deinen'), 'markt', ma(0.02, 0, -0.85), 0, { k: 'opa_foto', kP: ma(0.02, 0, -0.85), gr: 0.96, h: 1.4, d: 1.25, dx: 0.12, fov: 48 }),
@@ -351,7 +353,7 @@ export function start(tl, SZ, gesamt) {
 
     E(S(12), 'zimmer', zi(0.1, 1.42, 1.3), zi(0.06, 1.34, 1.05), zi(0.02, 1.02, 0), zi(0.02, 1.02, 0), 48, { tisch: 40, handy: 'opa', hp: zi(0.02, 1.02, 0.5), hs: 0.85, wisch: 1 }),
     HD(W(12, 'Ich'), 'opa', zi(0.02, 1.1, 0.45), { tisch: 40 }),
-    nah(S(13), 'zimmer', zi(0.12, 0, -0.62), 0, { k: 'k_jubel', kP: zi(0.12, 0, -0.62), h: 1.38, d: 1.85, fov: 52, regen: 1, tisch: 40 }),
+    nah(S(13), 'zimmer', zi(0.12, 0, -0.62), 0, { k: 'k_wow', kP: zi(0.12, 0, -0.62), h: 1.38, d: 1.85, fov: 52, regen: 1, tisch: 40 }),
     HD(S(14), 'opa', zi(0.02, 1.1, 0.45), { tisch: 40, d: 0.52 }),
     E(S(15), 'zimmer', zi(-0.1, 1.58, 1.8), zi(-0.06, 1.56, 1.6), zi(0, 1.3, -0.3), zi(0, 1.3, -0.3), 52, { k: 'k_schreibt', kP: zi(0, 0.03, -0.18), zettel: 1, wisch: 1 }),
     nah(W(15, 'Kumpel'), 'zimmer', zi(0, -0.13, -0.28), -0.05, { k: 'k_grinst', kP: zi(0, -0.13, -0.28), h: 1.46, d: 1.15, fov: 48, zettel: 1 }),
@@ -361,26 +363,26 @@ export function start(tl, SZ, gesamt) {
     E(S(17), 'tuer', tu(-0.05, 1.45, 0.85), tu(-0.04, 1.43, 0.65), tu(-0.04, 1.29, -1.1), tu(-0.04, 1.3, -1.1), 50, { k: 'opa_gibt', kP: tu(-0.12, 0, -1.15), gr: 0.96, wagen: 1, um: 'gibt' }),
     E(W(17, 'Umschlag'), 'zimmer', zi(0.0, 1.45, 1.55), zi(0.0, 1.43, 1.35), zi(0.02, 1.48, -0.5), zi(0.02, 1.5, -0.5), 50, { k: 'k_tanz', kP: zi(0.05, 0, -0.62), um: 'hand' }),
 
-    det(S(18), 'zimmer', zi(0, TY + 0.13, 0.1), V(0.1, 0.12, 1.25), { fov: 46, gross: zi(0, TY, 0.1), gs: 0.28, glas: 1, wisch: 1 }),
-    nah(W(18, 'darfst'), 'zimmer', zi(0.05, 0, -0.62), 0.03, { k: 'k_bauch', kP: zi(0.05, 0, -0.62), h: 1.22, d: 1.9, fov: 50 }),
-
-    E(S(19) - 0.8, 'tuer', tu(0, 1.42, 1.3), tu(0, 1.4, 1.2), tu(0, 1.15, -0.9), tu(0, 1.15, -0.9), 48, { um: 'auf' }),
+    E(S(18), 'tuer', tu(0, 1.4, 1.2), tu(0, 1.4, 1.2), tu(0, 1.15, -0.9), tu(0, 1.15, -0.9), 48, { um: 'auf', still: 1, k: 'opa_wartet', kP: tu(0, 0, -1.15), gr: 0.96 }),
     E(S(20), 'tuer', tu(0.0, 1.45, 0.75), tu(0.0, 1.43, 0.55), tu(-0.02, 1.29, -1.1), tu(-0.02, 1.3, -1.1), 52, { k: 'opa_winkt', kP: tu(0, 0, -1.15), gr: 0.96, wisch: 1 }),
     E(W(20, 'der', 1), 'tuer', tu(0.0, 1.45, 0.85), tu(0.0, 1.43, 0.7), tu(0, 1.32, -1.1), tu(0, 1.32, -1.1), 52, { k: 'opa_anzug', kP: tu(0, 0, -1.15), gr: 0.96, poppt: 1 }),
     E(W(20, 'Turbofrosch'), 'tuer', tu(0.0, 1.5, 1.25), tu(0.0, 1.5, 1.1), tu(0, 1.36, -1.1), tu(0, 1.38, -1.1), 52, { k: 'opa_anzug', kP: tu(-0.24, 0, -1.12), gr: 0.86, chef: 1 }),
-    E(S(21), 'tuer', tu(0, 1.42, 1.3), tu(0, 1.4, 1.2), tu(0, 1.15, -0.9), tu(0, 1.15, -0.9), 48, { blatt: 'rechnung', k: 'opa_anzug', kP: tu(0, 0, -1.15), gr: 0.96, wisch: 1 }),
-    E(W(21, 'Name') + 0.05, 'tuer', tu(0.05, 1.45, 1.2), tu(0.04, 1.43, 1.0), tu(0.04, 1.22, -1.0), tu(0.04, 1.22, -1.0), 54, { k: 'opa_dich', kP: tu(-0.12, 0, -1.12), gr: 0.96, k2: 'k_pfeif' }),
 
-    E(S(22), 'zimmer', zi(0.06, 1.46, 1.75), zi(0.04, 1.42, 1.55), zi(0.03, 1.27, -0.1), zi(0.03, 1.27, -0.1), 50, { k: 'k_zeigt', kP: KZ, dr: 1, teil: 'd', w: [0.12, 0.85], wisch: 1 }),
-    det(W(22, 'dich'), 'zimmer', zi(-0.12, TY + BY + 0.32, 0.02), V(0.1, 0.06, 1.0), { dr: 1, teil: 'd', w: [0.95, 1.02], fov: 44 }),
-    E(S(23), 'markt', ma(0.1, 1.55, 1.75), ma(0.05, 1.48, 1.5), ma(0, 1.12, -0.5), ma(0, 1.12, -0.5), 52, { k: 'kd_naja', kP: ma(0.25, 0, -0.85), geht: 1, dus: 10, preisDu: 1, wisch: 1 }),
-    E(S(24), 'markt', ma(0, 1.5, 1.75), ma(0, 1.45, 1.6), ma(0, 1.14, -0.5), ma(0, 1.14, -0.5), 52, { k: 'k_leer', kP: ma(0.02, 0, -0.72), dus: 10 }),
-    E(S(25), 'zimmer', zi(0.06, 1.46, 1.75), zi(0.04, 1.4, 1.5), zi(0.03, 1.24, -0.1), zi(0.03, 1.24, -0.1), 50, { ...HOOK, tag: 0, w: [0, 0.32], wisch: 1 }),
+    det(S(21), 'zimmer', zi(0, TY + 0.13, 0.1), V(0.1, 0.12, 1.25), { fov: 46, gross: zi(0, TY, 0.1), gs: 0.28, glas: 1, wisch: 1 }),
+    nah(W(21, 'nur'), 'zimmer', zi(0.05, 0, -0.62), 0.03, { k: 'k_bauch', kP: zi(0.05, 0, -0.62), h: 1.26, d: 1.9, fov: 50 }),
+    E(S(22), 'tuer', tu(0, 1.4, 1.2), tu(0, 1.4, 1.2), tu(0, 1.15, -0.9), tu(0, 1.15, -0.9), 48, { blatt: 'rechnung', k: 'opa_anzug', kP: tu(0, 0, -1.15), gr: 0.96, still: 1 }),
+    E(S(23), 'tuer', tu(0.05, 1.45, 0.95), tu(0.06, 1.44, 0.8), tu(0.02, 1.27, -1.1), tu(0.03, 1.28, -1.1), 52, { k: 'opa_schaut', kP: tu(-0.22, 0, -1.12), gr: 0.92, k2: 'k_sagt' }),
+
+    E(S(24), 'zimmer', zi(0.06, 1.46, 1.75), zi(0.04, 1.42, 1.55), zi(0.03, 1.27, -0.1), zi(0.03, 1.27, -0.1), 50, { k: 'k_zeigt', kP: KZ, dr: 1, teil: 'd', w: [0.12, 0.85], wisch: 1 }),
+    det(W(24, 'dich'), 'zimmer', zi(-0.12, TY + BY + 0.32, 0.02), V(0.1, 0.06, 1.0), { dr: 1, teil: 'd', w: [0.95, 1.02], fov: 44 }),
+    E(S(25), 'markt', ma(0.1, 1.55, 1.75), ma(0.05, 1.48, 1.5), ma(0, 1.12, -0.5), ma(0, 1.12, -0.5), 52, { k: 'kd_naja', kP: ma(0.25, 0, -0.85), geht: 1, dus: 10, preisDu: 1, wisch: 1 }),
+    E(S(26) - 1.2, 'markt', ma(0, 1.5, 1.75), ma(0, 1.47, 1.65), ma(0, 1.14, -0.5), ma(0, 1.14, -0.5), 52, { k: 'k_leer', kP: ma(0.02, 0, -0.72), dus: 10 }),
+    E(S(26), 'zimmer', zi(0.06, 1.46, 1.75), zi(0.04, 1.4, 1.5), zi(0.03, 1.24, -0.1), zi(0.03, 1.24, -0.1), 50, { ...HOOK, tag: 0, w: [0, 0.32], wisch: 1 }),
   ].sort((a, b) => a.ab - b.ab);
 
-  const T = { zweih: S(2), blitz: W(8, 'fotografiert') + 0.05, hundert: wt(12, 'Ich') - 0.02, rech: wt(14, 'nur'), glas: wt(18, 'bekannte') - 0.1, brief: S(19) - 0.02, klebt: wt(5, 'zwanzig') };
+  const T = { zweih: S(2), blitz: W(8, 'fotografiert') + 0.05, hundert: wt(12, 'Ich') - 0.02, rech: wt(14, 'nur'), glas: wt(21, 'bekannte') - 0.1, brief: wt(19, 'abmahnung') - 0.06, name: wt(22, 'dein') - 0.06, klebt: wt(5, 'zwanzig') };
   const BL = [T.blitz, W(8, 'deinen') + 0.35];
-  const STOSS = [[S(2) + 0.24, 0.03], [T.klebt, 0.012], [T.hundert, 0.02], [T.glas + 0.16, 0.03], [T.brief + 0.12, 0.03], [W(20, 'der', 1) + 0.02, 0.03], [W(20, 'Turbofrosch') + 0.2, 0.03]];
+  const STOSS = [[S(2) + 0.24, 0.03], [T.klebt, 0.012], [T.hundert, 0.02], [T.glas + 0.16, 0.03], [W(20, 'der', 1) + 0.02, 0.03], [W(20, 'Turbofrosch') + 0.2, 0.03]];
   const neu = (z, werte, t2) => { let a = false; for (const [q, v] of Object.entries(werte)) if (z[q] !== v) { z[q] = v; a = true; } if (a) t2.userData.neu(); };
   const fallen = (t, t0, d = 0.16) => { const q = clamp((t - t0) / d), f = t - t0 - d; return { q, y: 1 - q * q + (f > 0 ? Math.abs(Math.sin(f * 16)) * 0.05 * Math.exp(-f * 7) : 0) }; };
   const amKopf = (m, x, y, z, gr, dreh = 0) => { m.visible = true; m.position.set(x, y, z); m.rotation.set(0, 0, dreh); m.scale.set(Math.abs(gr), Math.abs(gr), 1); if (gr < 0) m.scale.x *= -1; };
@@ -401,7 +403,7 @@ export function start(tl, SZ, gesamt) {
     if (s.wisch) { const q = clamp(dt / 0.2); blick.add(V(-(1 - raus(q)) * 0.5 * nahF, 0, 0).applyAxisAngle(V(0, 1, 0), Math.atan2(cam.position.x - blick.x, cam.position.z - blick.z))); w = (1 - q) * 0.05; }
     if (naechste?.wisch) { const q = clamp((a1 - t) / 0.1); if (q < 1) w = Math.max(w, (1 - q) * 0.05); }
     const n = (f, o = 0) => Math.sin(t * f + o) * Math.sin(t * f * 0.37 + 1.3 + o);
-    cam.position.add(V(n(1.3) * 0.012 * nahF, n(1.7, 2) * 0.012 * nahF, 0));
+    if (!s.still) cam.position.add(V(n(1.3) * 0.012 * nahF, n(1.7, 2) * 0.012 * nahF, 0));
     for (const [b, a] of STOSS) if (t > b && t < b + 0.3) cam.position.add(V(Math.sin(t * 90) * a * nahF * (1 - (t - b) / 0.3), Math.cos(t * 77) * a * nahF * (1 - (t - b) / 0.3), 0));
     cam.fov = s.fov; cam.updateProjectionMatrix(); cam.lookAt(blick); cam.updateMatrixWorld(true);
     finish.uniforms.wisch.value = w; finish.uniforms.zeit.value = t;
@@ -424,13 +426,16 @@ export function start(tl, SZ, gesamt) {
       zeigeFigur(eins, s.k === 'k_euro' && t * 7 % 2 < 1 ? 'k_reibt' : s.haelt && dt > 0.36 ? 'kd_hat' : s.k, p, cam, { zeit: t }); grau(eins); eins.scale.multiplyScalar(s.gr ?? 1);
       if (s.geht) eins.position.y += Math.abs(Math.sin(t * 10)) * 0.025;
       if (/_oh$/.test(s.k)) eins.position.x += Math.sin(t * 47) * 0.006;
-      if (/tanz/.test(s.k)) eins.rotation.z += Math.sin(t * 10) * 0.07;
+      if (/tanz/.test(s.k)) { eins.rotation.z += Math.sin(t * 10) * 0.07; if (t * 3 % 2 < 1) eins.scale.x *= -1; }
       if (s.k === 'k_schreibt') eins.position.x += Math.sin(t * 21) * 0.006;
-      if (s.poppt || s.k === 'opa_dich') { const q = backOut(dt / 0.25); eins.scale.multiplyScalar(0.88 + q * 0.12); }
+      if (s.poppt) { const q = backOut(dt / 0.25); eins.scale.multiplyScalar(0.88 + q * 0.12); }
     }
-    if (s.k2) { const p = tu(0.34 + dt * 0.4, 0, -1.7); zeigeFigur(zwei, s.k2, p, cam, { zeit: t, wippen: 0.02 }); grau(zwei); }
+    if (s.k2) { const p = tu(0.27 + (1 - raus(dt / 0.25)) * 0.5, 0, -1.16); zeigeFigur(zwei, t * 6 % 2 < 1 ? 'k_sagt2' : s.k2, p, cam, { zeit: t }); zwei.scale.multiplyScalar(0.94); grau(zwei); }
     if (s.chef) { zeigeFigur(chef, 'tf_boss', tu(0.24, (backOut(dt / 0.3) - 1) * 1.8, -1.45), cam, { zeit: t }); grau(chef); chef.scale.multiplyScalar(1.12); }
     fuesse.visible = !!s.decke; if (s.decke) { zeigeFigur(fuesse, 'fuesse', be(0, 0.64, -0.3), cam, {}); fuesse.scale.multiplyScalar(1.9); fuesse.rotation.z += Math.sin(t * 3) * 0.03; grau(fuesse); }
+
+    // Leute auf dem Flohmarkt: schlendern langsam, der Opa steht beim Ausverkauf schon dabei
+    leute.forEach((m, i) => { m.visible = set === 'markt'; if (!m.visible) return; const [x, z, v] = LAGE[i]; zeigeFigur(m, s.opaDa && i === 0 ? 'opa_winkt' : `g${i}`, ma(x + Math.sin(t * 0.5 + i * 2) * v, 0, z), cam, { zeit: t + i, wippen: v * 0.1 }); m.material.color.set('#d5dbe0'); });
 
     // Drucker und wachsendes Teil
     D.drucker.visible = !!s.dr; teilF.visible = teilD.visible = gross.visible = tag.visible = false;
@@ -490,9 +495,10 @@ export function start(tl, SZ, gesamt) {
       const oeffnet = s.um === 'auf' ? raus((dt - 0.4) / 0.42) : 0; D.lasche.rotation.x = -oeffnet * 2.6; if (s.um === 'auf' && !auf) um1.position.x += Math.sin(t * 60) * 0.003;
       zeigeBild(armL, 'arm'); zeigeBild(armR, 'arm'); grau(armL); grau(armR);
       if (gibt) { const da = raus((dt - 0.1) / 0.3); amKopf(armL, z.x - 0.09 - (1 - da) * 0.1, z.y - 0.06 - (1 - da) * 0.3, z.z + 0.04, 0.42, -0.25); armR.visible = false; } else { amKopf(armL, z.x - 0.095, z.y - 0.05, z.z + 0.035, 0.36, -0.28); amKopf(armR, z.x + 0.095, z.y - 0.05, z.z + 0.035, -0.36, 0.28); }
-      if (s.um === 'auf') { const b = backOut((t - T.brief) / 0.28); blatt.visible = t > T.brief; for (const g of [D.oben, D.unten]) g.userData.q.material = D.blattM.abmahnung; blatt.position.set(0, -0.2 + b * 0.165, -0.6); blatt.rotation.set(0, 0, 0.02); blatt.scale.setScalar(0.4 + b * 0.32); if (auf) { amKopf(armL, -0.105, -0.125, -0.58, 0.36, -0.28); amKopf(armR, 0.105, -0.125, -0.58, -0.36, 0.28); } D.unten.rotation.x = 0; }
+      if (s.um === 'auf') { const b = Math.min(1.02, backOut((t - T.brief) / 0.28)); // sonst stößt der Brief an den Untertitel
+        blatt.visible = t > T.brief; for (const g of [D.oben, D.unten]) g.userData.q.material = D.blattM.abmahnung; blatt.position.set(0, -0.2 + b * 0.165, -0.6); blatt.rotation.set(0, 0, 0.02); blatt.scale.setScalar(0.4 + b * 0.32); if (auf) { amKopf(armL, -0.105, -0.125, -0.58, 0.36, -0.28); amKopf(armR, 0.105, -0.125, -0.58, -0.36, 0.28); } D.unten.rotation.x = 0; }
     }
-    if (s.blatt) { const q = backOut((dt - 0.12) / 0.3), z = V(0, 0.0, -0.6); for (const g of [D.oben, D.unten]) g.userData.q.material = D.blattM.rechnung; blatt.position.copy(z).add(V(0, -0.1 * (1 - raus(dt / 0.25)), 0)); blatt.rotation.set(0, 0, 0.02 + Math.sin(t * 4) * 0.01); blatt.scale.setScalar(0.72); D.unten.rotation.x = -(1 - clamp(q, 0, 1.05)) * 3.0; zeigeBild(armL, 'arm'); zeigeBild(armR, 'arm'); grau(armL); grau(armR); amKopf(armL, -0.105, -0.125, z.z + 0.02, 0.36, -0.28); amKopf(armR, 0.105, -0.125, z.z + 0.02, -0.36, 0.28); }
+    if (s.blatt) { const q = backOut((t - T.name) / 0.28), z = V(0, 0.0, -0.6); for (const g of [D.oben, D.unten]) g.userData.q.material = D.blattM.rechnung; blatt.position.copy(z).add(V(0, -0.1 * (1 - raus(dt / 0.25)), 0)); blatt.rotation.set(0, 0, 0.02 + Math.sin(t * 4) * 0.01); blatt.scale.setScalar(0.72); D.unten.rotation.x = (1 - clamp(q, 0, 1.05)) * 3.0; zeigeBild(armL, 'arm'); zeigeBild(armR, 'arm'); grau(armL); grau(armR); const hy = -0.125 + (1 - clamp(q)) * 0.115; amKopf(armL, -0.105, hy, z.z + 0.02, 0.36, -0.28); amKopf(armR, 0.105, hy, z.z + 0.02, -0.36, 0.28); }
 
     // Handy in deiner Hand, immer zur Kamera gedreht
     hand.visible = !!s.handy;
