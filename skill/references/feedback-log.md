@@ -347,3 +347,9 @@ Format je Eintrag:
 - Regel: Bauplan der frühen Folgen hat Vorrang vor Rätsel-Geschichten. Es bleiben: 45 s, Markier-Satz nur am Ende, keine Ja/Nein-Frage als Hook.
 - Stil: „Ja, bau das Video stumm im alten Zeichenstill“ → Folge 26 gezeichnet wie Folge 9 bis 23 (Zeichenfiguren in räumlichen Kulissen). Ob das auf Dauer gilt, entscheidet die Watchtime von Folge 26.
 - Geändert in SKILL.md: Abschnitt 8, erster Punkt der Themenwahl; Abschnitt 10, 4e (Stil, Pause und Tempo ohne Stimme).
+
+## 2026-12-30: Folge 26 mit den Vorbildern verglichen
+- Feedback: „Lass es von einem unabhängigen SUB Agenten Vergleichen mit den Vorbildern“, danach „Ja, alles einbauen und neu rendern“.
+- Befund (unabhängiger Prüfer, acht Vorbild-Videos): vorn bei Hook, Tempo (ca. 1,0 gegen 0,45 Schnitte/s) und Licht. Schwächer: Figuren posieren statt zu handeln, Zahlen verschwinden nach 0,7 s, „fünf Jahre Haft“ vor dem Brief nimmt der Auflösung die Wirkung, „dein Kumpel druckt“ und „dein 3D-Drucker“ widersprechen sich.
+- Regel: Strafe nie vor der Auflösung, Figuren handeln miteinander, Kassenstand bleibt stehen, Ruhe vor und nach dem Schlag. Ob das Watchtime bringt, ist eine Vermutung.
+- Geändert in SKILL.md: Abschnitt 10, 4e und 4f. In build.mjs: kein einzelnes Restwort im Untertitel, alter Satz verschwindet in Pausen. In stil.css: noch nicht gesprochene Wörter heller.

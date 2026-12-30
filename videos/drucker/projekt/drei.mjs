@@ -152,7 +152,7 @@ const MAL = {
     g.fillStyle = '#e7dfd0'; g.fillRect(0, 0, w, h); g.fillStyle = '#0f7a5a'; g.fillRect(0, 0, w, 210); kreisBild(g, 'opa_winkt', 108, 106, 78, '#ffe2a8'); text(g, 'OPA', 330, 134, 92, '#fff');
     if (n === 0) { rund(g, 40, 420, 270, 130, 44, '#fff'); g.fillStyle = '#8fa39a'; for (let i = 0; i < 3; i++) { g.beginPath(); g.arc(110 + i * 64, 485, 19, 0, 7); g.fill(); } }
     if (n >= 1) { blase(g, 36, 300, 488, 360, '#fff'); text(g, 'Ich nehme', 280, 392, 76, INK); text(g, '100', 280, 600, 232, '#1f9d55'); }
-    if (n >= 2) { blase(g, 36, 760, 488, 230, '#fff'); text(g, 'Mit Rechnung,', 280, 858, 62, INK, 800); text(g, 'bitte!', 280, 942, 72, INK); }
+    if (n >= 2) { blase(g, 36, 712, 488, 230, '#fff'); text(g, 'Mit Rechnung,', 280, 806, 62, INK, 800); text(g, 'bitte!', 280, 892, 72, INK); }
   },
 };
 let handyTex;
@@ -162,7 +162,7 @@ const papier = (g, w, h, f = '#fffdf6') => { g.fillStyle = f; g.fillRect(0, 0, w
 const strich = (g, x, y, b, f = '#b9b4c6', d = 14) => { g.fillStyle = f; g.fillRect(x, y, b, d); };
 const BILD = {
   rechnung: (g, w, h) => { papier(g, w, h); text(g, 'RECHNUNG', w / 2, 120, 104, INK); strich(g, 50, 165, w - 100, INK, 8); text(g, '100 Frösche', w / 2, 290, 74, INK, 700); text(g, '2.000 €', w / 2, 400, 108, '#1f9d55'); rund(g, 40, 500, w - 80, 320, 26, '#ffe66b'); text(g, 'VERKÄUFER:', w / 2, 602, 76, INK); text(g, 'DU', w / 2, 780, 196, ROT); },
-  abmahnung: (g, w, h) => { papier(g, w, h); g.fillStyle = ROT; g.fillRect(0, 0, w, 210); text(g, 'ABMAHNUNG', w / 2, 136, 84, '#fff'); male(g, 'tf', w / 2, 365, 220); text(g, 'Das macht:', w / 2, 575, 60, INK, 800); text(g, '1.300 €', w / 2, 710, 128, ROT); for (let i = 0; i < 3; i++) strich(g, 60, 780 + i * 32, w - 120 - i * 110); },
+  abmahnung: (g, w, h) => { papier(g, w, h); g.fillStyle = ROT; g.fillRect(0, 0, w, 210); text(g, 'ABMAHNUNG', w / 2, 136, 84, '#fff'); male(g, 'tf', w / 2, 325, 180); text(g, 'Das macht:', w / 2, 495, 54, INK, 800); text(g, '1.300 €', w / 2, 622, 128, ROT); rund(g, 40, 668, w - 80, 178, 24, '#ffd9d4'); text(g, 'Strafe möglich:', w / 2, 730, 46, INK, 800); text(g, 'bis 5 Jahre Haft', w / 2, 812, 58, ROT); },
   geheim: (g, w, h) => { papier(g, w, h); for (let i = 0; i < 9; i++) strich(g, 60, 90 + i * 84, (w - 120) * [0.6, 1, 0.85, 1, 0.7, 0.95, 0.5, 0.9, 0.4][i], i ? '#c4bfd2' : INK, i ? 16 : 34); },
 };
 const schild = (t1, t2, f = '#ffd21f', c = INK) => (g, w, h) => { g.fillStyle = f; g.fillRect(0, 0, w, h); g.strokeStyle = INK; g.lineWidth = w * 0.02; g.strokeRect(0, 0, w, h); if (t2) { text(g, t1, w / 2, h * 0.36, h * 0.22, c); text(g, t2, w / 2, h * 0.82, h * 0.42, c); } else text(g, t1, w / 2, h * 0.69, h * 0.54, c); };
@@ -197,8 +197,6 @@ function baueOrte(szene) {
     blende(1.8, holz('#cf9a5c'), 0.3);
     D.kalender = gruppe((g) => { g.position.set(-0.2, 1.4, -1.44); kiste(0.4, 0.46, 0.03, '#ffffff', 0, 0, 0, 0, 0.008); D.kalT = tex(360, 420, (c, w, h) => { papier(c, w, h); c.fillStyle = ROT; c.fillRect(0, 0, w, 110); text(c, 'NACHT', w / 2, 82, 70, '#fff'); text(c, String(D.nacht ?? 1), w / 2, 350, 230, INK); }); innen(flaeche(0.37, 0.43, new THREE.MeshStandardMaterial({ map: D.kalT, roughness: 0.8 }), 0, 0, 0.018)); });
     D.muenze = gruppe(() => { const m = phys({ color: '#f2c230', metalness: 0.5, roughness: 0.3 }); zyl(0.075, 0.075, 0.016, m, 0, 0, 0, 40).rotation.x = Math.PI / 2; innen(flaeche(0.11, 0.11, new THREE.MeshBasicMaterial({ map: tex(200, 200, (g) => { g.fillStyle = '#e9e4d4'; g.beginPath(); g.arc(100, 100, 98, 0, 7); g.fill(); text(g, '1 €', 100, 134, 96, INK); }), transparent: true, alphaTest: 0.5 }), 0, 0, 0.0095)); });
-    D.block = gruppe(() => { kiste(0.95, 0.5, 0.2, phys({ color: ROT, roughness: 0.35, clearcoat: 0.7 }), 0, 0.25, 0, 0, 0.04); const m = new THREE.MeshBasicMaterial({ map: tex(900, 460, (g, w) => { g.fillStyle = ROT; g.fillRect(0, 0, 900, 460); text(g, 'BIS ZU', w / 2, 120, 90, '#fff'); text(g, '5 JAHRE', w / 2, 300, 190, '#fff'); text(g, 'HAFT', w / 2, 420, 90, '#fff'); }), toneMapped: false }); innen(flaeche(0.86, 0.44, m, 0, 0.25, 0.102)); });
-    D.gitter = gruppe(() => { for (let i = 0; i < 8; i++) zyl(0.017, 0.017, 1.5, STAHL, -0.56 + i * 0.16, 0.75, 0, 16); for (const y of [0.12, 1.35]) kiste(1.24, 0.045, 0.045, STAHL, 0, y, 0, 0, 0.005); });
     D.glas = gruppe(() => { const m = new THREE.MeshBasicMaterial({ color: '#bfe8ff', transparent: true, opacity: 0.1, depthWrite: false }); innen(kiste(0.5, 0.52, 0.5, m, 0, 0.26, 0, 0, 0.01)); for (const x of [-0.25, 0.25]) for (const z of [-0.25, 0.25]) kiste(0.018, 0.52, 0.018, STAHL, x, 0.26, z); for (const y of [0.01, 0.52]) { for (const z of [-0.25, 0.25]) kiste(0.52, 0.018, 0.018, STAHL, 0, y, z); for (const x of [-0.25, 0.25]) kiste(0.018, 0.018, 0.52, STAHL, x, y, 0); } });
     D.zettel = innen(flaeche(0.3, 0.4, leinwand(tex(450, 600, BILD.geheim), { color: '#bdb8ae' }), 0, TY + 0.004, 0.03, -Math.PI / 2));
     D.stift = gruppe(() => { zyl(0.011, 0.011, 0.2, '#3b6fd6', 0, 0.125, 0, 16); zyl(0.011, 0.002, 0.026, '#f0c89a', 0, 0.013, 0, 16); zyl(0.0125, 0.0125, 0.03, '#e8343f', 0, 0.225, 0, 16); });
@@ -225,7 +223,7 @@ function baueOrte(szene) {
     flaeche(6, 7, leinwand(dielen('#d9a873', '#a87446', [3, 4])), 0, 0, 0, -Math.PI / 2); wandLoch(5, 3, [0, 0, 1.06, 2.12], -0.9, std('#f6dfb8')); for (const s of [-1, 1]) flaeche(6, 3, std('#eccf9f'), s * 1.5, 1.5, 0.4, 0, -s * Math.PI / 2);
     for (const s of [-1, 1]) kiste(0.09, 2.2, 0.14, '#ffffff', s * 0.575, 1.1, -0.88, 0, 0.01); kiste(1.24, 0.09, 0.14, '#ffffff', 0, 2.165, -0.88, 0, 0.01);
     gruppe((g) => { g.position.set(-0.52, 0, -0.84); g.rotation.y = -1.75; kiste(1.0, 2.08, 0.05, holz('#2f7a5b'), 0.5, 1.04, 0, 0, 0.012); for (const y of [0.55, 1.5]) innen(kiste(0.7, 0.72, 0.02, holz('#3a8f6c'), 0.5, y, 0.024, 0, 0.02)); kugel(0.035, STAHL, 0.92, 1.0, 0.05); });
-    innen(flaeche(9, 6, new THREE.MeshBasicMaterial({ map: tex(900, 600, (g, w, h) => { const v = g.createLinearGradient(0, 0, 0, h); v.addColorStop(0, '#a9dcf5'); v.addColorStop(0.7, '#fdf6dd'); g.fillStyle = v; g.fillRect(0, 0, w, h); g.fillStyle = '#8cc46f'; for (let i = 0; i < 14; i++) { g.beginPath(); g.arc(i * 72, 440, 50 + (i % 3) * 12, 0, 7); g.fill(); } g.fillStyle = '#d9cdb8'; g.fillRect(0, 450, w, h); }) }), 0, 1.55, -5));
+    innen(flaeche(9, 6, new THREE.MeshBasicMaterial({ map: tex(900, 600, (g, w, h) => { const v = g.createLinearGradient(0, 0, 0, h); v.addColorStop(0, '#a9dcf5'); v.addColorStop(0.7, '#fdf6dd'); g.fillStyle = v; g.fillRect(0, 0, w, h); g.fillStyle = '#8cc46f'; for (let i = 0; i < 14; i++) { g.beginPath(); g.arc(i * 72, 440, 50 + (i % 3) * 12, 0, 7); g.fill(); } g.fillStyle = '#d9cdb8'; g.fillRect(0, 450, w, h); }), color: '#c4c8cc' }), 0, 1.55, -5));
     flaeche(6, 5, std('#d9cdb8'), 0, -0.01, -3.4, -Math.PI / 2);
     D.wagen = gruppe((g) => { g.position.set(0.17, 0, -0.66); const h = holz('#c98f52'); kiste(0.6, 0.03, 0.42, h, 0, 0.2, 0); for (const z of [-0.2, 0.2]) kiste(0.6, 0.2, 0.025, h, 0, 0.3, z); for (const x of [-0.29, 0.29]) kiste(0.025, 0.2, 0.42, h, x, 0.3, 0); for (const x of [-0.2, 0.2]) for (const z of [-0.23, 0.23]) { zyl(0.1, 0.1, 0.035, '#e8343f', x, 0.1, z, 24).rotation.x = Math.PI / 2; innen(zyl(0.035, 0.035, 0.04, '#ffd23f', x, 0.1, z, 16)).rotation.x = Math.PI / 2; } });
   });
@@ -255,11 +253,11 @@ export function start(tl, SZ, gesamt) {
   const ARM = { x: -90, y: -140, w: 180, h: 1160 };
   const vorKam = (m) => { m.removeFromParent(); cam.add(m); m.traverse((c) => { c.castShadow = false; }); return m; };
   const armL = vorKam(figur(0.5, ARM)), armR = vorKam(figur(0.5, ARM)); for (const m of [armL, armR]) { m.material.depthTest = false; m.renderOrder = 5; } // sonst schneidet die Tischkante den Ärmel durch
-  const HAUTDU = std('#b97a52', { roughness: 0.6 }); let halter;
+  const HAUTDU = new THREE.MeshBasicMaterial({ color: '#b97a52', toneMapped: false }); let halter;
   const hand = gruppe(() => {
     kiste(0.15, 0.306, 0.014, phys({ color: '#1b1b1f', roughness: 0.3, metalness: 0.4 }), 0, 0, 0, 0, 0.012); innen(flaeche(0.138, 0.286, new THREE.MeshBasicMaterial({ map: handyTex, toneMapped: false, color: '#dcdcdc' }), 0, 0, 0.008));
-    halter = figur(0.5, ARM); halter.castShadow = false; halter.position.set(0.02, -0.2, -0.03); halter.rotation.z = 0.12; halter.scale.setScalar(0.62);
-    [0.075, 0.05, 0.05, 0.05].forEach((l, i) => { const f = innen(netz(new THREE.CapsuleGeometry(i ? 0.011 : 0.014, l * 0.7, 6, 14), HAUTDU)); f.position.copy(i ? V(0.09, -0.055 - (i - 1) * 0.026, 0.005) : V(-0.086, -0.1, 0.008)); f.rotation.z = i ? Math.PI / 2 : 0.5; });
+    halter = figur(0.5, ARM); halter.castShadow = false; halter.position.set(0.012, -0.1, -0.03); halter.rotation.z = 0.12; halter.scale.setScalar(0.95);
+    [0.05, 0.022, 0.024, 0.02].forEach((l, i) => [0, 0.0022].forEach((d) => { const f = innen(netz(new THREE.CapsuleGeometry((i ? 0.0105 : 0.013) + d, l, 6, 14), d ? kontur() : HAUTDU)); f.position.copy(i ? V(0.069, -0.078 - (i - 1) * 0.023, 0.024) : V(-0.071, -0.112, 0.026)); f.rotation.z = i ? Math.PI / 2 : -0.35; }));
   }, szene);
   drucker();
   // Druckteil: wächst über eine Schnittebene, Schicht für Schicht
@@ -269,6 +267,8 @@ export function start(tl, SZ, gesamt) {
   // Mini-Du: deine gezeichnete Hauptfigur als Büste auf gelbem Sockel
   const miniDu = (schneiden) => { const g = gruppe(() => { netz(new THREE.CylinderGeometry(0.115, 0.125, 0.04, 36), phys({ color: '#ffd23f', roughness: 0.35, clearcoat: 0.6, ...(schneiden ? { clippingPlanes: [schnitt] } : {}) }), 0, 0.02, 0); }), f = figur(0.69, { x: -190, y: -790, w: 380, h: 450 }); f.position.y = 0.04 - 0.308; if (schneiden) f.material.clippingPlanes = [schnitt]; g.add(f); g.userData.f = f; return g; };
   const teilD = miniDu(true), dus = Array.from({ length: 10 }, () => miniDu(false));
+  const vorn = figur(1.72); vorn.castShadow = false; vorn.material.depthTest = false; vorn.renderOrder = 4; // Arm vom Opa vor dem Umschlag
+  const schein = figur(0.5, { x: -60, y: 16, w: 120, h: 76 }); schein.castShadow = false; schein.material.depthTest = false; schein.renderOrder = 4;
   const gross = einzeln(FROSCH, kunststoff(), kontur()); // der eine Frosch, um den es gerade geht
   const legF = schar(FROSCH_KLEIN);
   const tag = tafel(0.15, 0.09, schild('20 €'));
@@ -323,7 +323,7 @@ export function start(tl, SZ, gesamt) {
   const HOOK = { k: 'k_euro', kP: KZ, dr: 1, teil: 'f', tag: 1 };
   const EIN = [
     E(0, 'zimmer', zi(0.06, 1.46, 1.75), zi(0.04, 1.4, 1.5), zi(0.03, 1.24, -0.1), zi(0.03, 1.24, -0.1), 50, { ...HOOK, w: [0.3, 0.96] }),
-    det(W(0, 'Geld'), 'zimmer', zi(-0.06, TY + 0.4, 0.05), V(0.14, 0.12, 1.12), { ...HOOK, fov: 46, w: [0.96, 1.05] }),
+    det(W(0, 'Geld'), 'zimmer', zi(-0.06, TY + 0.4, 0.05), V(0.14, 0.12, 1.12), { ...HOOK, fov: 46, w: [0.96, 1.05], tx: 0.13 }),
     E(S(1), 'markt', ma(0, 1.46, 1.05), ma(0, 1.42, 0.85), ma(0, 1.22, -0.7), ma(0, 1.24, -0.7), 50, { k: 'kd_kauft', kP: ma(-0.09, 0, -0.78), haelt: 1, reihe: 1 }),
 
     E(S(2), 'zimmer', zi(0.1, 1.5, 2.0), zi(0.06, 1.46, 1.8), zi(0.05, 1.26, -0.1), zi(0.05, 1.26, -0.1), 50, { k: 'k_jubel', kP: KZ, dr: 1, faellt: 1, wisch: 1 }),
@@ -338,7 +338,7 @@ export function start(tl, SZ, gesamt) {
 
     E(S(6), 'markt', ma(0.35, 1.65, 2.3), ma(0.2, 1.55, 1.85), ma(0, 1.12, -0.6), ma(0, 1.12, -0.6), 52, { k: 'k_ruft', kP: ma(0.1, 0, -0.72), reihe: 10, preis: 1, wisch: 1 }),
     E(S(7), 'markt', ma(-0.1, 1.5, 1.5), ma(0, 1.45, 1.3), ma(0, 1.22, -0.6), ma(0, 1.22, -0.6), 54, { k: 'kd_drei', kP: KM, reihe: 10 }),
-    nah(W(7, 'alle'), 'markt', ma(0.12, 0, -0.72), 0.06, { k: 'k_kasse', kP: ma(0.12, 0, -0.72), h: 1.3, lo: 0.06, d: 1.6, fov: 50 }),
+    nah(W(7, 'alle'), 'markt', ma(0.12, 0, -0.72), 0.06, { k: 'k_kasse', kP: ma(0.2, 0, -0.72), h: 1.3, lo: 0.06, d: 1.6, fov: 50 }),
     E(S(8), 'markt', ma(0.1, 1.5, 1.5), ma(0.06, 1.48, 1.25), ma(0.02, 1.3, -0.9), ma(0.02, 1.3, -0.9), 50, { k: 'opa_foto', kP: ma(0.02, 0, -0.85), gr: 0.96, wisch: 1 }),
     nah(W(8, 'deinen'), 'markt', ma(0.02, 0, -0.85), 0, { k: 'opa_foto', kP: ma(0.02, 0, -0.85), gr: 0.96, h: 1.4, d: 1.25, dx: 0.12, fov: 48 }),
 
@@ -361,28 +361,26 @@ export function start(tl, SZ, gesamt) {
     E(S(17), 'tuer', tu(-0.05, 1.45, 0.85), tu(-0.04, 1.43, 0.65), tu(-0.04, 1.29, -1.1), tu(-0.04, 1.3, -1.1), 50, { k: 'opa_gibt', kP: tu(-0.12, 0, -1.15), gr: 0.96, wagen: 1, um: 'gibt' }),
     E(W(17, 'Umschlag'), 'zimmer', zi(0.0, 1.45, 1.55), zi(0.0, 1.43, 1.35), zi(0.02, 1.48, -0.5), zi(0.02, 1.5, -0.5), 50, { k: 'k_tanz', kP: zi(0.05, 0, -0.62), um: 'hand' }),
 
-    det(S(18), 'zimmer', zi(0, TY + 0.13, 0.1), V(0.1, 0.12, 1.25), { fov: 46, gross: zi(0, TY, 0.1), gs: 0.32, glas: 1, wisch: 1 }),
-    nah(W(18, 'Geld'), 'zimmer', zi(0.05, 0, -0.62), 0.03, { k: 'k_bauch', kP: zi(0.05, 0, -0.62), h: 1.22, d: 1.9, fov: 50 }),
-    E(W(18, 'riskiert'), 'zimmer', zi(0.14, 1.46, 1.8), zi(0.06, 1.42, 1.6), zi(0.05, 1.27, 0), zi(0.05, 1.27, 0), 50, { k: 'k_oh', kP: KZ, dr: 1, teil: 'f', w: [0.2, 0.8], gitter: 1 }),
-    E(W(18, 'bis') - 0.02, 'zimmer', zi(0.0, 1.4, 1.8), zi(0.0, 1.36, 1.6), zi(0.0, 1.22, 0), zi(0.0, 1.22, 0), 50, { k: 'k_oh', kP: zi(0.05, 0, -0.62), block: 1 }),
+    det(S(18), 'zimmer', zi(0, TY + 0.13, 0.1), V(0.1, 0.12, 1.25), { fov: 46, gross: zi(0, TY, 0.1), gs: 0.28, glas: 1, wisch: 1 }),
+    nah(W(18, 'darfst'), 'zimmer', zi(0.05, 0, -0.62), 0.03, { k: 'k_bauch', kP: zi(0.05, 0, -0.62), h: 1.22, d: 1.9, fov: 50 }),
 
-    E(S(19) - 0.45, 'tuer', tu(0, 1.42, 1.3), tu(0, 1.4, 1.2), tu(0, 1.15, -0.9), tu(0, 1.15, -0.9), 48, { um: 'auf' }),
+    E(S(19) - 0.8, 'tuer', tu(0, 1.42, 1.3), tu(0, 1.4, 1.2), tu(0, 1.15, -0.9), tu(0, 1.15, -0.9), 48, { um: 'auf' }),
     E(S(20), 'tuer', tu(0.0, 1.45, 0.75), tu(0.0, 1.43, 0.55), tu(-0.02, 1.29, -1.1), tu(-0.02, 1.3, -1.1), 52, { k: 'opa_winkt', kP: tu(0, 0, -1.15), gr: 0.96, wisch: 1 }),
-    E(W(20, 'Anwalt'), 'tuer', tu(0.0, 1.45, 0.85), tu(0.0, 1.43, 0.7), tu(0, 1.32, -1.1), tu(0, 1.32, -1.1), 52, { k: 'opa_anzug', kP: tu(0, 0, -1.15), gr: 0.96, poppt: 1 }),
+    E(W(20, 'der', 1), 'tuer', tu(0.0, 1.45, 0.85), tu(0.0, 1.43, 0.7), tu(0, 1.32, -1.1), tu(0, 1.32, -1.1), 52, { k: 'opa_anzug', kP: tu(0, 0, -1.15), gr: 0.96, poppt: 1 }),
     E(W(20, 'Turbofrosch'), 'tuer', tu(0.0, 1.5, 1.25), tu(0.0, 1.5, 1.1), tu(0, 1.36, -1.1), tu(0, 1.38, -1.1), 52, { k: 'opa_anzug', kP: tu(-0.24, 0, -1.12), gr: 0.86, chef: 1 }),
     E(S(21), 'tuer', tu(0, 1.42, 1.3), tu(0, 1.4, 1.2), tu(0, 1.15, -0.9), tu(0, 1.15, -0.9), 48, { blatt: 'rechnung', k: 'opa_anzug', kP: tu(0, 0, -1.15), gr: 0.96, wisch: 1 }),
     E(W(21, 'Name') + 0.05, 'tuer', tu(0.05, 1.45, 1.2), tu(0.04, 1.43, 1.0), tu(0.04, 1.22, -1.0), tu(0.04, 1.22, -1.0), 54, { k: 'opa_dich', kP: tu(-0.12, 0, -1.12), gr: 0.96, k2: 'k_pfeif' }),
 
-    E(S(22), 'zimmer', zi(0.06, 1.46, 1.75), zi(0.04, 1.42, 1.55), zi(0.03, 1.27, -0.1), zi(0.03, 1.27, -0.1), 50, { k: 'k_euro', kP: KZ, dr: 1, teil: 'd', w: [0.12, 0.85], wisch: 1 }),
+    E(S(22), 'zimmer', zi(0.06, 1.46, 1.75), zi(0.04, 1.42, 1.55), zi(0.03, 1.27, -0.1), zi(0.03, 1.27, -0.1), 50, { k: 'k_zeigt', kP: KZ, dr: 1, teil: 'd', w: [0.12, 0.85], wisch: 1 }),
     det(W(22, 'dich'), 'zimmer', zi(-0.12, TY + BY + 0.32, 0.02), V(0.1, 0.06, 1.0), { dr: 1, teil: 'd', w: [0.95, 1.02], fov: 44 }),
     E(S(23), 'markt', ma(0.1, 1.55, 1.75), ma(0.05, 1.48, 1.5), ma(0, 1.12, -0.5), ma(0, 1.12, -0.5), 52, { k: 'kd_naja', kP: ma(0.25, 0, -0.85), geht: 1, dus: 10, preisDu: 1, wisch: 1 }),
     E(S(24), 'markt', ma(0, 1.5, 1.75), ma(0, 1.45, 1.6), ma(0, 1.14, -0.5), ma(0, 1.14, -0.5), 52, { k: 'k_leer', kP: ma(0.02, 0, -0.72), dus: 10 }),
     E(S(25), 'zimmer', zi(0.06, 1.46, 1.75), zi(0.04, 1.4, 1.5), zi(0.03, 1.24, -0.1), zi(0.03, 1.24, -0.1), 50, { ...HOOK, tag: 0, w: [0, 0.32], wisch: 1 }),
   ].sort((a, b) => a.ab - b.ab);
 
-  const T = { zweih: S(2), blitz: W(8, 'fotografiert') + 0.05, hundert: wt(12, 'Ich') - 0.02, rech: wt(14, 'nur'), glas: wt(18, 'bekannten') - 0.1, gitter: wt(18, 'riskiert') + 0.05, block: wt(18, 'bis') + 0.12, brief: S(19) - 0.02, klebt: wt(5, 'zwanzig') };
+  const T = { zweih: S(2), blitz: W(8, 'fotografiert') + 0.05, hundert: wt(12, 'Ich') - 0.02, rech: wt(14, 'nur'), glas: wt(18, 'bekannte') - 0.1, brief: S(19) - 0.02, klebt: wt(5, 'zwanzig') };
   const BL = [T.blitz, W(8, 'deinen') + 0.35];
-  const STOSS = [[S(2) + 0.24, 0.03], [T.klebt, 0.012], [T.hundert, 0.02], [T.glas + 0.16, 0.03], [T.gitter + 0.14, 0.035], [T.block + 0.16, 0.045], [T.brief + 0.12, 0.03], [W(20, 'Anwalt') + 0.02, 0.03], [W(20, 'Turbofrosch') + 0.2, 0.03]];
+  const STOSS = [[S(2) + 0.24, 0.03], [T.klebt, 0.012], [T.hundert, 0.02], [T.glas + 0.16, 0.03], [T.brief + 0.12, 0.03], [W(20, 'der', 1) + 0.02, 0.03], [W(20, 'Turbofrosch') + 0.2, 0.03]];
   const neu = (z, werte, t2) => { let a = false; for (const [q, v] of Object.entries(werte)) if (z[q] !== v) { z[q] = v; a = true; } if (a) t2.userData.neu(); };
   const fallen = (t, t0, d = 0.16) => { const q = clamp((t - t0) / d), f = t - t0 - d; return { q, y: 1 - q * q + (f > 0 ? Math.abs(Math.sin(f * 16)) * 0.05 * Math.exp(-f * 7) : 0) }; };
   const amKopf = (m, x, y, z, gr, dreh = 0) => { m.visible = true; m.position.set(x, y, z); m.rotation.set(0, 0, dreh); m.scale.set(Math.abs(gr), Math.abs(gr), 1); if (gr < 0) m.scale.x *= -1; };
@@ -394,7 +392,7 @@ export function start(tl, SZ, gesamt) {
   function zeichne(t) {
     let e = 0; while (e + 1 < EIN.length && t >= EIN[e + 1].ab) e++;
     const s = EIN[e], a0 = s.ab, naechste = EIN[e + 1], a1 = naechste ? naechste.ab : gesamt, dt = t - a0, { set } = s;
-    const bergN = s.berg ? clamp(Math.floor(dt / Math.max(0.1, a1 - a0 - 0.12) * 10) + 1, 1, 10) : 0, nacht = !!s.nacht || (s.berg && (dt / Math.max(0.1, a1 - a0 - 0.12) * 3) % 1 < 0.5 && bergN < 10);
+    const bergN = s.berg ? clamp(Math.floor(dt / Math.max(0.1, a1 - a0 - 0.12) * 10) + 1, 1, 10) : 0, nacht = !!s.nacht || (s.berg && bergN < 10);
     for (const [n, g] of Object.entries(SETS)) g.visible = n === set;
     const k = raus(dt / Math.max(0.3, a1 - a0) * 1.05);
     cam.position.copy(s.cv).lerp(s.cb, k);
@@ -423,7 +421,7 @@ export function start(tl, SZ, gesamt) {
       if (/jubel|tanz/.test(s.k)) p.y += Math.abs(Math.sin(t * 9)) * 0.06;
       if (s.geht) p.x += 0.35 - dt * 0.55;
       if (s.k === 'kd_drei' && set === 'markt') p.x += Math.sin(t * 6) * 0.02;
-      zeigeFigur(eins, s.k, p, cam, { zeit: t }); grau(eins); eins.scale.multiplyScalar(s.gr ?? 1);
+      zeigeFigur(eins, s.k === 'k_euro' && t * 7 % 2 < 1 ? 'k_reibt' : s.haelt && dt > 0.36 ? 'kd_hat' : s.k, p, cam, { zeit: t }); grau(eins); eins.scale.multiplyScalar(s.gr ?? 1);
       if (s.geht) eins.position.y += Math.abs(Math.sin(t * 10)) * 0.025;
       if (/_oh$/.test(s.k)) eins.position.x += Math.sin(t * 47) * 0.006;
       if (/tanz/.test(s.k)) eins.rotation.z += Math.sin(t * 10) * 0.07;
@@ -446,16 +444,19 @@ export function start(tl, SZ, gesamt) {
       const m = s.teil === 'f' ? teilF : s.teil === 'd' ? teilD : null;
       if (m) { m.visible = true; m.position.copy(o).add(V(0, BY, 0)); m.scale.setScalar(m === teilD ? 1 : gz); if (m === teilD) { zeigeBild(m.userData.f, 'du'); grau(m.userData.f); } schnitt.constant = o.y + BY + hoch; }
       if (nacht) { punkt.color.set('#ffb25e'); punkt.intensity = 2.4 + Math.sin(t * 20) * 0.5; punkt.position.copy(o).add(V(0, 0.55, 0.42)); }
-      if (s.tag) { tag.visible = true; tag.position.copy(o).add(V(0.24, BY + 0.1, 0.24)); tag.rotation.set(-0.1, 0.05, -0.08 + Math.sin(t * 5) * 0.05); tag.scale.setScalar(1.5); }
+      if (s.tag) { tag.visible = true; tag.position.copy(o).add(V(s.tx ?? 0.24, BY + 0.1 - (s.tx ? 0.03 : 0), 0.24)); tag.rotation.set(-0.1, 0.05, -0.08 + Math.sin(t * 5) * 0.05); tag.scale.setScalar(s.tx ? 1.3 : 1.5); }
     }
     if (s.gross) { gross.visible = true; gross.position.copy(s.gross); gross.scale.setScalar(s.gs ?? GF); gross.rotation.y = Math.sin(t * 1.6) * 0.12; if (s.hops) gross.position.y += Math.abs(Math.sin(dt * 11)) * 0.05 * Math.exp(-dt * 2.5); }
     if (s.neben) { gross.visible = true; gross.position.copy(zi(0.11, 0.9, 0.3)); gross.scale.setScalar(0.23); gross.rotation.y = -0.25 + Math.sin(t * 3) * 0.1; }
-    if (s.haelt) { // deine Hände reichen den Frosch über den Tisch
-      const q = raus(dt / 0.45); gross.visible = true; gross.scale.setScalar(0.23); gross.rotation.y = 0; const z = V(0, -0.21 - (1 - q) * 0.25 + Math.sin(t * 6) * 0.004, -0.85); gross.position.copy(z.clone().applyMatrix4(cam.matrixWorld));
-      zeigeBild(armL, 'arm'); zeigeBild(armR, 'arm'); grau(armL); grau(armR); amKopf(armL, z.x - 0.088, z.y - 0.015, z.z + 0.1, 0.46, -0.3); amKopf(armR, z.x + 0.088, z.y - 0.015, z.z + 0.1, -0.46, 0.3);
-      tag.visible = true; tag.position.copy(z.clone().add(V(0, 0.055, 0.1)).applyMatrix4(cam.matrixWorld)); tag.rotation.set(-0.1, 0, -0.08); tag.scale.setScalar(0.5);
+    schein.visible = false;
+    if (s.haelt) { // Tausch über den Tisch: Frosch gegen Schein
+      const q = raus(dt / 0.25), g = raus((dt - 0.36) / 0.3), welt = (v) => v.clone().applyMatrix4(cam.matrixWorld), z = V(0, -0.21 - (1 - q) * 0.12, -0.85), kd = s.kP;
+      gross.visible = true; gross.rotation.y = 0; gross.position.copy(welt(z)).lerp(kd.clone().add(V(0, 0.8, 0.22)), g); gross.position.y += Math.sin(g * Math.PI) * 0.08; gross.scale.setScalar(0.23 + g * 0.12);
+      zeigeBild(armL, 'arm'); zeigeBild(armR, 'arm'); grau(armL); grau(armR); amKopf(armL, z.x - 0.088 - g * 0.1, z.y - 0.015 - g * 0.35, z.z + 0.1, 0.46, -0.3); amKopf(armR, z.x + 0.088 + g * 0.03, z.y - 0.015 - g * 0.03, z.z + 0.1, -0.46, 0.3);
+      tag.visible = g < 0.05; tag.position.copy(welt(z.clone().add(V(0, 0.055, 0.1)))); tag.rotation.set(-0.1, 0, -0.08); tag.scale.setScalar(0.5);
+      if (g > 0) { zeigeBild(schein, 'schein'); grau(schein); schein.position.copy(kd.clone().add(V(0.35, 1.25, 0.05))).lerp(welt(V(0.082, -0.275, -0.76)), g); schein.quaternion.copy(cam.quaternion); schein.rotateZ(Math.PI - 0.12 + Math.sin(t * 9) * 0.05); schein.scale.setScalar(4.4 - g * 1.6); }
     }
-    if (s.klebt) { const q = clamp((t - T.klebt + 0.22) / 0.22), z = zi(0.0, TY + 0.11, 0.26); tag.visible = true; tag.scale.setScalar(1.1 * (1 + 0.15 * Math.exp(-Math.max(0, t - T.klebt) * 12) * (q >= 1))); tag.position.copy(z).add(V(0.1 * (1 - q), -0.05 * (1 - q), 0.3 * (1 - q))); tag.rotation.set(0, 0, -0.08);
+    if (s.klebt) { const q = clamp((t - T.klebt + 0.22) / 0.22), z = zi(0.0, TY + 0.11, 0.26); tag.visible = true; tag.scale.setScalar(1.1 * (1 + 0.15 * Math.exp(-Math.max(0, t - T.klebt) * 12) * (q >= 1))); tag.position.copy(z).add(V(0.05 * (1 - q), -0.02 * (1 - q), 0.14 * (1 - q))); tag.rotation.set(0, 0, -0.08);
       const zu = clamp((t - T.klebt - 0.12) / 0.3), hp = tag.position.clone().add(V(0.05, -0.045, 0.02)).applyMatrix4(cam.matrixWorldInverse); if (zu < 1) { zeigeBild(armR, 'arm'); grau(armR); amKopf(armR, hp.x + zu * 0.25, hp.y - 0.012 - zu * 0.3, hp.z + 0.02, -0.5, 0.45); } }
 
     // Froschscharen
@@ -473,23 +474,23 @@ export function start(tl, SZ, gesamt) {
     if (set === 'zimmer') {
       D.kalender.visible = !!s.berg; D.zettel.visible = D.stift.visible = !!s.zettel; if (s.zettel) { const x = Math.sin(t * 21) * 0.012; D.stift.position.set(0.075 + x + Math.sin(t * 3) * 0.02, TY + 0.006, -0.06); D.stift.quaternion.setFromUnitVectors(V(0, 1, 0), V(0.05 - x * 0.3, 0.13, -0.09).normalize()); }
       D.muenze.visible = !!s.muenze; if (s.muenze) { const f = fallen(t, a0, 0.2); D.muenze.position.set(-0.085, TY + 0.077 + f.y * 0.5, 0.26); D.muenze.rotation.set(0, (1 - f.q) * 5 + Math.sin(t * 3) * 0.1, 0); D.muenze.scale.setScalar(1.05); }
-      D.glas.visible = !!s.glas && t > T.glas; if (D.glas.visible) { D.glas.position.set(0, TY + fallen(t, T.glas).y * 0.9, 0.1); D.glas.scale.setScalar(0.8); }
-      D.gitter.visible = !!s.gitter && t > T.gitter; if (D.gitter.visible) D.gitter.position.set(0, TY + fallen(t, T.gitter).y * 1.4, 0.36);
-      D.block.visible = !!s.block && t > T.block; if (D.block.visible) { const f = fallen(t, T.block); D.block.position.set(0, TY + f.y * 1.3, 0.05); D.block.rotation.z = (1 - f.q) * 0.3; D.block.scale.setScalar(0.72); }
+      D.glas.visible = !!s.glas && t > T.glas; if (D.glas.visible) { D.glas.position.set(0, TY + fallen(t, T.glas).y * 0.9, 0.1); D.glas.scale.set(0.68, 0.58, 0.68); }
     }
     if (set === 'markt') { D.preis.visible = !!s.preis; D.preis.position.set(-0.12, TY + 0.1, 0.35); D.preis.scale.setScalar(0.72); D.preis.rotation.set(-0.18, 0.12, 0); D.preisDu.visible = !!s.preisDu; D.preisDu.position.set(-0.04, TY + 0.11, 0.35); D.preisDu.scale.setScalar(0.72); D.preisDu.rotation.set(-0.18, 0.12, Math.sin(t * 5) * 0.02); }
     if (set === 'tuer') D.wagen.visible = !!s.wagen;
 
     // Umschlag und Papiere in deiner Hand
+    vorn.visible = false;
     um1.visible = !!s.um && !(s.um === 'auf' && t > T.brief + 0.06); blatt.visible = !!s.blatt || s.um === 'auf';
     if (s.um) {
-      const q = raus(dt / 0.4), z = s.um === 'gibt' ? V(0.09 * (1 - q), -0.1 - q * 0.07, -1.0 + q * 0.22) : V(0, -0.185 + Math.sin(t * 5) * 0.004, -0.62); if (s.um === 'hand') z.y -= (1 - q) * 0.1;
+      const gibt = s.um === 'gibt', q = raus(gibt ? (dt - 0.4) / 0.35 : dt / 0.4), z = gibt ? V(0, -0.17, -0.78) : V(0, -0.185 + Math.sin(t * 5) * 0.004, -0.62); if (s.um === 'hand') z.y -= (1 - q) * 0.1;
       const auf = s.um === 'auf' ? clamp((t - T.brief) / 0.16) : 0; if (auf) z.y -= raus(auf) * 0.05;
-      um1.position.copy(z.clone().applyMatrix4(cam.matrixWorld)); um1.quaternion.copy(cam.quaternion); um1.rotateZ(s.um === 'gibt' ? -0.1 : Math.sin(t * 4) * 0.03); um1.rotateX(-0.12); um1.scale.setScalar(s.um === 'gibt' ? 0.75 : 0.6);
-      const oeffnet = s.um === 'auf' ? raus((dt - 0.12) / 0.3) : 0; D.lasche.rotation.x = -oeffnet * 2.6; if (s.um === 'auf' && !auf) um1.position.x += Math.sin(t * 60) * 0.003;
+      um1.position.copy(z.clone().applyMatrix4(cam.matrixWorld)); um1.quaternion.copy(cam.quaternion); um1.rotateZ(gibt ? -0.1 : Math.sin(t * 4) * 0.03); um1.rotateX(-0.12); um1.scale.setScalar(gibt ? 1 - q * 0.25 : 0.6);
+      if (gibt) { const reicht = raus(dt / 0.35); zeigeFigur(vorn, 'opa_arm', eins.position, cam, {}); vorn.rotation.copy(eins.rotation); vorn.material.depthTest = q > 0.1; vorn.position.z += 0.02; vorn.scale.copy(eins.scale).multiplyScalar(0.98 + reicht * 0.02); grau(vorn); um1.position.lerp(eins.position.clone().add(V(0.03, 0.69 + reicht * 0.02, 0.1)), 1 - q); }
+      const oeffnet = s.um === 'auf' ? raus((dt - 0.4) / 0.42) : 0; D.lasche.rotation.x = -oeffnet * 2.6; if (s.um === 'auf' && !auf) um1.position.x += Math.sin(t * 60) * 0.003;
       zeigeBild(armL, 'arm'); zeigeBild(armR, 'arm'); grau(armL); grau(armR);
-      if (s.um === 'gibt') { amKopf(armL, z.x - 0.09 - (1 - q) * 0.2, z.y - 0.06 - (1 - q) * 0.3, z.z + 0.04, 0.42, -0.25); armR.visible = false; } else { amKopf(armL, z.x - 0.095, z.y - 0.05, z.z + 0.035, 0.36, -0.28); amKopf(armR, z.x + 0.095, z.y - 0.05, z.z + 0.035, -0.36, 0.28); }
-      if (s.um === 'auf') { const b = backOut((t - T.brief) / 0.28); blatt.visible = t > T.brief; for (const g of [D.oben, D.unten]) g.userData.q.material = D.blattM.abmahnung; blatt.position.set(0, -0.2 + b * 0.18, -0.6); blatt.rotation.set(0, 0, 0.02); blatt.scale.setScalar(0.4 + b * 0.32); if (auf) { amKopf(armL, -0.105, -0.125, -0.58, 0.36, -0.28); amKopf(armR, 0.105, -0.125, -0.58, -0.36, 0.28); } D.unten.rotation.x = 0; }
+      if (gibt) { const da = raus((dt - 0.1) / 0.3); amKopf(armL, z.x - 0.09 - (1 - da) * 0.1, z.y - 0.06 - (1 - da) * 0.3, z.z + 0.04, 0.42, -0.25); armR.visible = false; } else { amKopf(armL, z.x - 0.095, z.y - 0.05, z.z + 0.035, 0.36, -0.28); amKopf(armR, z.x + 0.095, z.y - 0.05, z.z + 0.035, -0.36, 0.28); }
+      if (s.um === 'auf') { const b = backOut((t - T.brief) / 0.28); blatt.visible = t > T.brief; for (const g of [D.oben, D.unten]) g.userData.q.material = D.blattM.abmahnung; blatt.position.set(0, -0.2 + b * 0.165, -0.6); blatt.rotation.set(0, 0, 0.02); blatt.scale.setScalar(0.4 + b * 0.32); if (auf) { amKopf(armL, -0.105, -0.125, -0.58, 0.36, -0.28); amKopf(armR, 0.105, -0.125, -0.58, -0.36, 0.28); } D.unten.rotation.x = 0; }
     }
     if (s.blatt) { const q = backOut((dt - 0.12) / 0.3), z = V(0, 0.0, -0.6); for (const g of [D.oben, D.unten]) g.userData.q.material = D.blattM.rechnung; blatt.position.copy(z).add(V(0, -0.1 * (1 - raus(dt / 0.25)), 0)); blatt.rotation.set(0, 0, 0.02 + Math.sin(t * 4) * 0.01); blatt.scale.setScalar(0.72); D.unten.rotation.x = -(1 - clamp(q, 0, 1.05)) * 3.0; zeigeBild(armL, 'arm'); zeigeBild(armR, 'arm'); grau(armL); grau(armR); amKopf(armL, -0.105, -0.125, z.z + 0.02, 0.36, -0.28); amKopf(armR, 0.105, -0.125, z.z + 0.02, -0.36, 0.28); }
 
@@ -499,7 +500,7 @@ export function start(tl, SZ, gesamt) {
       const m = s.handy, nn = m === 'spiel' ? Math.floor(t * 30) % 1200 : t >= T.rech ? 2 : t >= T.hundert ? 1 : 0; neu(hz, { m, n: nn }, handyTex);
       const b0 = nn === 2 ? T.rech : nn === 1 ? T.hundert : a0, stoss = m === 'opa' ? Math.exp(-(t - b0) * 8) : 0;
       hand.position.copy(s.hp); hand.lookAt(cam.position); hand.rotateX(-0.05); hand.rotateY(Math.sin(t * 1.5) * 0.05); hand.rotateZ(0.02 + Math.sin(t * 60) * 0.03 * stoss + Math.sin(t * 2.3) * 0.015); hand.scale.setScalar((s.hs ?? 1) * (1 + stoss * 0.06));
-      zeigeBild(halter, 'arm'); grau(halter); HAUTDU.color.set('#b97a52').multiplyScalar(0.52);
+      zeigeBild(halter, 'arm'); grau(halter); HAUTDU.color.set('#b97a52').multiply(halter.material.color);
     }
     comp.render();
   }

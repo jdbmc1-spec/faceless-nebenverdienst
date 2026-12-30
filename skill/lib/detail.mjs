@@ -148,8 +148,8 @@ ${schweiss ? `<path d="M66 -720 C60 -706 62 -698 70 -698 C78 -698 78 -706 66 -72
 export function figurD(o = FIGUREN2.macherin, { x = 540, y = 1300, s = 1, pose = 'unten', blick = 0, mund = 'laecheln', brauen = 'normal', spiegel = false, id, extraL = '', extraR = '', schweiss = false, nurOben = false } = {}) {
   if (typeof o === 'string') o = FIGUREN2[o];
   const [l, r] = POSEN[pose] || pose;
-  const armL = arm(o, -1, l[0], l[1], extraL, l[2] ?? 1);
-  const armR = arm(o, 1, r[0], r[1], extraR, r[2] ?? 1);
+  const armL = l ? arm(o, -1, l[0], l[1], extraL, l[2] ?? 1) : ''; // null: Arm kommt als eigene Zeichnung davor
+  const armR = r ? arm(o, 1, r[0], r[1], extraR, r[2] ?? 1) : '';
   const beine = nurOben ? '' : o.mantel ? `
 <path d="M-44 -240 L-46 -60 L-14 -60 L-12 -240 Z M12 -240 L14 -60 L46 -60 L44 -240 Z" fill="${o.haut}" stroke="${K}" stroke-width="${KW}" stroke-linejoin="round"/>
 <path d="M34 -230 L36 -66 M-22 -230 L-22 -66" stroke="${o.hautS}" stroke-width="6"/>
@@ -180,8 +180,7 @@ export function figurD(o = FIGUREN2.macherin, { x = 540, y = 1300, s = 1, pose =
 <path d="M-24 -564 Q0 -536 24 -564" fill="none" stroke="${o.shirtL}" stroke-width="6"/>
 ${o.tasche ? `<rect x="-70" y="-500" width="46" height="40" rx="6" fill="${o.shirt}" stroke="${K}" stroke-width="3.5"/><path d="M-70 -488 H-24" stroke="${K}" stroke-width="3"/>
 <path d="M-62 -510 L-60 -478" stroke="#ffc83d" stroke-width="7" stroke-linecap="round"/><path d="M-62 -510 L-60 -478" stroke="${K}" stroke-width="1.5"/>` : ''}`;
-  const armeHinten = Math.abs(l[0]) < 60 && Math.abs(r[0]) < 60;
-  const inner = false ? `${beine}${armL}${armR}${rumpf}${kopf(o, { blick, mund, brauen, schweiss })}` : `${beine}${rumpf}${kopf(o, { blick, mund, brauen, schweiss })}${armL}${armR}`;
+  const inner = `${beine}${rumpf}${kopf(o, { blick, mund, brauen, schweiss })}${armL}${armR}`;
   return `<g transform="translate(${x} ${y}) scale(${spiegel ? -s : s} ${s})"><g${id ? ` id="${id}"` : ''} class="leben">${inner}</g></g>`;
 }
 

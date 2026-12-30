@@ -92,9 +92,11 @@ function untertitel(s) {
     if (/[.!?:]["“”]?$/.test(w.text) && !(imHook && (/:$/.test(w.text) || z.length < 3))) { gruppen.push(z); z = []; imHook = false; }
   }
   if (z.length) gruppen.push(z);
+  // Kein einzelnes Restwort: „der Turbofrosch aus | dem Handyspiel.“ statt „… aus dem | Handyspiel.“
+  gruppen.forEach((g, i) => { const v = gruppen[i - 1]; if (v?.length > 2 && !(s.hook && i < 2) && g.length === 1 && !/[.!?:]["“”]?$/.test(v.at(-1).text)) g.unshift(v.pop()); });
   return gruppen.map((gr, gi) => {
     const id = `ut${s.nr}_${gi}`;
-    const ende = gruppen[gi + 1] ? gruppen[gi + 1][0].t0 : s.ende;
+    const ende = gruppen[gi + 1] ? gruppen[gi + 1][0].t0 : Math.min(s.ende, gr.at(-1).t1 + 0.6); // in Pausen bleibt kein alter Satz stehen
     const istHook = s.hook && gi === 0;
     tl.push(`tl.set('#${id}',{visibility:'visible'},${fmt(istHook && s.nr === 1 ? 0 : gr[0].t0)});tl.set('#${id}',{visibility:'hidden'},${fmt(ende)});`);
     const spans = gr.map((w, wi) => {
