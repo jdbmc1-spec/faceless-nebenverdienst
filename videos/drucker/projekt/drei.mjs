@@ -252,9 +252,9 @@ export function start(tl, SZ, gesamt) {
   // Figuren und bewegte Teile, die in mehreren Orten vorkommen
   r.localClippingEnabled = true;
   const eins = figur(1.72), zwei = figur(1.72), chef = figur(1.72, { x: -300, y: -760, w: 600, h: 790 }), fuesse = figur(0.5, { x: -200, y: -180, w: 400, h: 220 });
-  const ARM = { x: -90, y: -140, w: 180, h: 580 };
+  const ARM = { x: -90, y: -140, w: 180, h: 1160 };
   const vorKam = (m) => { m.removeFromParent(); cam.add(m); m.traverse((c) => { c.castShadow = false; }); return m; };
-  const armL = vorKam(figur(0.5, ARM)), armR = vorKam(figur(0.5, ARM));
+  const armL = vorKam(figur(0.5, ARM)), armR = vorKam(figur(0.5, ARM)); for (const m of [armL, armR]) { m.material.depthTest = false; m.renderOrder = 5; } // sonst schneidet die Tischkante den Ärmel durch
   const HAUTDU = std('#b97a52', { roughness: 0.6 }); let halter;
   const hand = gruppe(() => {
     kiste(0.15, 0.306, 0.014, phys({ color: '#1b1b1f', roughness: 0.3, metalness: 0.4 }), 0, 0, 0, 0, 0.012); innen(flaeche(0.138, 0.286, new THREE.MeshBasicMaterial({ map: handyTex, toneMapped: false, color: '#dcdcdc' }), 0, 0, 0.008));
@@ -330,7 +330,7 @@ export function start(tl, SZ, gesamt) {
     nah(W(2, 'gekostet'), 'zimmer', zi(0.2, 0, -0.62), 0.04, { k: 'k_oh', kP: zi(0.2, 0, -0.62), dr: 1, drP: zi(-0.42, TY, -0.1), h: 1.45, d: 1.3, fov: 46 }),
     E(S(3), 'zimmer', zi(0.3, 1.25, 0.9), zi(-0.45, 1.2, 0.85), zi(-0.12, 1.08, 0), zi(-0.12, 1.08, 0), 44, { dr: 1, gross: BETT, kopfHoch: 1 }),
     E(W(3, 'Turbofrosch'), 'zimmer', zi(-0.1, 1.16, 1.1), zi(-0.12, 1.15, 0.92), zi(-0.12, 1.1, 0), zi(-0.12, 1.11, 0), 44, { dr: 1, gross: BETT, kopfHoch: 1, hops: 1 }),
-    HD(W(3, 'Handyspiel'), 'spiel', zi(-0.09, 1.02, 0.35), { d: 0.8, sx: 0.075, neben: 1 }),
+    HD(W(3, 'Handyspiel'), 'spiel', zi(-0.09, 1.02, 0.58), { d: 0.8, sx: 0.075, neben: 1 }),
 
     det(S(4), 'zimmer', zi(-0.25, TY + 1.0, -0.14), V(0.3, -0.02, 0.85), { dr: 1, rolle: 1, fov: 44, wisch: 1, teil: 'f', w: [0.4, 0.5] }),
     det(W(4, 'ein'), 'zimmer', zi(0.02, TY + 0.03, 0.22), V(0.04, 0.22, 1.02), { fov: 42, muenze: 1, gross: zi(0.12, TY, 0.12), gs: 0.24 }),
@@ -449,7 +449,7 @@ export function start(tl, SZ, gesamt) {
       if (s.tag) { tag.visible = true; tag.position.copy(o).add(V(0.24, BY + 0.1, 0.24)); tag.rotation.set(-0.1, 0.05, -0.08 + Math.sin(t * 5) * 0.05); tag.scale.setScalar(1.5); }
     }
     if (s.gross) { gross.visible = true; gross.position.copy(s.gross); gross.scale.setScalar(s.gs ?? GF); gross.rotation.y = Math.sin(t * 1.6) * 0.12; if (s.hops) gross.position.y += Math.abs(Math.sin(dt * 11)) * 0.05 * Math.exp(-dt * 2.5); }
-    if (s.neben) { gross.visible = true; gross.position.copy(zi(0.11, 0.9, 0.3)); gross.scale.setScalar(0.2); gross.rotation.y = -0.25 + Math.sin(t * 3) * 0.1; }
+    if (s.neben) { gross.visible = true; gross.position.copy(zi(0.11, 0.9, 0.3)); gross.scale.setScalar(0.23); gross.rotation.y = -0.25 + Math.sin(t * 3) * 0.1; }
     if (s.haelt) { // deine Hände reichen den Frosch über den Tisch
       const q = raus(dt / 0.45); gross.visible = true; gross.scale.setScalar(0.23); gross.rotation.y = 0; const z = V(0, -0.21 - (1 - q) * 0.25 + Math.sin(t * 6) * 0.004, -0.85); gross.position.copy(z.clone().applyMatrix4(cam.matrixWorld));
       zeigeBild(armL, 'arm'); zeigeBild(armR, 'arm'); grau(armL); grau(armR); amKopf(armL, z.x - 0.088, z.y - 0.015, z.z + 0.1, 0.46, -0.3); amKopf(armR, z.x + 0.088, z.y - 0.015, z.z + 0.1, -0.46, 0.3);

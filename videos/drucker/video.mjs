@@ -4,7 +4,7 @@
 import { DEFS, hud as hudRoh } from '../metalldetektor/video.mjs';
 
 const K = '#2d2a3e';
-const FIG_VB = '-380 -900 760 930', ARM_VB = '-90 -140 180 580';
+const FIG_VB = '-380 -900 760 930', ARM_VB = '-90 -140 180 1160';
 const svg = (inhalt, vb = FIG_VB) => { const [, , w, h] = vb.split(' ').map(Number); return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${vb}" width="${w * 2}" height="${h * 2}">${inhalt}</svg>`; };
 const SANS = "Inter, 'DejaVu Sans', sans-serif", MONO = "'JetBrains Mono', monospace";
 const T = (x, y, gr, t, f = K, ex = '') => `<text x="${x}" y="${y}" text-anchor="middle" font-family="${SANS}" font-weight="900" font-size="${gr}" fill="${f}" ${ex}>${t}</text>`;
@@ -59,7 +59,7 @@ export default (Z) => {
       k_tanz: k({ pose: 'hoch' }, tf(0, -826, 0.8)),
       tf_boss: svg(`<path d="M-120 -440 C-230 -300 -250 -120 -220 -20 L220 -20 C250 -120 230 -300 120 -440 Z" fill="#e23d4d" ${st(9)}/><path d="M-150 -30 C-170 -120 -100 -160 -60 -120 L60 -120 C100 -160 170 -120 150 -30 Z" fill="#46a133" ${st(9)}/><path d="M-150 -200 C-160 -400 -90 -470 0 -470 C90 -470 160 -400 150 -200 C140 -90 80 -60 0 -60 C-80 -60 -140 -90 -150 -200 Z" fill="#5cbf45" ${st(9)}/><path d="M-96 -180 C-96 -100 96 -100 96 -180 C96 -300 -96 -300 -96 -180 Z" fill="#c9eba0"/><path d="M-230 -8 C-230 -60 -60 -60 -50 -8 Z M230 -8 C230 -60 60 -60 50 -8 Z" fill="#4fae3a" ${st(9)}/><ellipse cy="-520" rx="196" ry="130" fill="#5cbf45" ${st(9)}/><circle cx="-90" cy="-622" r="70" fill="#5cbf45" ${st(9)}/><circle cx="90" cy="-622" r="70" fill="#5cbf45" ${st(9)}/><path d="M-196 -616 H196" ${st(40)}/><path d="M-196 -616 H196" stroke="#e23d4d" stroke-width="22"/>${[-90, 90].map((x) => `<circle cx="${x}" cy="-618" r="60" fill="#fff" ${st(38)}/><circle cx="${x}" cy="-618" r="60" fill="#fff" stroke="#e23d4d" stroke-width="22"/><circle cx="${x * 0.86}" cy="-606" r="24" fill="${K}"/><circle cx="${x * 0.86 + 8}" cy="-614" r="8" fill="#fff"/>`).join('')}<path d="M-158 -676 L-34 -632 M158 -676 L34 -632" ${st(22)}/><path d="M-80 -452 Q0 -500 80 -452" fill="none" ${st(11)}/><path d="M-176 -330 C-190 -250 -120 -230 -40 -250 L96 -286 M176 -330 C190 -240 110 -210 20 -236 L-96 -272" fill="none" ${st(64)}/><path d="M176 -330 C190 -240 110 -210 20 -236 L-96 -272" fill="none" stroke="#4fae3a" stroke-width="46" stroke-linecap="round" stroke-linejoin="round"/><path d="M-176 -330 C-190 -250 -120 -230 -40 -250 L96 -286" fill="none" ${st(64)}/><path d="M-176 -330 C-190 -250 -120 -230 -40 -250 L96 -286" fill="none" stroke="#5cbf45" stroke-width="46" stroke-linecap="round" stroke-linejoin="round"/>`, '-300 -760 600 790'),
       du: svg(Z.figurD('macherin', { x: 0, y: 0, nurOben: true, pose: 'hueften', mund: 'lachen', brauen: 'hoch' }), '-190 -790 380 450'),
-      arm: svg(Z.armD(0, 0, { o: 'macherin', lang: 420 }), ARM_VB),
+      arm: svg(Z.armD(0, 0, { o: 'macherin', lang: 1000 }), ARM_VB),
     },
     layout: 'vollbild', preis: false,
     css: "@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap');",
