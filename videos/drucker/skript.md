@@ -1,9 +1,9 @@
 # Dein Kumpel druckt Geld (3D-Drucker)
 
-Status: Folge 26, Entwurf vom 30.12.2026, noch nicht freigegeben
+Status: Folge 26, freigegeben am 30.12.2026 („Ja, bau das Video stumm im alten Zeichenstil“), stummes Video 44,9 Sekunden
 Format: Geld
 Serie: Goldgrube oder Flop
-Stil: offen (Vorschlag: gezeichnet wie Folge 9 bis 23, nicht Knete)
+Stil: gezeichnet wie Folge 9 bis 23, nicht Knete (Wunsch vom 30.12.2026)
 Kommentar-Anlass: Was würdest du als Erstes drucken?
 Untertitel: oberes Drittel, weiß mit dunkler Kontur, gesprochenes Wort farbig, der ganze Hook steht ab Bild 0 da
 Hook-Note: 8, Widerspruch (Geld drucken) und Gegenstand in unter 3 Sekunden, du machst ab 1,5 Sekunden mit. Keine 9: Das Wort „Geld drucken“ kennt man als Redensart

@@ -42,7 +42,7 @@ const szenen = video.szenen.map((s, i) => {
   const neuesKapitel = !!s.kapitel || i === 0;
   if (neuesKapitel) { kapName = s.kapitel ?? ''; kapNr++; }
   const woerter = zerlege(s.text);
-  let start = uhr;
+  let start = uhr + (mitTon ? 0 : s.pause ?? 0); // stumm: `pause` = Stille vor der Szene (mit Stimme steckt sie in der Aufnahme)
   if (mitTon) {
     for (const w of woerter) {
       const g = spur[spurPos++];
@@ -53,7 +53,7 @@ const szenen = video.szenen.map((s, i) => {
     uhr = woerter.at(-1).t1;
   } else {
     let t = start + 0.04;
-    for (const w of woerter) { w.t0 = t; t += dauerVon(w.text); w.t1 = t; }
+    for (const w of woerter) { w.t0 = t; t += dauerVon(w.text) * (video.tempo ?? 1); w.t1 = t; }
     uhr = t + 0.08;
   }
   const norm = (x) => x.toLowerCase().replace(/[^\p{L}\p{N}.-]/gu, '').replace(/\.$/, '');
