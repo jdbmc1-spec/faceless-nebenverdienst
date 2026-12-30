@@ -339,3 +339,11 @@ Format je Eintrag:
 - Feedback: „Ungefähr übernehmen, aber bei 5 können wir ja komplett variabel bleiben.“ (sinngemäß)
 - Regel: Die Bildregeln 1–4 gelten als Richtschnur. Das Schnitttempo ist frei und richtet sich nach der Szene.
 - Geändert in SKILL.md: Abschnitte 1 und 10 (Knete-Stil)
+
+## 2026-12-30: Zurück zum Ursprung (nach Folge 25 „Socken“)
+- Feedback: „Wir müssen wieder mehr zum Ursprung zurück, da wir gerade noch eine 9,8 Sekunden Watchtime hatten. Versuche wieder die Skripte von früher zu nutzen und suche dann 10 neue Ideen.“
+- Zahlen Ø: Winterdienst 25,1 s · Scooter 23,4 s · Schwarzfahrer 25,9 s · Fußbilder 25,1 s · danach Online-Freundin ca. 20 s · Badewanne 15,5 s · Socken 9,8 s (ca. 22 %).
+- Befund (Vermutung): Die guten Folgen zeigen einen Nebenjob, den es wirklich gibt, mit steigendem Geld und wahrem Haken. Badewanne und Socken sind erfundene Rätsel. Nicht zu trennen: Knete-Stil und Skript-Engine kamen beide mit Folge 24. Auch frühe Folgen fielen durch (Lichterketten 9,8 s, Böller 15,6 s).
+- Regel: Bauplan der frühen Folgen hat Vorrang vor Rätsel-Geschichten. Es bleiben: 45 s, Markier-Satz nur am Ende, keine Ja/Nein-Frage als Hook.
+- Offen: ob der Zeichenstil statt Knete zurückkommt.
+- Geändert in SKILL.md: Abschnitt 8, erster Punkt der Themenwahl.
