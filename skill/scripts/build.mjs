@@ -188,6 +188,8 @@ if (video.sounds !== false && fs.existsSync(path.join(tonOrdner, 'katalog.json')
     for (let t = 0, n = 0; t < gesamt; t += k.dauer, n++) audioHtml += `\n<audio id="teppich${n}" src="ton/${bett}.mp3" data-start="${fmt(t)}" data-duration="${fmt(Math.min(k.dauer, gesamt - t))}" data-track-index="2" data-volume="${video.teppichLautstaerke ?? k.lautstaerke}"></audio>`;
   }
   toene.sort((a, b) => a.t - b.t);
+  // Unter der Stimme leiser: `mitStimme: { alle: 0.65, boom: 0.32 }` in video.mjs, wirkt nicht auf die stumme Fassung
+  const leiser = (name) => (mitTon && (video.mitStimme?.[name] ?? video.mitStimme?.alle)) || 1;
   const zuletzt = {};
   let spurNr = 0;
   toene.forEach((tn, i) => {
@@ -195,7 +197,7 @@ if (video.sounds !== false && fs.existsSync(path.join(tonOrdner, 'katalog.json')
     zuletzt[tn.name] = tn.t;
     const k = kopiere(tn.name);
     const t = Math.max(0, tn.t);
-    audioHtml += `\n<audio id="sfx${i}" src="ton/${tn.name}.mp3" data-start="${fmt(t)}" data-duration="${fmt(Math.min(k.dauer, gesamt - t))}" data-track-index="${3 + (spurNr++ % 8)}" data-volume="${tn.lautstaerke ?? k.lautstaerke}"></audio>`;
+    audioHtml += `\n<audio id="sfx${i}" src="ton/${tn.name}.mp3" data-start="${fmt(t)}" data-duration="${fmt(Math.min(k.dauer, gesamt - t))}" data-track-index="${3 + (spurNr++ % 8)}" data-volume="${fmt((tn.lautstaerke ?? k.lautstaerke) * leiser(tn.name))}"></audio>`;
   });
 }
 // 3D-Ebene (Test 2026-12-13): video.drei = Pfad zu einem Modul mit export start(tl, szenen, gesamt).

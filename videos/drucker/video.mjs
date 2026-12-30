@@ -70,7 +70,7 @@ export default (Z) => {
     layout: 'vollbild', preis: false,
     css: "@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap');",
     drei: new URL('./drei.mjs', import.meta.url).pathname,
-    teppich: 'spannung', nachlauf: 0.35, tempo: 0.86, // stumm so schnell, dass die Folge unter 45 s bleibt
+    teppich: 'spannung', mitStimme: { alle: 0.65, boom: 0.25, riser: 0.45, jubel: 0.45 }, nachlauf: 0.35, tempo: 0.86, // stumm so schnell, dass die Folge unter 45 s bleibt
     szenen: [
       { kapitel: 'GELD DRUCKEN', hook: true, text: 'Dein Kumpel *druckt* Geld.', bild: () => DEFS, toene: [{ name: 'scooter', bei: 'Dein' }, { name: 'kasse', bei: 'Geld' }] },
       { text: 'Du *verkaufst* es.', bild: leer, toene: [{ name: 'pop', bei: 'verkaufst' }, { name: 'ding', bei: 'es' }] },
