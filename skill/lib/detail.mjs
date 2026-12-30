@@ -61,7 +61,7 @@ export function handProp(x, y, o = FIGUREN2.macherin, { rot = 180, s = 1, spiege
   return `<g transform="translate(${x} ${y}) rotate(${rot}) scale(${s})">${hand(o.haut, o.hautS, { spiegel })}</g>`;
 }
 
-function arm(o, seite, schulter, ellbogen, extra = '', lang = 1) {
+export function arm(o, seite, schulter, ellbogen, extra = '', lang = 1) {
   // seite: -1 links (Bildsicht), 1 rechts. Winkel in Grad, 0 = hängt nach unten.
   const a1 = schulter * (seite < 0 ? 1 : -1);
   const a2 = ellbogen * (seite < 0 ? 1 : -1);

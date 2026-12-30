@@ -353,3 +353,10 @@ Format je Eintrag:
 - Befund (unabhängiger Prüfer, acht Vorbild-Videos): vorn bei Hook, Tempo (ca. 1,0 gegen 0,45 Schnitte/s) und Licht. Schwächer: Figuren posieren statt zu handeln, Zahlen verschwinden nach 0,7 s, „fünf Jahre Haft“ vor dem Brief nimmt der Auflösung die Wirkung, „dein Kumpel druckt“ und „dein 3D-Drucker“ widersprechen sich.
 - Regel: Strafe nie vor der Auflösung, Figuren handeln miteinander, Kassenstand bleibt stehen, Ruhe vor und nach dem Schlag. Ob das Watchtime bringt, ist eine Vermutung.
 - Geändert in SKILL.md: Abschnitt 10, 4e und 4f. In build.mjs: kein einzelnes Restwort im Untertitel, alter Satz verschwindet in Pausen. In stil.css: noch nicht gesprochene Wörter heller.
+
+## 2026-12-30: Folge 26 mit den fünf Links des Nutzers verglichen
+- Feedback: „Ich meine die Vorbilder, die ich dir gestern geschickt habe.“ und danach „Sechs Punkte einbauen“.
+- Fehler: Der erste Prüfer bekam vor allem die meistgesehenen Videos des Kanals. Tischnamen und Dorfspiel fehlten ganz.
+- Befund (unabhängiger Prüfer, Holzplatte, Krimi-Dinner, Tornetz, Tischnamen, Dorfspiel): Alle fünf haben einen Wortwechsel, eine Abrechnung und einen Schluss mit Echo. Zwei oder mehr Figuren in ca. 49 % der Bilder, bei uns ca. 15 %.
+- Umgesetzt: Check nach dem Anwalt, „Klingt seriöser.“, „Übrig −1.300 €“, stille Kamera, belebter Flohmarkt, FLOP nur als Stempel, Opa-Ärmel und Zeigehand ersetzt. Ob das Watchtime bringt, ist eine Vermutung.
+- Geändert in SKILL.md: Abschnitt 10, 4g.

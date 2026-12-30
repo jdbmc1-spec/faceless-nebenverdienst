@@ -1,38 +1,39 @@
 # Dein Kumpel druckt Geld (3D-Drucker)
 
-Status: Folge 26, freigegeben am 30.12.2026 („Ja, bau das Video stumm im alten Zeichenstil“), stummes Video 44,9 Sekunden. Am 30.12.2026 nach dem Vergleich mit den Vorbildern geändert: „Euer“ Drucker, kürzerer Check, die Haftstrafe steht erst im Brief („Ja, alles einbauen und neu rendern“)
+Status: Folge 26, freigegeben am 30.12.2026 („Ja, bau das Video stumm im alten Zeichenstil“), stummes Video 44,9 Sekunden. Am 30.12.2026 nach dem Vergleich mit den Vorbildern geändert: „Euer“ Drucker, kürzerer Check, die Haftstrafe steht erst im Brief („Ja, alles einbauen und neu rendern“). Danach mit den fünf Links des Nutzers vom 29.12. verglichen und umgebaut („Sechs Punkte einbauen“): Check erst nach dem Anwalt, Wortwechsel, Abrechnung, stille Kamera, belebter Flohmarkt, FLOP nur als Stempel
 Format: Geld
 Serie: Goldgrube oder Flop
 Stil: gezeichnet wie Folge 9 bis 23, nicht Knete (Wunsch vom 30.12.2026)
 Kommentar-Anlass: Was würdest du als Erstes drucken?
 Untertitel: oberes Drittel, weiß mit dunkler Kontur, gesprochenes Wort farbig, der ganze Hook steht ab Bild 0 da
 Hook-Note: 8, Widerspruch (Geld drucken) und Gegenstand in unter 3 Sekunden, du machst ab 1,5 Sekunden mit. Keine 9: Das Wort „Geld drucken“ kennt man als Redensart
-Halten-Note: 8, das Geld steigt viermal sichtbar, ab Sekunde 12 stört der Opa mit dem Foto, der Umschlag bleibt zu, und nach dem Anwalt kommen noch zwei Schläge (dein Name, dann druckt er dich). Keine 9: Wer den Haken kennt, ahnt beim Check den Brief
+Halten-Note: 8, das Geld steigt viermal sichtbar, ab Sekunde 12 stört der Opa mit dem Foto, der Umschlag bleibt zu, und nach dem Anwalt kommen noch drei Schläge (dein Name, der Spruch vom Kumpel, dann druckt er dich). Keine 9: Wer den Haken kennt, ahnt beim Foto den Anwalt
 Caption: Markier den mit dem 3D-Drucker. Mein Kumpel druckt Figuren und verkauft sie, und plötzlich bestellt einer hundert Stück. Geschichte erfunden, der Haken ist echt. #Nebenverdienst #GoldgrubeOderFlop #BesterFreund #3DDruck
 Quellen: stehen unten unter „Fakten“
-Zeiten: aus dem gebauten Video, 118 Wörter, 44,94 Sekunden, davon 0,8 Sekunden Stille vor der Auflösung und 0,5 Sekunden vor dem Anwalt
+Zeiten: aus dem gebauten Video, 121 Wörter, 44,89 Sekunden, davon 0,8 Sekunden Stille vor der Abmahnung und 1,2 Sekunden für die Abrechnung vor dem Markier-Satz
 
 | Zeit | Sprechtext | Bild | Reiz | Text im Bild |
 |---|---|---|---|---|
-| 0-2,5 | Dein Kumpel druckt Geld. Du verkaufst es. | Dein Zimmer: Der 3D-Drucker steht groß auf dem Tisch, die Düse fährt hin und her, eine Froschfigur mit Preisschild 20 € wächst. Der Kumpel daneben mit €-Augen. B: Deine Hände im lila Ärmel ziehen den Frosch ab und halten ihn einer Kundin hin | Schnitt 0,01; Schnitt 1,26 | DRUCKER: 200 € |
-| 2,5-7,4 | Euer 3D-Drucker hat zweihundert Euro gekostet. Raus kommt: der Turbofrosch aus dem Handyspiel. | A: Preisschild 200 € klatscht auf den Drucker. B: Handy mit dem Spiel, der erfundene Frosch mit Rennbrille hüpft. C: Der Plastikfrosch daneben, genau gleich | Schnitt 2,51; Schnitt 4,14; Schnitt 5,78 | –200 € |
-| 7,4-9,9 | Material: ein Euro. Verkauft: für zwanzig. | A: Eine Rolle Plastikfaden, 1 € fällt heraus. B: Deine Hand klebt das Schild 20 € auf den Frosch | Schnitt 7,41; Schnitt 8,66 | 1 € → 20 € |
-| 9,9-14,3 | [W] Flohmarkt. Nach einer Stunde: alle weg. Nur ein Opa fotografiert deinen Stand. | Flohmarkt mit Klapptisch. A: Eine Kundin mit Lockenwicklern greift drei Frösche auf einmal. B: Leerer Tisch, der Kumpel küsst die Geldkassette. C: Ein netter Opa mit Hut und Stock hält das Handy hoch, Blitz direkt in deine Augen | Schnitt 9,91; Schnitt 11,38; Schnitt 12,84 | +200 € |
-| 14,3-17,7 | Jetzt druckt dein Kumpel Tag und Nacht. Du schläfst daneben. | A: Nachts, der Drucker rattert und leuchtet. B: Du liegst im Bett, nur deine Füße, auf der Decke sitzen Frösche | Schnitt 14,31; Schnitt 16,01 | ZEHN AM TAG |
-| 17,7-19,5 | Macht sechstausend Euro im Monat. | Der Zähler rast hoch, der Kumpel wirft Frösche wie Konfetti | Schnitt 17,71 | UMSATZ: 6.000 € |
-| 19,5-21,8 | [W] Dann schreibt der Opa: „Ich nehme hundert.“ | A: Dein Handy brummt zwischen Fröschen. B: Die Nachricht knallt groß ins Bild, der Kumpel fällt vom Stuhl | Schnitt 19,51; Schnitt 20,66 | „ICH NEHME HUNDERT.“ |
-| 21,8-25,9 | Zweitausend Euro! Er will nur eine Rechnung. Die schreibt dein Kumpel. | A: Zähler +2.000 €. B: Der Kumpel schreibt, hält den Arm davor und grinst dich an. C: Der Zettel wird gefaltet, man kann den Namen nicht lesen | Schnitt 21,81; Schnitt 23,18; Schnitt 24,54 | +2.000 € |
-| 25,9-29,8 | Zehn Nächte später holt er sie ab. Und gibt dir einen dicken Umschlag. | A: Kalender blättert, der Froschberg wächst bis zur Decke. B: Der Opa mit einem Bollerwagen an der Tür. C: Ein dicker Umschlag landet in deiner Hand, der Kumpel tanzt mit einem Frosch auf dem Kopf | Schnitt 25,91; Schnitt 27,21; Schnitt 28,51 | HUNDERT FRÖSCHE |
-| 29,8-34,1 | Deutschland-Check: Bekannte Figuren darfst du nicht einfach verkaufen. | Band DEUTSCHLAND-CHECK. A: Um den Frosch fällt ein Glaskasten. B: Der Kumpel versteckt Frösche unter dem T-Shirt. | Schnitt 29,81; Schnitt 31,24; Schnitt 32,68 | NUR MIT ERLAUBNIS |
-| 34,1-37,8 | [P] Abmahnung. Der Opa ist der Anwalt vom Turbofrosch. | A: Stille, deine Hände öffnen den Umschlag. B: Ein Brief klappt auf, der Zähler stürzt ab. C: Der Opa klappt seinen Mantel auf, darunter ein Anzug, hinter ihm der Turbofrosch mit verschränkten Armen | Schnitt 34,11; Schnitt 35,34; Schnitt 36,58 | ABMAHNUNG 1.300 €<br>BIS 5 JAHRE HAFT |
-| 37,8-39,8 | [W] Auf der Rechnung: dein Name. | Der Zettel klappt auf, der Stock vom Opa zeigt darauf, dann auf dich. Der Kumpel schleicht hinten aus dem Bild | Schnitt 37,81 | VERKÄUFER: DU |
-| 39,8-42,4 | Jetzt druckt dein Kumpel dich. Keiner kauft. | Flohmarkt wie vorher. A: Aus dem Drucker wächst eine kleine Figur mit lila Pulli. B: Zehn kleine Dus auf dem Klapptisch, die Kundin mit Lockenwicklern geht vorbei | Schnitt 39,81; Schnitt 41,11 | DU: 20 €<br>JETZT 1 € |
-| 42,4-44,94 | Flop. Markier den mit dem 3D-Drucker. | A: Stempel FLOP. B: Der Drucker beginnt die nächste Figur, wie im ersten Bild | Schnitt 42,41; Schnitt 43,68 | FLOP |
+| 0-2,3 | Dein Kumpel druckt Geld. Du verkaufst es. | Dein Zimmer: Der 3D-Drucker steht groß auf dem Tisch, die Düse fährt hin und her, eine Froschfigur mit Preisschild 20 € wächst. Der Kumpel daneben mit €-Augen. B: Deine Hände im lila Ärmel ziehen den Frosch ab und halten ihn einer Kundin hin, dafür bekommst du den Schein | Schnitt 0,01; Schnitt 1,16 | DRUCKER: 20 € |
+| 2,3-6,9 | Euer 3D-Drucker hat zweihundert Euro gekostet. Raus kommt: der Turbofrosch aus dem Handyspiel. | A: Preisschild 200 € klatscht auf den Drucker. B: Handy mit dem Spiel, der erfundene Frosch mit Rennbrille hüpft. C: Der Plastikfrosch daneben, genau gleich | Schnitt 2,31; Schnitt 3,84; Schnitt 5,38 | –200 € |
+| 6,9-9,3 | Material: ein Euro. Verkauft: für zwanzig. | A: Eine Rolle Plastikfaden, 1 € fällt heraus. B: Deine Hand klebt das Schild 20 € auf den Frosch | Schnitt 6,91; Schnitt 8,11 | 1 € → 20 € |
+| 9,3-13,4 | [W] Flohmarkt. Nach einer Stunde: alle weg. Nur ein Opa fotografiert deinen Stand. | Flohmarkt mit Klapptisch, dahinter schlendern sechs Leute, beim Ausverkauf steht der Opa schon dabei. A: Eine Kundin mit Lockenwicklern greift zwei Frösche auf einmal. B: Leerer Tisch, der Kumpel hält die volle Geldkassette. C: Ein netter Opa mit Hut und Stock hält das Handy hoch, Blitz direkt in deine Augen | Schnitt 9,31; Schnitt 10,34; Schnitt 11,36; Schnitt 12,38 | +200 € |
+| 13,4-16,6 | Jetzt druckt dein Kumpel Tag und Nacht. Du schläfst daneben. | A: Nachts, der Drucker rattert und leuchtet. B: Du liegst im Bett, nur deine Füße, auf der Decke sitzen Frösche | Schnitt 13,41; Schnitt 14,48; Schnitt 15,54 |  |
+| 16,6-18,6 | Das wären sechstausend Euro im Monat. | Der Kumpel reißt die Arme hoch, es regnet Frösche | Schnitt 16,61; Schnitt 17,61 | HOCHGERECHNET: 6.000 € |
+| 18,6-20,7 | [W] Dann schreibt der Opa: „Ich nehme hundert.“ | A: Dein Handy brummt zwischen Fröschen. B: Die Nachricht knallt groß ins Bild | Schnitt 18,61; Schnitt 19,66 | „ICH NEHME HUNDERT.“ |
+| 20,7-24,1 | Zweitausend Euro! Nur mit Rechnung. Die schreibt dein Kumpel. | A: Der Kumpel ballt die Fäuste mit €-Augen. B: Der Opa schreibt „Mit Rechnung, bitte!“. C: Der Kumpel schreibt und schielt zur Seite, man kann den Namen nicht lesen | Schnitt 20,71; Schnitt 21,84; Schnitt 22,98 | 2.000 € |
+| 24,1-27,8 | Zehn Nächte später holt er sie ab. Und gibt dir einen dicken Umschlag. | A: Kalender blättert, der Froschberg wächst. B: Der Opa mit einem Bollerwagen an der Tür. C: Er reicht dir einen dicken Umschlag, der Kumpel tanzt mit einem Frosch auf dem Kopf | Schnitt 24,11; Schnitt 25,04; Schnitt 25,96; Schnitt 26,89 | HUNDERT FRÖSCHE |
+| 27,8-31 | [P] Kein Geld drin. Eine Abmahnung. | Kamera steht still: Du öffnest den Umschlag, der Opa wartet in der Tür. Stille, dann springt der Brief hoch | Schnitt 27,81; Schnitt 29,41 | ABMAHNUNG 1.300 €<br>BIS 5 JAHRE HAFT |
+| 31-33 | [W] Der Opa ist der Anwalt vom Turbofrosch. | Der Opa klappt seinen Mantel auf, darunter ein Anzug, hinter ihm der Turbofrosch mit verschränkten Armen | Schnitt 31,01; Schnitt 31,68; Schnitt 32,34 | –1.300 € STATT 2.000 € |
+| 33-36 | Deutschland-Check: Bekannte Figuren? Nur mit Erlaubnis. | A: Um den Frosch fällt ein Glaskasten. B: Der Kumpel versteckt Frösche unter dem T-Shirt | Schnitt 33,01; Schnitt 34,51 | NUR MIT ERLAUBNIS |
+| 36-39,7 | [W] Auf der Rechnung: dein Name. Dein Kumpel: „Klingt seriöser.“ | A: Kamera steht still, die Rechnung klappt auf. B: Der Anwalt schaut den Kumpel böse an, der zuckt mit den Schultern und grinst | Schnitt 36,01; Schnitt 37,86 | VERKÄUFER: DU |
+| 39,7-42,9 | Jetzt druckt er dich. Keiner kauft. | A: Aus dem Drucker wächst eine kleine Figur mit lila Pulli. B: Zehn kleine Dus auf dem Klapptisch, alle schauen, keiner kauft. C: Der Kumpel steht ratlos da, die Abrechnung klatscht ins Bild, Stempel FLOP | Schnitt 39,71; Schnitt 40,78; Schnitt 41,84 | JETZT 1 €<br>ÜBRIG –1.300 €<br>FLOP |
+| 42,9-44,89 | Markier den mit dem 3D-Drucker. | Der Drucker beginnt die nächste Figur, wie im ersten Bild | Schnitt 42,91 |  |
 
 ## Bauplan der frühen Folgen (Vorbild: Scooter)
 - **Offene Frage:** Warum fotografiert ein Opa deinen Stand und kauft dann hundert Frösche?
 - **Echter Nebenjob:** 3D-Drucke verkaufen, das machen viele wirklich.
-- **Geld steigt:** 1 € → 20 € → 200 € → 6.000 € im Monat → +2.000 € auf einen Schlag.
+- **Geld steigt:** 1 € → 20 € → 200 € → hochgerechnet 6.000 € im Monat → 2.000 € Auftrag → −1.300 € statt 2.000 €.
 - **Haken kippt alles:** Bekannte Figuren sind geschützt.
 - **Pointe gegen dich:** Dein Name steht auf der Rechnung, danach druckt er dich.
 - **Ding:** der Turbofrosch. **Klammer:** Flohmarkt, 20 €, Drucker im ersten und letzten Bild.
@@ -56,7 +57,8 @@ Zeiten: aus dem gebauten Video, 118 Wörter, 44,94 Sekunden, davon 0,8 Sekunden 
 
 ## Erfunden oder vereinfacht
 - Geschichte, Personen, Verkaufszahlen und der Turbofrosch sind erfunden. Nie eine echte Figur zeigen oder nennen.
-- 6.000 € ist Umsatz bei 30 vollen Tagen, steht so im Bild.
+- 6.000 € ist hochgerechneter Umsatz: zehn Frösche am Tag, 30 Tage. Steht so im Bild.
+- „Übrig −1.300 €“: Flohmarkt +200 €, Drucker −200 €, Opa 0 €, Abmahnung −1.300 €. Material (ca. 110 €) und Strafe sind nicht mitgerechnet.
 - Ein Anwalt bringt eine Abmahnung nicht selbst vorbei. Testkäufe gibt es wirklich.
 - In einer Abmahnung steht so eine Strafandrohung nicht unbedingt, der Brief fasst zwei Dinge zusammen.
 - Fünf Jahre ist die Höchststrafe bei gewerbsmäßigem Verkauf, möglich ist auch eine Geldstrafe. Das gehört in die Beschreibung.
