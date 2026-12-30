@@ -345,5 +345,5 @@ Format je Eintrag:
 - Zahlen Ø: Winterdienst 25,1 s · Scooter 23,4 s · Schwarzfahrer 25,9 s · Fußbilder 25,1 s · danach Online-Freundin ca. 20 s · Badewanne 15,5 s · Socken 9,8 s (ca. 22 %).
 - Befund (Vermutung): Die guten Folgen zeigen einen Nebenjob, den es wirklich gibt, mit steigendem Geld und wahrem Haken. Badewanne und Socken sind erfundene Rätsel. Nicht zu trennen: Knete-Stil und Skript-Engine kamen beide mit Folge 24. Auch frühe Folgen fielen durch (Lichterketten 9,8 s, Böller 15,6 s).
 - Regel: Bauplan der frühen Folgen hat Vorrang vor Rätsel-Geschichten. Es bleiben: 45 s, Markier-Satz nur am Ende, keine Ja/Nein-Frage als Hook.
-- Offen: ob der Zeichenstil statt Knete zurückkommt.
-- Geändert in SKILL.md: Abschnitt 8, erster Punkt der Themenwahl.
+- Stil: „Ja, bau das Video stumm im alten Zeichenstill“ → Folge 26 gezeichnet wie Folge 9 bis 23 (Zeichenfiguren in räumlichen Kulissen). Ob das auf Dauer gilt, entscheidet die Watchtime von Folge 26.
+- Geändert in SKILL.md: Abschnitt 8, erster Punkt der Themenwahl; Abschnitt 10, 4e (Stil, Pause und Tempo ohne Stimme).
