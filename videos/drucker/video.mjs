@@ -71,6 +71,13 @@ export default (Z) => {
     css: "@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap');",
     drei: new URL('./drei.mjs', import.meta.url).pathname,
     teppich: 'spannung', mitStimme: { alle: 0.65, boom: 0.25, riser: 0.45, jubel: 0.45 }, nachlauf: 0.35, tempo: 0.86, // stumm so schnell, dass die Folge unter 45 s bleibt
+    // szene.png: Hook-Bild aus drei.mjs mit fertigem Frosch, Kamera zi(0.05, 1.42, 1.7) auf zi(0.05, 1.355, -0.1), w: [1, 1.01], tx: 0.17
+    titelbild: {
+      zeile1: 'Ein 3D-Drucker',
+      zeile2: '6.000 € im Monat?',
+      strich: '6.000 €', gross1: 118, gross2: 100,
+      bild: () => `<image href="szene.png" x="0" y="0" width="1080" height="1320"/>`,
+    },
     szenen: [
       { kapitel: 'GELD DRUCKEN', hook: true, text: 'Dein Kumpel *druckt* Geld.', bild: () => DEFS, toene: [{ name: 'scooter', bei: 'Dein' }, { name: 'kasse', bei: 'Geld' }] },
       { text: 'Du *verkaufst* es.', bild: leer, toene: [{ name: 'pop', bei: 'verkaufst' }, { name: 'ding', bei: 'es' }] },

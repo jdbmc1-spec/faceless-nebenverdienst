@@ -1,6 +1,6 @@
 # Dein Kumpel druckt Geld (3D-Drucker)
 
-Status: Folge 26, freigegeben am 30.12.2026 („Ja, bau das Video stumm im alten Zeichenstil“), stummes Video 44,9 Sekunden. Am 30.12.2026 nach dem Vergleich mit den Vorbildern geändert: „Euer“ Drucker, kürzerer Check, die Haftstrafe steht erst im Brief („Ja, alles einbauen und neu rendern“). Danach mit den fünf Links des Nutzers vom 29.12. verglichen und umgebaut („Sechs Punkte einbauen“): Check erst nach dem Anwalt, Wortwechsel, Abrechnung, stille Kamera, belebter Flohmarkt, FLOP nur als Stempel
+Status: Folge 26, freigegeben am 30.12.2026 („Ja, bau das Video stumm im alten Zeichenstil“), stummes Video 44,9 Sekunden, Fassung mit Stimme 44,8 Sekunden (Zeiten in der Tabelle: stumme Fassung). Am 30.12.2026 nach dem Vergleich mit den Vorbildern geändert: „Euer“ Drucker, kürzerer Check, die Haftstrafe steht erst im Brief („Ja, alles einbauen und neu rendern“). Danach mit den fünf Links des Nutzers vom 29.12. verglichen und umgebaut („Sechs Punkte einbauen“): Check erst nach dem Anwalt, Wortwechsel, Abrechnung, stille Kamera, belebter Flohmarkt, FLOP nur als Stempel
 Format: Geld
 Serie: Goldgrube oder Flop
 Stil: gezeichnet wie Folge 9 bis 23, nicht Knete (Wunsch vom 30.12.2026)
@@ -8,7 +8,7 @@ Kommentar-Anlass: Was würdest du als Erstes drucken?
 Untertitel: oberes Drittel, weiß mit dunkler Kontur, gesprochenes Wort farbig, der ganze Hook steht ab Bild 0 da
 Hook-Note: 8, Widerspruch (Geld drucken) und Gegenstand in unter 3 Sekunden, du machst ab 1,5 Sekunden mit. Keine 9: Das Wort „Geld drucken“ kennt man als Redensart
 Halten-Note: 8, das Geld steigt viermal sichtbar, ab Sekunde 12 stört der Opa mit dem Foto, der Umschlag bleibt zu, und nach dem Anwalt kommen noch drei Schläge (dein Name, der Spruch vom Kumpel, dann druckt er dich). Keine 9: Wer den Haken kennt, ahnt beim Foto den Anwalt
-Caption: Markier den mit dem 3D-Drucker. Mein Kumpel druckt Figuren und verkauft sie, und plötzlich bestellt einer hundert Stück. Geschichte erfunden, der Haken ist echt. #Nebenverdienst #GoldgrubeOderFlop #BesterFreund #3DDruck
+Caption: siehe `tiktok.md`
 Quellen: stehen unten unter „Fakten“
 Zeiten: aus dem gebauten Video, 121 Wörter, 44,89 Sekunden, davon 0,8 Sekunden Stille vor der Abmahnung und 1,2 Sekunden für die Abrechnung vor dem Markier-Satz
 
@@ -61,7 +61,7 @@ Zeiten: aus dem gebauten Video, 121 Wörter, 44,89 Sekunden, davon 0,8 Sekunden 
 - „Übrig −1.300 €“: Flohmarkt +200 €, Drucker −200 €, Opa 0 €, Abmahnung −1.300 €. Material (ca. 110 €) und Strafe sind nicht mitgerechnet.
 - Ein Anwalt bringt eine Abmahnung nicht selbst vorbei. Testkäufe gibt es wirklich.
 - In einer Abmahnung steht so eine Strafandrohung nicht unbedingt, der Brief fasst zwei Dinge zusammen.
-- Fünf Jahre ist die Höchststrafe bei gewerbsmäßigem Verkauf, möglich ist auch eine Geldstrafe. Das gehört in die Beschreibung.
+- Fünf Jahre ist die Höchststrafe bei gewerbsmäßigem Verkauf, möglich ist auch eine Geldstrafe. Das kommt am Tag nach dem Posten als Kommentar (`tiktok.md`), in der Beschreibung würde es die Auflösung verraten.
 
 ## Fakten (am 30.12.2026 nur in Suchergebnissen gelesen)
 - **Urheberrecht: gewerbsmäßige unerlaubte Verwertung, bis zu fünf Jahre Haft oder Geldstrafe** [hoch]: https://lexmea.de/de/gesetz/urhg/108a
