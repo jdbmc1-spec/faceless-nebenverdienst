@@ -366,3 +366,9 @@ Format je Eintrag:
 - Befund: Ø 32,1 s (71 %), 5,1 % Likes, 1,07 % gespeichert, alles Bestwerte. 840 Aufrufe, 1 Share, 0 Kommentare, gepostet 01:02 an Silvester. Eine Einschränkung durch TikTok ist nicht belegt. Details: `videos/drucker/analyse.md`.
 - Regel: Harmlose Themen wie beim Original, Skript-Stil und Zeichenstil von Folge 26 bleiben.
 - Geändert in SKILL.md: Abschnitt 8, Themen-Regel ab Folge 27.
+
+## 2026-12-31: Render zu langsam
+- Feedback: „Es ist mal sehr nervig, eine Stunde zu warten, nur um dann nochmal eine Stunde zu warten … wenn quasi der Render ohne Stimme irgendwie beschleunigt werden kann, wäre das sehr geil.“
+- Ursache: Die Cloud hat keine Grafikkarte, jedes 3D-Bild rechnet der Prozessor (1,6 s pro Bild in voller Qualität).
+- Regel: Stumme Fassung nur als Entwurf (`skill/scripts/render-entwurf.sh`), volle Qualität einmal am Schluss mit Stimme.
+- Geändert in SKILL.md: Abschnitt 10.

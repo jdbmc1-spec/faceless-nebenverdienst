@@ -294,7 +294,7 @@ export function start(tl, SZ, gesamt) {
       float rnd(vec2 p){ return fract(sin(dot(p, vec2(12.9898,78.233)) + zeit*7.0) * 43758.5453); }
       void main(){
         vec4 c = vec4(0.0);
-        for (int i = 0; i < 24; i++) { float o = (float(i) / 23.0 - 0.5) * wisch; c += texture2D(tDiffuse, vUv + vec2(o, 0.0)); }
+        if (wisch == 0.0) c = texture2D(tDiffuse, vUv) * 24.0; else for (int i = 0; i < 24; i++) { float o = (float(i) / 23.0 - 0.5) * wisch; c += texture2D(tDiffuse, vUv + vec2(o, 0.0)); }
         c /= 24.0;
         float l = dot(c.rgb, vec3(0.299, 0.587, 0.114));
         vec3 g = c.rgb + mix(vec3(-0.01, 0.0, 0.02), vec3(0.035, 0.015, -0.02), smoothstep(0.1, 0.7, l)) * 0.6;
