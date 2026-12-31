@@ -360,3 +360,9 @@ Format je Eintrag:
 - Befund (unabhängiger Prüfer, Holzplatte, Krimi-Dinner, Tornetz, Tischnamen, Dorfspiel): Alle fünf haben einen Wortwechsel, eine Abrechnung und einen Schluss mit Echo. Zwei oder mehr Figuren in ca. 49 % der Bilder, bei uns ca. 15 %.
 - Umgesetzt: Check nach dem Anwalt, „Klingt seriöser.“, „Übrig −1.300 €“, stille Kamera, belebter Flohmarkt, FLOP nur als Stempel, Opa-Ärmel und Zeigehand ersetzt. Ob das Watchtime bringt, ist eine Vermutung.
 - Geändert in SKILL.md: Abschnitt 10, 4g.
+
+## 2026-12-31: Folge 26 gute Watchtime, wenig Aufrufe
+- Feedback: „Das Video hat quasi nicht so geklappt, obwohl die Watch-Type eigentlich perfekt war. Wir können versuchen, auf eher so Ideen zu gehen wie der Original-Account … aber lass ungefähr bei dem Script-Stil bleiben.“
+- Befund: Ø 32,1 s (71 %), 5,1 % Likes, 1,07 % gespeichert, alles Bestwerte. 840 Aufrufe, 1 Share, 0 Kommentare, gepostet 01:02 an Silvester. Eine Einschränkung durch TikTok ist nicht belegt. Details: `videos/drucker/analyse.md`.
+- Regel: Harmlose Themen wie beim Original, Skript-Stil und Zeichenstil von Folge 26 bleiben.
+- Geändert in SKILL.md: Abschnitt 8, Themen-Regel ab Folge 27.
