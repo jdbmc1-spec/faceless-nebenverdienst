@@ -77,6 +77,13 @@ export default (Z) => {
     css: "@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap');",
     drei: new URL('./drei.mjs', import.meta.url).pathname,
     teppich: 'spannung', mitStimme: { alle: 0.65, boom: 0.17, riser: 0.38, jubel: 0.45 }, nachlauf: 0.3, tempo: 0.86, // stumm so schnell, dass die Folge unter 45 s bleibt
+    // szene.png: Einstellung 1 aus drei.mjs mit k_jubel und regen, Kamera ga(0.05, 1.3, 4.6) auf ga(0.02, 1.33, -0.2), Brennweite 31, Preisschild auf ga(0.02, 0.86, 0.36)
+    titelbild: {
+      zeile1: 'Sofas aus Paletten',
+      zeile2: '1.500 € nebenbei?',
+      strich: '1.500 €', gross1: 104, gross2: 108,
+      bild: () => `<image href="szene.png" x="0" y="0" width="1080" height="1320"/>`,
+    },
     szenen: [
       { kapitel: 'PALETTENSOFA', hook: 'ganz', text: 'Dein *Kumpel* findet *Paletten*. Du baust daraus *Sofas*.', bild: leer, toene: [{ name: 'deckel', bei: 'findet' }, { name: 'stempel', bei: 'baust' }, { name: 'ding', bei: 'Sofas' }] },
       { kapitel: 'DIE RECHNUNG', text: 'Holz: *null Euro*. Sofa: *hundertfünfzig*.', bild: () => DEFS + H('HOLZ', '0 €', 'gefunden', 'h1') + H('SOFA', '150 €', 'verkauft', 'h2'), anim: [pop('h1', 'null', 'pop'), weg('h1', 'Sofa'), pop('h2', 'hundertfünfzig', 'kasse')], toene: [{ name: 'boom', bei: 'Holz' }, { name: 'sessel', bei: 'Sofa' }] },

@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "historyId": "8fd6b63d-f905-4a96-8619-f4cecf012e0f",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "gsap.min.js": {
+      "hash": "92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb",
+      "content": "/root/.cache/hyperframes/history/8fd6b63d-f905-4a96-8619-f4cecf012e0f/blobs/92/92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb"
+    },
+    "hyperframes.json": {
+      "hash": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+      "content": "/root/.cache/hyperframes/history/8fd6b63d-f905-4a96-8619-f4cecf012e0f/blobs/ca/ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    },
+    "index.html": {
+      "hash": "f60463873adfa9a4b694802815ee5e4f4bec42dd4695d52559e3807042a49e2f",
+      "content": "/root/.cache/hyperframes/history/8fd6b63d-f905-4a96-8619-f4cecf012e0f/blobs/f6/f60463873adfa9a4b694802815ee5e4f4bec42dd4695d52559e3807042a49e2f"
+    },
+    "szene.png": {
+      "hash": "0124c92fa6148599c7d8c99e1f644b2af39afb2b8c06fc125ca7b95555a045a3",
+      "content": "/root/.cache/hyperframes/history/8fd6b63d-f905-4a96-8619-f4cecf012e0f/blobs/01/0124c92fa6148599c7d8c99e1f644b2af39afb2b8c06fc125ca7b95555a045a3"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": {
+      "revision": null,
+      "id": "3b1cc23e-b5dc-4ed8-b6de-b59465c2b927-1"
+    },
+    "revisions": {},
+    "unversioned": [
+      {
+        "scope": "full",
+        "id": "3b1cc23e-b5dc-4ed8-b6de-b59465c2b927-0",
+        "image": "/home/user/faceless-nebenverdienst/videos/palettensofa/titelbild/snap/frame-00-at-0.5s.png",
+        "time": 0.5,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798733816072,
+        "contentHash": "289b6f2f87d6db4367f470fec8e8a18807940d877a2fecca48bf66808d54a1fe",
+        "revision": null,
+        "inputFingerprint": "3dc1eb509557fa8c8e1f9b96d7c21bcbcc8dfb8a8eb9ec8af46f64170c476f3e",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "3b1cc23e-b5dc-4ed8-b6de-b59465c2b927-1",
+        "image": "/home/user/faceless-nebenverdienst/videos/palettensofa/titelbild/snap/frame-01-at-0.95s.png",
+        "time": 0.95,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798733816072,
+        "contentHash": "289b6f2f87d6db4367f470fec8e8a18807940d877a2fecca48bf66808d54a1fe",
+        "revision": null,
+        "inputFingerprint": "3dc1eb509557fa8c8e1f9b96d7c21bcbcc8dfb8a8eb9ec8af46f64170c476f3e",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      }
+    ]
+  }
+}
