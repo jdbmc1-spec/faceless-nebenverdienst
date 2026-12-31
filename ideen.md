@@ -203,7 +203,7 @@ Bisheriger Favorit aus Runde 10: Nr. 10 (Für andere Schlange stehen). Muster di
 | **Fußbilder zu verkaufen** (Folge 22, gewählt am 26.12.) | `videos/fuesse/skript.md` | 26.12.2026: Freigegeben, fertig mit Stimme (`fuesse-ton.mp4`, 45 s), gepostet 26.12., 23:18. Nach 17 h: 1.340 Aufrufe, Ø 56 %, 19 Shares (Bestwert), siehe `videos/fuesse/analyse.md`. |
 | **Dein Kumpel ist online eine Frau** (Folge 23, Runde 15 Nr. 2, gewählt am 27.12.) | `videos/onlinefreundin/skript.md` | 27.12.2026: Zweite Fassung nach strenger Prüfung, freigegeben. Stumme Fassung gebaut am 27.12.2026, 47,9 s. Stimme eingebaut am 27.12.2026, 45,3 s. |
 | **Dein Kumpel druckt Geld, 3D-Drucker** (Folge 26, Runde 18 Nr. 8, gewählt am 30.12.) | `videos/drucker/skript.md` | 30.12.2026: Skript fertig, geprüft mit Skript-Engine und Scriptmeister-Programm, freigegeben, stummes Video gebaut. |
-| **Palettensofa** (Folge 27, Runde 19 Nr. 1, gewählt am 31.12.) | `videos/palettensofa/skript.md` | 31.12.2026: Skript geschrieben, mit Skript-Engine und Scriptmeister-Programm geprüft, freigegeben, stumm als Entwurf gebaut, Stimme fehlt noch. |
+| **Palettensofa** (Folge 27, Runde 19 Nr. 1, gewählt am 31.12.) | `videos/palettensofa/skript.md` | 31.12.2026: Skript geschrieben, mit Skript-Engine und Scriptmeister-Programm geprüft, freigegeben, stumm als Entwurf gebaut, Stimme eingebaut, 45 s. |
 
 ## Vom Nutzer vorgemerkt (27.12.2026, Runde 15)
 - **Nr. 8 Kumpel zu vermieten:** „Dein Kumpel vermietet einen Freund. Dich.“ Vor dem Skript klären, ob beim Vermieten eines Kumpels überhaupt eine Erlaubnis nötig ist.

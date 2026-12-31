@@ -39,6 +39,7 @@ Stand: 23.12.2026, erste Fassung nach Folge 19. Stil laut Nutzer: **schnell und 
 | Stefan Rank (v4, 50/75) | 19 | Kein Tag mitgesprochen, Tempo passt ohne Beschleunigen (gemessen). Klang: **Urteil des Nutzers offen** |
 | Stefan Rank (v4, 50/75) | 25 | Alle 118 Wörter richtig, kein Tag mitgesprochen, auch `[cheerfully]` nicht. 47,2 s; Pausen auf 0,17 s gekürzt (`skill/scripts/pausen.py`) ergaben 44,1 s ohne schnelleres Tempo. Klang: **Urteil des Nutzers offen** |
 | Stefan Rank (v4, 50/75) | 26 | Alle 121 Wörter richtig, kein Tag mitgesprochen. 46,4 s; Pausen auf 0,13 s gekürzt ergaben 44,6 s ohne schnelleres Tempo, mit 0,7 s Stille vor „Abmahnung“ und 1,2 s vor „Markier“. Klang: **Urteil des Nutzers offen** |
+| Stefan Rank (v4, 50/75) | 27 | Alle 123 Wörter richtig, kein Tag mitgesprochen. 47,8 s; Pausen auf 0,11 s gekürzt ergaben 44,9 s ohne schnelleres Tempo, mit 0,4 s Stille vor dem letzten „Gefunden“ und 0,65 s vor „Markier“. Klang: **Urteil des Nutzers offen** |
 | Ben (vidIQ, mit Tags) | 24 | Ersatz, wenn der Nutzer nicht am PC ist (14 Credits für 1.000 Zeichen). Alle Wörter richtig, kein Tag mitgesprochen. Zu langsam (51,8 s): Pausen auf 0,11 s gekürzt und Tempo 1,1 ergaben 44 s. Klang: **Urteil des Nutzers offen** |
 | Ben (vidIQ, mit Tags) | nur Test | Kein Tag mitgesprochen (aus den Längen geschlossen). Klang: nicht bewertet |
 
