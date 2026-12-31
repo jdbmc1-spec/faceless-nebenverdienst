@@ -82,14 +82,14 @@ const pop = (sel, t, von = 0.4) => {
 function untertitel(s) {
   const gruppen = [];
   let z = [];
-  // Hook (Feedback 2026-12-03): erster Satz von Szene 1 als eine Gruppe, ab Frame 0 komplett sichtbar.
+  // Hook (Feedback 2026-12-03): erster Satz von Szene 1 als eine Gruppe, ab Frame 0 komplett sichtbar. `hook: 'ganz'` = die ganze Szene, auch bei zwei Sätzen.
   // Ein Geräusch-Wort davor („Klack.“) gehört mit dazu (vidIQ 2026-12-12: Hook nicht in Stücken zeigen).
   let imHook = !!s.hook;
   for (const w of s.woerter) {
     const laenge = z.reduce((n, x) => n + x.text.length + 1, 0) + w.text.length;
     if (!imHook && z.length && (z.length >= 4 || laenge > 26)) { gruppen.push(z); z = []; }
     z.push(w);
-    if (/[.!?:]["“”]?$/.test(w.text) && !(imHook && (/:$/.test(w.text) || z.length < 3))) { gruppen.push(z); z = []; imHook = false; }
+    if (/[.!?:]["“”]?$/.test(w.text) && !(imHook && (/:$/.test(w.text) || z.length < 3 || (s.hook === 'ganz' && w !== s.woerter.at(-1))))) { gruppen.push(z); z = []; imHook = false; }
   }
   if (z.length) gruppen.push(z);
   // Kein einzelnes Restwort: „der Turbofrosch aus | dem Handyspiel.“ statt „… aus dem | Handyspiel.“

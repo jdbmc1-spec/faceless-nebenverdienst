@@ -1,6 +1,6 @@
 # Dein Kumpel findet Paletten (Palettensofa)
 
-Status: Folge 27, Runde 19 Nr. 1, gewählt am 31.12.2026. Skript-Entwurf, noch nicht freigegeben, noch nichts gebaut
+Status: Folge 27, Runde 19 Nr. 1, gewählt am 31.12.2026. freigegeben am 31.12.2026 („Video stumm bauen“), stumm als schneller Entwurf gebaut (`palettensofa-stumm.mp4`, 44 s), Stimme fehlt noch
 Format: Geld
 Serie: Goldgrube oder Flop
 Stil: gezeichnet wie Folge 26
