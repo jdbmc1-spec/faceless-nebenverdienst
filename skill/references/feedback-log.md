@@ -372,3 +372,8 @@ Format je Eintrag:
 - Ursache: Die Cloud hat keine Grafikkarte, jedes 3D-Bild rechnet der Prozessor (1,6 s pro Bild in voller Qualität).
 - Regel: Stumme Fassung nur als Entwurf (`skill/scripts/render-entwurf.sh`), volle Qualität einmal am Schluss mit Stimme.
 - Geändert in SKILL.md: Abschnitt 10.
+
+## 2027-01-01: Bildstil der orangekappe-Videos mischen
+- Feedback: „den Stil anschauen und so ein bisschen übernehmen. Nur noch besser machen. Und so ein bisschen mischen mit unserem.“ Besonders auf Hintergrund, Poster und Twists achten, die Leute zum Kommentieren bringen.
+- Regel (nur für Folgen mit der orangekappe-Engine, der 3D-Stil bleibt bestehen): gezeichnete Bilder nach `engine-orangekappe/STIL.md`, versteckte Figur und Poster als Laufgag, am Ende eine zählbare Frage im Bild.
+- Geändert: nichts am Skill, nur `engine-orangekappe/STIL.md` ergänzt.
