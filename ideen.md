@@ -205,6 +205,7 @@ Bisheriger Favorit aus Runde 10: Nr. 10 (Für andere Schlange stehen). Muster di
 | **Dein Kumpel druckt Geld, 3D-Drucker** (Folge 26, Runde 18 Nr. 8, gewählt am 30.12.) | `videos/drucker/skript.md` | 30.12.2026: Skript fertig, geprüft mit Skript-Engine und Scriptmeister-Programm, freigegeben, stummes Video gebaut. |
 | **Palettensofa** (Folge 27, Runde 19 Nr. 1, gewählt am 31.12.) | `videos/palettensofa/skript.md` | 31.12.2026: Skript geschrieben, mit Skript-Engine und Scriptmeister-Programm geprüft, freigegeben, stumm als Entwurf gebaut, Stimme eingebaut, 45 s, Cover und Beschreibung fertig. |
 | **Kerze für 99 Cent** (Test der zweiten Skript-Engine `engine-orangekappe/`) | `videos/kerze/skript.md` | 01.01.2027: Skript geschrieben, nicht freigegeben, Stimme fehlt. |
+| **Eine Schachtel Nichts** (Runde 20 Nr. 1, gewählt am 01.01.; Skript-Engine `engine-orangekappe/`) | `videos/nichts/skript.md` | 01.01.2027: Skript geschrieben, nicht freigegeben, Stimme fehlt. |
 
 ## Vom Nutzer vorgemerkt (27.12.2026, Runde 15)
 - **Nr. 8 Kumpel zu vermieten:** „Dein Kumpel vermietet einen Freund. Dich.“ Vor dem Skript klären, ob beim Vermieten eines Kumpels überhaupt eine Erlaubnis nötig ist.

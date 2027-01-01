@@ -12,7 +12,7 @@ GELD = re.compile(r'€|\beuro\b|\bcent\b|\d+,\d\d\b', re.I)
 ZAHL = re.compile(rf'\d|\b{ZAHLWORT}\b', re.I)
 WENDE = re.compile(r'^\W*(aber|doch|nur|falsch|denn|genau|trotzdem|und genau|noch|niemand|keiner|was|wie|warum)\b', re.I)
 FUELL = re.compile(r'\b(ganz einfach|sehr einfach|hör gut zu|kurz gesagt|ganz entspannt|rate mal|wie das geht|easy|eigentlich|quasi|übrigens|natürlich|wirklich|buchstäblich)\b', re.I)
-AUFRUF = re.compile(r'\b(markier\w*|tag|tagge|schick|speicher\w*|abonnier\w*)\b', re.I)
+AUFRUF = re.compile(r'\b(markier\w*|tagg?e? dein\w*|tagge|schick|speicher\w*|abonnier\w*)\b', re.I)
 woerter = lambda t: re.findall(r'[\wäöüß€%]+(?:[-.,]\w+)*', t.lower())
 
 
