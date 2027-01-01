@@ -2,6 +2,8 @@
 
 Ergänzt `FORMAT.md` um das Aussehen. Ersetzt nichts am 3D-Stil im Skill. Erste Folge damit: `videos/nichts/`.
 
+**Stand 01.01.2027:** Der Nutzer will unseren 3D-Stil behalten. Aus dieser Datei gelten deshalb nur noch die Gags (Poster, Laptop mit Inserat, versteckte Figur, Zählfrage), nicht der gezeichnete Look. Umsetzung: `videos/nichts/drei.mjs`. Die gezeichnete Fassung liegt in der Git-Geschichte (`videos/nichts/szenen.js`).
+
 ## Was die Vorlage macht (8 Videos angeschaut, nur Standbilder ausgewertet)
 
 - Die starken Videos sind komplett gezeichnet: dicke dunkelbraune Kontur, fast alles in Bernstein, großer runder Kopf, ein Ding groß im Vordergrund.

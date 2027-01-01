@@ -377,3 +377,8 @@ Format je Eintrag:
 - Feedback: „den Stil anschauen und so ein bisschen übernehmen. Nur noch besser machen. Und so ein bisschen mischen mit unserem.“ Besonders auf Hintergrund, Poster und Twists achten, die Leute zum Kommentieren bringen.
 - Regel (nur für Folgen mit der orangekappe-Engine, der 3D-Stil bleibt bestehen): gezeichnete Bilder nach `engine-orangekappe/STIL.md`, versteckte Figur und Poster als Laufgag, am Ende eine zählbare Frage im Bild.
 - Geändert: nichts am Skill, nur `engine-orangekappe/STIL.md` ergänzt.
+
+## 2027-01-01: Zurück zu unserem 3D-Stil, Gags bleiben
+- Feedback: „Mach es wieder wie in unserem stil nehm aber ein paar sachen mitrüber wie die poster oder der pc etc.“ Dazu Poster wie „Ich liebe Sophie Rain“ und „Ich liebe Timgioh“.
+- Regel: Auch Folgen mit der orangekappe-Engine werden in unserem 3D-Stil gebaut. Aus der Vorlage kommen nur Poster, Laptop mit Inserat, versteckte Figur, unmögliche Uhrzeit und die Zählfrage am Ende. Namen echter Personen nur, wenn der Nutzer sie nennt, und nur als Schrift.
+- Geändert in SKILL.md: nein, Hinweis in `engine-orangekappe/STIL.md`.
