@@ -130,6 +130,13 @@ export default (Z) => {
     css: `@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap');@font-face{font-family:'Patrick Hand';font-weight:400;src:url(data:font/woff2;base64,${fs.readFileSync(hier('schrift/patrick-hand.woff2')).toString('base64')}) format('woff2')}${UT_CSS}`,
     drei: hier('drei.mjs').pathname,
     teppich: 'teppich', mitStimme: { alle: 0.5, boom: 0.17, riser: 0.3, jubel: 0.35, kritzel: 0.22, fehler: 0.35 }, nachlauf: 1.9, tempo: 0.97,
+    // szene.png: Einstellung 1 aus drei.mjs mit k_hebt2, Kamera wo(0, 1.95, 2.0) auf wo(0, 1.2, 0), Brennweite 50, hoch -225, Preisschild auf wo(0.17, 1.02, 0.44)
+    titelbild: {
+      zeile1: 'Leere Schachteln',
+      zeile2: '180 € nebenbei?',
+      strich: '180 €', gross1: 112, gross2: 116,
+      bild: () => `<image href="szene.png" x="0" y="0" width="1080" height="1320"/>`,
+    },
     szenen: saetze.map((text, i) => ({
       text, kapitel: KAPITEL[i], hook: i === 0 ? 'ganz' : undefined, whoosh: [2, 3, 11, 12, 15, 19, 24].includes(i) ? undefined : false, pause: i === 25 ? 0.25 : undefined, toene: TOENE[i],
       bild: () => (i === 17 ? DEFS + hud('GEWINN', '180 €', '20 × 9 €', 'h18') : ''), anim: i === 17 ? [{ id: 'h18', typ: 'pop', bei: 'hundertachtzig', von: 1.5, ton: 'ding' }] : undefined,
