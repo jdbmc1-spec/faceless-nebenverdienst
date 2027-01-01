@@ -40,7 +40,7 @@ const fluegel = (w) => ding(paar((s) => `<g transform="scale(${s} ${w})"><path d
 const WOLKE = `<path d="M-96 60 C-148 52 -146 -12 -104 -20 C-112 -84 -40 -112 -6 -82 C26 -122 106 -96 98 -42 C148 -32 146 44 96 54 C70 92 10 92 -6 70 C-34 94 -84 90 -96 60 Z" fill="#fff" ${st(6)}/><circle cx="-104" cy="100" r="15" fill="#fff" ${st(5)}/><circle cx="-132" cy="130" r="9" fill="#fff" ${st(4)}/>`;
 const socke = (a, b) => ding(`<path d="M-44 -124 H34 L32 10 C36 34 100 44 108 78 C112 112 60 118 20 108 C-20 98 -50 80 -50 40 Z" fill="${a}" ${st(8)}/><path d="M-44 -124 H34 L33 -86 H-46 Z" fill="${b}" ${st(6)}/><path d="M-47 -50 H33 M-48 -16 H32" stroke="${b}" stroke-width="17"/><path d="M72 46 C100 54 112 76 104 92 C92 112 70 112 62 110 C52 84 56 60 72 46 Z" fill="${b}" ${st(6)}/>`);
 
-const hud = (label, zahl, zeile, id) => `<g id="${id}" style="visibility:hidden">${hudRoh(label, zahl, zeile).replace('filter="url(#schatten)">', '$&<g transform="translate(33 245) scale(.84)"><rect x="32" y="1312" width="500" height="250" rx="28" fill="#1d1b2a" fill-opacity="0.86"/>')}</g></g>`;
+const hud = (label, zahl, zeile, id) => `<g id="${id}" style="visibility:hidden">${hudRoh(label, zahl, zeile).replace('filter="url(#schatten)">', '$&<g transform="translate(45 -643) scale(.7)"><rect x="32" y="1312" width="500" height="250" rx="28" fill="#1d1b2a" fill-opacity="0.86"/>')}</g></g>`;
 const KAPITEL = ['NICHTS', , 'DER EINKAUF', 'DIE TONNE', 'DAS REGAL', 'DIE FRAGE', 'DIE SCHLEIFE', 'DER INHALT', 'DER DECKEL', , 'VIER WÖRTER', 'PAPA', 'ZEHN JAHRE', , 'JEDES JAHR', 'DIESMAL', 'DIE RECHNUNG', , 'DAS INSERAT', 'AMERIKA', , 'EIN TAG', , 'DER WITZ', 'DAS GESCHENK', , 'DAS URTEIL'];
 
 const O = (name, bei, versatz = 0) => ({ name, bei, versatz });
@@ -75,6 +75,12 @@ const TOENE = [
 ];
 if (saetze.length !== TOENE.length) throw new Error(`${saetze.length} Sätze, aber ${TOENE.length} Tonlisten`);
 
+
+// Untertitel unten (bis y 1490, darunter liegt die TikTok-Oberfläche, rechts die Knöpfe), die Farbe wechselt mit jedem Satz. Bei den Pointen ist der ganze Satz farbig.
+const BUNT = { gelb: '#ffd92e', pink: '#ff86c8', gruen: '#8ff25a', blau: '#62d2ff', orange: '#ff9d3c' };
+const FARBEN = ['gelb', 'pink', 'gelb', 'gruen', 'pink', 'blau', 'orange', 'gelb', 'pink', 'gruen', 'gelb', 'orange', 'blau', 'gelb', 'pink', 'gelb', 'gruen', 'gelb', 'pink', 'orange', 'gelb', 'gruen', 'blau', 'pink', 'gelb', 'blau', 'gelb'];
+const POINTE = [4, 11, 14, 17, 22, 24, 26]; // Nummern der Sätze
+const UT_CSS = `.vollbild .ut,.vollbild .ut.hook{top:auto;bottom:430px;left:40px;right:130px;font-size:80px}` + FARBEN.map((f, i) => `.vollbild [id^="ut${i + 1}_"] span.${POINTE.includes(i + 1) ? 'an' : 'jetzt'},.vollbild [id^="ut${i + 1}_"] span.jetzt,.vollbild [id^="ut${i + 1}_"] span.wichtig{color:${BUNT[f]}}`).join('');
 
 export default (Z) => {
   // Lange Ärmel: Unterarm in Jackenfarbe, Hand in Hautfarbe
@@ -121,7 +127,7 @@ export default (Z) => {
       finger: svg(`<path d="M-62 1800 L-58 40 C-58 10 -36 0 0 0 C36 0 58 10 58 40 L62 1800 Z" fill="#7b4fd6" ${st()}/><path d="M30 1800 L32 40" stroke="#000" stroke-opacity=".15" stroke-width="22"/><rect x="-36" y="-136" width="28" height="100" rx="14" fill="#b97a52" ${st(5)}/><path d="M-38 6 C-46 -30 -44 -66 -20 -68 L24 -68 C46 -66 46 -30 38 6 Z" fill="#b97a52" ${st(5)}/><path d="M-10 -66 V-36 M10 -66 V-36 M28 -62 V-38" ${st(4)}/><path d="M-42 -20 C-30 -40 4 -40 10 -24 C12 -14 0 -8 -34 -4 Z" fill="#c98a62" ${st(4.5)}/><rect x="-50" y="-10" width="100" height="40" rx="14" fill="#7b4fd6" ${st()}/>`, ARM_VB),
     },
     layout: 'vollbild', preis: false,
-    css: `@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap');@font-face{font-family:'Patrick Hand';font-weight:400;src:url(data:font/woff2;base64,${fs.readFileSync(hier('schrift/patrick-hand.woff2')).toString('base64')}) format('woff2')}`,
+    css: `@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap');@font-face{font-family:'Patrick Hand';font-weight:400;src:url(data:font/woff2;base64,${fs.readFileSync(hier('schrift/patrick-hand.woff2')).toString('base64')}) format('woff2')}${UT_CSS}`,
     drei: hier('drei.mjs').pathname,
     teppich: 'teppich', mitStimme: { alle: 0.6, boom: 0.17, riser: 0.35, jubel: 0.4 }, nachlauf: 1.9, tempo: 0.97,
     szenen: saetze.map((text, i) => ({

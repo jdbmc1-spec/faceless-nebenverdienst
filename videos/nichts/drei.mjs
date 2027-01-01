@@ -191,7 +191,7 @@ function baueOrte(szene) {
     // Großer Deckel, liegt auf der Anrichte oder wird gehalten
     D.deckelTex = tex(1000, 760, deckelBild);
     D.gross = gruppe(() => { kiste(0.6, 0.05, 0.456, INK, 0, 0, 0, 0, 0.012); innen(kiste(0.586, 0.056, 0.442, TUERKIS, 0, 0.001, 0, 0, 0.01)); innen(flaeche(0.575, 0.437, new THREE.MeshStandardMaterial({ map: D.deckelTex, roughness: 0.6, color: '#d6d6d6' }), 0, 0.0305, 0, -Math.PI / 2)); gruppe((g) => { g.position.set(0.25, 0.04, -0.2); g.rotation.set(-1.15, 0, -0.5); g.scale.setScalar(0.75); einzeln(SCHLEIFE); }); });
-    D.kram = gruppe(() => { kiste(0.15, 0.014, 0.29, INK, -0.17, 0.757, 0.56, -0.16, 0.01); const q = innen(flaeche(0.135, 0.272, new THREE.MeshBasicMaterial({ map: tex(540, 1088, (g, w, h) => { g.fillStyle = '#4a3f78'; g.fillRect(0, 0, w, h); text(g, '25:61', w / 2, 230, 150, '#fff'); rund(g, 30, 360, w - 60, 250, 34, '#fff'); text(g, 'Papa', w / 2, 450, 78, INK); text(g, '„Brauch nix.“', w / 2, 550, 70, INK, 700); }), toneMapped: false, color: '#dcdcdc' }), -0.17, 0.766, 0.56, -Math.PI / 2)); q.rotation.z = -0.16; zyl(0.055, 0.048, 0.1, '#ffffff', -0.27, 0.8, -0.3); innen(zyl(0.048, 0.048, 0.006, '#5a3420', -0.27, 0.849, -0.3)); netz(new THREE.TorusGeometry(0.03, 0.009, 8, 18), '#ffffff', -0.335, 0.8, -0.3); });
+    D.kram = gruppe(() => { kiste(0.15, 0.014, 0.29, INK, 0.02, 0.757, -0.33, -0.16, 0.01); const q = innen(flaeche(0.135, 0.272, new THREE.MeshBasicMaterial({ map: tex(540, 1088, (g, w, h) => { g.fillStyle = '#4a3f78'; g.fillRect(0, 0, w, h); text(g, '25:61', w / 2, 230, 150, '#fff'); rund(g, 30, 360, w - 60, 250, 34, '#fff'); text(g, 'Papa', w / 2, 450, 78, INK); text(g, '„Brauch nix.“', w / 2, 550, 70, INK, 700); }), toneMapped: false, color: '#dcdcdc' }), 0.02, 0.766, -0.33, -Math.PI / 2)); q.rotation.z = -0.16; zyl(0.055, 0.048, 0.1, '#ffffff', -0.2, 0.8, 0.68); innen(zyl(0.048, 0.048, 0.006, '#5a3420', -0.2, 0.849, 0.68)); netz(new THREE.TorusGeometry(0.03, 0.009, 8, 18), '#ffffff', -0.265, 0.8, 0.68); });
   });
   // ---- Papas Zimmer: Sessel, Stehlampe, Kalender
   ort(szene, 'papa', () => {
@@ -335,7 +335,7 @@ export function start(tl, SZ, gesamt) {
       zeig(D.anrichte); PO('sophie', 0.175, 0.34, 0.25, 0.03); const z = w('zehn'), h = m01(t, 1.0, 0.3) * (1 - m01(t, 2.0, 0.2)); if (h > 0) A(1, 'a_zu', wo(0.8, misch(-1.1, -0.02, h), -2.9));
       F(t > z ? 'k_hebt2' : 'k_hebt', wo(-0.04, 0, -0.5)); const hoch = m01(t, -0.1, 0.35); H1(wo(misch(0.34, 0.48, hoch), misch(1.08, 1.17, hoch) + Math.sin(t * 5) * 0.008, -0.66), [0.25, 0, misch(-0.1, -0.35, hoch)], 1.15);
       B(wo(-0.02, 0.75, 0.05), { s: 1.3, deckel: 0 }); const f = clamp((t - 0.15) / 1.9); if (f < 1) motte(wo(-0.02 + Math.sin(f * 8) * 0.22 * f, 1.0 + f * 0.95, 0.1 + f * 0.3), t, 0.8 + f * 0.4);
-      const q = auf(t, z, 0.3); if (q) N('p10', wo(-0.24, 0.9, 0.34), { s: 1.35 * q, dreh: -0.08 + Math.sin(t * 6) * 0.05 });
+      const q = auf(t, z, 0.3); if (q) N('p10', wo(-0.24, 0.98, 0.34), { s: 1.35 * q, dreh: -0.08 + Math.sin(t * 6) * 0.05 });
     }),
     // 2 Die Kundin schüttelt die Schachtel aus, nichts fällt raus, sie zahlt
     E(1, 'wohn', wo(0, 1.52, 2.35), wo(0, 1.48, 2.1), wo(0, 1.16, -0.3), wo(0, 1.16, -0.3), 50, ({ t, w }) => {
@@ -357,14 +357,14 @@ export function start(tl, SZ, gesamt) {
     }, { wisch: 1 }),
     // 5 Diese hier kommt ins Regal
     E(4, 'wohn', wo(3.3, 1.5, 0.3), wo(3.3, 1.47, 0.1), wo(3.3, 1.22, -2), wo(3.3, 1.22, -2), 52, ({ t, w, dt }) => {
-      PO('noch', 0.5, 0.73, 0.34); AMT.add(5); const r = m01(dt, 0.15, 0.55), l = m01(t, w('Regal'), 0.25), p = welt(0, -0.2, -0.75).lerp(wo(3.28, 1.085, -1.97), r); if (l) glanz(wo(3.28, 1.3, -2.1), 0.75, 0.6 * l); B(p, { s: misch(0.8, 1.05, r) }); duHaelt(p, misch(0.28, 0.37, r), m01(t, w('Regal') - 0.02, 0.35), 0.1);
+      PO('noch', 0.5, 0.7, 0.27); AMT.add(5); const r = m01(dt, 0.15, 0.55), l = m01(t, w('Regal'), 0.25), p = welt(0, -0.2, -0.75).lerp(wo(3.28, 1.085, -1.97), r); if (l) glanz(wo(3.28, 1.3, -2.1), 0.75, 0.6 * l); B(p, { s: misch(0.8, 1.05, r) }); duHaelt(p, misch(0.28, 0.37, r), m01(t, w('Regal') - 0.02, 0.35), 0.1);
     }, { wisch: 1 }),
     // 6 Was ist an der anders?
     E(5, 'wohn', wo(-1.1, 1.52, 2.75), wo(-1.1, 1.5, 2.5), wo(-1.1, 1.12, -0.3), wo(-1.1, 1.14, -0.3), 48, ({ t }) => {
       PO('sophie', 0.2, 0.345, 0.25, -0.03); PO('tim', 0.8, 0.345, 0.25, 0.03); const q = Math.sin(t * 3.4) * 0.05; F('k_waage', wo(-1.1, 0, -0.35), { dreh: -q * 1.2 }); B(wo(-1.58, 1.07 + q, -0.32), { bunt: 0, s: 0.95 }); B(wo(-0.62, 1.07 - q, -0.32), { s: 0.95 });
     }),
     // 7 Die Schleife fliegt ihm auf den Kopf
-    E(6, 'wohn', wo(0, 1.5, 2.15), wo(0, 1.5, 1.95), wo(0, 1.34, -0.3), wo(0, 1.36, -0.3), 50, ({ t, w }) => {
+    E(6, 'wohn', wo(0, 1.5, 2.75), wo(0, 1.5, 2.5), wo(0, 1.34, -0.3), wo(0, 1.36, -0.3), 50, ({ t, w }) => {
       const s = w('Schleife'), f = clamp((t - s) / 0.35), x = auf(t, w('nicht'), 0.25), n = t > w('nicht') ? Math.sin((t - w('nicht')) * 14) * 0.03 : 0; FA('k_halt2', wo(0, 0, -0.35), { dreh: n }); B(wo(0, 0.68, -0.08), { s: 1.05, schleife: 0 }); PO('tim', 0.17, 0.42, 0.24);
       LS.push({ p: wo(0, misch(0.95, 1.73, f) + Math.sin(f * Math.PI) * 0.22, misch(-0.08, -0.32, f)), r: [0, 0, f * 6.283 + n], s: misch(1.1, 2.7, f) }); if (x) N('kreuz', wo(0.38, 1.5, 0), { s: 1.1 * x, dreh: 0.1 });
     }),
@@ -378,7 +378,7 @@ export function start(tl, SZ, gesamt) {
       schreibtisch(); const l = ['vier', 'Wörter', 'auf', 'Deckel'].reduce((n, x) => n + clamp((t - w(x)) / 0.16), 0), i = Math.min(3, Math.floor(l)); deckelSetzen({ linien: l }); haeltStift(wortPunkt(WOERTER4[i][1] + (Math.min(1, l - i) - 0.5) * WB[i], WOERTER4[i][2] + 0.03));
     }),
     // 10 Neun Euro für vier Wörter, die Wörter bleiben geschwärzt
-    E(9, 'wohn', wo(0, 1.5, 2.3), wo(0, 1.48, 2.05), wo(0.03, 1.18, -0.35), wo(0.03, 1.18, -0.35), 50, ({ t, w }) => {
+    E(9, 'wohn', wo(0, 1.5, 2.6), wo(0, 1.48, 2.35), wo(0.03, 1.18, -0.35), wo(0.03, 1.18, -0.35), 50, ({ t, w }) => {
       PO('lesen', 0.19, 0.36, 0.28, 0.03); zeig(D.vorhang, D.gross); D.vorhang.position.x = 0.15; deckelSetzen({ linien: 4, balken: 1 }); const n = w('neun'), k = m01(t, n, 0.25); A(10, 'a_zu', wo(misch(1.0, 0.56, m01(t, w('Wörter'), 0.5)), 0, -2.05), { dreh: 0.05 });
       FA(k > 0.5 ? 'k_schild2' : 'k_schild', wo(0, 0, -0.4)); D.gross.position.copy(V(0, 0.84, -0.14)); D.gross.rotation.set(Math.PI / 2 - 0.08, 0, Math.sin(t * 2.4) * 0.02, 'XYZ'); D.gross.scale.setScalar(0.95); N(k > 0.5 ? 'p10' : 'p1', wo(0.25, 0.7, 0.08), { s: 1.0 + puls(t, n, 0.3) * 0.25, flach: 1 - Math.abs(Math.cos(k * Math.PI)), dreh: 0.1 + Math.sin(t * 7) * 0.05 });
     }),
@@ -408,11 +408,11 @@ export function start(tl, SZ, gesamt) {
       const q = auf(t, so + 0.15, 0.25); if (q) N('p99', pa(-0.3, 0.72, 1.0), { s: 1.3 * q, dreh: 0.12 });
     }),
     // 16 Diesmal: die Schachtel
-    E(15, 'papa', pa(0, 1.4, 2.6), pa(0, 1.38, 2.3), pa(0, 1.02, 0.3), pa(0, 1.02, 0.3), 50, ({ t, w, dt }) => {
-      PO('passiert', 0.17, 0.3, 0.27, -0.02); const q = m01(dt, 0.15, 0.55), nimmt = t > w('genau') - 0.05, o = m01(t, w('genau') + 0.15, 0.35), lap = pa(0, 0.44, 0.72);
+    E(15, 'papa', pa(0, 1.4, 3.0), pa(0, 1.38, 2.7), pa(0, 1.02, 0.3), pa(0, 1.02, 0.3), 50, ({ t, w, dt }) => {
+      PO('passiert', 0.17, 0.35, 0.25, -0.02); const q = m01(dt, 0.15, 0.55), nimmt = t > w('genau') - 0.05, o = m01(t, w('genau') + 0.15, 0.35), lap = pa(0, 0.44, 0.72);
       if (!nimmt) { F('p_sitzt', pa(0, 0, 0.42)); const p = welt(0, -0.24, -0.7).lerp(lap, q); B(p, { s: misch(0.8, 1.1, q) }); duHaelt(p, misch(0.27, 0.38, q)); }
       else { const weg = m01(t, w('genau') - 0.05, 0.35); if (o < 0.3) { FA('p_halt', pa(0, 0, 0.42), { vor: 0.46 }); B(lap, { s: 1.1 }); } else { FA('p_oeffnet', pa(0, 0, 0.42), { vor: 0.46 }); B(lap, { s: 1.1, deckel: 0 }); H1(pa(0.35, misch(0.7, 0.92, o), 0.3), [0.3, 0, -0.5 * o], 1.1); glanz(lap.clone().add(V(0, 0.2, 0)), 0.62, 0.55 * o); } if (weg < 1) duHaelt(lap, 0.38, weg); }
-    }, { wisch: 1 }),
+    }, { wisch: 1, hoch: 300 }),
     // 17 Ein Euro rein, zehn raus
     E(16, 'wohn', wo(0.02, 1.6, 2.15), wo(0.02, 1.56, 1.95), wo(0.02, 1.13, 0), wo(0.02, 1.15, 0), 50, ({ t, w, dt }) => {
       zeig(D.anrichte); PO('sophie', 0.2, 0.33, 0.27, -0.03); const z = w('zehn'), r = clamp((dt - 0.05) / 0.5), k = auf(t, z, 0.4), c = wo(-0.2, 0.75, 0.1); F(k ? 'k_jubel' : 'k_schautrein', wo(0.3, 0, -0.5)); B(c, { s: 1.35, deckel: 0, r: [0, 0, puls(t, w('rein'), 0.25) * 0.04] });
@@ -450,14 +450,14 @@ export function start(tl, SZ, gesamt) {
       const l = t > w('Witz') - 0.15; A(24, 'a_hut', us(-0.19, 0.3, -0.9)); ['g0_lacht', 'r_lacht', 'u_lacht'].forEach((g, i) => F(l ? g : `${g}0`, us(-0.38 + i * 0.38, l ? Math.abs(Math.sin(t * 9 + i)) * 0.05 : 0, -0.35 + (i % 2) * 0.1), { takt: i * 3, dreh: l ? Math.sin(t * 15 + i * 2) * 0.03 : 0 }));
     }, { nacht: 1 }),
     // 25 Papas Blick in die Schachtel, sein Gesicht sieht man noch nicht
-    E(24, 'papa', pa(0.45, 1.45, 2.5), pa(0.2, 1.38, 2.2), pa(0, 1.0, 0.3), pa(0, 1.02, 0.3), 48, ({ t }) => {
+    E(24, 'papa', pa(0.45, 1.45, 3.0), pa(0.2, 1.38, 2.7), pa(0, 1.0, 0.3), pa(0, 1.02, 0.3), 48, ({ t }) => {
       FA('p_schaut', pa(0, 0, 0.42), { vor: 0.46 }); const p = pa(0, 0.44, 0.72); B(p, { s: 1.15, deckel: 0 }); glanz(p.clone().add(V(0, 0.2, 0)), 0.62 + Math.sin(t * 3) * 0.05, 0.35);
-    }, { wisch: 1 }),
+    }, { wisch: 1, hoch: 300 }),
     // 26 Das Gesicht beim Aufmachen, Kamera steht still
     E(25, 'papa', pa(0, 1.28, 1.75), pa(0, 1.28, 1.75), pa(0, 1.06, 0.42), pa(0, 1.06, 0.42), 46, ({ t, w }) => {
       const l = t > w('Gesicht') - 0.1, p = pa(0, 0.44, 0.72); FA(l ? 'p_lacht' : 'p_schaut', pa(0, l ? Math.abs(Math.sin(t * 9)) * 0.012 : 0, 0.42), { vor: 0.46, dreh: l ? Math.sin(t * 13) * 0.015 : 0 }); B(p, { s: 1.15, deckel: 0 }); glanz(p.clone().add(V(0, 0.2, 0)), 0.6, 0.3);
       if (l) for (const q of [-1, 1]) { const f = (t * 1.1 + (q > 0) * 0.4) % 1; N('traene', pa(q * 0.085, 1.1 - f * 0.16, 0.46), { s: 0.5 }); }
-    }, { still: 1 }),
+    }, { still: 1, hoch: 260 }),
     // 27 Der Kumpel will auch nichts und kriegt das Finanzamt
     E(26, 'wohn', wo(0, 1.58, 2.2), wo(0, 1.55, 2.05), wo(0.02, 1.13, -0.1), wo(0.02, 1.13, -0.1), 50, ({ t, w, dt }) => {
       zeig(D.anrichte); PO('oft', 0.19, 0.285, 0.27, 0.03); const raus = w('nichts') + 0.42, k = auf(t, raus, 0.35), q = m01(dt, 0.05, 0.4), p = welt(-0.1, -0.35, -0.7).lerp(wo(-0.22, 0.75, 0.1), q), z = auf(t, w('Ich'), 0.25); F(k ? 'k_schreck' : 'k_will', wo(0.3, k ? puls(t, raus, 0.3) * 0.08 : 0, -0.5));
@@ -476,7 +476,7 @@ export function start(tl, SZ, gesamt) {
     if (naechste?.wisch) { const q = clamp((a1 - t) / 0.1); if (q < 1) w = Math.max(w, (1 - q) * 0.05); }
     const n = (f, o = 0) => Math.sin(t * f + o) * Math.sin(t * f * 0.37 + 1.3 + o); if (!s.still) cam.position.add(V(n(1.3) * 0.01, n(1.7, 2) * 0.01, 0));
     for (const [b, a] of STOSS) if (t > b && t < b + 0.3) cam.position.add(V(Math.sin(t * 90) * a * (1 - (t - b) / 0.3), Math.cos(t * 77) * a * (1 - (t - b) / 0.3), 0));
-    cam.fov = s.fov; cam.updateProjectionMatrix(); cam.lookAt(blick); cam.updateMatrixWorld(true);
+    cam.fov = s.fov; cam.setViewOffset(1080, 1920, 0, s.hoch ?? 150, 1080, 1920); cam.updateProjectionMatrix(); cam.lookAt(blick); cam.updateMatrixWorld(true);
     hilf.fov = s.fov; hilf.position.copy(s.cv).lerp(s.cb, 0.5); hilf.updateProjectionMatrix(); hilf.lookAt(s.lv.clone().lerp(s.lb, 0.5)); hilf.updateMatrixWorld(true);
     finish.uniforms.wisch.value = w; finish.uniforms.zeit.value = t; bokeh.uniforms.focus.value = cam.position.distanceTo(s.lb); bokeh.uniforms.aperture.value = 0.0003;
     hemi.intensity = nachts ? 0.9 : 1.05; hemi.color.set(nachts ? '#d9c4ff' : '#fff8ec'); sonne.intensity = nachts ? 1.1 : 1.9; sonne.color.set(nachts ? '#ffc9b0' : '#fff0d8'); szene.environmentIntensity = nachts ? 0.45 : 0.7;

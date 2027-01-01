@@ -382,3 +382,8 @@ Format je Eintrag:
 - Feedback: „Mach es wieder wie in unserem stil nehm aber ein paar sachen mitrüber wie die poster oder der pc etc.“ Dazu Poster wie „Ich liebe Sophie Rain“ und „Ich liebe Timgioh“.
 - Regel: Auch Folgen mit der orangekappe-Engine werden in unserem 3D-Stil gebaut. Aus der Vorlage kommen nur Poster, Laptop mit Inserat, versteckte Figur, unmögliche Uhrzeit und die Zählfrage am Ende. Namen echter Personen nur, wenn der Nutzer sie nennt, und nur als Schrift.
 - Geändert in SKILL.md: nein, Hinweis in `engine-orangekappe/STIL.md`.
+
+## 2027-01-01: Untertitel nach unten, wechselnde Farben
+- Feedback: „Ich bin mit dem Untertitel sehr unzufrieden ewtl kannst du die mal nach unten eher machen und immer mal wieder Farbe wechseln“
+- Regel: Untertitel stehen im unteren Drittel (letzte Zeile endet bei y 1490, rechts 130 px frei für die TikTok-Knöpfe), nie unter y 1600. Die Farbe der gesprochenen Wörter wechselt mit jedem Satz, bei Pointen ist der ganze Satz farbig. Das Bild rückt dafür ca. 150 px nach oben (`setViewOffset`), unten liegt nichts Wichtiges. Vorlage: `UT_CSS` in `videos/nichts/video.mjs`.
+- Geändert in SKILL.md: Abschnitt 6 und Ablauf Punkt 4.
