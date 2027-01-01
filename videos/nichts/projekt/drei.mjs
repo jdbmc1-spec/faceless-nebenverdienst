@@ -209,7 +209,7 @@ function baueOrte(szene) {
   // ---- Discounter: volles Regal, alles 1 €
   ort(szene, 'laden', () => {
     flaeche(8, 8, std('#dfe3e8'), 0, 0, 0, -Math.PI / 2); innen(kiste(8, 3.6, 0.06, std('#8fb8d6'), 0, 1.8, -1.9));
-    const m = phys({ color: '#e9edf2', roughness: 0.5 }); for (const x of [-1.55, 1.55]) kiste(0.07, 2.6, 0.6, m, x, 1.3, -1.1); for (const y of [0.16, 0.66, 1.16, 1.66, 2.16]) { kiste(3.1, 0.04, 0.6, m, 0, y, -1.1); if (y < 2) for (let i = -2; i < 3; i++) { const q = tafel(0.2, 0.095, schild('1 €'), 0.01); q.position.set(i * 0.5 + 0.02, y, -0.79); } }
+    const m = phys({ color: '#e9edf2', roughness: 0.5 }); for (const x of [-1.55, 1.55]) kiste(0.07, 2.6, 0.6, m, x, 1.3, -1.1); for (const y of [0.16, 0.66, 1.16, 1.66, 2.16]) { kiste(3.1, 0.04, 0.6, m, 0, y, -1.1); if (y < 2 && y !== 0.66) for (let i = -2; i < 3; i++) { const q = tafel(0.2, 0.095, schild('1 €'), 0.01); q.position.set(i * 0.5 + 0.02, y, -0.79); } }
   });
   // ---- Straße: Häuser, Gehweg, blaue Papiertonne
   ort(szene, 'strasse', () => {
@@ -351,7 +351,7 @@ export function start(tl, SZ, gesamt) {
     }, { wisch: 1 }),
     // 4 Jede andere fliegt in die Tonne
     E(3, 'strasse', st(0.02, 1.5, 2.5), st(0.04, 1.45, 2.25), st(0.03, 1.02, -0.3), st(0.03, 1.02, -0.3), 50, ({ t, w }) => {
-      const a = w('Schachtel'), f = clamp((t - a) / 0.55), zu = m01(t, a + 0.62, 0.15), gu = m01(t, a + 0.95, 0.22), k = st(-0.4, 0, -0.35);
+      const a = w('Schachtel'), f = clamp((t - a) / 0.4), zu = m01(t, a + 0.43, 0.1), gu = m01(t, a + 0.57, 0.16), k = st(-0.4, 0, -0.35);
       if (t < a - 0.12) { FA('k_halt', k); B(st(-0.4, 0.7, -0.1), { bunt: 0, r: [0, 0, Math.sin(t * 6) * 0.03] }); } else { F(f < 1 ? 'k_wirft' : 'k_staubt', k); if (f < 1) B(st(misch(-0.1, 0.42, f), misch(1.0, 0.82, f) + Math.sin(f * Math.PI) * 0.45, misch(-0.1, -0.35, f)), { bunt: 0, s: 0.95, r: [0, 0, -f * 5.2] }); }
       D.klappe.rotation.x = misch(-1.85, 0, zu) - gu * 0.95; if (gu > 0) A(4, 'a_zu', st(0.42, misch(-0.5, -0.02, gu), -0.3), { s: 0.72 });
     }, { wisch: 1 }),
