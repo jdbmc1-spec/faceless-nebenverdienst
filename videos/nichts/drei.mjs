@@ -154,7 +154,7 @@ const inserat = (amt) => (g, w, h) => {
   if (amt) { rund(g, w * 0.04, h * 0.79, w * 0.92, h * 0.17, 22, '#ffe08a'); g.save(); g.beginPath(); g.arc(w * 0.13, h * 0.875, h * 0.07, 0, 7); g.fillStyle = '#9fb38a'; g.fill(); g.clip(); male(g, 'a_zu', w * 0.13, h * 1.06, h * 0.66); g.restore(); li('Schaut gerade zu:', w * 0.23, h * 0.855, h * 0.046, '#7a6a58', 700); li('1 FINANZAMT', w * 0.23, h * 0.93, h * 0.068); }
 };
 // Deckel von oben mit den vier Wörtern, zeigen 0–4, balken: geschwärzt
-const WOERTER4 = [['Du', 0.16, 0.42], ['wolltest', 0.59, 0.42], ['ja', 0.2, 0.78], ['nichts.', 0.58, 0.78]], WB = [0.2, 0.52, 0.16, 0.48];
+const WOERTER4 = [['Du', 0.14, 0.42], ['wolltest', 0.62, 0.42], ['ja', 0.2, 0.78], ['nichts.', 0.58, 0.78]], WB = [0.2, 0.52, 0.16, 0.48];
 let deckelStand = { zeigen: 0, linien: 0, balken: 0 };
 const deckelBild = (g, w, h) => {
   g.fillStyle = TUERKIS; g.fillRect(0, 0, w, h); g.strokeStyle = 'rgba(255,255,255,.35)'; g.lineWidth = 8; g.strokeRect(26, 26, w - 52, h - 52);
